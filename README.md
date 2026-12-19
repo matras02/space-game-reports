@@ -4,6 +4,7 @@
 
 ## Отчёты
 
+- [005 — Свободный обзор из кресла «Нерпы-07»](reports/005-helm-look/report.md)
 - [004 — Космическое окружение](reports/004-space-environment/report.md)
 - [003 — Планировка отсеков](reports/003-layout/report.md)
 - [002 — Корабль «Нерпа-07», этап А](reports/002-nerpa-07/report.md)
