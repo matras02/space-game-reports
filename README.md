@@ -4,6 +4,8 @@
 
 ## Отчёты
 
+- [Эргономика кабины «Нерпы‑07»](reports/cockpit-ergonomics-v1/report.md)
+
 - [Стыковка V1.2 — угловатый проход «Нерпы‑07»](reports/docking-v1-2/report.md)
 - [Стыковка V1.1 — габариты, камеры и шлюз](reports/docking-v1-1/report.md)
 - [Стыковка V1 — «Нерпа‑07» и «Перигей П‑04»](reports/docking-v1/report.md)
