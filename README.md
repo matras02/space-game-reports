@@ -4,6 +4,9 @@
 
 ## Отчёты
 
+- [Орбитальная станция — каюта на четверых](reports/station-crew/report.md)
+- [Орбитальная станция — обход кольца](reports/station-ring/report.md)
+
 - [Эргономика кабины «Нерпы‑07»](reports/cockpit-ergonomics-v1/report.md)
 
 - [Стыковка V1.2 — угловатый проход «Нерпы‑07»](reports/docking-v1-2/report.md)
