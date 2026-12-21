@@ -4,6 +4,8 @@
 
 ## Отчёты
 
+- [«Нерпа-07» — новый интерьер, этап 0. Размеры и план работ](reports/nerpa-interior-stage-0/report.md)
+
 - [Орбитальная станция — каюта на четверых](reports/station-crew/report.md)
 - [Орбитальная станция — обход кольца](reports/station-ring/report.md)
 
