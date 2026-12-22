@@ -1,0 +1,2783 @@
+{
+  "checks": 690,
+  "engine": "4.7.2-stable (official)",
+  "entry": "res://scenes/docking/docking_test.tscn",
+  "failures": [],
+  "frame_count": 37319,
+  "mode": "headless synthetic Godot input; physically simulated",
+  "passed": 690,
+  "results": {
+    "001 declared repeatable preset close": [
+      true,
+      "<null>"
+    ],
+    "002 reset awaits a valid target": [
+      true,
+      "<null>"
+    ],
+    "003 inactive monitor schedules no camera frames": [
+      true,
+      "<null>"
+    ],
+    "004 real 3D ray to monitor physical control POWER": [
+      true,
+      "[{ \"action\": \"POWER\", \"dist\": 1.55771207809448 }, (1.474424, -0.317932), (32.0, 32.0), (32.0, 32.0), true]"
+    ],
+    "005 one monitor LMB, same active pilot view POWER": [
+      true,
+      "[\"POWER\", 1]"
+    ],
+    "006 manual power works without any target": [
+      true,
+      "<null>"
+    ],
+    "007 real 3D ray to monitor physical control SCAN": [
+      true,
+      "[{ \"action\": \"SCAN\", \"dist\": 1.55739939212799 }, (1.463193, -0.26011), (32.0, 32.0), (32.0, 32.0), true]"
+    ],
+    "008 one monitor LMB, same active pilot view SCAN": [
+      true,
+      "[\"SCAN\", 1]"
+    ],
+    "009 camera prep monitor detects actual target": [
+      true,
+      "<null>"
+    ],
+    "010 real 3D ray to monitor physical control SELECT": [
+      true,
+      "[{ \"action\": \"SELECT\", \"dist\": 1.53782880306244 }, (1.347498, -0.263499), (32.0, 32.0), (32.0, 32.0), true]"
+    ],
+    "011 one monitor LMB, same active pilot view SELECT": [
+      true,
+      "[\"SELECT\", 1]"
+    ],
+    "012 camera prep monitor selects active docking port": [
+      true,
+      "<null>"
+    ],
+    "013 real 3D ray to monitor physical control FOLLOW": [
+      true,
+      "[{ \"action\": \"FOLLOW\", \"dist\": 1.5577118396759 }, (1.10329, -0.317933), (32.0, 32.0), (32.0, 32.0), true]"
+    ],
+    "014 one monitor LMB, same active pilot view FOLLOW": [
+      true,
+      "[\"FOLLOW\", 1]"
+    ],
+    "015 target in approach range activates following": [
+      true,
+      "<null>"
+    ],
+    "016 real 3D ray to monitor physical control POWER": [
+      true,
+      "[{ \"action\": \"POWER\", \"dist\": 1.55771207809448 }, (1.474424, -0.317932), (32.0, 32.0), (32.0, 32.0), true]"
+    ],
+    "017 one monitor LMB, same active pilot view POWER": [
+      true,
+      "[\"POWER\", 1]"
+    ],
+    "018 manual OFF survives ready selected port and suppresses rendering": [
+      true,
+      "<null>"
+    ],
+    "019 real 3D ray to monitor physical control FOLLOW": [
+      true,
+      "[{ \"action\": \"FOLLOW\", \"dist\": 1.5577118396759 }, (1.10329, -0.317933), (32.0, 32.0), (32.0, 32.0), true]"
+    ],
+    "020 one monitor LMB, same active pilot view FOLLOW": [
+      true,
+      "[\"FOLLOW\", 1]"
+    ],
+    "021 explicit FOLLOW restores automatic power after override": [
+      true,
+      "<null>"
+    ],
+    "022 real 3D ray to monitor physical control NEXT": [
+      true,
+      "[{ \"action\": \"NEXT\", \"dist\": 1.53630006313324 }, (1.226363, -0.322522), (32.0, 32.0), (32.0, 32.0), true]"
+    ],
+    "023 one monitor LMB, same active pilot view NEXT": [
+      true,
+      "[\"NEXT\", 1]"
+    ],
+    "024 physical next camera switch": [
+      true,
+      "<null>"
+    ],
+    "025 real 3D ray to monitor physical control PREV": [
+      true,
+      "[{ \"action\": \"PREV\", \"dist\": 1.53630077838898 }, (1.351351, -0.322522), (32.0, 32.0), (32.0, 32.0), true]"
+    ],
+    "026 one monitor LMB, same active pilot view PREV": [
+      true,
+      "[\"PREV\", 1]"
+    ],
+    "027 physical previous camera switch": [
+      true,
+      "<null>"
+    ],
+    "028 real 3D ray to monitor physical control VIEW_A": [
+      true,
+      "[{ \"action\": \"VIEW_A\", \"dist\": 1.55040097236633 }, (1.169694, -0.049615), (32.0, 32.0), (32.0, 32.0), true]"
+    ],
+    "029 one monitor LMB, same active pilot view VIEW_A": [
+      true,
+      "[\"VIEW_A\", 1]"
+    ],
+    "030 camera-A selected one actual Camera3D": [
+      true,
+      "[43, 4, 0]"
+    ],
+    "031 camera-A unused feed 1 did not render": [
+      true,
+      "<null>"
+    ],
+    "032 camera-A unused feed 2 did not render": [
+      true,
+      "<null>"
+    ],
+    "033 camera-A lens matches physical mount in same live world": [
+      true,
+      "0.0"
+    ],
+    "034 camera-A live sampled telemetry matches physical states": [
+      true,
+      "[6.99999904632568, 6.99999904632568, 0.0, 0.0]"
+    ],
+    "035 camera-A ring target UV independently projected from current physical view": [
+      true,
+      "[(0.515243, 0.344864), (0.515243, 0.344864)]"
+    ],
+    "036 camera-A boresight from port-axis/plane intercept, not centered reticle": [
+      true,
+      "<null>"
+    ],
+    "037 real 3D ray to monitor physical control VIEW_B": [
+      true,
+      "[{ \"action\": \"VIEW_B\", \"dist\": 1.559042096138 }, (1.129893, -0.04934), (32.0, 32.0), (32.0, 32.0), true]"
+    ],
+    "038 one monitor LMB, same active pilot view VIEW_B": [
+      true,
+      "[\"VIEW_B\", 1]"
+    ],
+    "039 camera-B selected one actual Camera3D": [
+      true,
+      "[44, 23, 0]"
+    ],
+    "040 camera-B unused feed 0 did not render": [
+      true,
+      "<null>"
+    ],
+    "041 camera-B unused feed 2 did not render": [
+      true,
+      "<null>"
+    ],
+    "042 camera-B lens matches physical mount in same live world": [
+      true,
+      "0.0"
+    ],
+    "043 camera-B live sampled telemetry matches physical states": [
+      true,
+      "[6.99999904632568, 6.99999904632568, 0.0, 0.0]"
+    ],
+    "044 camera-B ring target UV independently projected from current physical view": [
+      true,
+      "[(0.005916, 0.508855), (0.005916, 0.508855)]"
+    ],
+    "045 camera-B boresight from port-axis/plane intercept, not centered reticle": [
+      true,
+      "<null>"
+    ],
+    "046 real 3D ray to monitor physical control VIEW_C": [
+      true,
+      "[{ \"action\": \"VIEW_C\", \"dist\": 1.57011747360229 }, (1.090593, -0.048992), (32.0, 32.0), (32.0, 32.0), true]"
+    ],
+    "047 one monitor LMB, same active pilot view VIEW_C": [
+      true,
+      "[\"VIEW_C\", 1]"
+    ],
+    "048 camera-C selected one actual Camera3D": [
+      true,
+      "[44, 24, 19]"
+    ],
+    "049 camera-C unused feed 0 did not render": [
+      true,
+      "<null>"
+    ],
+    "050 camera-C unused feed 1 did not render": [
+      true,
+      "<null>"
+    ],
+    "051 camera-C lens matches physical mount in same live world": [
+      true,
+      "0.0"
+    ],
+    "052 camera-C live sampled telemetry matches physical states": [
+      true,
+      "[6.99999904632568, 6.99999904632568, 0.0, 0.0]"
+    ],
+    "053 camera-C ring target UV independently projected from current physical view": [
+      true,
+      "[(0.511058, 0.469055), (0.511058, 0.469055)]"
+    ],
+    "054 camera-C boresight from port-axis/plane intercept, not centered reticle": [
+      true,
+      "<null>"
+    ],
+    "055 new monitor does not cover stock physical control START": [
+      true,
+      "[\"START\", {  }]"
+    ],
+    "056 new monitor does not cover stock physical control BRAKE": [
+      true,
+      "[\"BRAKE\", {  }]"
+    ],
+    "057 new monitor does not cover stock physical control THR_L": [
+      true,
+      "[\"THR_L\", {  }]"
+    ],
+    "058 new monitor does not cover stock physical control THR_R": [
+      true,
+      "[\"THR_R\", {  }]"
+    ],
+    "059 new monitor does not cover stock physical control SYS": [
+      true,
+      "[\"SYS\", {  }]"
+    ],
+    "060 new monitor does not cover stock physical control NAV": [
+      true,
+      "[\"NAV\", {  }]"
+    ],
+    "061 declared repeatable preset long": [
+      true,
+      "<null>"
+    ],
+    "062 3D button input SCAN": [
+      true,
+      "[(18.87294, 36.98815), \"CHART\", { \"id\": \"CHART\", \"uv\": (0.133929, 0.761161), \"key\": \"SCAN\" }, -1, (-0.710178, -0.25202, 3.467911), \"CHART\"]"
+    ],
+    "063 one physical click dispatched SCAN": [
+      true,
+      "SCAN"
+    ],
+    "064 3D button input SELECT": [
+      true,
+      "[(27.06799, 37.03735), \"CHART\", { \"id\": \"CHART\", \"uv\": (0.378348, 0.761161), \"key\": \"SELECT\" }, -1, (-0.236004, -0.25202, 3.226651), \"CHART\"]"
+    ],
+    "065 one physical click dispatched SELECT": [
+      true,
+      "SELECT"
+    ],
+    "066 within 260 m selection activates from true off, no POWER command": [
+      true,
+      "230.252029418945"
+    ],
+    "067 hysteresis retains feed above enter distance while still inside exit distance": [
+      true,
+      "286.065704345703"
+    ],
+    "068 feed deactivates only after leaving actual exit range": [
+      true,
+      "324.050079345703"
+    ],
+    "069 declared repeatable preset lateral": [
+      true,
+      "<null>"
+    ],
+    "070 real 3D ray to monitor physical control POWER": [
+      true,
+      "[{ \"action\": \"POWER\", \"dist\": 1.55771207809448 }, (1.474423, -0.317932), (31.99997, 32.0), (32.0, 32.0), true]"
+    ],
+    "071 one monitor LMB, same active pilot view POWER": [
+      true,
+      "[\"POWER\", 1]"
+    ],
+    "072 real 3D ray to monitor physical control SCAN": [
+      true,
+      "[{ \"action\": \"SCAN\", \"dist\": 1.55739867687225 }, (1.463194, -0.26011), (32.00002, 32.0), (32.0, 32.0), true]"
+    ],
+    "073 one monitor LMB, same active pilot view SCAN": [
+      true,
+      "[\"SCAN\", 1]"
+    ],
+    "074 adversarial monitor detects actual target": [
+      true,
+      "<null>"
+    ],
+    "075 real 3D ray to monitor physical control SELECT": [
+      true,
+      "[{ \"action\": \"SELECT\", \"dist\": 1.53782773017883 }, (1.347497, -0.263499), (31.99998, 32.0), (32.0, 32.0), true]"
+    ],
+    "076 one monitor LMB, same active pilot view SELECT": [
+      true,
+      "[\"SELECT\", 1]"
+    ],
+    "077 adversarial monitor selects active docking port": [
+      true,
+      "<null>"
+    ],
+    "078 real 3D ray to monitor physical control FOLLOW": [
+      true,
+      "[{ \"action\": \"FOLLOW\", \"dist\": 1.55771195888519 }, (1.103292, -0.317933), (32.00002, 32.0), (32.0, 32.0), true]"
+    ],
+    "079 one monitor LMB, same active pilot view FOLLOW": [
+      true,
+      "[\"FOLLOW\", 1]"
+    ],
+    "080 real 3D ray to monitor physical control AUTO": [
+      true,
+      "[{ \"action\": \"AUTO\", \"dist\": 1.53782749176025 }, (1.230219, -0.263499), (32.00003, 32.0), (32.0, 32.0), true]"
+    ],
+    "081 one monitor LMB, same active pilot view AUTO": [
+      true,
+      "[\"AUTO\", 1]"
+    ],
+    "082 real 3D ray to monitor physical control POWER": [
+      true,
+      "[{ \"action\": \"POWER\", \"dist\": 1.55771160125732 }, (1.474423, -0.317932), (32.1012, 32.35366), (32.0, 32.0), true]"
+    ],
+    "083 one monitor LMB, same active pilot view POWER": [
+      true,
+      "[\"POWER\", 1]"
+    ],
+    "084 manual camera OFF remains in force during real autopilot": [
+      true,
+      "<null>"
+    ],
+    "085 real 3D ray to monitor physical control POWER": [
+      true,
+      "[{ \"action\": \"POWER\", \"dist\": 1.55771243572235 }, (1.474425, -0.317932), (31.98488, 31.94726), (32.0, 32.0), true]"
+    ],
+    "086 one monitor LMB, same active pilot view POWER": [
+      true,
+      "[\"POWER\", 1]"
+    ],
+    "087 real 3D ray to monitor physical control CANCEL": [
+      true,
+      "[{ \"action\": \"CANCEL\", \"dist\": 1.5573982000351 }, (1.114524, -0.260111), (31.97588, 31.97585), (32.0, 32.0), true]"
+    ],
+    "088 one monitor LMB, same active pilot view CANCEL": [
+      true,
+      "[\"CANCEL\", 1]"
+    ],
+    "089 CANCEL through new monitor": [
+      true,
+      "<null>"
+    ],
+    "090 cancel does not teleport or zero the actual velocity": [
+      true,
+      "[(5.52515, -0.414977, -5.3367), (5.460742, -0.400202, -5.335257)]"
+    ],
+    "091 real 3D ray to monitor physical control AUTO": [
+      true,
+      "[{ \"action\": \"AUTO\", \"dist\": 1.53782916069031 }, (1.23022, -0.263499), (31.9901, 31.9871), (32.0, 32.0), true]"
+    ],
+    "092 one monitor LMB, same active pilot view AUTO": [
+      true,
+      "[\"AUTO\", 1]"
+    ],
+    "093 manual control takes over after real native keyboard steering": [
+      true,
+      "<null>"
+    ],
+    "094 real 3D ray to monitor physical control AUTO": [
+      true,
+      "[{ \"action\": \"AUTO\", \"dist\": 1.53782880306244 }, (1.230215, -0.263499), (30.72157, 31.2299), (32.0, 32.0), true]"
+    ],
+    "095 one monitor LMB, same active pilot view AUTO": [
+      true,
+      "[\"AUTO\", 1]"
+    ],
+    "096 real 3D ray to monitor physical control ABORT": [
+      true,
+      "[{ \"action\": \"ABORT\", \"dist\": 1.54108238220215 }, (1.347705, -0.283636), (32.26737, 32.23306), (32.0, 32.0), true]"
+    ],
+    "097 one monitor LMB, same active pilot view ABORT": [
+      true,
+      "[\"ABORT\", 1]"
+    ],
+    "098 physical ABORT brakes": [
+      true,
+      "<null>"
+    ],
+    "099 real 3D ray to monitor physical control EQUALIZE": [
+      true,
+      "[{ \"action\": \"EQUALIZE\", \"dist\": 1.54108250141144 }, (1.230007, -0.283636), (32.11042, 32.06641), (32.0, 32.0), true]"
+    ],
+    "100 one monitor LMB, same active pilot view EQUALIZE": [
+      true,
+      "[\"EQUALIZE\", 1]"
+    ],
+    "101 cannot equalize unconnected": [
+      true,
+      "<null>"
+    ],
+    "102 ordinary R resets current active preset": [
+      true,
+      "<null>"
+    ],
+    "103 declared repeatable preset fast": [
+      true,
+      "<null>"
+    ],
+    "104 real 3D ray to monitor physical control POWER": [
+      true,
+      "[{ \"action\": \"POWER\", \"dist\": 1.55771207809448 }, (1.474424, -0.317932), (32.0, 32.0), (32.0, 32.0), true]"
+    ],
+    "105 one monitor LMB, same active pilot view POWER": [
+      true,
+      "[\"POWER\", 1]"
+    ],
+    "106 real 3D ray to monitor physical control SCAN": [
+      true,
+      "[{ \"action\": \"SCAN\", \"dist\": 1.55739939212799 }, (1.463193, -0.26011), (32.0, 32.0), (32.0, 32.0), true]"
+    ],
+    "107 one monitor LMB, same active pilot view SCAN": [
+      true,
+      "[\"SCAN\", 1]"
+    ],
+    "108 invalid fast monitor detects actual target": [
+      true,
+      "<null>"
+    ],
+    "109 real 3D ray to monitor physical control SELECT": [
+      true,
+      "[{ \"action\": \"SELECT\", \"dist\": 1.53782880306244 }, (1.347498, -0.263499), (32.0, 32.0), (32.0, 32.0), true]"
+    ],
+    "110 one monitor LMB, same active pilot view SELECT": [
+      true,
+      "[\"SELECT\", 1]"
+    ],
+    "111 invalid fast monitor selects active docking port": [
+      true,
+      "<null>"
+    ],
+    "112 real 3D ray to monitor physical control CAPTURE": [
+      true,
+      "[{ \"action\": \"CAPTURE\", \"dist\": 1.56061267852783 }, (1.4638, -0.27999), (32.0, 32.0), (32.0, 32.0), true]"
+    ],
+    "113 one monitor LMB, same active pilot view CAPTURE": [
+      true,
+      "[\"CAPTURE\", 1]"
+    ],
+    "114 protected capture rejects fast": [
+      true,
+      "{ \"state\": \"alignment\", \"phase\": \"alignment\", \"phase_text\": \"ВЫРАВНИВАНИЕ\", \"mode\": \"manual\", \"mode_text\": \"РУЧНОЙ\", \"auto_step\": \"\", \"auto_step_text\": \"\", \"detected\": true, \"selected\": true, \"target_id\": \"training-01\", \"target_name\": \"Перигей П‑04\", \"locked\": false, \"reason\": \"distance\", \"reason_text\": \"За пределами дистанции захвата\", \"reason_active\": true, \"ready\": false, \"safe_stop\": false, \"clearance_blocker\": \"\", \"clearance_m\": -1.0, \"range_m\": 21.75, \"axial_m\": 21.75, \"closing_mps\": 15.0, \"axial_closing_mps\": 15.0, \"radial_closing_mps\": 15.0, \"speed_mps\": 15.0, \"lateral_m\": 0.0, \"lateral_xy_m\": (0.0, 0.0), \"angle_deg\": 0.0, \"roll_deg\": 0.0, \"angular_deg_s\": 0.0, \"angular_xy_deg\": (0.0, 0.0), \"roll_correction_deg\": 0.0, \"bearing_deg\": (-72.19375, 0.226285), \"target_behind\": false, \"airlock_state\": \"closed\", \"airlock_state_text\": \"ШЛЮЗ ЗАКРЫТ\", \"pressure_ratio\": 0.0, \"event_serial\": 22, \"event_code\": \"rejected\", \"events\": [{ \"serial\": 1, \"code\": \"reset\" }, { \"serial\": 2, \"code\": \"reset\" }, { \"serial\": 3, \"code\": \"detected\" }, { \"serial\": 4, \"code\": \"selected\" }, { \"serial\": 5, \"code\": \"reset\" }, { \"serial\": 6, \"code\": \"detected\" }, { \"serial\": 7, \"code\": \"selected\" }, { \"serial\": 8, \"code\": \"reset\" }, { \"serial\": 9, \"code\": \"detected\" }, { \"serial\": 10, \"code\": \"selected\" }, { \"serial\": 11, \"code\": \"auto_started\" }, { \"serial\": 12, \"code\": \"auto_cancelled\" }, { \"serial\": 13, \"code\": \"auto_started\" }, { \"serial\": 14, \"code\": \"manual_override\" }, { \"serial\": 15, \"code\": \"auto_started\" }, { \"serial\": 16, \"code\": \"abort\" }, { \"serial\": 17, \"code\": \"rejected\" }, { \"serial\": 18, \"code\": \"reset\" }, { \"serial\": 19, \"code\": \"reset\" }, { \"serial\": 20, \"code\": \"detected\" }, { \"serial\": 21, \"code\": \"selected\" }, { \"serial\": 22, \"code\": \"rejected\" }] }"
+    ],
+    "115 declared repeatable preset angular": [
+      true,
+      "<null>"
+    ],
+    "116 real 3D ray to monitor physical control POWER": [
+      true,
+      "[{ \"action\": \"POWER\", \"dist\": 1.55771195888519 }, (1.474423, -0.317932), (31.99996, 32.0), (32.0, 32.0), true]"
+    ],
+    "117 one monitor LMB, same active pilot view POWER": [
+      true,
+      "[\"POWER\", 1]"
+    ],
+    "118 real 3D ray to monitor physical control SCAN": [
+      true,
+      "[{ \"action\": \"SCAN\", \"dist\": 1.5573982000351 }, (1.463191, -0.26011), (31.99995, 32.0), (32.0, 32.0), true]"
+    ],
+    "119 one monitor LMB, same active pilot view SCAN": [
+      true,
+      "[\"SCAN\", 1]"
+    ],
+    "120 invalid angular monitor detects actual target": [
+      true,
+      "<null>"
+    ],
+    "121 real 3D ray to monitor physical control SELECT": [
+      true,
+      "[{ \"action\": \"SELECT\", \"dist\": 1.5378280878067 }, (1.347496, -0.263499), (31.99995, 31.99999), (32.0, 32.0), true]"
+    ],
+    "122 one monitor LMB, same active pilot view SELECT": [
+      true,
+      "[\"SELECT\", 1]"
+    ],
+    "123 invalid angular monitor selects active docking port": [
+      true,
+      "<null>"
+    ],
+    "124 real 3D ray to monitor physical control CAPTURE": [
+      true,
+      "[{ \"action\": \"CAPTURE\", \"dist\": 1.56061160564423 }, (1.463799, -0.27999), (31.99996, 32.0), (32.0, 32.0), true]"
+    ],
+    "125 one monitor LMB, same active pilot view CAPTURE": [
+      true,
+      "[\"CAPTURE\", 1]"
+    ],
+    "126 protected capture rejects angular": [
+      true,
+      "{ \"state\": \"approach\", \"phase\": \"approach\", \"phase_text\": \"ПОДЛЁТ\", \"mode\": \"manual\", \"mode_text\": \"РУЧНОЙ\", \"auto_step\": \"\", \"auto_step_text\": \"\", \"detected\": true, \"selected\": true, \"target_id\": \"training-01\", \"target_name\": \"Перигей П‑04\", \"locked\": false, \"reason\": \"distance\", \"reason_text\": \"За пределами дистанции захвата\", \"reason_active\": true, \"ready\": false, \"safe_stop\": false, \"clearance_blocker\": \"\", \"clearance_m\": -1.0, \"range_m\": 29.5381298065186, \"axial_m\": 29.4533729553223, \"closing_mps\": 0.80000001192093, \"axial_closing_mps\": 0.80000001192093, \"radial_closing_mps\": 0.79770445823669, \"speed_mps\": 0.80000001192093, \"lateral_m\": 2.2360680103302, \"lateral_xy_m\": (2.0, -1.0), \"angle_deg\": 59.2796658594686, \"roll_deg\": 16.9999819255603, \"angular_deg_s\": 0.0, \"angular_xy_deg\": (58.30235, -27.15745), \"roll_correction_deg\": -13.7709121704102, \"bearing_deg\": (-38.38225, 1.582506), \"target_behind\": false, \"airlock_state\": \"closed\", \"airlock_state_text\": \"ШЛЮЗ ЗАКРЫТ\", \"pressure_ratio\": 0.0, \"event_serial\": 26, \"event_code\": \"rejected\", \"events\": [{ \"serial\": 3, \"code\": \"detected\" }, { \"serial\": 4, \"code\": \"selected\" }, { \"serial\": 5, \"code\": \"reset\" }, { \"serial\": 6, \"code\": \"detected\" }, { \"serial\": 7, \"code\": \"selected\" }, { \"serial\": 8, \"code\": \"reset\" }, { \"serial\": 9, \"code\": \"detected\" }, { \"serial\": 10, \"code\": \"selected\" }, { \"serial\": 11, \"code\": \"auto_started\" }, { \"serial\": 12, \"code\": \"auto_cancelled\" }, { \"serial\": 13, \"code\": \"auto_started\" }, { \"serial\": 14, \"code\": \"manual_override\" }, { \"serial\": 15, \"code\": \"auto_started\" }, { \"serial\": 16, \"code\": \"abort\" }, { \"serial\": 17, \"code\": \"rejected\" }, { \"serial\": 18, \"code\": \"reset\" }, { \"serial\": 19, \"code\": \"reset\" }, { \"serial\": 20, \"code\": \"detected\" }, { \"serial\": 21, \"code\": \"selected\" }, { \"serial\": 22, \"code\": \"rejected\" }, { \"serial\": 23, \"code\": \"reset\" }, { \"serial\": 24, \"code\": \"detected\" }, { \"serial\": 25, \"code\": \"selected\" }, { \"serial\": 26, \"code\": \"rejected\" }] }"
+    ],
+    "127 declared repeatable preset backside": [
+      true,
+      "<null>"
+    ],
+    "128 real 3D ray to monitor physical control POWER": [
+      true,
+      "[{ \"action\": \"POWER\", \"dist\": 1.55771172046661 }, (1.474426, -0.317933), (32.00001, 32.00001), (32.0, 32.0), true]"
+    ],
+    "129 one monitor LMB, same active pilot view POWER": [
+      true,
+      "[\"POWER\", 1]"
+    ],
+    "130 real 3D ray to monitor physical control SCAN": [
+      true,
+      "[{ \"action\": \"SCAN\", \"dist\": 1.55739951133728 }, (1.463194, -0.260111), (32.00001, 32.0), (32.0, 32.0), true]"
+    ],
+    "131 one monitor LMB, same active pilot view SCAN": [
+      true,
+      "[\"SCAN\", 1]"
+    ],
+    "132 invalid backside monitor detects actual target": [
+      true,
+      "<null>"
+    ],
+    "133 real 3D ray to monitor physical control SELECT": [
+      true,
+      "[{ \"action\": \"SELECT\", \"dist\": 1.53782856464386 }, (1.347498, -0.263498), (31.99999, 32.00002), (32.0, 32.0), true]"
+    ],
+    "134 one monitor LMB, same active pilot view SELECT": [
+      true,
+      "[\"SELECT\", 1]"
+    ],
+    "135 invalid backside monitor selects active docking port": [
+      true,
+      "<null>"
+    ],
+    "136 real 3D ray to monitor physical control CAPTURE": [
+      true,
+      "[{ \"action\": \"CAPTURE\", \"dist\": 1.56061291694641 }, (1.463801, -0.27999), (32.0, 32.00001), (32.0, 32.0), true]"
+    ],
+    "137 one monitor LMB, same active pilot view CAPTURE": [
+      true,
+      "[\"CAPTURE\", 1]"
+    ],
+    "138 protected capture rejects backside": [
+      true,
+      "{ \"state\": \"alignment\", \"phase\": \"alignment\", \"phase_text\": \"ВЫРАВНИВАНИЕ\", \"mode\": \"manual\", \"mode_text\": \"РУЧНОЙ\", \"auto_step\": \"\", \"auto_step_text\": \"\", \"detected\": true, \"selected\": true, \"target_id\": \"training-01\", \"target_name\": \"Перигей П‑04\", \"locked\": false, \"reason\": \"wrong_side\", \"reason_text\": \"Порт слишком близко или за плоскостью\", \"reason_active\": true, \"ready\": false, \"safe_stop\": false, \"clearance_blocker\": \"\", \"clearance_m\": -1.0, \"range_m\": 72.521484375, \"axial_m\": -27.6833229064941, \"closing_mps\": 1.0, \"axial_closing_mps\": 1.0, \"radial_closing_mps\": -0.38172581791878, \"speed_mps\": 1.0, \"lateral_m\": 67.0298461914063, \"lateral_xy_m\": (67.0, -2.0), \"angle_deg\": 31.2001117519284, \"roll_deg\": 17.9999956025203, \"angular_deg_s\": 0.0, \"angular_xy_deg\": (-31.10347, 19.90703), \"roll_correction_deg\": -4.02224779129028, \"bearing_deg\": (122.7639, -20.63293), \"target_behind\": true, \"airlock_state\": \"closed\", \"airlock_state_text\": \"ШЛЮЗ ЗАКРЫТ\", \"pressure_ratio\": 0.0, \"event_serial\": 30, \"event_code\": \"rejected\", \"events\": [{ \"serial\": 7, \"code\": \"selected\" }, { \"serial\": 8, \"code\": \"reset\" }, { \"serial\": 9, \"code\": \"detected\" }, { \"serial\": 10, \"code\": \"selected\" }, { \"serial\": 11, \"code\": \"auto_started\" }, { \"serial\": 12, \"code\": \"auto_cancelled\" }, { \"serial\": 13, \"code\": \"auto_started\" }, { \"serial\": 14, \"code\": \"manual_override\" }, { \"serial\": 15, \"code\": \"auto_started\" }, { \"serial\": 16, \"code\": \"abort\" }, { \"serial\": 17, \"code\": \"rejected\" }, { \"serial\": 18, \"code\": \"reset\" }, { \"serial\": 19, \"code\": \"reset\" }, { \"serial\": 20, \"code\": \"detected\" }, { \"serial\": 21, \"code\": \"selected\" }, { \"serial\": 22, \"code\": \"rejected\" }, { \"serial\": 23, \"code\": \"reset\" }, { \"serial\": 24, \"code\": \"detected\" }, { \"serial\": 25, \"code\": \"selected\" }, { \"serial\": 26, \"code\": \"rejected\" }, { \"serial\": 27, \"code\": \"reset\" }, { \"serial\": 28, \"code\": \"detected\" }, { \"serial\": 29, \"code\": \"selected\" }, { \"serial\": 30, \"code\": \"rejected\" }] }"
+    ],
+    "139 incorrect axial side is explicit": [
+      true,
+      "wrong_side"
+    ],
+    "140 declared repeatable preset lateral": [
+      true,
+      "<null>"
+    ],
+    "141 real 3D ray to monitor physical control POWER": [
+      true,
+      "[{ \"action\": \"POWER\", \"dist\": 1.55771207809448 }, (1.474423, -0.317932), (31.99997, 32.0), (32.0, 32.0), true]"
+    ],
+    "142 one monitor LMB, same active pilot view POWER": [
+      true,
+      "[\"POWER\", 1]"
+    ],
+    "143 real 3D ray to monitor physical control SCAN": [
+      true,
+      "[{ \"action\": \"SCAN\", \"dist\": 1.55739867687225 }, (1.463194, -0.26011), (32.00002, 32.0), (32.0, 32.0), true]"
+    ],
+    "144 one monitor LMB, same active pilot view SCAN": [
+      true,
+      "[\"SCAN\", 1]"
+    ],
+    "145 invalid lateral monitor detects actual target": [
+      true,
+      "<null>"
+    ],
+    "146 real 3D ray to monitor physical control SELECT": [
+      true,
+      "[{ \"action\": \"SELECT\", \"dist\": 1.53782773017883 }, (1.347497, -0.263499), (31.99998, 32.0), (32.0, 32.0), true]"
+    ],
+    "147 one monitor LMB, same active pilot view SELECT": [
+      true,
+      "[\"SELECT\", 1]"
+    ],
+    "148 invalid lateral monitor selects active docking port": [
+      true,
+      "<null>"
+    ],
+    "149 real 3D ray to monitor physical control CAPTURE": [
+      true,
+      "[{ \"action\": \"CAPTURE\", \"dist\": 1.56061160564423 }, (1.4638, -0.27999), (31.99998, 32.0), (32.0, 32.0), true]"
+    ],
+    "150 one monitor LMB, same active pilot view CAPTURE": [
+      true,
+      "[\"CAPTURE\", 1]"
+    ],
+    "151 protected capture rejects lateral": [
+      true,
+      "{ \"state\": \"approach\", \"phase\": \"approach\", \"phase_text\": \"ПОДЛЁТ\", \"mode\": \"manual\", \"mode_text\": \"РУЧНОЙ\", \"auto_step\": \"\", \"auto_step_text\": \"\", \"detected\": true, \"selected\": true, \"target_id\": \"training-01\", \"target_name\": \"Перигей П‑04\", \"locked\": false, \"reason\": \"distance\", \"reason_text\": \"За пределами дистанции захвата\", \"reason_active\": true, \"ready\": false, \"safe_stop\": false, \"clearance_blocker\": \"\", \"clearance_m\": -1.0, \"range_m\": 42.1663360595703, \"axial_m\": 39.0, \"closing_mps\": 0.0, \"axial_closing_mps\": 0.0, \"radial_closing_mps\": 0.0, \"speed_mps\": 0.0, \"lateral_m\": 16.0312194824219, \"lateral_xy_m\": (-16.0, 1.0), \"angle_deg\": 13.9999856520956, \"roll_deg\": 3.9999777264782, \"angular_deg_s\": 0.0, \"angular_xy_deg\": (-13.99429, 3.980073), \"roll_correction_deg\": 0.4886913895607, \"bearing_deg\": (-72.45219, -0.440144), \"target_behind\": false, \"airlock_state\": \"closed\", \"airlock_state_text\": \"ШЛЮЗ ЗАКРЫТ\", \"pressure_ratio\": 0.0, \"event_serial\": 34, \"event_code\": \"rejected\", \"events\": [{ \"serial\": 11, \"code\": \"auto_started\" }, { \"serial\": 12, \"code\": \"auto_cancelled\" }, { \"serial\": 13, \"code\": \"auto_started\" }, { \"serial\": 14, \"code\": \"manual_override\" }, { \"serial\": 15, \"code\": \"auto_started\" }, { \"serial\": 16, \"code\": \"abort\" }, { \"serial\": 17, \"code\": \"rejected\" }, { \"serial\": 18, \"code\": \"reset\" }, { \"serial\": 19, \"code\": \"reset\" }, { \"serial\": 20, \"code\": \"detected\" }, { \"serial\": 21, \"code\": \"selected\" }, { \"serial\": 22, \"code\": \"rejected\" }, { \"serial\": 23, \"code\": \"reset\" }, { \"serial\": 24, \"code\": \"detected\" }, { \"serial\": 25, \"code\": \"selected\" }, { \"serial\": 26, \"code\": \"rejected\" }, { \"serial\": 27, \"code\": \"reset\" }, { \"serial\": 28, \"code\": \"detected\" }, { \"serial\": 29, \"code\": \"selected\" }, { \"serial\": 30, \"code\": \"rejected\" }, { \"serial\": 31, \"code\": \"reset\" }, { \"serial\": 32, \"code\": \"detected\" }, { \"serial\": 33, \"code\": \"selected\" }, { \"serial\": 34, \"code\": \"rejected\" }] }"
+    ],
+    "152 declared repeatable preset backside": [
+      true,
+      "<null>"
+    ],
+    "153 adversarial lateral-to-hull native Q/E A/D ↑↓ align actual port orientation": [
+      true,
+      "0.0791293652969"
+    ],
+    "154 real unguarded pilot thrust toward module activates swept hull contact without teleport": [
+      true,
+      "[\"05   /   Ion bells L/107/51 / Broadside_transfer_spines_and_markings/48/9\", 63.2722816467285, 37.2867164611816, 26.0390281677246, 0.0]"
+    ],
+    "155 declared repeatable preset close": [
+      true,
+      "<null>"
+    ],
+    "156 real 3D ray to monitor physical control POWER": [
+      true,
+      "[{ \"action\": \"POWER\", \"dist\": 1.55771207809448 }, (1.474424, -0.317932), (32.0, 32.0), (32.0, 32.0), true]"
+    ],
+    "157 one monitor LMB, same active pilot view POWER": [
+      true,
+      "[\"POWER\", 1]"
+    ],
+    "158 real 3D ray to monitor physical control SCAN": [
+      true,
+      "[{ \"action\": \"SCAN\", \"dist\": 1.55739939212799 }, (1.463193, -0.26011), (32.0, 32.0), (32.0, 32.0), true]"
+    ],
+    "159 one monitor LMB, same active pilot view SCAN": [
+      true,
+      "[\"SCAN\", 1]"
+    ],
+    "160 near invalid speed monitor detects actual target": [
+      true,
+      "<null>"
+    ],
+    "161 real 3D ray to monitor physical control SELECT": [
+      true,
+      "[{ \"action\": \"SELECT\", \"dist\": 1.53782880306244 }, (1.347498, -0.263499), (32.0, 32.0), (32.0, 32.0), true]"
+    ],
+    "162 one monitor LMB, same active pilot view SELECT": [
+      true,
+      "[\"SELECT\", 1]"
+    ],
+    "163 near invalid speed monitor selects active docking port": [
+      true,
+      "<null>"
+    ],
+    "164 real 3D ray to monitor physical control FOLLOW": [
+      true,
+      "[{ \"action\": \"FOLLOW\", \"dist\": 1.5577118396759 }, (1.10329, -0.317933), (32.0, 32.0), (32.0, 32.0), true]"
+    ],
+    "165 one monitor LMB, same active pilot view FOLLOW": [
+      true,
+      "[\"FOLLOW\", 1]"
+    ],
+    "166 qualifying path speed native Q/E A/D ↑↓ align actual port orientation": [
+      true,
+      "0.0"
+    ],
+    "167 qualifying path speed player axes correct horizontal and vertical offsets": [
+      true,
+      "(0.0, 0.0)"
+    ],
+    "168 qualifying path speed manual trim near throat": [
+      true,
+      "{ \"state\": \"alignment\", \"phase\": \"alignment\", \"phase_text\": \"ВЫРАВНИВАНИЕ\", \"mode\": \"manual\", \"mode_text\": \"РУЧНОЙ\", \"auto_step\": \"\", \"auto_step_text\": \"\", \"detected\": true, \"selected\": true, \"target_id\": \"training-01\", \"target_name\": \"Перигей П‑04\", \"locked\": false, \"reason\": \"distance\", \"reason_text\": \"За пределами дистанции захвата\", \"reason_active\": false, \"ready\": false, \"safe_stop\": false, \"clearance_blocker\": \"\", \"clearance_m\": -1.0, \"range_m\": 1.36054134368896, \"axial_m\": 1.36054134368896, \"closing_mps\": 0.0, \"axial_closing_mps\": 0.0, \"radial_closing_mps\": 0.0, \"speed_mps\": 0.0, \"lateral_m\": 0.0, \"lateral_xy_m\": (0.0, 0.0), \"angle_deg\": 0.0, \"roll_deg\": 0.0, \"angular_deg_s\": 0.0, \"angular_xy_deg\": (0.0, 0.0), \"roll_correction_deg\": 0.0, \"bearing_deg\": (-50.94604, 0.466217), \"target_behind\": false, \"airlock_state\": \"closed\", \"airlock_state_text\": \"ШЛЮЗ ЗАКРЫТ\", \"pressure_ratio\": 0.0, \"event_serial\": 39, \"event_code\": \"selected\", \"events\": [{ \"serial\": 16, \"code\": \"abort\" }, { \"serial\": 17, \"code\": \"rejected\" }, { \"serial\": 18, \"code\": \"reset\" }, { \"serial\": 19, \"code\": \"reset\" }, { \"serial\": 20, \"code\": \"detected\" }, { \"serial\": 21, \"code\": \"selected\" }, { \"serial\": 22, \"code\": \"rejected\" }, { \"serial\": 23, \"code\": \"reset\" }, { \"serial\": 24, \"code\": \"detected\" }, { \"serial\": 25, \"code\": \"selected\" }, { \"serial\": 26, \"code\": \"rejected\" }, { \"serial\": 27, \"code\": \"reset\" }, { \"serial\": 28, \"code\": \"detected\" }, { \"serial\": 29, \"code\": \"selected\" }, { \"serial\": 30, \"code\": \"rejected\" }, { \"serial\": 31, \"code\": \"reset\" }, { \"serial\": 32, \"code\": \"detected\" }, { \"serial\": 33, \"code\": \"selected\" }, { \"serial\": 34, \"code\": \"rejected\" }, { \"serial\": 35, \"code\": \"reset\" }, { \"serial\": 36, \"code\": \"warning\" }, { \"serial\": 37, \"code\": \"reset\" }, { \"serial\": 38, \"code\": \"detected\" }, { \"serial\": 39, \"code\": \"selected\" }] }"
+    ],
+    "169 manual requirements pass from qualifying path speed": [
+      true,
+      "[0.48956203460693, 0.14701092243195, 0.0, 0.0, 0.0]"
+    ],
+    "170 same physical capture control before invalid speed": [
+      true,
+      "{ \"action\": \"CAPTURE\", \"dist\": 1.56061267852783 }"
+    ],
+    "171 real CAPTURE refuses near speed": [
+      true,
+      "[0.42980480194092, 0.26502588391304, 0.26502588391304, 0.0, 0.0, \"speed\"]"
+    ],
+    "172 declared repeatable preset close": [
+      true,
+      "<null>"
+    ],
+    "173 real 3D ray to monitor physical control POWER": [
+      true,
+      "[{ \"action\": \"POWER\", \"dist\": 1.55771207809448 }, (1.474424, -0.317932), (32.0, 32.0), (32.0, 32.0), true]"
+    ],
+    "174 one monitor LMB, same active pilot view POWER": [
+      true,
+      "[\"POWER\", 1]"
+    ],
+    "175 real 3D ray to monitor physical control SCAN": [
+      true,
+      "[{ \"action\": \"SCAN\", \"dist\": 1.55739939212799 }, (1.463193, -0.26011), (32.0, 32.0), (32.0, 32.0), true]"
+    ],
+    "176 one monitor LMB, same active pilot view SCAN": [
+      true,
+      "[\"SCAN\", 1]"
+    ],
+    "177 near invalid lateral monitor detects actual target": [
+      true,
+      "<null>"
+    ],
+    "178 real 3D ray to monitor physical control SELECT": [
+      true,
+      "[{ \"action\": \"SELECT\", \"dist\": 1.53782880306244 }, (1.347498, -0.263499), (32.0, 32.0), (32.0, 32.0), true]"
+    ],
+    "179 one monitor LMB, same active pilot view SELECT": [
+      true,
+      "[\"SELECT\", 1]"
+    ],
+    "180 near invalid lateral monitor selects active docking port": [
+      true,
+      "<null>"
+    ],
+    "181 real 3D ray to monitor physical control FOLLOW": [
+      true,
+      "[{ \"action\": \"FOLLOW\", \"dist\": 1.5577118396759 }, (1.10329, -0.317933), (32.0, 32.0), (32.0, 32.0), true]"
+    ],
+    "182 one monitor LMB, same active pilot view FOLLOW": [
+      true,
+      "[\"FOLLOW\", 1]"
+    ],
+    "183 qualifying path lateral native Q/E A/D ↑↓ align actual port orientation": [
+      true,
+      "0.0"
+    ],
+    "184 qualifying path lateral player axes correct horizontal and vertical offsets": [
+      true,
+      "(0.0, 0.0)"
+    ],
+    "185 qualifying path lateral manual trim near throat": [
+      true,
+      "{ \"state\": \"alignment\", \"phase\": \"alignment\", \"phase_text\": \"ВЫРАВНИВАНИЕ\", \"mode\": \"manual\", \"mode_text\": \"РУЧНОЙ\", \"auto_step\": \"\", \"auto_step_text\": \"\", \"detected\": true, \"selected\": true, \"target_id\": \"training-01\", \"target_name\": \"Перигей П‑04\", \"locked\": false, \"reason\": \"distance\", \"reason_text\": \"За пределами дистанции захвата\", \"reason_active\": false, \"ready\": false, \"safe_stop\": false, \"clearance_blocker\": \"\", \"clearance_m\": -1.0, \"range_m\": 1.36054134368896, \"axial_m\": 1.36054134368896, \"closing_mps\": 0.0, \"axial_closing_mps\": 0.0, \"radial_closing_mps\": 0.0, \"speed_mps\": 0.0, \"lateral_m\": 0.0, \"lateral_xy_m\": (0.0, 0.0), \"angle_deg\": 0.0, \"roll_deg\": 0.0, \"angular_deg_s\": 0.0, \"angular_xy_deg\": (0.0, 0.0), \"roll_correction_deg\": 0.0, \"bearing_deg\": (-50.94604, 0.466217), \"target_behind\": false, \"airlock_state\": \"closed\", \"airlock_state_text\": \"ШЛЮЗ ЗАКРЫТ\", \"pressure_ratio\": 0.0, \"event_serial\": 43, \"event_code\": \"selected\", \"events\": [{ \"serial\": 20, \"code\": \"detected\" }, { \"serial\": 21, \"code\": \"selected\" }, { \"serial\": 22, \"code\": \"rejected\" }, { \"serial\": 23, \"code\": \"reset\" }, { \"serial\": 24, \"code\": \"detected\" }, { \"serial\": 25, \"code\": \"selected\" }, { \"serial\": 26, \"code\": \"rejected\" }, { \"serial\": 27, \"code\": \"reset\" }, { \"serial\": 28, \"code\": \"detected\" }, { \"serial\": 29, \"code\": \"selected\" }, { \"serial\": 30, \"code\": \"rejected\" }, { \"serial\": 31, \"code\": \"reset\" }, { \"serial\": 32, \"code\": \"detected\" }, { \"serial\": 33, \"code\": \"selected\" }, { \"serial\": 34, \"code\": \"rejected\" }, { \"serial\": 35, \"code\": \"reset\" }, { \"serial\": 36, \"code\": \"warning\" }, { \"serial\": 37, \"code\": \"reset\" }, { \"serial\": 38, \"code\": \"detected\" }, { \"serial\": 39, \"code\": \"selected\" }, { \"serial\": 40, \"code\": \"rejected\" }, { \"serial\": 41, \"code\": \"reset\" }, { \"serial\": 42, \"code\": \"detected\" }, { \"serial\": 43, \"code\": \"selected\" }] }"
+    ],
+    "186 manual requirements pass from qualifying path lateral": [
+      true,
+      "[0.48956203460693, 0.14701092243195, 0.0, 0.0, 0.0]"
+    ],
+    "187 same physical capture control before invalid lateral": [
+      true,
+      "{ \"action\": \"CAPTURE\", \"dist\": 1.56061267852783 }"
+    ],
+    "188 real CAPTURE refuses near lateral": [
+      true,
+      "[0.48956203460693, 0.0, 0.0, 0.21499565243721, 0.0, \"lateral\"]"
+    ],
+    "189 declared repeatable preset close": [
+      true,
+      "<null>"
+    ],
+    "190 real 3D ray to monitor physical control POWER": [
+      true,
+      "[{ \"action\": \"POWER\", \"dist\": 1.55771207809448 }, (1.474424, -0.317932), (32.0, 32.0), (32.0, 32.0), true]"
+    ],
+    "191 one monitor LMB, same active pilot view POWER": [
+      true,
+      "[\"POWER\", 1]"
+    ],
+    "192 real 3D ray to monitor physical control SCAN": [
+      true,
+      "[{ \"action\": \"SCAN\", \"dist\": 1.55739939212799 }, (1.463193, -0.26011), (32.0, 32.0), (32.0, 32.0), true]"
+    ],
+    "193 one monitor LMB, same active pilot view SCAN": [
+      true,
+      "[\"SCAN\", 1]"
+    ],
+    "194 near invalid mixed-angle monitor detects actual target": [
+      true,
+      "<null>"
+    ],
+    "195 real 3D ray to monitor physical control SELECT": [
+      true,
+      "[{ \"action\": \"SELECT\", \"dist\": 1.53782880306244 }, (1.347498, -0.263499), (32.0, 32.0), (32.0, 32.0), true]"
+    ],
+    "196 one monitor LMB, same active pilot view SELECT": [
+      true,
+      "[\"SELECT\", 1]"
+    ],
+    "197 near invalid mixed-angle monitor selects active docking port": [
+      true,
+      "<null>"
+    ],
+    "198 real 3D ray to monitor physical control FOLLOW": [
+      true,
+      "[{ \"action\": \"FOLLOW\", \"dist\": 1.5577118396759 }, (1.10329, -0.317933), (32.0, 32.0), (32.0, 32.0), true]"
+    ],
+    "199 one monitor LMB, same active pilot view FOLLOW": [
+      true,
+      "[\"FOLLOW\", 1]"
+    ],
+    "200 qualifying path mixed-angle native Q/E A/D ↑↓ align actual port orientation": [
+      true,
+      "0.0"
+    ],
+    "201 qualifying path mixed-angle player axes correct horizontal and vertical offsets": [
+      true,
+      "(0.0, 0.0)"
+    ],
+    "202 qualifying path mixed-angle manual trim near throat": [
+      true,
+      "{ \"state\": \"alignment\", \"phase\": \"alignment\", \"phase_text\": \"ВЫРАВНИВАНИЕ\", \"mode\": \"manual\", \"mode_text\": \"РУЧНОЙ\", \"auto_step\": \"\", \"auto_step_text\": \"\", \"detected\": true, \"selected\": true, \"target_id\": \"training-01\", \"target_name\": \"Перигей П‑04\", \"locked\": false, \"reason\": \"distance\", \"reason_text\": \"За пределами дистанции захвата\", \"reason_active\": false, \"ready\": false, \"safe_stop\": false, \"clearance_blocker\": \"\", \"clearance_m\": -1.0, \"range_m\": 1.36054134368896, \"axial_m\": 1.36054134368896, \"closing_mps\": 0.0, \"axial_closing_mps\": 0.0, \"radial_closing_mps\": 0.0, \"speed_mps\": 0.0, \"lateral_m\": 0.0, \"lateral_xy_m\": (0.0, 0.0), \"angle_deg\": 0.0, \"roll_deg\": 0.0, \"angular_deg_s\": 0.0, \"angular_xy_deg\": (0.0, 0.0), \"roll_correction_deg\": 0.0, \"bearing_deg\": (-50.94604, 0.466217), \"target_behind\": false, \"airlock_state\": \"closed\", \"airlock_state_text\": \"ШЛЮЗ ЗАКРЫТ\", \"pressure_ratio\": 0.0, \"event_serial\": 47, \"event_code\": \"selected\", \"events\": [{ \"serial\": 24, \"code\": \"detected\" }, { \"serial\": 25, \"code\": \"selected\" }, { \"serial\": 26, \"code\": \"rejected\" }, { \"serial\": 27, \"code\": \"reset\" }, { \"serial\": 28, \"code\": \"detected\" }, { \"serial\": 29, \"code\": \"selected\" }, { \"serial\": 30, \"code\": \"rejected\" }, { \"serial\": 31, \"code\": \"reset\" }, { \"serial\": 32, \"code\": \"detected\" }, { \"serial\": 33, \"code\": \"selected\" }, { \"serial\": 34, \"code\": \"rejected\" }, { \"serial\": 35, \"code\": \"reset\" }, { \"serial\": 36, \"code\": \"warning\" }, { \"serial\": 37, \"code\": \"reset\" }, { \"serial\": 38, \"code\": \"detected\" }, { \"serial\": 39, \"code\": \"selected\" }, { \"serial\": 40, \"code\": \"rejected\" }, { \"serial\": 41, \"code\": \"reset\" }, { \"serial\": 42, \"code\": \"detected\" }, { \"serial\": 43, \"code\": \"selected\" }, { \"serial\": 44, \"code\": \"rejected\" }, { \"serial\": 45, \"code\": \"reset\" }, { \"serial\": 46, \"code\": \"detected\" }, { \"serial\": 47, \"code\": \"selected\" }] }"
+    ],
+    "203 manual requirements pass from qualifying path mixed-angle": [
+      true,
+      "[0.48956203460693, 0.14701092243195, 0.0, 0.0, 0.0]"
+    ],
+    "204 same physical capture control before invalid mixed-angle": [
+      true,
+      "{ \"action\": \"CAPTURE\", \"dist\": 1.56061196327209 }"
+    ],
+    "205 real CAPTURE refuses near mixed-angle": [
+      true,
+      "[0.23445987701416, 0.30351379513741, 0.19802534580231, 0.28926086425781, 1.3664466583778, \"lateral\"]"
+    ],
+    "206 declared repeatable preset close": [
+      true,
+      "<null>"
+    ],
+    "207 real 3D ray to monitor physical control POWER": [
+      true,
+      "[{ \"action\": \"POWER\", \"dist\": 1.55771207809448 }, (1.474424, -0.317932), (32.0, 32.0), (32.0, 32.0), true]"
+    ],
+    "208 one monitor LMB, same active pilot view POWER": [
+      true,
+      "[\"POWER\", 1]"
+    ],
+    "209 real 3D ray to monitor physical control SCAN": [
+      true,
+      "[{ \"action\": \"SCAN\", \"dist\": 1.55739939212799 }, (1.463193, -0.26011), (32.0, 32.0), (32.0, 32.0), true]"
+    ],
+    "210 one monitor LMB, same active pilot view SCAN": [
+      true,
+      "[\"SCAN\", 1]"
+    ],
+    "211 near invalid retreat monitor detects actual target": [
+      true,
+      "<null>"
+    ],
+    "212 real 3D ray to monitor physical control SELECT": [
+      true,
+      "[{ \"action\": \"SELECT\", \"dist\": 1.53782880306244 }, (1.347498, -0.263499), (32.0, 32.0), (32.0, 32.0), true]"
+    ],
+    "213 one monitor LMB, same active pilot view SELECT": [
+      true,
+      "[\"SELECT\", 1]"
+    ],
+    "214 near invalid retreat monitor selects active docking port": [
+      true,
+      "<null>"
+    ],
+    "215 real 3D ray to monitor physical control FOLLOW": [
+      true,
+      "[{ \"action\": \"FOLLOW\", \"dist\": 1.5577118396759 }, (1.10329, -0.317933), (32.0, 32.0), (32.0, 32.0), true]"
+    ],
+    "216 one monitor LMB, same active pilot view FOLLOW": [
+      true,
+      "[\"FOLLOW\", 1]"
+    ],
+    "217 qualifying path retreat native Q/E A/D ↑↓ align actual port orientation": [
+      true,
+      "0.0"
+    ],
+    "218 qualifying path retreat player axes correct horizontal and vertical offsets": [
+      true,
+      "(0.0, 0.0)"
+    ],
+    "219 qualifying path retreat manual trim near throat": [
+      true,
+      "{ \"state\": \"alignment\", \"phase\": \"alignment\", \"phase_text\": \"ВЫРАВНИВАНИЕ\", \"mode\": \"manual\", \"mode_text\": \"РУЧНОЙ\", \"auto_step\": \"\", \"auto_step_text\": \"\", \"detected\": true, \"selected\": true, \"target_id\": \"training-01\", \"target_name\": \"Перигей П‑04\", \"locked\": false, \"reason\": \"distance\", \"reason_text\": \"За пределами дистанции захвата\", \"reason_active\": false, \"ready\": false, \"safe_stop\": false, \"clearance_blocker\": \"\", \"clearance_m\": -1.0, \"range_m\": 1.36054134368896, \"axial_m\": 1.36054134368896, \"closing_mps\": 0.0, \"axial_closing_mps\": 0.0, \"radial_closing_mps\": 0.0, \"speed_mps\": 0.0, \"lateral_m\": 0.0, \"lateral_xy_m\": (0.0, 0.0), \"angle_deg\": 0.0, \"roll_deg\": 0.0, \"angular_deg_s\": 0.0, \"angular_xy_deg\": (0.0, 0.0), \"roll_correction_deg\": 0.0, \"bearing_deg\": (-50.94604, 0.466217), \"target_behind\": false, \"airlock_state\": \"closed\", \"airlock_state_text\": \"ШЛЮЗ ЗАКРЫТ\", \"pressure_ratio\": 0.0, \"event_serial\": 52, \"event_code\": \"selected\", \"events\": [{ \"serial\": 29, \"code\": \"selected\" }, { \"serial\": 30, \"code\": \"rejected\" }, { \"serial\": 31, \"code\": \"reset\" }, { \"serial\": 32, \"code\": \"detected\" }, { \"serial\": 33, \"code\": \"selected\" }, { \"serial\": 34, \"code\": \"rejected\" }, { \"serial\": 35, \"code\": \"reset\" }, { \"serial\": 36, \"code\": \"warning\" }, { \"serial\": 37, \"code\": \"reset\" }, { \"serial\": 38, \"code\": \"detected\" }, { \"serial\": 39, \"code\": \"selected\" }, { \"serial\": 40, \"code\": \"rejected\" }, { \"serial\": 41, \"code\": \"reset\" }, { \"serial\": 42, \"code\": \"detected\" }, { \"serial\": 43, \"code\": \"selected\" }, { \"serial\": 44, \"code\": \"rejected\" }, { \"serial\": 45, \"code\": \"reset\" }, { \"serial\": 46, \"code\": \"detected\" }, { \"serial\": 47, \"code\": \"selected\" }, { \"serial\": 48, \"code\": \"warning\" }, { \"serial\": 49, \"code\": \"rejected\" }, { \"serial\": 50, \"code\": \"reset\" }, { \"serial\": 51, \"code\": \"detected\" }, { \"serial\": 52, \"code\": \"selected\" }] }"
+    ],
+    "220 manual requirements pass from qualifying path retreat": [
+      true,
+      "[0.48956203460693, 0.14701092243195, 0.0, 0.0, 0.0]"
+    ],
+    "221 same physical capture control before invalid retreat": [
+      true,
+      "{ \"action\": \"CAPTURE\", \"dist\": 1.56061267852783 }"
+    ],
+    "222 real CAPTURE refuses near retreat": [
+      true,
+      "[0.36319065093994, 0.0596298314631, -0.0596298314631, 0.0, 0.0, \"retreat\"]"
+    ],
+    "223 declared repeatable preset close": [
+      true,
+      "<null>"
+    ],
+    "224 close begins seated and unlocked": [
+      true,
+      "{ \"state\": \"disconnected\", \"phase\": \"disconnected\", \"phase_text\": \"НЕТ СОЕДИНЕНИЯ\", \"mode\": \"manual\", \"mode_text\": \"РУЧНОЙ\", \"auto_step\": \"\", \"auto_step_text\": \"\", \"detected\": false, \"selected\": false, \"target_id\": \"\", \"target_name\": \"\", \"locked\": false, \"reason\": \"select_target\", \"reason_text\": \"Обнаружьте и выберите порт\", \"reason_active\": false, \"ready\": false, \"safe_stop\": false, \"clearance_blocker\": \"\", \"clearance_m\": -1.0, \"range_m\": 6.99999904632568, \"axial_m\": 6.99999904632568, \"closing_mps\": 0.0, \"axial_closing_mps\": 0.0, \"radial_closing_mps\": 0.0, \"speed_mps\": 0.0, \"lateral_m\": 0.0, \"lateral_xy_m\": (0.0, 0.0), \"angle_deg\": 0.0, \"roll_deg\": 0.0, \"angular_deg_s\": 0.0, \"angular_xy_deg\": (0.0, 0.0), \"roll_correction_deg\": 0.0, \"bearing_deg\": (-60.2941, 0.366692), \"target_behind\": false, \"airlock_state\": \"closed\", \"airlock_state_text\": \"ШЛЮЗ ЗАКРЫТ\", \"pressure_ratio\": 0.0, \"event_serial\": 54, \"event_code\": \"reset\", \"events\": [{ \"serial\": 31, \"code\": \"reset\" }, { \"serial\": 32, \"code\": \"detected\" }, { \"serial\": 33, \"code\": \"selected\" }, { \"serial\": 34, \"code\": \"rejected\" }, { \"serial\": 35, \"code\": \"reset\" }, { \"serial\": 36, \"code\": \"warning\" }, { \"serial\": 37, \"code\": \"reset\" }, { \"serial\": 38, \"code\": \"detected\" }, { \"serial\": 39, \"code\": \"selected\" }, { \"serial\": 40, \"code\": \"rejected\" }, { \"serial\": 41, \"code\": \"reset\" }, { \"serial\": 42, \"code\": \"detected\" }, { \"serial\": 43, \"code\": \"selected\" }, { \"serial\": 44, \"code\": \"rejected\" }, { \"serial\": 45, \"code\": \"reset\" }, { \"serial\": 46, \"code\": \"detected\" }, { \"serial\": 47, \"code\": \"selected\" }, { \"serial\": 48, \"code\": \"warning\" }, { \"serial\": 49, \"code\": \"rejected\" }, { \"serial\": 50, \"code\": \"reset\" }, { \"serial\": 51, \"code\": \"detected\" }, { \"serial\": 52, \"code\": \"selected\" }, { \"serial\": 53, \"code\": \"rejected\" }, { \"serial\": 54, \"code\": \"reset\" }] }"
+    ],
+    "225 real 3D ray to monitor physical control POWER": [
+      true,
+      "[{ \"action\": \"POWER\", \"dist\": 1.55771207809448 }, (1.474424, -0.317932), (32.0, 32.0), (32.0, 32.0), true]"
+    ],
+    "226 one monitor LMB, same active pilot view POWER": [
+      true,
+      "[\"POWER\", 1]"
+    ],
+    "227 real 3D ray to monitor physical control SCAN": [
+      true,
+      "[{ \"action\": \"SCAN\", \"dist\": 1.55739939212799 }, (1.463193, -0.26011), (32.0, 32.0), (32.0, 32.0), true]"
+    ],
+    "228 one monitor LMB, same active pilot view SCAN": [
+      true,
+      "[\"SCAN\", 1]"
+    ],
+    "229 manual close monitor detects actual target": [
+      true,
+      "<null>"
+    ],
+    "230 real 3D ray to monitor physical control SELECT": [
+      true,
+      "[{ \"action\": \"SELECT\", \"dist\": 1.53782880306244 }, (1.347498, -0.263499), (32.0, 32.0), (32.0, 32.0), true]"
+    ],
+    "231 one monitor LMB, same active pilot view SELECT": [
+      true,
+      "[\"SELECT\", 1]"
+    ],
+    "232 manual close monitor selects active docking port": [
+      true,
+      "<null>"
+    ],
+    "233 real 3D ray to monitor physical control FOLLOW": [
+      true,
+      "[{ \"action\": \"FOLLOW\", \"dist\": 1.5577118396759 }, (1.10329, -0.317933), (32.0, 32.0), (32.0, 32.0), true]"
+    ],
+    "234 one monitor LMB, same active pilot view FOLLOW": [
+      true,
+      "[\"FOLLOW\", 1]"
+    ],
+    "235 close native Q/E A/D ↑↓ align actual port orientation": [
+      true,
+      "0.0"
+    ],
+    "236 close player axes correct horizontal and vertical offsets": [
+      true,
+      "(0.0, 0.0)"
+    ],
+    "237 close manual trim near throat": [
+      true,
+      "{ \"state\": \"alignment\", \"phase\": \"alignment\", \"phase_text\": \"ВЫРАВНИВАНИЕ\", \"mode\": \"manual\", \"mode_text\": \"РУЧНОЙ\", \"auto_step\": \"\", \"auto_step_text\": \"\", \"detected\": true, \"selected\": true, \"target_id\": \"training-01\", \"target_name\": \"Перигей П‑04\", \"locked\": false, \"reason\": \"distance\", \"reason_text\": \"За пределами дистанции захвата\", \"reason_active\": false, \"ready\": false, \"safe_stop\": false, \"clearance_blocker\": \"\", \"clearance_m\": -1.0, \"range_m\": 1.36054134368896, \"axial_m\": 1.36054134368896, \"closing_mps\": 0.0, \"axial_closing_mps\": 0.0, \"radial_closing_mps\": 0.0, \"speed_mps\": 0.0, \"lateral_m\": 0.0, \"lateral_xy_m\": (0.0, 0.0), \"angle_deg\": 0.0, \"roll_deg\": 0.0, \"angular_deg_s\": 0.0, \"angular_xy_deg\": (0.0, 0.0), \"roll_correction_deg\": 0.0, \"bearing_deg\": (-50.94604, 0.466217), \"target_behind\": false, \"airlock_state\": \"closed\", \"airlock_state_text\": \"ШЛЮЗ ЗАКРЫТ\", \"pressure_ratio\": 0.0, \"event_serial\": 56, \"event_code\": \"selected\", \"events\": [{ \"serial\": 33, \"code\": \"selected\" }, { \"serial\": 34, \"code\": \"rejected\" }, { \"serial\": 35, \"code\": \"reset\" }, { \"serial\": 36, \"code\": \"warning\" }, { \"serial\": 37, \"code\": \"reset\" }, { \"serial\": 38, \"code\": \"detected\" }, { \"serial\": 39, \"code\": \"selected\" }, { \"serial\": 40, \"code\": \"rejected\" }, { \"serial\": 41, \"code\": \"reset\" }, { \"serial\": 42, \"code\": \"detected\" }, { \"serial\": 43, \"code\": \"selected\" }, { \"serial\": 44, \"code\": \"rejected\" }, { \"serial\": 45, \"code\": \"reset\" }, { \"serial\": 46, \"code\": \"detected\" }, { \"serial\": 47, \"code\": \"selected\" }, { \"serial\": 48, \"code\": \"warning\" }, { \"serial\": 49, \"code\": \"rejected\" }, { \"serial\": 50, \"code\": \"reset\" }, { \"serial\": 51, \"code\": \"detected\" }, { \"serial\": 52, \"code\": \"selected\" }, { \"serial\": 53, \"code\": \"rejected\" }, { \"serial\": 54, \"code\": \"reset\" }, { \"serial\": 55, \"code\": \"detected\" }, { \"serial\": 56, \"code\": \"selected\" }] }"
+    ],
+    "238 manual requirements pass from close": [
+      true,
+      "[0.48956203460693, 0.14701092243195, 0.0, 0.0, 0.0]"
+    ],
+    "239 manual ready is insufficient to self lock close": [
+      true,
+      "<null>"
+    ],
+    "240 manual path actually moves ship close": [
+      true,
+      "6.51043701171875"
+    ],
+    "241 real 3D ray to monitor physical control CAPTURE": [
+      true,
+      "[{ \"action\": \"CAPTURE\", \"dist\": 1.56061267852783 }, (1.4638, -0.27999), (32.0, 32.0), (32.0, 32.0), true]"
+    ],
+    "242 one monitor LMB, same active pilot view CAPTURE": [
+      true,
+      "[\"CAPTURE\", 1]"
+    ],
+    "243 mechanical lock manual close": [
+      true,
+      "[\"locked\", \"\", { \"state\": \"locked\", \"phase\": \"locked\", \"phase_text\": \"ЗАМОК ЗАКРЫТ\", \"mode\": \"manual\", \"mode_text\": \"РУЧНОЙ\", \"auto_step\": \"\", \"auto_step_text\": \"\", \"detected\": true, \"selected\": true, \"target_id\": \"training-01\", \"target_name\": \"Перигей П‑04\", \"locked\": true, \"reason\": \"\", \"reason_text\": \"\", \"reason_active\": false, \"ready\": false, \"safe_stop\": false, \"clearance_blocker\": \"\", \"clearance_m\": -1.0, \"range_m\": 0.0, \"axial_m\": 0.0, \"closing_mps\": 0.0, \"axial_closing_mps\": 0.0, \"radial_closing_mps\": 0.0, \"speed_mps\": 0.0, \"lateral_m\": 0.0, \"lateral_xy_m\": (0.0, 0.0), \"angle_deg\": 0.0, \"roll_deg\": 0.0, \"angular_deg_s\": 0.0, \"angular_xy_deg\": (0.0, 0.0), \"roll_correction_deg\": 0.0, \"bearing_deg\": (-47.90744, 0.49602), \"target_behind\": false, \"airlock_state\": \"closed\", \"airlock_state_text\": \"ШЛЮЗ ЗАКРЫТ\", \"pressure_ratio\": 0.0, \"event_serial\": 58, \"event_code\": \"locked\", \"events\": [{ \"serial\": 35, \"code\": \"reset\" }, { \"serial\": 36, \"code\": \"warning\" }, { \"serial\": 37, \"code\": \"reset\" }, { \"serial\": 38, \"code\": \"detected\" }, { \"serial\": 39, \"code\": \"selected\" }, { \"serial\": 40, \"code\": \"rejected\" }, { \"serial\": 41, \"code\": \"reset\" }, { \"serial\": 42, \"code\": \"detected\" }, { \"serial\": 43, \"code\": \"selected\" }, { \"serial\": 44, \"code\": \"rejected\" }, { \"serial\": 45, \"code\": \"reset\" }, { \"serial\": 46, \"code\": \"detected\" }, { \"serial\": 47, \"code\": \"selected\" }, { \"serial\": 48, \"code\": \"warning\" }, { \"serial\": 49, \"code\": \"rejected\" }, { \"serial\": 50, \"code\": \"reset\" }, { \"serial\": 51, \"code\": \"detected\" }, { \"serial\": 52, \"code\": \"selected\" }, { \"serial\": 53, \"code\": \"rejected\" }, { \"serial\": 54, \"code\": \"reset\" }, { \"serial\": 55, \"code\": \"detected\" }, { \"serial\": 56, \"code\": \"selected\" }, { \"serial\": 57, \"code\": \"capture\" }, { \"serial\": 58, \"code\": \"locked\" }] }]"
+    ],
+    "244 actual port-to-port seam matches manual close": [
+      true,
+      "[0.0, 1.0]"
+    ],
+    "245 bounded mechanical capture, no active-flight teleport manual close": [
+      true,
+      "[0.48221206665039, 0.0]"
+    ],
+    "246 locks prevent thrust and drift manual close": [
+      true,
+      "<null>"
+    ],
+    "247 pilot completed entire route in the original seated camera close": [
+      true,
+      "<null>"
+    ],
+    "248 physical inner/outer doors and collisions discovered": [
+      true,
+      "<null>"
+    ],
+    "249 Tab stood at seat": [
+      true,
+      "<null>"
+    ],
+    "250 native corridor physically reached": [
+      true,
+      "(-10.91427, -0.260166, 0.0)"
+    ],
+    "251 native corridor stands on floor": [
+      true,
+      "(-10.91427, -0.260166, 0.0)"
+    ],
+    "252 native inner E gate moves": [
+      true,
+      "<null>"
+    ],
+    "253 inside ship airlock physically reached": [
+      true,
+      "(-10.84093, 0.097059, 3.482738)"
+    ],
+    "254 inside ship airlock stands on floor": [
+      true,
+      "(-10.84093, 0.097059, 3.482738)"
+    ],
+    "255 manual chamber starts pressure cycle, locks inner gate": [
+      true,
+      "<null>"
+    ],
+    "256 pressure precedes physical door motion": [
+      true,
+      "{ \"is_traversable\": false, \"airlock_state\": \"equalizing\", \"airlock_state_text\": \"ДАВЛЕНИЕ ↑\", \"pressure_ratio\": 0.28125, \"phase\": \"EQUALIZING\", \"pressure\": 0.28125, \"pressure_progress\": 0.28125, \"sealed\": false, \"doors_open\": false, \"passage_open\": false, \"can_undock\": false, \"can_equalize\": false, \"ship_hatch_deg\": 0.0, \"door_fraction\": 0.0, \"valid_geometry\": true, \"visits\": 0, \"zone\": \"SHIP_AIRLOCK\", \"reason\": \"\", \"changes\": 1 }"
+    ],
+    "257 outer hatch genuinely open; undock forbidden": [
+      true,
+      "<null>"
+    ],
+    "258 flight and physical screen see same open airlock": [
+      true,
+      "{ \"state\": \"transfer\", \"phase\": \"transfer\", \"phase_text\": \"ПРОХОД РАЗРЕШЁН\", \"mode\": \"manual\", \"mode_text\": \"РУЧНОЙ\", \"auto_step\": \"\", \"auto_step_text\": \"\", \"detected\": true, \"selected\": true, \"target_id\": \"training-01\", \"target_name\": \"Перигей П‑04\", \"locked\": true, \"reason\": \"\", \"reason_text\": \"\", \"reason_active\": false, \"ready\": false, \"safe_stop\": false, \"clearance_blocker\": \"\", \"clearance_m\": -1.0, \"range_m\": 0.0, \"axial_m\": 0.0, \"closing_mps\": 0.0, \"axial_closing_mps\": 0.0, \"radial_closing_mps\": 0.0, \"speed_mps\": 0.0, \"lateral_m\": 0.0, \"lateral_xy_m\": (0.0, 0.0), \"angle_deg\": 0.0, \"roll_deg\": 0.0, \"angular_deg_s\": 0.0, \"angular_xy_deg\": (0.0, 0.0), \"roll_correction_deg\": 0.0, \"bearing_deg\": (-47.90744, 0.49602), \"target_behind\": false, \"airlock_state\": \"transfer\", \"airlock_state_text\": \"ПРОХОД ОТКРЫТ\", \"pressure_ratio\": 1.0, \"event_serial\": 58, \"event_code\": \"locked\", \"events\": [{ \"serial\": 35, \"code\": \"reset\" }, { \"serial\": 36, \"code\": \"warning\" }, { \"serial\": 37, \"code\": \"reset\" }, { \"serial\": 38, \"code\": \"detected\" }, { \"serial\": 39, \"code\": \"selected\" }, { \"serial\": 40, \"code\": \"rejected\" }, { \"serial\": 41, \"code\": \"reset\" }, { \"serial\": 42, \"code\": \"detected\" }, { \"serial\": 43, \"code\": \"selected\" }, { \"serial\": 44, \"code\": \"rejected\" }, { \"serial\": 45, \"code\": \"reset\" }, { \"serial\": 46, \"code\": \"detected\" }, { \"serial\": 47, \"code\": \"selected\" }, { \"serial\": 48, \"code\": \"warning\" }, { \"serial\": 49, \"code\": \"rejected\" }, { \"serial\": 50, \"code\": \"reset\" }, { \"serial\": 51, \"code\": \"detected\" }, { \"serial\": 52, \"code\": \"selected\" }, { \"serial\": 53, \"code\": \"rejected\" }, { \"serial\": 54, \"code\": \"reset\" }, { \"serial\": 55, \"code\": \"detected\" }, { \"serial\": 56, \"code\": \"selected\" }, { \"serial\": 57, \"code\": \"capture\" }, { \"serial\": 58, \"code\": \"locked\" }] }"
+    ],
+    "259 attempted UNDOCK safety rejects genuinely open passage (command path; seat controls unavailable on foot)": [
+      true,
+      "<null>"
+    ],
+    "260 ship-side occupied door-sweep probe physically reached": [
+      true,
+      "(-10.84001, 0.09784, 5.20524)"
+    ],
+    "261 ship-side occupied door-sweep probe stands on floor": [
+      true,
+      "(-10.84001, 0.09784, 5.20524)"
+    ],
+    "262 hatch refuses to close on a standing player": [
+      true,
+      "{ \"is_traversable\": true, \"airlock_state\": \"transfer\", \"airlock_state_text\": \"ПРОХОД ОТКРЫТ\", \"pressure_ratio\": 1.0, \"phase\": \"OPEN\", \"pressure\": 1.0, \"pressure_progress\": 1.0, \"sealed\": false, \"doors_open\": true, \"passage_open\": true, \"can_undock\": false, \"can_equalize\": false, \"ship_hatch_deg\": -105.0, \"door_fraction\": 1.0, \"valid_geometry\": true, \"visits\": 0, \"zone\": \"SHIP_AIRLOCK\", \"reason\": \"Проём занят\", \"changes\": 3 }"
+    ],
+    "263 walk fixture was measured at the active V1.2 port": [
+      true,
+      "[12.0, 12.0]"
+    ],
+    "264 V1.2 custom route has measured path points": [
+      true,
+      "<null>"
+    ],
+    "265 outbound first chamber": [
+      true,
+      "[(-10.84, 0.097841, 7.457757), 7.44]"
+    ],
+    "266 outbound connects to offset path": [
+      true,
+      "[(-11.5025, 0.097821, 7.457757), -11.47]"
+    ],
+    "267 outbound first shoulder": [
+      true,
+      "[(-11.50249, 0.09784, 8.473574), 8.48]"
+    ],
+    "268 outbound lateral sleeve": [
+      true,
+      "[(-11.72333, 0.097834, 8.473574), -11.73]"
+    ],
+    "269 outbound passes cowl in pressure sleeve": [
+      true,
+      "[(-11.72332, 0.09784, 10.8144), 10.8]"
+    ],
+    "270 outbound second shoulder": [
+      true,
+      "[(-11.50249, 0.097837, 10.8144), -11.51]"
+    ],
+    "271 outbound approaches new port": [
+      true,
+      "[(-11.50248, 0.097812, 11.69774), 11.68]"
+    ],
+    "272 outbound aligns station axis": [
+      true,
+      "[(-10.83998, 0.09784, 11.69765), -10.85]"
+    ],
+    "273 outbound passes V1.2 mating plane": [
+      true,
+      "[(-10.83998, 0.097841, 12.58095), 12.55]"
+    ],
+    "274 station pressurized corridor physically reached": [
+      true,
+      "(-10.83998, 0.097823, 18.76386)"
+    ],
+    "275 station pressurized corridor stands on floor": [
+      true,
+      "(-10.83998, 0.097823, 18.76386)"
+    ],
+    "276 module corridor zone physically reached": [
+      true,
+      "MODULE_CORRIDOR"
+    ],
+    "277 technical compartment physically reached": [
+      true,
+      "(-10.83998, 0.097828, 22.03218)"
+    ],
+    "278 technical compartment stands on floor": [
+      true,
+      "(-10.83998, 0.097828, 22.03218)"
+    ],
+    "279 module room reached with genuine travel": [
+      true,
+      "{ \"is_traversable\": true, \"airlock_state\": \"transfer\", \"airlock_state_text\": \"ПРОХОД ОТКРЫТ\", \"pressure_ratio\": 1.0, \"phase\": \"OPEN\", \"pressure\": 1.0, \"pressure_progress\": 1.0, \"sealed\": false, \"doors_open\": true, \"passage_open\": true, \"can_undock\": false, \"can_equalize\": false, \"ship_hatch_deg\": -105.0, \"door_fraction\": 1.0, \"valid_geometry\": true, \"visits\": 1, \"zone\": \"MODULE_ROOM\", \"reason\": \"Проём занят\", \"changes\": 3 }"
+    ],
+    "280 walk back down station corridor physically reached": [
+      true,
+      "(-10.83998, 0.097826, 18.85219)"
+    ],
+    "281 walk back down station corridor stands on floor": [
+      true,
+      "(-10.83998, 0.097826, 18.85219)"
+    ],
+    "282 walk fixture was measured at the active V1.2 port": [
+      true,
+      "[12.0, 12.0]"
+    ],
+    "283 V1.2 custom route has measured path points": [
+      true,
+      "<null>"
+    ],
+    "284 return crosses V1.2 mating plane": [
+      true,
+      "[(-10.9939, 0.097932, 11.31771), 11.31]"
+    ],
+    "285 return first shoulder": [
+      true,
+      "[(-11.47973, 0.09784, 11.31771), -11.46]"
+    ],
+    "286 return enters cowl bypass": [
+      true,
+      "[(-11.47973, 0.097837, 10.78771), 10.81]"
+    ],
+    "287 return maintains pressure sleeve axis": [
+      true,
+      "[(-11.74473, 0.09784, 10.78771), -11.73]"
+    ],
+    "288 return traverses cowl bypass": [
+      true,
+      "[(-11.74474, 0.097828, 8.491037), 8.5]"
+    ],
+    "289 return second shoulder": [
+      true,
+      "[(-11.43557, 0.09784, 8.491037), -11.44]"
+    ],
+    "290 return reaches ship vestibule": [
+      true,
+      "[(-11.43557, 0.09784, 7.43102), 7.44]"
+    ],
+    "291 return aligns native hatch": [
+      true,
+      "[(-10.8614, 0.09784, 7.431089), -10.86]"
+    ],
+    "292 return enters original chamber": [
+      true,
+      "[(-10.8614, 0.097835, 3.765237), 3.8]"
+    ],
+    "293 walk across mating seam onto Nerpa physically reached": [
+      true,
+      "(-10.84469, 0.097838, 3.589363)"
+    ],
+    "294 walk across mating seam onto Nerpa stands on floor": [
+      true,
+      "(-10.84469, 0.097838, 3.589363)"
+    ],
+    "295 returned to the same real airlock": [
+      true,
+      "SHIP_AIRLOCK"
+    ],
+    "296 manual return closes outer passage": [
+      true,
+      "<null>"
+    ],
+    "297 closed and unequalized before inner release": [
+      true,
+      "{ \"is_traversable\": false, \"airlock_state\": \"closed\", \"airlock_state_text\": \"ШЛЮЗ ЗАКРЫТ\", \"pressure_ratio\": 0.0, \"phase\": \"SEALED\", \"pressure\": 0.0, \"pressure_progress\": 0.0, \"sealed\": true, \"doors_open\": false, \"passage_open\": false, \"can_undock\": false, \"can_equalize\": true, \"ship_hatch_deg\": 0.0, \"door_fraction\": 0.0, \"valid_geometry\": true, \"visits\": 1, \"zone\": \"SHIP_AIRLOCK\", \"reason\": \"\", \"changes\": 6 }"
+    ],
+    "298 inner hatch console again physically reached": [
+      true,
+      "(-10.84012, -0.262703, 1.603023)"
+    ],
+    "299 inner hatch console again stands on floor": [
+      true,
+      "(-10.84012, -0.262703, 1.603023)"
+    ],
+    "300 inner door can reopen only after outer is sealed": [
+      true,
+      "<null>"
+    ],
+    "301 return to ship corridor physically reached": [
+      true,
+      "(-10.83999, -0.260174, 0.057455)"
+    ],
+    "302 return to ship corridor stands on floor": [
+      true,
+      "(-10.83999, -0.260174, 0.057455)"
+    ],
+    "303 restore inner door closed for undocking": [
+      true,
+      "<null>"
+    ],
+    "304 return to pilot chair physically reached": [
+      true,
+      "(-20.41364, 0.340837, 0.000078)"
+    ],
+    "305 return to pilot chair stands on floor": [
+      true,
+      "(-20.41364, 0.340837, 0.000078)"
+    ],
+    "306 seated, seals checked, exit allowed": [
+      true,
+      "<null>"
+    ],
+    "307 continuous capsule and camera with no transfer jump": [
+      true,
+      "[0.04605523124337, 0.0]"
+    ],
+    "308 real 3D ray to monitor physical control UNDOCK": [
+      true,
+      "[{ \"action\": \"UNDOCK\", \"dist\": 1.56061255931854 }, (1.113914, -0.27999), (32.0, 32.0), (32.0, 32.0), true]"
+    ],
+    "309 one monitor LMB, same active pilot view UNDOCK": [
+      true,
+      "[\"UNDOCK\", 1]"
+    ],
+    "310 valid seat and seals allow actual physical release": [
+      true,
+      "<null>"
+    ],
+    "311 actual continued outboard flight after release": [
+      true,
+      "0.31167411804199"
+    ],
+    "312 selected camera stayed live during undock without swapping primary camera": [
+      true,
+      "<null>"
+    ],
+    "313 declared repeatable preset lateral": [
+      true,
+      "<null>"
+    ],
+    "314 lateral begins seated and unlocked": [
+      true,
+      "{ \"state\": \"disconnected\", \"phase\": \"disconnected\", \"phase_text\": \"НЕТ СОЕДИНЕНИЯ\", \"mode\": \"manual\", \"mode_text\": \"РУЧНОЙ\", \"auto_step\": \"\", \"auto_step_text\": \"\", \"detected\": false, \"selected\": false, \"target_id\": \"\", \"target_name\": \"\", \"locked\": false, \"reason\": \"select_target\", \"reason_text\": \"Обнаружьте и выберите порт\", \"reason_active\": false, \"ready\": false, \"safe_stop\": false, \"clearance_blocker\": \"\", \"clearance_m\": -1.0, \"range_m\": 42.1663360595703, \"axial_m\": 39.0, \"closing_mps\": 0.0, \"axial_closing_mps\": 0.0, \"radial_closing_mps\": 0.0, \"speed_mps\": 0.0, \"lateral_m\": 16.0312194824219, \"lateral_xy_m\": (-16.0, 1.0), \"angle_deg\": 13.9999856520956, \"roll_deg\": 3.9999777264782, \"angular_deg_s\": 0.0, \"angular_xy_deg\": (-13.99429, 3.980073), \"roll_correction_deg\": 0.4886913895607, \"bearing_deg\": (-72.45219, -0.440144), \"target_behind\": false, \"airlock_state\": \"closed\", \"airlock_state_text\": \"ШЛЮЗ ЗАКРЫТ\", \"pressure_ratio\": 0.0, \"event_serial\": 62, \"event_code\": \"reset\", \"events\": [{ \"serial\": 39, \"code\": \"selected\" }, { \"serial\": 40, \"code\": \"rejected\" }, { \"serial\": 41, \"code\": \"reset\" }, { \"serial\": 42, \"code\": \"detected\" }, { \"serial\": 43, \"code\": \"selected\" }, { \"serial\": 44, \"code\": \"rejected\" }, { \"serial\": 45, \"code\": \"reset\" }, { \"serial\": 46, \"code\": \"detected\" }, { \"serial\": 47, \"code\": \"selected\" }, { \"serial\": 48, \"code\": \"warning\" }, { \"serial\": 49, \"code\": \"rejected\" }, { \"serial\": 50, \"code\": \"reset\" }, { \"serial\": 51, \"code\": \"detected\" }, { \"serial\": 52, \"code\": \"selected\" }, { \"serial\": 53, \"code\": \"rejected\" }, { \"serial\": 54, \"code\": \"reset\" }, { \"serial\": 55, \"code\": \"detected\" }, { \"serial\": 56, \"code\": \"selected\" }, { \"serial\": 57, \"code\": \"capture\" }, { \"serial\": 58, \"code\": \"locked\" }, { \"serial\": 59, \"code\": \"rejected\" }, { \"serial\": 60, \"code\": \"undocking\" }, { \"serial\": 61, \"code\": \"released\" }, { \"serial\": 62, \"code\": \"reset\" }] }"
+    ],
+    "315 real 3D ray to monitor physical control POWER": [
+      true,
+      "[{ \"action\": \"POWER\", \"dist\": 1.55771207809448 }, (1.474423, -0.317932), (31.99997, 32.0), (32.0, 32.0), true]"
+    ],
+    "316 one monitor LMB, same active pilot view POWER": [
+      true,
+      "[\"POWER\", 1]"
+    ],
+    "317 real 3D ray to monitor physical control SCAN": [
+      true,
+      "[{ \"action\": \"SCAN\", \"dist\": 1.55739867687225 }, (1.463194, -0.26011), (32.00002, 32.0), (32.0, 32.0), true]"
+    ],
+    "318 one monitor LMB, same active pilot view SCAN": [
+      true,
+      "[\"SCAN\", 1]"
+    ],
+    "319 manual lateral monitor detects actual target": [
+      true,
+      "<null>"
+    ],
+    "320 real 3D ray to monitor physical control SELECT": [
+      true,
+      "[{ \"action\": \"SELECT\", \"dist\": 1.53782773017883 }, (1.347497, -0.263499), (31.99998, 32.0), (32.0, 32.0), true]"
+    ],
+    "321 one monitor LMB, same active pilot view SELECT": [
+      true,
+      "[\"SELECT\", 1]"
+    ],
+    "322 manual lateral monitor selects active docking port": [
+      true,
+      "<null>"
+    ],
+    "323 real 3D ray to monitor physical control FOLLOW": [
+      true,
+      "[{ \"action\": \"FOLLOW\", \"dist\": 1.55771195888519 }, (1.103292, -0.317933), (32.00002, 32.0), (32.0, 32.0), true]"
+    ],
+    "324 one monitor LMB, same active pilot view FOLLOW": [
+      true,
+      "[\"FOLLOW\", 1]"
+    ],
+    "325 lateral native Q/E A/D ↑↓ align actual port orientation": [
+      true,
+      "0.32625883492218"
+    ],
+    "326 lateral player axes correct horizontal and vertical offsets": [
+      true,
+      "(0.003938, 0.01612)"
+    ],
+    "327 lateral manual trim near throat": [
+      true,
+      "{ \"state\": \"alignment\", \"phase\": \"alignment\", \"phase_text\": \"ВЫРАВНИВАНИЕ\", \"mode\": \"manual\", \"mode_text\": \"РУЧНОЙ\", \"auto_step\": \"\", \"auto_step_text\": \"\", \"detected\": true, \"selected\": true, \"target_id\": \"training-01\", \"target_name\": \"Перигей П‑04\", \"locked\": false, \"reason\": \"distance\", \"reason_text\": \"За пределами дистанции захвата\", \"reason_active\": false, \"ready\": false, \"safe_stop\": false, \"clearance_blocker\": \"\", \"clearance_m\": -1.0, \"range_m\": 1.37012767791748, \"axial_m\": 1.36994743347168, \"closing_mps\": 0.0, \"axial_closing_mps\": 0.0, \"radial_closing_mps\": 0.0, \"speed_mps\": 0.0, \"lateral_m\": 0.02222478948534, \"lateral_xy_m\": (0.015781, 0.015649), \"angle_deg\": 0.29805135499273, \"roll_deg\": 0.13122123336573, \"angular_deg_s\": 0.0, \"angular_xy_deg\": (-0.000379, -0.000381), \"roll_correction_deg\": 0.00075888598803, \"bearing_deg\": (-51.0147, 0.393129), \"target_behind\": false, \"airlock_state\": \"closed\", \"airlock_state_text\": \"ШЛЮЗ ЗАКРЫТ\", \"pressure_ratio\": 0.0, \"event_serial\": 64, \"event_code\": \"selected\", \"events\": [{ \"serial\": 41, \"code\": \"reset\" }, { \"serial\": 42, \"code\": \"detected\" }, { \"serial\": 43, \"code\": \"selected\" }, { \"serial\": 44, \"code\": \"rejected\" }, { \"serial\": 45, \"code\": \"reset\" }, { \"serial\": 46, \"code\": \"detected\" }, { \"serial\": 47, \"code\": \"selected\" }, { \"serial\": 48, \"code\": \"warning\" }, { \"serial\": 49, \"code\": \"rejected\" }, { \"serial\": 50, \"code\": \"reset\" }, { \"serial\": 51, \"code\": \"detected\" }, { \"serial\": 52, \"code\": \"selected\" }, { \"serial\": 53, \"code\": \"rejected\" }, { \"serial\": 54, \"code\": \"reset\" }, { \"serial\": 55, \"code\": \"detected\" }, { \"serial\": 56, \"code\": \"selected\" }, { \"serial\": 57, \"code\": \"capture\" }, { \"serial\": 58, \"code\": \"locked\" }, { \"serial\": 59, \"code\": \"rejected\" }, { \"serial\": 60, \"code\": \"undocking\" }, { \"serial\": 61, \"code\": \"released\" }, { \"serial\": 62, \"code\": \"reset\" }, { \"serial\": 63, \"code\": \"detected\" }, { \"serial\": 64, \"code\": \"selected\" }] }"
+    ],
+    "328 manual requirements pass from lateral": [
+      true,
+      "[0.48991107940674, 0.14727607369423, 0.02660491876304, 0.29805135499273, 0.0]"
+    ],
+    "329 manual ready is insufficient to self lock lateral": [
+      true,
+      "<null>"
+    ],
+    "330 manual path actually moves ship lateral": [
+      true,
+      "40.1523475646973"
+    ],
+    "331 real 3D ray to monitor physical control CAPTURE": [
+      true,
+      "[{ \"action\": \"CAPTURE\", \"dist\": 1.56061208248138 }, (1.4638, -0.27999), (32.00001, 32.0), (32.0, 32.0), true]"
+    ],
+    "332 one monitor LMB, same active pilot view CAPTURE": [
+      true,
+      "[\"CAPTURE\", 1]"
+    ],
+    "333 mechanical lock manual lateral": [
+      true,
+      "[\"locked\", \"\", { \"state\": \"locked\", \"phase\": \"locked\", \"phase_text\": \"ЗАМОК ЗАКРЫТ\", \"mode\": \"manual\", \"mode_text\": \"РУЧНОЙ\", \"auto_step\": \"\", \"auto_step_text\": \"\", \"detected\": true, \"selected\": true, \"target_id\": \"training-01\", \"target_name\": \"Перигей П‑04\", \"locked\": true, \"reason\": \"\", \"reason_text\": \"\", \"reason_active\": false, \"ready\": false, \"safe_stop\": false, \"clearance_blocker\": \"\", \"clearance_m\": -1.0, \"range_m\": 0.0, \"axial_m\": 0.0, \"closing_mps\": 0.0, \"axial_closing_mps\": 0.0, \"radial_closing_mps\": 0.0, \"speed_mps\": 0.0, \"lateral_m\": 0.0, \"lateral_xy_m\": (0.0, 0.0), \"angle_deg\": 0.0, \"roll_deg\": 0.0, \"angular_deg_s\": 0.0, \"angular_xy_deg\": (0.0, 0.0), \"roll_correction_deg\": 0.0, \"bearing_deg\": (-47.90744, 0.49602), \"target_behind\": false, \"airlock_state\": \"closed\", \"airlock_state_text\": \"ШЛЮЗ ЗАКРЫТ\", \"pressure_ratio\": 0.0, \"event_serial\": 66, \"event_code\": \"locked\", \"events\": [{ \"serial\": 43, \"code\": \"selected\" }, { \"serial\": 44, \"code\": \"rejected\" }, { \"serial\": 45, \"code\": \"reset\" }, { \"serial\": 46, \"code\": \"detected\" }, { \"serial\": 47, \"code\": \"selected\" }, { \"serial\": 48, \"code\": \"warning\" }, { \"serial\": 49, \"code\": \"rejected\" }, { \"serial\": 50, \"code\": \"reset\" }, { \"serial\": 51, \"code\": \"detected\" }, { \"serial\": 52, \"code\": \"selected\" }, { \"serial\": 53, \"code\": \"rejected\" }, { \"serial\": 54, \"code\": \"reset\" }, { \"serial\": 55, \"code\": \"detected\" }, { \"serial\": 56, \"code\": \"selected\" }, { \"serial\": 57, \"code\": \"capture\" }, { \"serial\": 58, \"code\": \"locked\" }, { \"serial\": 59, \"code\": \"rejected\" }, { \"serial\": 60, \"code\": \"undocking\" }, { \"serial\": 61, \"code\": \"released\" }, { \"serial\": 62, \"code\": \"reset\" }, { \"serial\": 63, \"code\": \"detected\" }, { \"serial\": 64, \"code\": \"selected\" }, { \"serial\": 65, \"code\": \"capture\" }, { \"serial\": 66, \"code\": \"locked\" }] }]"
+    ],
+    "334 actual port-to-port seam matches manual lateral": [
+      true,
+      "[0.0, 1.0]"
+    ],
+    "335 bounded mechanical capture, no active-flight teleport manual lateral": [
+      true,
+      "[0.46066406369209, 0.0]"
+    ],
+    "336 locks prevent thrust and drift manual lateral": [
+      true,
+      "<null>"
+    ],
+    "337 pilot completed entire route in the original seated camera lateral": [
+      true,
+      "<null>"
+    ],
+    "338 declared repeatable preset angular": [
+      true,
+      "<null>"
+    ],
+    "339 angular begins seated and unlocked": [
+      true,
+      "{ \"state\": \"disconnected\", \"phase\": \"disconnected\", \"phase_text\": \"НЕТ СОЕДИНЕНИЯ\", \"mode\": \"manual\", \"mode_text\": \"РУЧНОЙ\", \"auto_step\": \"\", \"auto_step_text\": \"\", \"detected\": false, \"selected\": false, \"target_id\": \"\", \"target_name\": \"\", \"locked\": false, \"reason\": \"select_target\", \"reason_text\": \"Обнаружьте и выберите порт\", \"reason_active\": false, \"ready\": false, \"safe_stop\": false, \"clearance_blocker\": \"\", \"clearance_m\": -1.0, \"range_m\": 29.9635601043701, \"axial_m\": 29.8800086975098, \"closing_mps\": 0.80000001192093, \"axial_closing_mps\": 0.80000001192093, \"radial_closing_mps\": 0.79776924848557, \"speed_mps\": 0.80000001192093, \"lateral_m\": 2.2360680103302, \"lateral_xy_m\": (2.0, -1.0), \"angle_deg\": 59.2796658594686, \"roll_deg\": 16.9999819255603, \"angular_deg_s\": 0.0, \"angular_xy_deg\": (58.30235, -27.15745), \"roll_correction_deg\": -13.7709121704102, \"bearing_deg\": (-38.31116, 1.554616), \"target_behind\": false, \"airlock_state\": \"closed\", \"airlock_state_text\": \"ШЛЮЗ ЗАКРЫТ\", \"pressure_ratio\": 0.0, \"event_serial\": 67, \"event_code\": \"reset\", \"events\": [{ \"serial\": 44, \"code\": \"rejected\" }, { \"serial\": 45, \"code\": \"reset\" }, { \"serial\": 46, \"code\": \"detected\" }, { \"serial\": 47, \"code\": \"selected\" }, { \"serial\": 48, \"code\": \"warning\" }, { \"serial\": 49, \"code\": \"rejected\" }, { \"serial\": 50, \"code\": \"reset\" }, { \"serial\": 51, \"code\": \"detected\" }, { \"serial\": 52, \"code\": \"selected\" }, { \"serial\": 53, \"code\": \"rejected\" }, { \"serial\": 54, \"code\": \"reset\" }, { \"serial\": 55, \"code\": \"detected\" }, { \"serial\": 56, \"code\": \"selected\" }, { \"serial\": 57, \"code\": \"capture\" }, { \"serial\": 58, \"code\": \"locked\" }, { \"serial\": 59, \"code\": \"rejected\" }, { \"serial\": 60, \"code\": \"undocking\" }, { \"serial\": 61, \"code\": \"released\" }, { \"serial\": 62, \"code\": \"reset\" }, { \"serial\": 63, \"code\": \"detected\" }, { \"serial\": 64, \"code\": \"selected\" }, { \"serial\": 65, \"code\": \"capture\" }, { \"serial\": 66, \"code\": \"locked\" }, { \"serial\": 67, \"code\": \"reset\" }] }"
+    ],
+    "340 real 3D ray to monitor physical control POWER": [
+      true,
+      "[{ \"action\": \"POWER\", \"dist\": 1.55771195888519 }, (1.474423, -0.317932), (31.99996, 32.0), (32.0, 32.0), true]"
+    ],
+    "341 one monitor LMB, same active pilot view POWER": [
+      true,
+      "[\"POWER\", 1]"
+    ],
+    "342 real 3D ray to monitor physical control SCAN": [
+      true,
+      "[{ \"action\": \"SCAN\", \"dist\": 1.5573982000351 }, (1.463191, -0.26011), (31.99995, 32.0), (32.0, 32.0), true]"
+    ],
+    "343 one monitor LMB, same active pilot view SCAN": [
+      true,
+      "[\"SCAN\", 1]"
+    ],
+    "344 manual angular monitor detects actual target": [
+      true,
+      "<null>"
+    ],
+    "345 real 3D ray to monitor physical control SELECT": [
+      true,
+      "[{ \"action\": \"SELECT\", \"dist\": 1.5378280878067 }, (1.347496, -0.263499), (31.99995, 31.99999), (32.0, 32.0), true]"
+    ],
+    "346 one monitor LMB, same active pilot view SELECT": [
+      true,
+      "[\"SELECT\", 1]"
+    ],
+    "347 manual angular monitor selects active docking port": [
+      true,
+      "<null>"
+    ],
+    "348 real 3D ray to monitor physical control FOLLOW": [
+      true,
+      "[{ \"action\": \"FOLLOW\", \"dist\": 1.55771100521088 }, (1.103289, -0.317932), (31.99995, 32.0), (32.0, 32.0), true]"
+    ],
+    "349 one monitor LMB, same active pilot view FOLLOW": [
+      true,
+      "[\"FOLLOW\", 1]"
+    ],
+    "350 angular native Q/E A/D ↑↓ align actual port orientation": [
+      true,
+      "0.15323336536774"
+    ],
+    "351 angular player axes correct horizontal and vertical offsets": [
+      true,
+      "(0.022954, 0.018951)"
+    ],
+    "352 angular manual trim near throat": [
+      true,
+      "{ \"state\": \"alignment\", \"phase\": \"alignment\", \"phase_text\": \"ВЫРАВНИВАНИЕ\", \"mode\": \"manual\", \"mode_text\": \"РУЧНОЙ\", \"auto_step\": \"\", \"auto_step_text\": \"\", \"detected\": true, \"selected\": true, \"target_id\": \"training-01\", \"target_name\": \"Перигей П‑04\", \"locked\": false, \"reason\": \"distance\", \"reason_text\": \"За пределами дистанции захвата\", \"reason_active\": false, \"ready\": false, \"safe_stop\": false, \"clearance_blocker\": \"\", \"clearance_m\": -1.0, \"range_m\": 1.33895039558411, \"axial_m\": 1.33876895904541, \"closing_mps\": -0.0, \"axial_closing_mps\": -0.0, \"radial_closing_mps\": -0.0, \"speed_mps\": 0.0, \"lateral_m\": 0.02203703857958, \"lateral_xy_m\": (0.015513, -0.015651), \"angle_deg\": 0.15450506866003, \"roll_deg\": 0.0, \"angular_deg_s\": 0.0, \"angular_xy_deg\": (-0.000102, -0.000026), \"roll_correction_deg\": -0.0001899235358, \"bearing_deg\": (-50.9448, 0.52991), \"target_behind\": false, \"airlock_state\": \"closed\", \"airlock_state_text\": \"ШЛЮЗ ЗАКРЫТ\", \"pressure_ratio\": 0.0, \"event_serial\": 69, \"event_code\": \"selected\", \"events\": [{ \"serial\": 46, \"code\": \"detected\" }, { \"serial\": 47, \"code\": \"selected\" }, { \"serial\": 48, \"code\": \"warning\" }, { \"serial\": 49, \"code\": \"rejected\" }, { \"serial\": 50, \"code\": \"reset\" }, { \"serial\": 51, \"code\": \"detected\" }, { \"serial\": 52, \"code\": \"selected\" }, { \"serial\": 53, \"code\": \"rejected\" }, { \"serial\": 54, \"code\": \"reset\" }, { \"serial\": 55, \"code\": \"detected\" }, { \"serial\": 56, \"code\": \"selected\" }, { \"serial\": 57, \"code\": \"capture\" }, { \"serial\": 58, \"code\": \"locked\" }, { \"serial\": 59, \"code\": \"rejected\" }, { \"serial\": 60, \"code\": \"undocking\" }, { \"serial\": 61, \"code\": \"released\" }, { \"serial\": 62, \"code\": \"reset\" }, { \"serial\": 63, \"code\": \"detected\" }, { \"serial\": 64, \"code\": \"selected\" }, { \"serial\": 65, \"code\": \"capture\" }, { \"serial\": 66, \"code\": \"locked\" }, { \"serial\": 67, \"code\": \"reset\" }, { \"serial\": 68, \"code\": \"detected\" }, { \"serial\": 69, \"code\": \"selected\" }] }"
+    ],
+    "353 manual requirements pass from angular": [
+      true,
+      "[0.48826599121094, 0.14640879631042, 0.02420039102435, 0.15450506866003, 0.0]"
+    ],
+    "354 manual ready is insufficient to self lock angular": [
+      true,
+      "<null>"
+    ],
+    "355 manual path actually moves ship angular": [
+      true,
+      "36.7455291748047"
+    ],
+    "356 real 3D ray to monitor physical control CAPTURE": [
+      true,
+      "[{ \"action\": \"CAPTURE\", \"dist\": 1.56061244010925 }, (1.463802, -0.27999), (32.00003, 32.0), (32.0, 32.0), true]"
+    ],
+    "357 one monitor LMB, same active pilot view CAPTURE": [
+      true,
+      "[\"CAPTURE\", 1]"
+    ],
+    "358 mechanical lock manual angular": [
+      true,
+      "[\"locked\", \"\", { \"state\": \"locked\", \"phase\": \"locked\", \"phase_text\": \"ЗАМОК ЗАКРЫТ\", \"mode\": \"manual\", \"mode_text\": \"РУЧНОЙ\", \"auto_step\": \"\", \"auto_step_text\": \"\", \"detected\": true, \"selected\": true, \"target_id\": \"training-01\", \"target_name\": \"Перигей П‑04\", \"locked\": true, \"reason\": \"\", \"reason_text\": \"\", \"reason_active\": false, \"ready\": false, \"safe_stop\": false, \"clearance_blocker\": \"\", \"clearance_m\": -1.0, \"range_m\": 0.0, \"axial_m\": 0.0, \"closing_mps\": 0.0, \"axial_closing_mps\": 0.0, \"radial_closing_mps\": 0.0, \"speed_mps\": 0.0, \"lateral_m\": 0.0, \"lateral_xy_m\": (0.0, 0.0), \"angle_deg\": 0.0, \"roll_deg\": 0.0, \"angular_deg_s\": 0.0, \"angular_xy_deg\": (0.0, 0.0), \"roll_correction_deg\": 0.0, \"bearing_deg\": (-47.90744, 0.49602), \"target_behind\": false, \"airlock_state\": \"closed\", \"airlock_state_text\": \"ШЛЮЗ ЗАКРЫТ\", \"pressure_ratio\": 0.0, \"event_serial\": 71, \"event_code\": \"locked\", \"events\": [{ \"serial\": 48, \"code\": \"warning\" }, { \"serial\": 49, \"code\": \"rejected\" }, { \"serial\": 50, \"code\": \"reset\" }, { \"serial\": 51, \"code\": \"detected\" }, { \"serial\": 52, \"code\": \"selected\" }, { \"serial\": 53, \"code\": \"rejected\" }, { \"serial\": 54, \"code\": \"reset\" }, { \"serial\": 55, \"code\": \"detected\" }, { \"serial\": 56, \"code\": \"selected\" }, { \"serial\": 57, \"code\": \"capture\" }, { \"serial\": 58, \"code\": \"locked\" }, { \"serial\": 59, \"code\": \"rejected\" }, { \"serial\": 60, \"code\": \"undocking\" }, { \"serial\": 61, \"code\": \"released\" }, { \"serial\": 62, \"code\": \"reset\" }, { \"serial\": 63, \"code\": \"detected\" }, { \"serial\": 64, \"code\": \"selected\" }, { \"serial\": 65, \"code\": \"capture\" }, { \"serial\": 66, \"code\": \"locked\" }, { \"serial\": 67, \"code\": \"reset\" }, { \"serial\": 68, \"code\": \"detected\" }, { \"serial\": 69, \"code\": \"selected\" }, { \"serial\": 70, \"code\": \"capture\" }, { \"serial\": 71, \"code\": \"locked\" }] }]"
+    ],
+    "359 actual port-to-port seam matches manual angular": [
+      true,
+      "[0.0, 1.0]"
+    ],
+    "360 bounded mechanical capture, no active-flight teleport manual angular": [
+      true,
+      "[0.46729853749275, 0.0]"
+    ],
+    "361 locks prevent thrust and drift manual angular": [
+      true,
+      "<null>"
+    ],
+    "362 pilot completed entire route in the original seated camera angular": [
+      true,
+      "<null>"
+    ],
+    "363 declared repeatable preset upper": [
+      true,
+      "<null>"
+    ],
+    "364 upper begins seated and unlocked": [
+      true,
+      "{ \"state\": \"disconnected\", \"phase\": \"disconnected\", \"phase_text\": \"НЕТ СОЕДИНЕНИЯ\", \"mode\": \"manual\", \"mode_text\": \"РУЧНОЙ\", \"auto_step\": \"\", \"auto_step_text\": \"\", \"detected\": false, \"selected\": false, \"target_id\": \"\", \"target_name\": \"\", \"locked\": false, \"reason\": \"select_target\", \"reason_text\": \"Обнаружьте и выберите порт\", \"reason_active\": false, \"ready\": false, \"safe_stop\": false, \"clearance_blocker\": \"\", \"clearance_m\": -1.0, \"range_m\": 55.5368804931641, \"axial_m\": 53.7449760437012, \"closing_mps\": 1.70000004768372, \"axial_closing_mps\": 1.70000004768372, \"radial_closing_mps\": 1.89453315734863, \"speed_mps\": 1.9723082780838, \"lateral_m\": 13.9936618804932, \"lateral_xy_m\": (-2.0, 13.85), \"angle_deg\": 20.0000007242297, \"roll_deg\": 19.9999907391591, \"angular_deg_s\": 0.0, \"angular_xy_deg\": (19.79569, 19.79569), \"roll_correction_deg\": -3.49051284790039, \"bearing_deg\": (-60.75309, -4.796307), \"target_behind\": false, \"airlock_state\": \"closed\", \"airlock_state_text\": \"ШЛЮЗ ЗАКРЫТ\", \"pressure_ratio\": 0.0, \"event_serial\": 72, \"event_code\": \"reset\", \"events\": [{ \"serial\": 49, \"code\": \"rejected\" }, { \"serial\": 50, \"code\": \"reset\" }, { \"serial\": 51, \"code\": \"detected\" }, { \"serial\": 52, \"code\": \"selected\" }, { \"serial\": 53, \"code\": \"rejected\" }, { \"serial\": 54, \"code\": \"reset\" }, { \"serial\": 55, \"code\": \"detected\" }, { \"serial\": 56, \"code\": \"selected\" }, { \"serial\": 57, \"code\": \"capture\" }, { \"serial\": 58, \"code\": \"locked\" }, { \"serial\": 59, \"code\": \"rejected\" }, { \"serial\": 60, \"code\": \"undocking\" }, { \"serial\": 61, \"code\": \"released\" }, { \"serial\": 62, \"code\": \"reset\" }, { \"serial\": 63, \"code\": \"detected\" }, { \"serial\": 64, \"code\": \"selected\" }, { \"serial\": 65, \"code\": \"capture\" }, { \"serial\": 66, \"code\": \"locked\" }, { \"serial\": 67, \"code\": \"reset\" }, { \"serial\": 68, \"code\": \"detected\" }, { \"serial\": 69, \"code\": \"selected\" }, { \"serial\": 70, \"code\": \"capture\" }, { \"serial\": 71, \"code\": \"locked\" }, { \"serial\": 72, \"code\": \"reset\" }] }"
+    ],
+    "365 real 3D ray to monitor physical control POWER": [
+      true,
+      "[{ \"action\": \"POWER\", \"dist\": 1.55771148204803 }, (1.474423, -0.317932), (31.99998, 32.00001), (32.0, 32.0), true]"
+    ],
+    "366 one monitor LMB, same active pilot view POWER": [
+      true,
+      "[\"POWER\", 1]"
+    ],
+    "367 real 3D ray to monitor physical control SCAN": [
+      true,
+      "[{ \"action\": \"SCAN\", \"dist\": 1.55739855766296 }, (1.463193, -0.26011), (32.0, 32.0), (32.0, 32.0), true]"
+    ],
+    "368 one monitor LMB, same active pilot view SCAN": [
+      true,
+      "[\"SCAN\", 1]"
+    ],
+    "369 manual upper monitor detects actual target": [
+      true,
+      "<null>"
+    ],
+    "370 real 3D ray to monitor physical control SELECT": [
+      true,
+      "[{ \"action\": \"SELECT\", \"dist\": 1.53782796859741 }, (1.347496, -0.263498), (31.99999, 32.0), (32.0, 32.0), true]"
+    ],
+    "371 one monitor LMB, same active pilot view SELECT": [
+      true,
+      "[\"SELECT\", 1]"
+    ],
+    "372 manual upper monitor selects active docking port": [
+      true,
+      "<null>"
+    ],
+    "373 real 3D ray to monitor physical control FOLLOW": [
+      true,
+      "[{ \"action\": \"FOLLOW\", \"dist\": 1.55771231651306 }, (1.103289, -0.317932), (31.99999, 32.0), (32.0, 32.0), true]"
+    ],
+    "374 one monitor LMB, same active pilot view FOLLOW": [
+      true,
+      "[\"FOLLOW\", 1]"
+    ],
+    "375 upper native Q/E A/D ↑↓ align actual port orientation": [
+      true,
+      "0.2130623630612"
+    ],
+    "376 upper player axes correct horizontal and vertical offsets": [
+      true,
+      "(0.017967, 0.015982)"
+    ],
+    "377 upper manual trim near throat": [
+      true,
+      "{ \"state\": \"alignment\", \"phase\": \"alignment\", \"phase_text\": \"ВЫРАВНИВАНИЕ\", \"mode\": \"manual\", \"mode_text\": \"РУЧНОЙ\", \"auto_step\": \"\", \"auto_step_text\": \"\", \"detected\": true, \"selected\": true, \"target_id\": \"training-01\", \"target_name\": \"Перигей П‑04\", \"locked\": false, \"reason\": \"distance\", \"reason_text\": \"За пределами дистанции захвата\", \"reason_active\": false, \"ready\": false, \"safe_stop\": false, \"clearance_blocker\": \"\", \"clearance_m\": -1.0, \"range_m\": 1.34841656684875, \"axial_m\": 1.34823989868164, \"closing_mps\": -0.0, \"axial_closing_mps\": -0.0, \"radial_closing_mps\": -0.0, \"speed_mps\": 0.0, \"lateral_m\": 0.02182592824101, \"lateral_xy_m\": (0.01536, -0.015506), \"angle_deg\": 0.14670980696445, \"roll_deg\": 0.16668902633494, \"angular_deg_s\": 0.0, \"angular_xy_deg\": (-0.000196, -0.000314), \"roll_correction_deg\": -0.00019863208581, \"bearing_deg\": (-50.96605, 0.526879), \"target_behind\": false, \"airlock_state\": \"closed\", \"airlock_state_text\": \"ШЛЮЗ ЗАКРЫТ\", \"pressure_ratio\": 0.0, \"event_serial\": 74, \"event_code\": \"selected\", \"events\": [{ \"serial\": 51, \"code\": \"detected\" }, { \"serial\": 52, \"code\": \"selected\" }, { \"serial\": 53, \"code\": \"rejected\" }, { \"serial\": 54, \"code\": \"reset\" }, { \"serial\": 55, \"code\": \"detected\" }, { \"serial\": 56, \"code\": \"selected\" }, { \"serial\": 57, \"code\": \"capture\" }, { \"serial\": 58, \"code\": \"locked\" }, { \"serial\": 59, \"code\": \"rejected\" }, { \"serial\": 60, \"code\": \"undocking\" }, { \"serial\": 61, \"code\": \"released\" }, { \"serial\": 62, \"code\": \"reset\" }, { \"serial\": 63, \"code\": \"detected\" }, { \"serial\": 64, \"code\": \"selected\" }, { \"serial\": 65, \"code\": \"capture\" }, { \"serial\": 66, \"code\": \"locked\" }, { \"serial\": 67, \"code\": \"reset\" }, { \"serial\": 68, \"code\": \"detected\" }, { \"serial\": 69, \"code\": \"selected\" }, { \"serial\": 70, \"code\": \"capture\" }, { \"serial\": 71, \"code\": \"locked\" }, { \"serial\": 72, \"code\": \"reset\" }, { \"serial\": 73, \"code\": \"detected\" }, { \"serial\": 74, \"code\": \"selected\" }] }"
+    ],
+    "378 manual requirements pass from upper": [
+      true,
+      "[0.48907089233398, 0.14667257666588, 0.02412028238177, 0.14670980696445, 0.0]"
+    ],
+    "379 manual ready is insufficient to self lock upper": [
+      true,
+      "<null>"
+    ],
+    "380 manual path actually moves ship upper": [
+      true,
+      "57.8195953369141"
+    ],
+    "381 real 3D ray to monitor physical control CAPTURE": [
+      true,
+      "[{ \"action\": \"CAPTURE\", \"dist\": 1.56061315536499 }, (1.4638, -0.27999), (32.00001, 32.0), (32.0, 32.0), true]"
+    ],
+    "382 one monitor LMB, same active pilot view CAPTURE": [
+      true,
+      "[\"CAPTURE\", 1]"
+    ],
+    "383 mechanical lock manual upper": [
+      true,
+      "[\"locked\", \"\", { \"state\": \"locked\", \"phase\": \"locked\", \"phase_text\": \"ЗАМОК ЗАКРЫТ\", \"mode\": \"manual\", \"mode_text\": \"РУЧНОЙ\", \"auto_step\": \"\", \"auto_step_text\": \"\", \"detected\": true, \"selected\": true, \"target_id\": \"training-01\", \"target_name\": \"Перигей П‑04\", \"locked\": true, \"reason\": \"\", \"reason_text\": \"\", \"reason_active\": false, \"ready\": false, \"safe_stop\": false, \"clearance_blocker\": \"\", \"clearance_m\": -1.0, \"range_m\": 0.0, \"axial_m\": 0.0, \"closing_mps\": 0.0, \"axial_closing_mps\": 0.0, \"radial_closing_mps\": 0.0, \"speed_mps\": 0.0, \"lateral_m\": 0.0, \"lateral_xy_m\": (0.0, 0.0), \"angle_deg\": 0.0, \"roll_deg\": 0.0, \"angular_deg_s\": 0.0, \"angular_xy_deg\": (0.0, 0.0), \"roll_correction_deg\": 0.0, \"bearing_deg\": (-47.90744, 0.49602), \"target_behind\": false, \"airlock_state\": \"closed\", \"airlock_state_text\": \"ШЛЮЗ ЗАКРЫТ\", \"pressure_ratio\": 0.0, \"event_serial\": 76, \"event_code\": \"locked\", \"events\": [{ \"serial\": 53, \"code\": \"rejected\" }, { \"serial\": 54, \"code\": \"reset\" }, { \"serial\": 55, \"code\": \"detected\" }, { \"serial\": 56, \"code\": \"selected\" }, { \"serial\": 57, \"code\": \"capture\" }, { \"serial\": 58, \"code\": \"locked\" }, { \"serial\": 59, \"code\": \"rejected\" }, { \"serial\": 60, \"code\": \"undocking\" }, { \"serial\": 61, \"code\": \"released\" }, { \"serial\": 62, \"code\": \"reset\" }, { \"serial\": 63, \"code\": \"detected\" }, { \"serial\": 64, \"code\": \"selected\" }, { \"serial\": 65, \"code\": \"capture\" }, { \"serial\": 66, \"code\": \"locked\" }, { \"serial\": 67, \"code\": \"reset\" }, { \"serial\": 68, \"code\": \"detected\" }, { \"serial\": 69, \"code\": \"selected\" }, { \"serial\": 70, \"code\": \"capture\" }, { \"serial\": 71, \"code\": \"locked\" }, { \"serial\": 72, \"code\": \"reset\" }, { \"serial\": 73, \"code\": \"detected\" }, { \"serial\": 74, \"code\": \"selected\" }, { \"serial\": 75, \"code\": \"capture\" }, { \"serial\": 76, \"code\": \"locked\" }] }]"
+    ],
+    "384 actual port-to-port seam matches manual upper": [
+      true,
+      "[0.0, 1.0]"
+    ],
+    "385 bounded mechanical capture, no active-flight teleport manual upper": [
+      true,
+      "[0.4631136059761, 0.0]"
+    ],
+    "386 locks prevent thrust and drift manual upper": [
+      true,
+      "<null>"
+    ],
+    "387 pilot completed entire route in the original seated camera upper": [
+      true,
+      "<null>"
+    ],
+    "388 declared repeatable preset moving_away": [
+      true,
+      "<null>"
+    ],
+    "389 moving_away begins seated and unlocked": [
+      true,
+      "{ \"state\": \"disconnected\", \"phase\": \"disconnected\", \"phase_text\": \"НЕТ СОЕДИНЕНИЯ\", \"mode\": \"manual\", \"mode_text\": \"РУЧНОЙ\", \"auto_step\": \"\", \"auto_step_text\": \"\", \"detected\": false, \"selected\": false, \"target_id\": \"\", \"target_name\": \"\", \"locked\": false, \"reason\": \"select_target\", \"reason_text\": \"Обнаружьте и выберите порт\", \"reason_active\": false, \"ready\": false, \"safe_stop\": false, \"clearance_blocker\": \"\", \"clearance_m\": -1.0, \"range_m\": 50.9193840026855, \"axial_m\": 48.7499885559082, \"closing_mps\": -5.0, \"axial_closing_mps\": -5.0, \"radial_closing_mps\": -5.06486749649048, \"speed_mps\": 5.0990195274353, \"lateral_m\": 14.7045040130615, \"lateral_xy_m\": (-14.15, 4.0), \"angle_deg\": 60.0000098585284, \"roll_deg\": 7.99998250847501, \"angular_deg_s\": 0.0, \"angular_xy_deg\": (59.89879, 7.254749), \"roll_correction_deg\": -4.18853092193604, \"bearing_deg\": (-21.8313, 2.682771), \"target_behind\": false, \"airlock_state\": \"closed\", \"airlock_state_text\": \"ШЛЮЗ ЗАКРЫТ\", \"pressure_ratio\": 0.0, \"event_serial\": 77, \"event_code\": \"reset\", \"events\": [{ \"serial\": 54, \"code\": \"reset\" }, { \"serial\": 55, \"code\": \"detected\" }, { \"serial\": 56, \"code\": \"selected\" }, { \"serial\": 57, \"code\": \"capture\" }, { \"serial\": 58, \"code\": \"locked\" }, { \"serial\": 59, \"code\": \"rejected\" }, { \"serial\": 60, \"code\": \"undocking\" }, { \"serial\": 61, \"code\": \"released\" }, { \"serial\": 62, \"code\": \"reset\" }, { \"serial\": 63, \"code\": \"detected\" }, { \"serial\": 64, \"code\": \"selected\" }, { \"serial\": 65, \"code\": \"capture\" }, { \"serial\": 66, \"code\": \"locked\" }, { \"serial\": 67, \"code\": \"reset\" }, { \"serial\": 68, \"code\": \"detected\" }, { \"serial\": 69, \"code\": \"selected\" }, { \"serial\": 70, \"code\": \"capture\" }, { \"serial\": 71, \"code\": \"locked\" }, { \"serial\": 72, \"code\": \"reset\" }, { \"serial\": 73, \"code\": \"detected\" }, { \"serial\": 74, \"code\": \"selected\" }, { \"serial\": 75, \"code\": \"capture\" }, { \"serial\": 76, \"code\": \"locked\" }, { \"serial\": 77, \"code\": \"reset\" }] }"
+    ],
+    "390 real 3D ray to monitor physical control POWER": [
+      true,
+      "[{ \"action\": \"POWER\", \"dist\": 1.55771243572235 }, (1.474423, -0.317932), (31.99997, 32.0), (32.0, 32.0), true]"
+    ],
+    "391 one monitor LMB, same active pilot view POWER": [
+      true,
+      "[\"POWER\", 1]"
+    ],
+    "392 real 3D ray to monitor physical control SCAN": [
+      true,
+      "[{ \"action\": \"SCAN\", \"dist\": 1.55739951133728 }, (1.463194, -0.26011), (32.00001, 32.0), (32.0, 32.0), true]"
+    ],
+    "393 one monitor LMB, same active pilot view SCAN": [
+      true,
+      "[\"SCAN\", 1]"
+    ],
+    "394 manual moving_away monitor detects actual target": [
+      true,
+      "<null>"
+    ],
+    "395 real 3D ray to monitor physical control SELECT": [
+      true,
+      "[{ \"action\": \"SELECT\", \"dist\": 1.53782868385315 }, (1.347498, -0.263499), (31.99999, 32.0), (32.0, 32.0), true]"
+    ],
+    "396 one monitor LMB, same active pilot view SELECT": [
+      true,
+      "[\"SELECT\", 1]"
+    ],
+    "397 manual moving_away monitor selects active docking port": [
+      true,
+      "<null>"
+    ],
+    "398 real 3D ray to monitor physical control FOLLOW": [
+      true,
+      "[{ \"action\": \"FOLLOW\", \"dist\": 1.55771136283875 }, (1.103292, -0.317933), (32.00002, 31.99999), (32.0, 32.0), true]"
+    ],
+    "399 one monitor LMB, same active pilot view FOLLOW": [
+      true,
+      "[\"FOLLOW\", 1]"
+    ],
+    "400 moving_away native Q/E A/D ↑↓ align actual port orientation": [
+      true,
+      "0.2238116742969"
+    ],
+    "401 moving_away player axes correct horizontal and vertical offsets": [
+      true,
+      "(0.018615, 0.012046)"
+    ],
+    "402 moving_away manual trim near throat": [
+      true,
+      "{ \"state\": \"alignment\", \"phase\": \"alignment\", \"phase_text\": \"ВЫРАВНИВАНИЕ\", \"mode\": \"manual\", \"mode_text\": \"РУЧНОЙ\", \"auto_step\": \"\", \"auto_step_text\": \"\", \"detected\": true, \"selected\": true, \"target_id\": \"training-01\", \"target_name\": \"Перигей П‑04\", \"locked\": false, \"reason\": \"distance\", \"reason_text\": \"За пределами дистанции захвата\", \"reason_active\": false, \"ready\": false, \"safe_stop\": false, \"clearance_blocker\": \"\", \"clearance_m\": -1.0, \"range_m\": 1.35226082801819, \"axial_m\": 1.35209178924561, \"closing_mps\": -0.0, \"axial_closing_mps\": -0.0, \"radial_closing_mps\": -0.0, \"speed_mps\": 0.0, \"lateral_m\": 0.02137793973088, \"lateral_xy_m\": (-0.014665, 0.015555), \"angle_deg\": 0.22205636519241, \"roll_deg\": 0.0, \"angular_deg_s\": 0.0, \"angular_xy_deg\": (0.000352, -0.000008), \"roll_correction_deg\": 0.00024147132353, \"bearing_deg\": (-50.87906, 0.404418), \"target_behind\": false, \"airlock_state\": \"closed\", \"airlock_state_text\": \"ШЛЮЗ ЗАКРЫТ\", \"pressure_ratio\": 0.0, \"event_serial\": 79, \"event_code\": \"selected\", \"events\": [{ \"serial\": 56, \"code\": \"selected\" }, { \"serial\": 57, \"code\": \"capture\" }, { \"serial\": 58, \"code\": \"locked\" }, { \"serial\": 59, \"code\": \"rejected\" }, { \"serial\": 60, \"code\": \"undocking\" }, { \"serial\": 61, \"code\": \"released\" }, { \"serial\": 62, \"code\": \"reset\" }, { \"serial\": 63, \"code\": \"detected\" }, { \"serial\": 64, \"code\": \"selected\" }, { \"serial\": 65, \"code\": \"capture\" }, { \"serial\": 66, \"code\": \"locked\" }, { \"serial\": 67, \"code\": \"reset\" }, { \"serial\": 68, \"code\": \"detected\" }, { \"serial\": 69, \"code\": \"selected\" }, { \"serial\": 70, \"code\": \"capture\" }, { \"serial\": 71, \"code\": \"locked\" }, { \"serial\": 72, \"code\": \"reset\" }, { \"serial\": 73, \"code\": \"detected\" }, { \"serial\": 74, \"code\": \"selected\" }, { \"serial\": 75, \"code\": \"capture\" }, { \"serial\": 76, \"code\": \"locked\" }, { \"serial\": 77, \"code\": \"reset\" }, { \"serial\": 78, \"code\": \"detected\" }, { \"serial\": 79, \"code\": \"selected\" }] }"
+    ],
+    "403 manual requirements pass from moving_away": [
+      true,
+      "[0.48980712890625, 0.14677909016609, 0.02460819482803, 0.22205636519241, 0.0]"
+    ],
+    "404 manual ready is insufficient to self lock moving_away": [
+      true,
+      "<null>"
+    ],
+    "405 manual path actually moves ship moving_away": [
+      true,
+      "54.4983787536621"
+    ],
+    "406 real 3D ray to monitor physical control CAPTURE": [
+      true,
+      "[{ \"action\": \"CAPTURE\", \"dist\": 1.56061232089996 }, (1.463799, -0.27999), (31.99998, 32.0), (32.0, 32.0), true]"
+    ],
+    "407 one monitor LMB, same active pilot view CAPTURE": [
+      true,
+      "[\"CAPTURE\", 1]"
+    ],
+    "408 mechanical lock manual moving_away": [
+      true,
+      "[\"locked\", \"\", { \"state\": \"locked\", \"phase\": \"locked\", \"phase_text\": \"ЗАМОК ЗАКРЫТ\", \"mode\": \"manual\", \"mode_text\": \"РУЧНОЙ\", \"auto_step\": \"\", \"auto_step_text\": \"\", \"detected\": true, \"selected\": true, \"target_id\": \"training-01\", \"target_name\": \"Перигей П‑04\", \"locked\": true, \"reason\": \"\", \"reason_text\": \"\", \"reason_active\": false, \"ready\": false, \"safe_stop\": false, \"clearance_blocker\": \"\", \"clearance_m\": -1.0, \"range_m\": 0.0, \"axial_m\": 0.0, \"closing_mps\": 0.0, \"axial_closing_mps\": 0.0, \"radial_closing_mps\": 0.0, \"speed_mps\": 0.0, \"lateral_m\": 0.0, \"lateral_xy_m\": (0.0, 0.0), \"angle_deg\": 0.0, \"roll_deg\": 0.0, \"angular_deg_s\": 0.0, \"angular_xy_deg\": (0.0, 0.0), \"roll_correction_deg\": 0.0, \"bearing_deg\": (-47.90744, 0.49602), \"target_behind\": false, \"airlock_state\": \"closed\", \"airlock_state_text\": \"ШЛЮЗ ЗАКРЫТ\", \"pressure_ratio\": 0.0, \"event_serial\": 81, \"event_code\": \"locked\", \"events\": [{ \"serial\": 58, \"code\": \"locked\" }, { \"serial\": 59, \"code\": \"rejected\" }, { \"serial\": 60, \"code\": \"undocking\" }, { \"serial\": 61, \"code\": \"released\" }, { \"serial\": 62, \"code\": \"reset\" }, { \"serial\": 63, \"code\": \"detected\" }, { \"serial\": 64, \"code\": \"selected\" }, { \"serial\": 65, \"code\": \"capture\" }, { \"serial\": 66, \"code\": \"locked\" }, { \"serial\": 67, \"code\": \"reset\" }, { \"serial\": 68, \"code\": \"detected\" }, { \"serial\": 69, \"code\": \"selected\" }, { \"serial\": 70, \"code\": \"capture\" }, { \"serial\": 71, \"code\": \"locked\" }, { \"serial\": 72, \"code\": \"reset\" }, { \"serial\": 73, \"code\": \"detected\" }, { \"serial\": 74, \"code\": \"selected\" }, { \"serial\": 75, \"code\": \"capture\" }, { \"serial\": 76, \"code\": \"locked\" }, { \"serial\": 77, \"code\": \"reset\" }, { \"serial\": 78, \"code\": \"detected\" }, { \"serial\": 79, \"code\": \"selected\" }, { \"serial\": 80, \"code\": \"capture\" }, { \"serial\": 81, \"code\": \"locked\" }] }]"
+    ],
+    "409 actual port-to-port seam matches manual moving_away": [
+      true,
+      "[0.0, 1.0]"
+    ],
+    "410 bounded mechanical capture, no active-flight teleport manual moving_away": [
+      true,
+      "[0.51722306013107, 0.0]"
+    ],
+    "411 locks prevent thrust and drift manual moving_away": [
+      true,
+      "<null>"
+    ],
+    "412 pilot completed entire route in the original seated camera moving_away": [
+      true,
+      "<null>"
+    ],
+    "413 declared repeatable preset close": [
+      true,
+      "<null>"
+    ],
+    "414 real 3D ray to monitor physical control POWER": [
+      true,
+      "[{ \"action\": \"POWER\", \"dist\": 1.55771207809448 }, (1.474424, -0.317932), (32.0, 32.0), (32.0, 32.0), true]"
+    ],
+    "415 one monitor LMB, same active pilot view POWER": [
+      true,
+      "[\"POWER\", 1]"
+    ],
+    "416 real 3D ray to monitor physical control SCAN": [
+      true,
+      "[{ \"action\": \"SCAN\", \"dist\": 1.55739939212799 }, (1.463193, -0.26011), (32.0, 32.0), (32.0, 32.0), true]"
+    ],
+    "417 one monitor LMB, same active pilot view SCAN": [
+      true,
+      "[\"SCAN\", 1]"
+    ],
+    "418 auto close monitor detects actual target": [
+      true,
+      "<null>"
+    ],
+    "419 real 3D ray to monitor physical control SELECT": [
+      true,
+      "[{ \"action\": \"SELECT\", \"dist\": 1.53782880306244 }, (1.347498, -0.263499), (32.0, 32.0), (32.0, 32.0), true]"
+    ],
+    "420 one monitor LMB, same active pilot view SELECT": [
+      true,
+      "[\"SELECT\", 1]"
+    ],
+    "421 auto close monitor selects active docking port": [
+      true,
+      "<null>"
+    ],
+    "422 real 3D ray to monitor physical control FOLLOW": [
+      true,
+      "[{ \"action\": \"FOLLOW\", \"dist\": 1.5577118396759 }, (1.10329, -0.317933), (32.0, 32.0), (32.0, 32.0), true]"
+    ],
+    "423 one monitor LMB, same active pilot view FOLLOW": [
+      true,
+      "[\"FOLLOW\", 1]"
+    ],
+    "424 real 3D ray to monitor physical control AUTO": [
+      true,
+      "[{ \"action\": \"AUTO\", \"dist\": 1.53782880306244 }, (1.230217, -0.263499), (32.0, 32.0), (32.0, 32.0), true]"
+    ],
+    "425 one monitor LMB, same active pilot view AUTO": [
+      true,
+      "[\"AUTO\", 1]"
+    ],
+    "426 close fingers off; cockpit monitor engages real auto": [
+      true,
+      "{ \"state\": \"disconnected\", \"phase\": \"disconnected\", \"phase_text\": \"НЕТ СОЕДИНЕНИЯ\", \"mode\": \"manual\", \"mode_text\": \"РУЧНОЙ\", \"auto_step\": \"\", \"auto_step_text\": \"\", \"detected\": false, \"selected\": false, \"target_id\": \"\", \"target_name\": \"\", \"locked\": false, \"reason\": \"select_target\", \"reason_text\": \"Обнаружьте и выберите порт\", \"reason_active\": false, \"ready\": false, \"safe_stop\": false, \"clearance_blocker\": \"\", \"clearance_m\": -1.0, \"range_m\": 6.99999904632568, \"axial_m\": 6.99999904632568, \"closing_mps\": 0.0, \"axial_closing_mps\": 0.0, \"radial_closing_mps\": 0.0, \"speed_mps\": 0.0, \"lateral_m\": 0.0, \"lateral_xy_m\": (0.0, 0.0), \"angle_deg\": 0.0, \"roll_deg\": 0.0, \"angular_deg_s\": 0.0, \"angular_xy_deg\": (0.0, 0.0), \"roll_correction_deg\": 0.0, \"bearing_deg\": (-60.2941, 0.366692), \"target_behind\": false, \"airlock_state\": \"closed\", \"airlock_state_text\": \"ШЛЮЗ ЗАКРЫТ\", \"pressure_ratio\": 0.0, \"event_serial\": 82, \"event_code\": \"reset\", \"events\": [{ \"serial\": 59, \"code\": \"rejected\" }, { \"serial\": 60, \"code\": \"undocking\" }, { \"serial\": 61, \"code\": \"released\" }, { \"serial\": 62, \"code\": \"reset\" }, { \"serial\": 63, \"code\": \"detected\" }, { \"serial\": 64, \"code\": \"selected\" }, { \"serial\": 65, \"code\": \"capture\" }, { \"serial\": 66, \"code\": \"locked\" }, { \"serial\": 67, \"code\": \"reset\" }, { \"serial\": 68, \"code\": \"detected\" }, { \"serial\": 69, \"code\": \"selected\" }, { \"serial\": 70, \"code\": \"capture\" }, { \"serial\": 71, \"code\": \"locked\" }, { \"serial\": 72, \"code\": \"reset\" }, { \"serial\": 73, \"code\": \"detected\" }, { \"serial\": 74, \"code\": \"selected\" }, { \"serial\": 75, \"code\": \"capture\" }, { \"serial\": 76, \"code\": \"locked\" }, { \"serial\": 77, \"code\": \"reset\" }, { \"serial\": 78, \"code\": \"detected\" }, { \"serial\": 79, \"code\": \"selected\" }, { \"serial\": 80, \"code\": \"capture\" }, { \"serial\": 81, \"code\": \"locked\" }, { \"serial\": 82, \"code\": \"reset\" }] }"
+    ],
+    "427 mechanical lock auto close": [
+      true,
+      "[\"locked\", \"\", { \"state\": \"locked\", \"phase\": \"locked\", \"phase_text\": \"ЗАМОК ЗАКРЫТ\", \"mode\": \"manual\", \"mode_text\": \"РУЧНОЙ\", \"auto_step\": \"\", \"auto_step_text\": \"\", \"detected\": true, \"selected\": true, \"target_id\": \"training-01\", \"target_name\": \"Перигей П‑04\", \"locked\": true, \"reason\": \"\", \"reason_text\": \"\", \"reason_active\": false, \"ready\": false, \"safe_stop\": false, \"clearance_blocker\": \"\", \"clearance_m\": -1.0, \"range_m\": 0.0, \"axial_m\": 0.0, \"closing_mps\": 0.0, \"axial_closing_mps\": 0.0, \"radial_closing_mps\": 0.0, \"speed_mps\": 0.0, \"lateral_m\": 0.0, \"lateral_xy_m\": (0.0, 0.0), \"angle_deg\": 0.0, \"roll_deg\": 0.0, \"angular_deg_s\": 0.0, \"angular_xy_deg\": (0.0, 0.0), \"roll_correction_deg\": 0.0, \"bearing_deg\": (-47.90744, 0.49602), \"target_behind\": false, \"airlock_state\": \"closed\", \"airlock_state_text\": \"ШЛЮЗ ЗАКРЫТ\", \"pressure_ratio\": 0.0, \"event_serial\": 87, \"event_code\": \"locked\", \"events\": [{ \"serial\": 64, \"code\": \"selected\" }, { \"serial\": 65, \"code\": \"capture\" }, { \"serial\": 66, \"code\": \"locked\" }, { \"serial\": 67, \"code\": \"reset\" }, { \"serial\": 68, \"code\": \"detected\" }, { \"serial\": 69, \"code\": \"selected\" }, { \"serial\": 70, \"code\": \"capture\" }, { \"serial\": 71, \"code\": \"locked\" }, { \"serial\": 72, \"code\": \"reset\" }, { \"serial\": 73, \"code\": \"detected\" }, { \"serial\": 74, \"code\": \"selected\" }, { \"serial\": 75, \"code\": \"capture\" }, { \"serial\": 76, \"code\": \"locked\" }, { \"serial\": 77, \"code\": \"reset\" }, { \"serial\": 78, \"code\": \"detected\" }, { \"serial\": 79, \"code\": \"selected\" }, { \"serial\": 80, \"code\": \"capture\" }, { \"serial\": 81, \"code\": \"locked\" }, { \"serial\": 82, \"code\": \"reset\" }, { \"serial\": 83, \"code\": \"detected\" }, { \"serial\": 84, \"code\": \"selected\" }, { \"serial\": 85, \"code\": \"auto_started\" }, { \"serial\": 86, \"code\": \"capture\" }, { \"serial\": 87, \"code\": \"locked\" }] }]"
+    ],
+    "428 actual port-to-port seam matches auto close": [
+      true,
+      "[0.0, 1.0]"
+    ],
+    "429 bounded mechanical capture, no active-flight teleport auto close": [
+      true,
+      "[0.49300384521484, 0.0]"
+    ],
+    "430 locks prevent thrust and drift auto close": [
+      true,
+      "<null>"
+    ],
+    "431 all approach and capture observable from the seat close": [
+      true,
+      "<null>"
+    ],
+    "432 physical inner/outer doors and collisions discovered": [
+      true,
+      "<null>"
+    ],
+    "433 Tab stood at seat": [
+      true,
+      "<null>"
+    ],
+    "434 native corridor physically reached": [
+      true,
+      "(-10.91429, -0.260172, 0.0)"
+    ],
+    "435 native corridor stands on floor": [
+      true,
+      "(-10.91429, -0.260172, 0.0)"
+    ],
+    "436 native inner E gate moves": [
+      true,
+      "<null>"
+    ],
+    "437 inside ship airlock physically reached": [
+      true,
+      "(-10.84093, 0.097304, 3.482752)"
+    ],
+    "438 inside ship airlock stands on floor": [
+      true,
+      "(-10.84093, 0.097304, 3.482752)"
+    ],
+    "439 manual chamber starts pressure cycle, locks inner gate": [
+      true,
+      "<null>"
+    ],
+    "440 pressure precedes physical door motion": [
+      true,
+      "{ \"is_traversable\": false, \"airlock_state\": \"equalizing\", \"airlock_state_text\": \"ДАВЛЕНИЕ ↑\", \"pressure_ratio\": 0.28125, \"phase\": \"EQUALIZING\", \"pressure\": 0.28125, \"pressure_progress\": 0.28125, \"sealed\": false, \"doors_open\": false, \"passage_open\": false, \"can_undock\": false, \"can_equalize\": false, \"ship_hatch_deg\": 0.0, \"door_fraction\": 0.0, \"valid_geometry\": true, \"visits\": 0, \"zone\": \"SHIP_AIRLOCK\", \"reason\": \"\", \"changes\": 7 }"
+    ],
+    "441 outer hatch genuinely open; undock forbidden": [
+      true,
+      "<null>"
+    ],
+    "442 flight and physical screen see same open airlock": [
+      true,
+      "{ \"state\": \"transfer\", \"phase\": \"transfer\", \"phase_text\": \"ПРОХОД РАЗРЕШЁН\", \"mode\": \"manual\", \"mode_text\": \"РУЧНОЙ\", \"auto_step\": \"\", \"auto_step_text\": \"\", \"detected\": true, \"selected\": true, \"target_id\": \"training-01\", \"target_name\": \"Перигей П‑04\", \"locked\": true, \"reason\": \"\", \"reason_text\": \"\", \"reason_active\": false, \"ready\": false, \"safe_stop\": false, \"clearance_blocker\": \"\", \"clearance_m\": -1.0, \"range_m\": 0.0, \"axial_m\": 0.0, \"closing_mps\": 0.0, \"axial_closing_mps\": 0.0, \"radial_closing_mps\": 0.0, \"speed_mps\": 0.0, \"lateral_m\": 0.0, \"lateral_xy_m\": (0.0, 0.0), \"angle_deg\": 0.0, \"roll_deg\": 0.0, \"angular_deg_s\": 0.0, \"angular_xy_deg\": (0.0, 0.0), \"roll_correction_deg\": 0.0, \"bearing_deg\": (-47.90744, 0.49602), \"target_behind\": false, \"airlock_state\": \"transfer\", \"airlock_state_text\": \"ПРОХОД ОТКРЫТ\", \"pressure_ratio\": 1.0, \"event_serial\": 87, \"event_code\": \"locked\", \"events\": [{ \"serial\": 64, \"code\": \"selected\" }, { \"serial\": 65, \"code\": \"capture\" }, { \"serial\": 66, \"code\": \"locked\" }, { \"serial\": 67, \"code\": \"reset\" }, { \"serial\": 68, \"code\": \"detected\" }, { \"serial\": 69, \"code\": \"selected\" }, { \"serial\": 70, \"code\": \"capture\" }, { \"serial\": 71, \"code\": \"locked\" }, { \"serial\": 72, \"code\": \"reset\" }, { \"serial\": 73, \"code\": \"detected\" }, { \"serial\": 74, \"code\": \"selected\" }, { \"serial\": 75, \"code\": \"capture\" }, { \"serial\": 76, \"code\": \"locked\" }, { \"serial\": 77, \"code\": \"reset\" }, { \"serial\": 78, \"code\": \"detected\" }, { \"serial\": 79, \"code\": \"selected\" }, { \"serial\": 80, \"code\": \"capture\" }, { \"serial\": 81, \"code\": \"locked\" }, { \"serial\": 82, \"code\": \"reset\" }, { \"serial\": 83, \"code\": \"detected\" }, { \"serial\": 84, \"code\": \"selected\" }, { \"serial\": 85, \"code\": \"auto_started\" }, { \"serial\": 86, \"code\": \"capture\" }, { \"serial\": 87, \"code\": \"locked\" }] }"
+    ],
+    "443 attempted UNDOCK safety rejects genuinely open passage (command path; seat controls unavailable on foot)": [
+      true,
+      "<null>"
+    ],
+    "444 ship-side occupied door-sweep probe physically reached": [
+      true,
+      "(-10.84001, 0.09784, 5.205254)"
+    ],
+    "445 ship-side occupied door-sweep probe stands on floor": [
+      true,
+      "(-10.84001, 0.09784, 5.205254)"
+    ],
+    "446 hatch refuses to close on a standing player": [
+      true,
+      "{ \"is_traversable\": true, \"airlock_state\": \"transfer\", \"airlock_state_text\": \"ПРОХОД ОТКРЫТ\", \"pressure_ratio\": 1.0, \"phase\": \"OPEN\", \"pressure\": 1.0, \"pressure_progress\": 1.0, \"sealed\": false, \"doors_open\": true, \"passage_open\": true, \"can_undock\": false, \"can_equalize\": false, \"ship_hatch_deg\": -105.0, \"door_fraction\": 1.0, \"valid_geometry\": true, \"visits\": 0, \"zone\": \"SHIP_AIRLOCK\", \"reason\": \"Проём занят\", \"changes\": 9 }"
+    ],
+    "447 walk fixture was measured at the active V1.2 port": [
+      true,
+      "[12.0, 12.0]"
+    ],
+    "448 V1.2 custom route has measured path points": [
+      true,
+      "<null>"
+    ],
+    "449 outbound first chamber": [
+      true,
+      "[(-10.84, 0.096686, 7.457767), 7.44]"
+    ],
+    "450 outbound connects to offset path": [
+      true,
+      "[(-11.5025, 0.09782, 7.457767), -11.47]"
+    ],
+    "451 outbound first shoulder": [
+      true,
+      "[(-11.50249, 0.09784, 8.473582), 8.48]"
+    ],
+    "452 outbound lateral sleeve": [
+      true,
+      "[(-11.72333, 0.09784, 8.473582), -11.73]"
+    ],
+    "453 outbound passes cowl in pressure sleeve": [
+      true,
+      "[(-11.72332, 0.09784, 10.81441), 10.8]"
+    ],
+    "454 outbound second shoulder": [
+      true,
+      "[(-11.50249, 0.097837, 10.81441), -11.51]"
+    ],
+    "455 outbound approaches new port": [
+      true,
+      "[(-11.50248, 0.097826, 11.69776), 11.68]"
+    ],
+    "456 outbound aligns station axis": [
+      true,
+      "[(-10.83998, 0.09784, 11.69765), -10.85]"
+    ],
+    "457 outbound passes V1.2 mating plane": [
+      true,
+      "[(-10.83998, 0.097818, 12.58095), 12.55]"
+    ],
+    "458 station pressurized corridor physically reached": [
+      true,
+      "(-10.83998, 0.09782, 18.76376)"
+    ],
+    "459 station pressurized corridor stands on floor": [
+      true,
+      "(-10.83998, 0.09782, 18.76376)"
+    ],
+    "460 module corridor zone physically reached": [
+      true,
+      "MODULE_CORRIDOR"
+    ],
+    "461 technical compartment physically reached": [
+      true,
+      "(-10.83998, 0.097837, 22.0321)"
+    ],
+    "462 technical compartment stands on floor": [
+      true,
+      "(-10.83998, 0.097837, 22.0321)"
+    ],
+    "463 module room reached with genuine travel": [
+      true,
+      "{ \"is_traversable\": true, \"airlock_state\": \"transfer\", \"airlock_state_text\": \"ПРОХОД ОТКРЫТ\", \"pressure_ratio\": 1.0, \"phase\": \"OPEN\", \"pressure\": 1.0, \"pressure_progress\": 1.0, \"sealed\": false, \"doors_open\": true, \"passage_open\": true, \"can_undock\": false, \"can_equalize\": false, \"ship_hatch_deg\": -105.0, \"door_fraction\": 1.0, \"valid_geometry\": true, \"visits\": 1, \"zone\": \"MODULE_ROOM\", \"reason\": \"Проём занят\", \"changes\": 9 }"
+    ],
+    "464 walk back down station corridor physically reached": [
+      true,
+      "(-10.83998, 0.097821, 18.85211)"
+    ],
+    "465 walk back down station corridor stands on floor": [
+      true,
+      "(-10.83998, 0.097821, 18.85211)"
+    ],
+    "466 walk fixture was measured at the active V1.2 port": [
+      true,
+      "[12.0, 12.0]"
+    ],
+    "467 V1.2 custom route has measured path points": [
+      true,
+      "<null>"
+    ],
+    "468 return crosses V1.2 mating plane": [
+      true,
+      "[(-10.99399, 0.097932, 11.31763), 11.31]"
+    ],
+    "469 return first shoulder": [
+      true,
+      "[(-11.47982, 0.09784, 11.31763), -11.46]"
+    ],
+    "470 return enters cowl bypass": [
+      true,
+      "[(-11.47982, 0.097837, 10.78763), 10.81]"
+    ],
+    "471 return maintains pressure sleeve axis": [
+      true,
+      "[(-11.74482, 0.09784, 10.78763), -11.73]"
+    ],
+    "472 return traverses cowl bypass": [
+      true,
+      "[(-11.74483, 0.097827, 8.490961), 8.5]"
+    ],
+    "473 return second shoulder": [
+      true,
+      "[(-11.43566, 0.09784, 8.490961), -11.44]"
+    ],
+    "474 return reaches ship vestibule": [
+      true,
+      "[(-11.43566, 0.09784, 7.430943), 7.44]"
+    ],
+    "475 return aligns native hatch": [
+      true,
+      "[(-10.8615, 0.09784, 7.431034), -10.86]"
+    ],
+    "476 return enters original chamber": [
+      true,
+      "[(-10.86149, 0.097835, 3.765188), 3.8]"
+    ],
+    "477 walk across mating seam onto Nerpa physically reached": [
+      true,
+      "(-10.84471, 0.097835, 3.58932)"
+    ],
+    "478 walk across mating seam onto Nerpa stands on floor": [
+      true,
+      "(-10.84471, 0.097835, 3.58932)"
+    ],
+    "479 returned to the same real airlock": [
+      true,
+      "SHIP_AIRLOCK"
+    ],
+    "480 manual return closes outer passage": [
+      true,
+      "<null>"
+    ],
+    "481 closed and unequalized before inner release": [
+      true,
+      "{ \"is_traversable\": false, \"airlock_state\": \"closed\", \"airlock_state_text\": \"ШЛЮЗ ЗАКРЫТ\", \"pressure_ratio\": 0.0, \"phase\": \"SEALED\", \"pressure\": 0.0, \"pressure_progress\": 0.0, \"sealed\": true, \"doors_open\": false, \"passage_open\": false, \"can_undock\": false, \"can_equalize\": true, \"ship_hatch_deg\": 0.0, \"door_fraction\": 0.0, \"valid_geometry\": true, \"visits\": 1, \"zone\": \"SHIP_AIRLOCK\", \"reason\": \"\", \"changes\": 12 }"
+    ],
+    "482 inner hatch console again physically reached": [
+      true,
+      "(-10.84013, -0.26271, 1.603002)"
+    ],
+    "483 inner hatch console again stands on floor": [
+      true,
+      "(-10.84013, -0.26271, 1.603002)"
+    ],
+    "484 inner door can reopen only after outer is sealed": [
+      true,
+      "<null>"
+    ],
+    "485 return to ship corridor physically reached": [
+      true,
+      "(-10.83999, -0.261397, 0.057439)"
+    ],
+    "486 return to ship corridor stands on floor": [
+      true,
+      "(-10.83999, -0.261397, 0.057439)"
+    ],
+    "487 restore inner door closed for undocking": [
+      true,
+      "<null>"
+    ],
+    "488 return to pilot chair physically reached": [
+      true,
+      "(-20.41352, 0.340074, 0.000078)"
+    ],
+    "489 return to pilot chair stands on floor": [
+      true,
+      "(-20.41352, 0.340074, 0.000078)"
+    ],
+    "490 seated, seals checked, exit allowed": [
+      true,
+      "<null>"
+    ],
+    "491 continuous capsule and camera with no transfer jump": [
+      true,
+      "[0.0460555292666, 0.0]"
+    ],
+    "492 real 3D ray to monitor physical control UNDOCK": [
+      true,
+      "[{ \"action\": \"UNDOCK\", \"dist\": 1.56061255931854 }, (1.113914, -0.27999), (32.0, 32.0), (32.0, 32.0), true]"
+    ],
+    "493 one monitor LMB, same active pilot view UNDOCK": [
+      true,
+      "[\"UNDOCK\", 1]"
+    ],
+    "494 valid seat and seals allow actual physical release": [
+      true,
+      "<null>"
+    ],
+    "495 actual continued outboard flight after release": [
+      true,
+      "0.31167411804199"
+    ],
+    "496 selected camera stayed live during undock without swapping primary camera": [
+      true,
+      "<null>"
+    ],
+    "497 declared repeatable preset lateral": [
+      true,
+      "<null>"
+    ],
+    "498 real 3D ray to monitor physical control POWER": [
+      true,
+      "[{ \"action\": \"POWER\", \"dist\": 1.55771207809448 }, (1.474423, -0.317932), (31.99997, 32.0), (32.0, 32.0), true]"
+    ],
+    "499 one monitor LMB, same active pilot view POWER": [
+      true,
+      "[\"POWER\", 1]"
+    ],
+    "500 real 3D ray to monitor physical control SCAN": [
+      true,
+      "[{ \"action\": \"SCAN\", \"dist\": 1.55739867687225 }, (1.463194, -0.26011), (32.00002, 32.0), (32.0, 32.0), true]"
+    ],
+    "501 one monitor LMB, same active pilot view SCAN": [
+      true,
+      "[\"SCAN\", 1]"
+    ],
+    "502 auto lateral monitor detects actual target": [
+      true,
+      "<null>"
+    ],
+    "503 real 3D ray to monitor physical control SELECT": [
+      true,
+      "[{ \"action\": \"SELECT\", \"dist\": 1.53782773017883 }, (1.347497, -0.263499), (31.99998, 32.0), (32.0, 32.0), true]"
+    ],
+    "504 one monitor LMB, same active pilot view SELECT": [
+      true,
+      "[\"SELECT\", 1]"
+    ],
+    "505 auto lateral monitor selects active docking port": [
+      true,
+      "<null>"
+    ],
+    "506 real 3D ray to monitor physical control FOLLOW": [
+      true,
+      "[{ \"action\": \"FOLLOW\", \"dist\": 1.55771195888519 }, (1.103292, -0.317933), (32.00002, 32.0), (32.0, 32.0), true]"
+    ],
+    "507 one monitor LMB, same active pilot view FOLLOW": [
+      true,
+      "[\"FOLLOW\", 1]"
+    ],
+    "508 real 3D ray to monitor physical control AUTO": [
+      true,
+      "[{ \"action\": \"AUTO\", \"dist\": 1.53782749176025 }, (1.230219, -0.263499), (32.00003, 32.0), (32.0, 32.0), true]"
+    ],
+    "509 one monitor LMB, same active pilot view AUTO": [
+      true,
+      "[\"AUTO\", 1]"
+    ],
+    "510 lateral fingers off; cockpit monitor engages real auto": [
+      true,
+      "{ \"state\": \"disconnected\", \"phase\": \"disconnected\", \"phase_text\": \"НЕТ СОЕДИНЕНИЯ\", \"mode\": \"manual\", \"mode_text\": \"РУЧНОЙ\", \"auto_step\": \"\", \"auto_step_text\": \"\", \"detected\": false, \"selected\": false, \"target_id\": \"\", \"target_name\": \"\", \"locked\": false, \"reason\": \"select_target\", \"reason_text\": \"Обнаружьте и выберите порт\", \"reason_active\": false, \"ready\": false, \"safe_stop\": false, \"clearance_blocker\": \"\", \"clearance_m\": -1.0, \"range_m\": 42.1663360595703, \"axial_m\": 39.0, \"closing_mps\": 0.0, \"axial_closing_mps\": 0.0, \"radial_closing_mps\": 0.0, \"speed_mps\": 0.0, \"lateral_m\": 16.0312194824219, \"lateral_xy_m\": (-16.0, 1.0), \"angle_deg\": 13.9999856520956, \"roll_deg\": 3.9999777264782, \"angular_deg_s\": 0.0, \"angular_xy_deg\": (-13.99429, 3.980073), \"roll_correction_deg\": 0.4886913895607, \"bearing_deg\": (-72.45219, -0.440144), \"target_behind\": false, \"airlock_state\": \"closed\", \"airlock_state_text\": \"ШЛЮЗ ЗАКРЫТ\", \"pressure_ratio\": 0.0, \"event_serial\": 91, \"event_code\": \"reset\", \"events\": [{ \"serial\": 68, \"code\": \"detected\" }, { \"serial\": 69, \"code\": \"selected\" }, { \"serial\": 70, \"code\": \"capture\" }, { \"serial\": 71, \"code\": \"locked\" }, { \"serial\": 72, \"code\": \"reset\" }, { \"serial\": 73, \"code\": \"detected\" }, { \"serial\": 74, \"code\": \"selected\" }, { \"serial\": 75, \"code\": \"capture\" }, { \"serial\": 76, \"code\": \"locked\" }, { \"serial\": 77, \"code\": \"reset\" }, { \"serial\": 78, \"code\": \"detected\" }, { \"serial\": 79, \"code\": \"selected\" }, { \"serial\": 80, \"code\": \"capture\" }, { \"serial\": 81, \"code\": \"locked\" }, { \"serial\": 82, \"code\": \"reset\" }, { \"serial\": 83, \"code\": \"detected\" }, { \"serial\": 84, \"code\": \"selected\" }, { \"serial\": 85, \"code\": \"auto_started\" }, { \"serial\": 86, \"code\": \"capture\" }, { \"serial\": 87, \"code\": \"locked\" }, { \"serial\": 88, \"code\": \"rejected\" }, { \"serial\": 89, \"code\": \"undocking\" }, { \"serial\": 90, \"code\": \"released\" }, { \"serial\": 91, \"code\": \"reset\" }] }"
+    ],
+    "511 mechanical lock auto lateral": [
+      true,
+      "[\"locked\", \"\", { \"state\": \"locked\", \"phase\": \"locked\", \"phase_text\": \"ЗАМОК ЗАКРЫТ\", \"mode\": \"manual\", \"mode_text\": \"РУЧНОЙ\", \"auto_step\": \"\", \"auto_step_text\": \"\", \"detected\": true, \"selected\": true, \"target_id\": \"training-01\", \"target_name\": \"Перигей П‑04\", \"locked\": true, \"reason\": \"\", \"reason_text\": \"\", \"reason_active\": false, \"ready\": false, \"safe_stop\": false, \"clearance_blocker\": \"\", \"clearance_m\": -1.0, \"range_m\": 0.0, \"axial_m\": 0.0, \"closing_mps\": 0.0, \"axial_closing_mps\": 0.0, \"radial_closing_mps\": 0.0, \"speed_mps\": 0.0, \"lateral_m\": 0.0, \"lateral_xy_m\": (0.0, 0.0), \"angle_deg\": 0.0, \"roll_deg\": 0.0, \"angular_deg_s\": 0.0, \"angular_xy_deg\": (0.0, 0.0), \"roll_correction_deg\": 0.0, \"bearing_deg\": (-47.90744, 0.49602), \"target_behind\": false, \"airlock_state\": \"closed\", \"airlock_state_text\": \"ШЛЮЗ ЗАКРЫТ\", \"pressure_ratio\": 0.0, \"event_serial\": 96, \"event_code\": \"locked\", \"events\": [{ \"serial\": 73, \"code\": \"detected\" }, { \"serial\": 74, \"code\": \"selected\" }, { \"serial\": 75, \"code\": \"capture\" }, { \"serial\": 76, \"code\": \"locked\" }, { \"serial\": 77, \"code\": \"reset\" }, { \"serial\": 78, \"code\": \"detected\" }, { \"serial\": 79, \"code\": \"selected\" }, { \"serial\": 80, \"code\": \"capture\" }, { \"serial\": 81, \"code\": \"locked\" }, { \"serial\": 82, \"code\": \"reset\" }, { \"serial\": 83, \"code\": \"detected\" }, { \"serial\": 84, \"code\": \"selected\" }, { \"serial\": 85, \"code\": \"auto_started\" }, { \"serial\": 86, \"code\": \"capture\" }, { \"serial\": 87, \"code\": \"locked\" }, { \"serial\": 88, \"code\": \"rejected\" }, { \"serial\": 89, \"code\": \"undocking\" }, { \"serial\": 90, \"code\": \"released\" }, { \"serial\": 91, \"code\": \"reset\" }, { \"serial\": 92, \"code\": \"detected\" }, { \"serial\": 93, \"code\": \"selected\" }, { \"serial\": 94, \"code\": \"auto_started\" }, { \"serial\": 95, \"code\": \"capture\" }, { \"serial\": 96, \"code\": \"locked\" }] }]"
+    ],
+    "512 actual port-to-port seam matches auto lateral": [
+      true,
+      "[0.0, 1.0]"
+    ],
+    "513 bounded mechanical capture, no active-flight teleport auto lateral": [
+      true,
+      "[0.55880612134933, 0.0]"
+    ],
+    "514 locks prevent thrust and drift auto lateral": [
+      true,
+      "<null>"
+    ],
+    "515 all approach and capture observable from the seat lateral": [
+      true,
+      "<null>"
+    ],
+    "516 declared repeatable preset angular": [
+      true,
+      "<null>"
+    ],
+    "517 real 3D ray to monitor physical control POWER": [
+      true,
+      "[{ \"action\": \"POWER\", \"dist\": 1.55771195888519 }, (1.474423, -0.317932), (31.99996, 32.0), (32.0, 32.0), true]"
+    ],
+    "518 one monitor LMB, same active pilot view POWER": [
+      true,
+      "[\"POWER\", 1]"
+    ],
+    "519 real 3D ray to monitor physical control SCAN": [
+      true,
+      "[{ \"action\": \"SCAN\", \"dist\": 1.5573982000351 }, (1.463191, -0.26011), (31.99995, 32.0), (32.0, 32.0), true]"
+    ],
+    "520 one monitor LMB, same active pilot view SCAN": [
+      true,
+      "[\"SCAN\", 1]"
+    ],
+    "521 auto angular monitor detects actual target": [
+      true,
+      "<null>"
+    ],
+    "522 real 3D ray to monitor physical control SELECT": [
+      true,
+      "[{ \"action\": \"SELECT\", \"dist\": 1.5378280878067 }, (1.347496, -0.263499), (31.99995, 31.99999), (32.0, 32.0), true]"
+    ],
+    "523 one monitor LMB, same active pilot view SELECT": [
+      true,
+      "[\"SELECT\", 1]"
+    ],
+    "524 auto angular monitor selects active docking port": [
+      true,
+      "<null>"
+    ],
+    "525 real 3D ray to monitor physical control FOLLOW": [
+      true,
+      "[{ \"action\": \"FOLLOW\", \"dist\": 1.55771100521088 }, (1.103289, -0.317932), (31.99995, 32.0), (32.0, 32.0), true]"
+    ],
+    "526 one monitor LMB, same active pilot view FOLLOW": [
+      true,
+      "[\"FOLLOW\", 1]"
+    ],
+    "527 real 3D ray to monitor physical control AUTO": [
+      true,
+      "[{ \"action\": \"AUTO\", \"dist\": 1.53782832622528 }, (1.230215, -0.263499), (31.99997, 31.99999), (32.0, 32.0), true]"
+    ],
+    "528 one monitor LMB, same active pilot view AUTO": [
+      true,
+      "[\"AUTO\", 1]"
+    ],
+    "529 angular fingers off; cockpit monitor engages real auto": [
+      true,
+      "{ \"state\": \"disconnected\", \"phase\": \"disconnected\", \"phase_text\": \"НЕТ СОЕДИНЕНИЯ\", \"mode\": \"manual\", \"mode_text\": \"РУЧНОЙ\", \"auto_step\": \"\", \"auto_step_text\": \"\", \"detected\": false, \"selected\": false, \"target_id\": \"\", \"target_name\": \"\", \"locked\": false, \"reason\": \"select_target\", \"reason_text\": \"Обнаружьте и выберите порт\", \"reason_active\": false, \"ready\": false, \"safe_stop\": false, \"clearance_blocker\": \"\", \"clearance_m\": -1.0, \"range_m\": 29.9635601043701, \"axial_m\": 29.8800086975098, \"closing_mps\": 0.80000001192093, \"axial_closing_mps\": 0.80000001192093, \"radial_closing_mps\": 0.79776924848557, \"speed_mps\": 0.80000001192093, \"lateral_m\": 2.2360680103302, \"lateral_xy_m\": (2.0, -1.0), \"angle_deg\": 59.2796658594686, \"roll_deg\": 16.9999819255603, \"angular_deg_s\": 0.0, \"angular_xy_deg\": (58.30235, -27.15745), \"roll_correction_deg\": -13.7709121704102, \"bearing_deg\": (-38.31116, 1.554616), \"target_behind\": false, \"airlock_state\": \"closed\", \"airlock_state_text\": \"ШЛЮЗ ЗАКРЫТ\", \"pressure_ratio\": 0.0, \"event_serial\": 97, \"event_code\": \"reset\", \"events\": [{ \"serial\": 74, \"code\": \"selected\" }, { \"serial\": 75, \"code\": \"capture\" }, { \"serial\": 76, \"code\": \"locked\" }, { \"serial\": 77, \"code\": \"reset\" }, { \"serial\": 78, \"code\": \"detected\" }, { \"serial\": 79, \"code\": \"selected\" }, { \"serial\": 80, \"code\": \"capture\" }, { \"serial\": 81, \"code\": \"locked\" }, { \"serial\": 82, \"code\": \"reset\" }, { \"serial\": 83, \"code\": \"detected\" }, { \"serial\": 84, \"code\": \"selected\" }, { \"serial\": 85, \"code\": \"auto_started\" }, { \"serial\": 86, \"code\": \"capture\" }, { \"serial\": 87, \"code\": \"locked\" }, { \"serial\": 88, \"code\": \"rejected\" }, { \"serial\": 89, \"code\": \"undocking\" }, { \"serial\": 90, \"code\": \"released\" }, { \"serial\": 91, \"code\": \"reset\" }, { \"serial\": 92, \"code\": \"detected\" }, { \"serial\": 93, \"code\": \"selected\" }, { \"serial\": 94, \"code\": \"auto_started\" }, { \"serial\": 95, \"code\": \"capture\" }, { \"serial\": 96, \"code\": \"locked\" }, { \"serial\": 97, \"code\": \"reset\" }] }"
+    ],
+    "530 mechanical lock auto angular": [
+      true,
+      "[\"locked\", \"\", { \"state\": \"locked\", \"phase\": \"locked\", \"phase_text\": \"ЗАМОК ЗАКРЫТ\", \"mode\": \"manual\", \"mode_text\": \"РУЧНОЙ\", \"auto_step\": \"\", \"auto_step_text\": \"\", \"detected\": true, \"selected\": true, \"target_id\": \"training-01\", \"target_name\": \"Перигей П‑04\", \"locked\": true, \"reason\": \"\", \"reason_text\": \"\", \"reason_active\": false, \"ready\": false, \"safe_stop\": false, \"clearance_blocker\": \"\", \"clearance_m\": -1.0, \"range_m\": 0.0, \"axial_m\": 0.0, \"closing_mps\": 0.0, \"axial_closing_mps\": 0.0, \"radial_closing_mps\": 0.0, \"speed_mps\": 0.0, \"lateral_m\": 0.0, \"lateral_xy_m\": (0.0, 0.0), \"angle_deg\": 0.0, \"roll_deg\": 0.0, \"angular_deg_s\": 0.0, \"angular_xy_deg\": (0.0, 0.0), \"roll_correction_deg\": 0.0, \"bearing_deg\": (-47.90744, 0.49602), \"target_behind\": false, \"airlock_state\": \"closed\", \"airlock_state_text\": \"ШЛЮЗ ЗАКРЫТ\", \"pressure_ratio\": 0.0, \"event_serial\": 102, \"event_code\": \"locked\", \"events\": [{ \"serial\": 79, \"code\": \"selected\" }, { \"serial\": 80, \"code\": \"capture\" }, { \"serial\": 81, \"code\": \"locked\" }, { \"serial\": 82, \"code\": \"reset\" }, { \"serial\": 83, \"code\": \"detected\" }, { \"serial\": 84, \"code\": \"selected\" }, { \"serial\": 85, \"code\": \"auto_started\" }, { \"serial\": 86, \"code\": \"capture\" }, { \"serial\": 87, \"code\": \"locked\" }, { \"serial\": 88, \"code\": \"rejected\" }, { \"serial\": 89, \"code\": \"undocking\" }, { \"serial\": 90, \"code\": \"released\" }, { \"serial\": 91, \"code\": \"reset\" }, { \"serial\": 92, \"code\": \"detected\" }, { \"serial\": 93, \"code\": \"selected\" }, { \"serial\": 94, \"code\": \"auto_started\" }, { \"serial\": 95, \"code\": \"capture\" }, { \"serial\": 96, \"code\": \"locked\" }, { \"serial\": 97, \"code\": \"reset\" }, { \"serial\": 98, \"code\": \"detected\" }, { \"serial\": 99, \"code\": \"selected\" }, { \"serial\": 100, \"code\": \"auto_started\" }, { \"serial\": 101, \"code\": \"capture\" }, { \"serial\": 102, \"code\": \"locked\" }] }]"
+    ],
+    "531 actual port-to-port seam matches auto angular": [
+      true,
+      "[0.0, 1.0]"
+    ],
+    "532 bounded mechanical capture, no active-flight teleport auto angular": [
+      true,
+      "[0.44911971688271, 0.0]"
+    ],
+    "533 locks prevent thrust and drift auto angular": [
+      true,
+      "<null>"
+    ],
+    "534 all approach and capture observable from the seat angular": [
+      true,
+      "<null>"
+    ],
+    "535 declared repeatable preset fast": [
+      true,
+      "<null>"
+    ],
+    "536 real 3D ray to monitor physical control POWER": [
+      true,
+      "[{ \"action\": \"POWER\", \"dist\": 1.55771207809448 }, (1.474424, -0.317932), (32.0, 32.0), (32.0, 32.0), true]"
+    ],
+    "537 one monitor LMB, same active pilot view POWER": [
+      true,
+      "[\"POWER\", 1]"
+    ],
+    "538 real 3D ray to monitor physical control SCAN": [
+      true,
+      "[{ \"action\": \"SCAN\", \"dist\": 1.55739939212799 }, (1.463193, -0.26011), (32.0, 32.0), (32.0, 32.0), true]"
+    ],
+    "539 one monitor LMB, same active pilot view SCAN": [
+      true,
+      "[\"SCAN\", 1]"
+    ],
+    "540 auto fast monitor detects actual target": [
+      true,
+      "<null>"
+    ],
+    "541 real 3D ray to monitor physical control SELECT": [
+      true,
+      "[{ \"action\": \"SELECT\", \"dist\": 1.53782880306244 }, (1.347498, -0.263499), (32.0, 32.0), (32.0, 32.0), true]"
+    ],
+    "542 one monitor LMB, same active pilot view SELECT": [
+      true,
+      "[\"SELECT\", 1]"
+    ],
+    "543 auto fast monitor selects active docking port": [
+      true,
+      "<null>"
+    ],
+    "544 real 3D ray to monitor physical control FOLLOW": [
+      true,
+      "[{ \"action\": \"FOLLOW\", \"dist\": 1.5577118396759 }, (1.10329, -0.317933), (32.0, 32.0), (32.0, 32.0), true]"
+    ],
+    "545 one monitor LMB, same active pilot view FOLLOW": [
+      true,
+      "[\"FOLLOW\", 1]"
+    ],
+    "546 real 3D ray to monitor physical control AUTO": [
+      true,
+      "[{ \"action\": \"AUTO\", \"dist\": 1.53782880306244 }, (1.230217, -0.263499), (32.0, 32.0), (32.0, 32.0), true]"
+    ],
+    "547 one monitor LMB, same active pilot view AUTO": [
+      true,
+      "[\"AUTO\", 1]"
+    ],
+    "548 fast fingers off; cockpit monitor engages real auto": [
+      true,
+      "{ \"state\": \"disconnected\", \"phase\": \"disconnected\", \"phase_text\": \"НЕТ СОЕДИНЕНИЯ\", \"mode\": \"manual\", \"mode_text\": \"РУЧНОЙ\", \"auto_step\": \"\", \"auto_step_text\": \"\", \"detected\": false, \"selected\": false, \"target_id\": \"\", \"target_name\": \"\", \"locked\": false, \"reason\": \"select_target\", \"reason_text\": \"Обнаружьте и выберите порт\", \"reason_active\": false, \"ready\": false, \"safe_stop\": false, \"clearance_blocker\": \"\", \"clearance_m\": -1.0, \"range_m\": 29.75, \"axial_m\": 29.75, \"closing_mps\": 15.0, \"axial_closing_mps\": 15.0, \"radial_closing_mps\": 15.0, \"speed_mps\": 15.0, \"lateral_m\": 0.0, \"lateral_xy_m\": (0.0, 0.0), \"angle_deg\": 0.0, \"roll_deg\": 0.0, \"angular_deg_s\": 0.0, \"angular_xy_deg\": (0.0, 0.0), \"roll_correction_deg\": 0.0, \"bearing_deg\": (-75.44506, 0.185963), \"target_behind\": false, \"airlock_state\": \"closed\", \"airlock_state_text\": \"ШЛЮЗ ЗАКРЫТ\", \"pressure_ratio\": 0.0, \"event_serial\": 103, \"event_code\": \"reset\", \"events\": [{ \"serial\": 80, \"code\": \"capture\" }, { \"serial\": 81, \"code\": \"locked\" }, { \"serial\": 82, \"code\": \"reset\" }, { \"serial\": 83, \"code\": \"detected\" }, { \"serial\": 84, \"code\": \"selected\" }, { \"serial\": 85, \"code\": \"auto_started\" }, { \"serial\": 86, \"code\": \"capture\" }, { \"serial\": 87, \"code\": \"locked\" }, { \"serial\": 88, \"code\": \"rejected\" }, { \"serial\": 89, \"code\": \"undocking\" }, { \"serial\": 90, \"code\": \"released\" }, { \"serial\": 91, \"code\": \"reset\" }, { \"serial\": 92, \"code\": \"detected\" }, { \"serial\": 93, \"code\": \"selected\" }, { \"serial\": 94, \"code\": \"auto_started\" }, { \"serial\": 95, \"code\": \"capture\" }, { \"serial\": 96, \"code\": \"locked\" }, { \"serial\": 97, \"code\": \"reset\" }, { \"serial\": 98, \"code\": \"detected\" }, { \"serial\": 99, \"code\": \"selected\" }, { \"serial\": 100, \"code\": \"auto_started\" }, { \"serial\": 101, \"code\": \"capture\" }, { \"serial\": 102, \"code\": \"locked\" }, { \"serial\": 103, \"code\": \"reset\" }] }"
+    ],
+    "549 mechanical lock auto fast": [
+      true,
+      "[\"locked\", \"\", { \"state\": \"locked\", \"phase\": \"locked\", \"phase_text\": \"ЗАМОК ЗАКРЫТ\", \"mode\": \"manual\", \"mode_text\": \"РУЧНОЙ\", \"auto_step\": \"\", \"auto_step_text\": \"\", \"detected\": true, \"selected\": true, \"target_id\": \"training-01\", \"target_name\": \"Перигей П‑04\", \"locked\": true, \"reason\": \"\", \"reason_text\": \"\", \"reason_active\": false, \"ready\": false, \"safe_stop\": false, \"clearance_blocker\": \"\", \"clearance_m\": -1.0, \"range_m\": 0.0, \"axial_m\": 0.0, \"closing_mps\": 0.0, \"axial_closing_mps\": 0.0, \"radial_closing_mps\": 0.0, \"speed_mps\": 0.0, \"lateral_m\": 0.0, \"lateral_xy_m\": (0.0, 0.0), \"angle_deg\": 0.0, \"roll_deg\": 0.0, \"angular_deg_s\": 0.0, \"angular_xy_deg\": (0.0, 0.0), \"roll_correction_deg\": 0.0, \"bearing_deg\": (-47.90744, 0.49602), \"target_behind\": false, \"airlock_state\": \"closed\", \"airlock_state_text\": \"ШЛЮЗ ЗАКРЫТ\", \"pressure_ratio\": 0.0, \"event_serial\": 108, \"event_code\": \"locked\", \"events\": [{ \"serial\": 85, \"code\": \"auto_started\" }, { \"serial\": 86, \"code\": \"capture\" }, { \"serial\": 87, \"code\": \"locked\" }, { \"serial\": 88, \"code\": \"rejected\" }, { \"serial\": 89, \"code\": \"undocking\" }, { \"serial\": 90, \"code\": \"released\" }, { \"serial\": 91, \"code\": \"reset\" }, { \"serial\": 92, \"code\": \"detected\" }, { \"serial\": 93, \"code\": \"selected\" }, { \"serial\": 94, \"code\": \"auto_started\" }, { \"serial\": 95, \"code\": \"capture\" }, { \"serial\": 96, \"code\": \"locked\" }, { \"serial\": 97, \"code\": \"reset\" }, { \"serial\": 98, \"code\": \"detected\" }, { \"serial\": 99, \"code\": \"selected\" }, { \"serial\": 100, \"code\": \"auto_started\" }, { \"serial\": 101, \"code\": \"capture\" }, { \"serial\": 102, \"code\": \"locked\" }, { \"serial\": 103, \"code\": \"reset\" }, { \"serial\": 104, \"code\": \"detected\" }, { \"serial\": 105, \"code\": \"selected\" }, { \"serial\": 106, \"code\": \"auto_started\" }, { \"serial\": 107, \"code\": \"capture\" }, { \"serial\": 108, \"code\": \"locked\" }] }]"
+    ],
+    "550 actual port-to-port seam matches auto fast": [
+      true,
+      "[0.0, 1.0]"
+    ],
+    "551 bounded mechanical capture, no active-flight teleport auto fast": [
+      true,
+      "[0.49191570281982, 0.0]"
+    ],
+    "552 locks prevent thrust and drift auto fast": [
+      true,
+      "<null>"
+    ],
+    "553 all approach and capture observable from the seat fast": [
+      true,
+      "<null>"
+    ],
+    "554 declared repeatable preset upper": [
+      true,
+      "<null>"
+    ],
+    "555 real 3D ray to monitor physical control POWER": [
+      true,
+      "[{ \"action\": \"POWER\", \"dist\": 1.55771148204803 }, (1.474423, -0.317932), (31.99998, 32.00001), (32.0, 32.0), true]"
+    ],
+    "556 one monitor LMB, same active pilot view POWER": [
+      true,
+      "[\"POWER\", 1]"
+    ],
+    "557 real 3D ray to monitor physical control SCAN": [
+      true,
+      "[{ \"action\": \"SCAN\", \"dist\": 1.55739855766296 }, (1.463193, -0.26011), (32.0, 32.0), (32.0, 32.0), true]"
+    ],
+    "558 one monitor LMB, same active pilot view SCAN": [
+      true,
+      "[\"SCAN\", 1]"
+    ],
+    "559 auto upper monitor detects actual target": [
+      true,
+      "<null>"
+    ],
+    "560 real 3D ray to monitor physical control SELECT": [
+      true,
+      "[{ \"action\": \"SELECT\", \"dist\": 1.53782796859741 }, (1.347496, -0.263498), (31.99999, 32.0), (32.0, 32.0), true]"
+    ],
+    "561 one monitor LMB, same active pilot view SELECT": [
+      true,
+      "[\"SELECT\", 1]"
+    ],
+    "562 auto upper monitor selects active docking port": [
+      true,
+      "<null>"
+    ],
+    "563 real 3D ray to monitor physical control FOLLOW": [
+      true,
+      "[{ \"action\": \"FOLLOW\", \"dist\": 1.55771231651306 }, (1.103289, -0.317932), (31.99999, 32.0), (32.0, 32.0), true]"
+    ],
+    "564 one monitor LMB, same active pilot view FOLLOW": [
+      true,
+      "[\"FOLLOW\", 1]"
+    ],
+    "565 real 3D ray to monitor physical control AUTO": [
+      true,
+      "[{ \"action\": \"AUTO\", \"dist\": 1.53782796859741 }, (1.230217, -0.263498), (32.00001, 32.0), (32.0, 32.0), true]"
+    ],
+    "566 one monitor LMB, same active pilot view AUTO": [
+      true,
+      "[\"AUTO\", 1]"
+    ],
+    "567 upper fingers off; cockpit monitor engages real auto": [
+      true,
+      "{ \"state\": \"disconnected\", \"phase\": \"disconnected\", \"phase_text\": \"НЕТ СОЕДИНЕНИЯ\", \"mode\": \"manual\", \"mode_text\": \"РУЧНОЙ\", \"auto_step\": \"\", \"auto_step_text\": \"\", \"detected\": false, \"selected\": false, \"target_id\": \"\", \"target_name\": \"\", \"locked\": false, \"reason\": \"select_target\", \"reason_text\": \"Обнаружьте и выберите порт\", \"reason_active\": false, \"ready\": false, \"safe_stop\": false, \"clearance_blocker\": \"\", \"clearance_m\": -1.0, \"range_m\": 55.5368804931641, \"axial_m\": 53.7449760437012, \"closing_mps\": 1.70000004768372, \"axial_closing_mps\": 1.70000004768372, \"radial_closing_mps\": 1.89453315734863, \"speed_mps\": 1.9723082780838, \"lateral_m\": 13.9936618804932, \"lateral_xy_m\": (-2.0, 13.85), \"angle_deg\": 20.0000007242297, \"roll_deg\": 19.9999907391591, \"angular_deg_s\": 0.0, \"angular_xy_deg\": (19.79569, 19.79569), \"roll_correction_deg\": -3.49051284790039, \"bearing_deg\": (-60.75309, -4.796307), \"target_behind\": false, \"airlock_state\": \"closed\", \"airlock_state_text\": \"ШЛЮЗ ЗАКРЫТ\", \"pressure_ratio\": 0.0, \"event_serial\": 109, \"event_code\": \"reset\", \"events\": [{ \"serial\": 86, \"code\": \"capture\" }, { \"serial\": 87, \"code\": \"locked\" }, { \"serial\": 88, \"code\": \"rejected\" }, { \"serial\": 89, \"code\": \"undocking\" }, { \"serial\": 90, \"code\": \"released\" }, { \"serial\": 91, \"code\": \"reset\" }, { \"serial\": 92, \"code\": \"detected\" }, { \"serial\": 93, \"code\": \"selected\" }, { \"serial\": 94, \"code\": \"auto_started\" }, { \"serial\": 95, \"code\": \"capture\" }, { \"serial\": 96, \"code\": \"locked\" }, { \"serial\": 97, \"code\": \"reset\" }, { \"serial\": 98, \"code\": \"detected\" }, { \"serial\": 99, \"code\": \"selected\" }, { \"serial\": 100, \"code\": \"auto_started\" }, { \"serial\": 101, \"code\": \"capture\" }, { \"serial\": 102, \"code\": \"locked\" }, { \"serial\": 103, \"code\": \"reset\" }, { \"serial\": 104, \"code\": \"detected\" }, { \"serial\": 105, \"code\": \"selected\" }, { \"serial\": 106, \"code\": \"auto_started\" }, { \"serial\": 107, \"code\": \"capture\" }, { \"serial\": 108, \"code\": \"locked\" }, { \"serial\": 109, \"code\": \"reset\" }] }"
+    ],
+    "568 mechanical lock auto upper": [
+      true,
+      "[\"locked\", \"\", { \"state\": \"locked\", \"phase\": \"locked\", \"phase_text\": \"ЗАМОК ЗАКРЫТ\", \"mode\": \"manual\", \"mode_text\": \"РУЧНОЙ\", \"auto_step\": \"\", \"auto_step_text\": \"\", \"detected\": true, \"selected\": true, \"target_id\": \"training-01\", \"target_name\": \"Перигей П‑04\", \"locked\": true, \"reason\": \"\", \"reason_text\": \"\", \"reason_active\": false, \"ready\": false, \"safe_stop\": false, \"clearance_blocker\": \"\", \"clearance_m\": -1.0, \"range_m\": 0.0, \"axial_m\": 0.0, \"closing_mps\": 0.0, \"axial_closing_mps\": 0.0, \"radial_closing_mps\": 0.0, \"speed_mps\": 0.0, \"lateral_m\": 0.0, \"lateral_xy_m\": (0.0, 0.0), \"angle_deg\": 0.0, \"roll_deg\": 0.0, \"angular_deg_s\": 0.0, \"angular_xy_deg\": (0.0, 0.0), \"roll_correction_deg\": 0.0, \"bearing_deg\": (-47.90744, 0.49602), \"target_behind\": false, \"airlock_state\": \"closed\", \"airlock_state_text\": \"ШЛЮЗ ЗАКРЫТ\", \"pressure_ratio\": 0.0, \"event_serial\": 114, \"event_code\": \"locked\", \"events\": [{ \"serial\": 91, \"code\": \"reset\" }, { \"serial\": 92, \"code\": \"detected\" }, { \"serial\": 93, \"code\": \"selected\" }, { \"serial\": 94, \"code\": \"auto_started\" }, { \"serial\": 95, \"code\": \"capture\" }, { \"serial\": 96, \"code\": \"locked\" }, { \"serial\": 97, \"code\": \"reset\" }, { \"serial\": 98, \"code\": \"detected\" }, { \"serial\": 99, \"code\": \"selected\" }, { \"serial\": 100, \"code\": \"auto_started\" }, { \"serial\": 101, \"code\": \"capture\" }, { \"serial\": 102, \"code\": \"locked\" }, { \"serial\": 103, \"code\": \"reset\" }, { \"serial\": 104, \"code\": \"detected\" }, { \"serial\": 105, \"code\": \"selected\" }, { \"serial\": 106, \"code\": \"auto_started\" }, { \"serial\": 107, \"code\": \"capture\" }, { \"serial\": 108, \"code\": \"locked\" }, { \"serial\": 109, \"code\": \"reset\" }, { \"serial\": 110, \"code\": \"detected\" }, { \"serial\": 111, \"code\": \"selected\" }, { \"serial\": 112, \"code\": \"auto_started\" }, { \"serial\": 113, \"code\": \"capture\" }, { \"serial\": 114, \"code\": \"locked\" }] }]"
+    ],
+    "569 actual port-to-port seam matches auto upper": [
+      true,
+      "[0.0, 1.0]"
+    ],
+    "570 bounded mechanical capture, no active-flight teleport auto upper": [
+      true,
+      "[0.46765875816345, 0.0]"
+    ],
+    "571 locks prevent thrust and drift auto upper": [
+      true,
+      "<null>"
+    ],
+    "572 all approach and capture observable from the seat upper": [
+      true,
+      "<null>"
+    ],
+    "573 declared repeatable preset lower": [
+      true,
+      "<null>"
+    ],
+    "574 real 3D ray to monitor physical control POWER": [
+      true,
+      "[{ \"action\": \"POWER\", \"dist\": 1.55771136283875 }, (1.474423, -0.317932), (31.99998, 32.0), (32.0, 32.0), true]"
+    ],
+    "575 one monitor LMB, same active pilot view POWER": [
+      true,
+      "[\"POWER\", 1]"
+    ],
+    "576 real 3D ray to monitor physical control SCAN": [
+      true,
+      "[{ \"action\": \"SCAN\", \"dist\": 1.55739915370941 }, (1.463193, -0.26011), (31.99999, 32.00001), (32.0, 32.0), true]"
+    ],
+    "577 one monitor LMB, same active pilot view SCAN": [
+      true,
+      "[\"SCAN\", 1]"
+    ],
+    "578 auto lower monitor detects actual target": [
+      true,
+      "<null>"
+    ],
+    "579 real 3D ray to monitor physical control SELECT": [
+      true,
+      "[{ \"action\": \"SELECT\", \"dist\": 1.53782856464386 }, (1.347498, -0.263498), (32.0, 32.0), (32.0, 32.0), true]"
+    ],
+    "580 one monitor LMB, same active pilot view SELECT": [
+      true,
+      "[\"SELECT\", 1]"
+    ],
+    "581 auto lower monitor selects active docking port": [
+      true,
+      "<null>"
+    ],
+    "582 real 3D ray to monitor physical control FOLLOW": [
+      true,
+      "[{ \"action\": \"FOLLOW\", \"dist\": 1.55771207809448 }, (1.103291, -0.317932), (32.0, 32.0), (32.0, 32.0), true]"
+    ],
+    "583 one monitor LMB, same active pilot view FOLLOW": [
+      true,
+      "[\"FOLLOW\", 1]"
+    ],
+    "584 real 3D ray to monitor physical control AUTO": [
+      true,
+      "[{ \"action\": \"AUTO\", \"dist\": 1.53782868385315 }, (1.230216, -0.263498), (31.99998, 32.0), (32.0, 32.0), true]"
+    ],
+    "585 one monitor LMB, same active pilot view AUTO": [
+      true,
+      "[\"AUTO\", 1]"
+    ],
+    "586 lower fingers off; cockpit monitor engages real auto": [
+      true,
+      "{ \"state\": \"disconnected\", \"phase\": \"disconnected\", \"phase_text\": \"НЕТ СОЕДИНЕНИЯ\", \"mode\": \"manual\", \"mode_text\": \"РУЧНОЙ\", \"auto_step\": \"\", \"auto_step_text\": \"\", \"detected\": false, \"selected\": false, \"target_id\": \"\", \"target_name\": \"\", \"locked\": false, \"reason\": \"select_target\", \"reason_text\": \"Обнаружьте и выберите порт\", \"reason_active\": false, \"ready\": false, \"safe_stop\": false, \"clearance_blocker\": \"\", \"clearance_m\": -1.0, \"range_m\": 44.2464065551758, \"axial_m\": 40.819995880127, \"closing_mps\": 1.20000004768372, \"axial_closing_mps\": 1.20000004768372, \"radial_closing_mps\": 1.22203135490417, \"speed_mps\": 1.236931681633, \"lateral_m\": 17.0725593566895, \"lateral_xy_m\": (2.0, -16.95501), \"angle_deg\": 34.6281401057231, \"roll_deg\": 26.999999350949, \"angular_deg_s\": 0.0, \"angular_xy_deg\": (34.54535, -30.07329), \"roll_correction_deg\": -5.89293336868286, \"bearing_deg\": (-46.75364, 12.96558), \"target_behind\": false, \"airlock_state\": \"closed\", \"airlock_state_text\": \"ШЛЮЗ ЗАКРЫТ\", \"pressure_ratio\": 0.0, \"event_serial\": 115, \"event_code\": \"reset\", \"events\": [{ \"serial\": 92, \"code\": \"detected\" }, { \"serial\": 93, \"code\": \"selected\" }, { \"serial\": 94, \"code\": \"auto_started\" }, { \"serial\": 95, \"code\": \"capture\" }, { \"serial\": 96, \"code\": \"locked\" }, { \"serial\": 97, \"code\": \"reset\" }, { \"serial\": 98, \"code\": \"detected\" }, { \"serial\": 99, \"code\": \"selected\" }, { \"serial\": 100, \"code\": \"auto_started\" }, { \"serial\": 101, \"code\": \"capture\" }, { \"serial\": 102, \"code\": \"locked\" }, { \"serial\": 103, \"code\": \"reset\" }, { \"serial\": 104, \"code\": \"detected\" }, { \"serial\": 105, \"code\": \"selected\" }, { \"serial\": 106, \"code\": \"auto_started\" }, { \"serial\": 107, \"code\": \"capture\" }, { \"serial\": 108, \"code\": \"locked\" }, { \"serial\": 109, \"code\": \"reset\" }, { \"serial\": 110, \"code\": \"detected\" }, { \"serial\": 111, \"code\": \"selected\" }, { \"serial\": 112, \"code\": \"auto_started\" }, { \"serial\": 113, \"code\": \"capture\" }, { \"serial\": 114, \"code\": \"locked\" }, { \"serial\": 115, \"code\": \"reset\" }] }"
+    ],
+    "587 mechanical lock auto lower": [
+      true,
+      "[\"locked\", \"\", { \"state\": \"locked\", \"phase\": \"locked\", \"phase_text\": \"ЗАМОК ЗАКРЫТ\", \"mode\": \"manual\", \"mode_text\": \"РУЧНОЙ\", \"auto_step\": \"\", \"auto_step_text\": \"\", \"detected\": true, \"selected\": true, \"target_id\": \"training-01\", \"target_name\": \"Перигей П‑04\", \"locked\": true, \"reason\": \"\", \"reason_text\": \"\", \"reason_active\": false, \"ready\": false, \"safe_stop\": false, \"clearance_blocker\": \"\", \"clearance_m\": -1.0, \"range_m\": 0.0, \"axial_m\": 0.0, \"closing_mps\": 0.0, \"axial_closing_mps\": 0.0, \"radial_closing_mps\": 0.0, \"speed_mps\": 0.0, \"lateral_m\": 0.0, \"lateral_xy_m\": (0.0, 0.0), \"angle_deg\": 0.0, \"roll_deg\": 0.0, \"angular_deg_s\": 0.0, \"angular_xy_deg\": (0.0, 0.0), \"roll_correction_deg\": 0.0, \"bearing_deg\": (-47.90744, 0.49602), \"target_behind\": false, \"airlock_state\": \"closed\", \"airlock_state_text\": \"ШЛЮЗ ЗАКРЫТ\", \"pressure_ratio\": 0.0, \"event_serial\": 120, \"event_code\": \"locked\", \"events\": [{ \"serial\": 97, \"code\": \"reset\" }, { \"serial\": 98, \"code\": \"detected\" }, { \"serial\": 99, \"code\": \"selected\" }, { \"serial\": 100, \"code\": \"auto_started\" }, { \"serial\": 101, \"code\": \"capture\" }, { \"serial\": 102, \"code\": \"locked\" }, { \"serial\": 103, \"code\": \"reset\" }, { \"serial\": 104, \"code\": \"detected\" }, { \"serial\": 105, \"code\": \"selected\" }, { \"serial\": 106, \"code\": \"auto_started\" }, { \"serial\": 107, \"code\": \"capture\" }, { \"serial\": 108, \"code\": \"locked\" }, { \"serial\": 109, \"code\": \"reset\" }, { \"serial\": 110, \"code\": \"detected\" }, { \"serial\": 111, \"code\": \"selected\" }, { \"serial\": 112, \"code\": \"auto_started\" }, { \"serial\": 113, \"code\": \"capture\" }, { \"serial\": 114, \"code\": \"locked\" }, { \"serial\": 115, \"code\": \"reset\" }, { \"serial\": 116, \"code\": \"detected\" }, { \"serial\": 117, \"code\": \"selected\" }, { \"serial\": 118, \"code\": \"auto_started\" }, { \"serial\": 119, \"code\": \"capture\" }, { \"serial\": 120, \"code\": \"locked\" }] }]"
+    ],
+    "588 actual port-to-port seam matches auto lower": [
+      true,
+      "[0.0, 1.0]"
+    ],
+    "589 bounded mechanical capture, no active-flight teleport auto lower": [
+      true,
+      "[0.46072381734848, 0.0]"
+    ],
+    "590 locks prevent thrust and drift auto lower": [
+      true,
+      "<null>"
+    ],
+    "591 all approach and capture observable from the seat lower": [
+      true,
+      "<null>"
+    ],
+    "592 declared repeatable preset diagonal": [
+      true,
+      "<null>"
+    ],
+    "593 real 3D ray to monitor physical control POWER": [
+      true,
+      "[{ \"action\": \"POWER\", \"dist\": 1.55771160125732 }, (1.474423, -0.317932), (31.99998, 32.0), (32.0, 32.0), true]"
+    ],
+    "594 one monitor LMB, same active pilot view POWER": [
+      true,
+      "[\"POWER\", 1]"
+    ],
+    "595 real 3D ray to monitor physical control SCAN": [
+      true,
+      "[{ \"action\": \"SCAN\", \"dist\": 1.5573992729187 }, (1.463193, -0.26011), (32.00001, 32.0), (32.0, 32.0), true]"
+    ],
+    "596 one monitor LMB, same active pilot view SCAN": [
+      true,
+      "[\"SCAN\", 1]"
+    ],
+    "597 auto diagonal monitor detects actual target": [
+      true,
+      "<null>"
+    ],
+    "598 real 3D ray to monitor physical control SELECT": [
+      true,
+      "[{ \"action\": \"SELECT\", \"dist\": 1.53782880306244 }, (1.347498, -0.263499), (32.0, 31.99999), (32.0, 32.0), true]"
+    ],
+    "599 one monitor LMB, same active pilot view SELECT": [
+      true,
+      "[\"SELECT\", 1]"
+    ],
+    "600 auto diagonal monitor selects active docking port": [
+      true,
+      "<null>"
+    ],
+    "601 real 3D ray to monitor physical control FOLLOW": [
+      true,
+      "[{ \"action\": \"FOLLOW\", \"dist\": 1.55771267414093 }, (1.103291, -0.317932), (32.0, 32.0), (32.0, 32.0), true]"
+    ],
+    "602 one monitor LMB, same active pilot view FOLLOW": [
+      true,
+      "[\"FOLLOW\", 1]"
+    ],
+    "603 real 3D ray to monitor physical control AUTO": [
+      true,
+      "[{ \"action\": \"AUTO\", \"dist\": 1.53782880306244 }, (1.230216, -0.263498), (31.99998, 32.00001), (32.0, 32.0), true]"
+    ],
+    "604 one monitor LMB, same active pilot view AUTO": [
+      true,
+      "[\"AUTO\", 1]"
+    ],
+    "605 diagonal fingers off; cockpit monitor engages real auto": [
+      true,
+      "{ \"state\": \"disconnected\", \"phase\": \"disconnected\", \"phase_text\": \"НЕТ СОЕДИНЕНИЯ\", \"mode\": \"manual\", \"mode_text\": \"РУЧНОЙ\", \"auto_step\": \"\", \"auto_step_text\": \"\", \"detected\": false, \"selected\": false, \"target_id\": \"\", \"target_name\": \"\", \"locked\": false, \"reason\": \"select_target\", \"reason_text\": \"Обнаружьте и выберите порт\", \"reason_active\": false, \"ready\": false, \"safe_stop\": false, \"clearance_blocker\": \"\", \"clearance_m\": -1.0, \"range_m\": 69.9483108520508, \"axial_m\": 65.6250228881836, \"closing_mps\": 2.5, \"axial_closing_mps\": 2.5, \"radial_closing_mps\": 2.67215251922607, \"speed_mps\": 2.69258236885071, \"lateral_m\": 24.2099685668945, \"lateral_xy_m\": (22.85, 8.0), \"angle_deg\": 37.5638300587162, \"roll_deg\": 24.9999879240131, \"angular_deg_s\": 0.0, \"angular_xy_deg\": (33.545, 30.41278), \"roll_correction_deg\": 17.9144992828369, \"bearing_deg\": (-62.45948, -19.13617), \"target_behind\": false, \"airlock_state\": \"closed\", \"airlock_state_text\": \"ШЛЮЗ ЗАКРЫТ\", \"pressure_ratio\": 0.0, \"event_serial\": 121, \"event_code\": \"reset\", \"events\": [{ \"serial\": 98, \"code\": \"detected\" }, { \"serial\": 99, \"code\": \"selected\" }, { \"serial\": 100, \"code\": \"auto_started\" }, { \"serial\": 101, \"code\": \"capture\" }, { \"serial\": 102, \"code\": \"locked\" }, { \"serial\": 103, \"code\": \"reset\" }, { \"serial\": 104, \"code\": \"detected\" }, { \"serial\": 105, \"code\": \"selected\" }, { \"serial\": 106, \"code\": \"auto_started\" }, { \"serial\": 107, \"code\": \"capture\" }, { \"serial\": 108, \"code\": \"locked\" }, { \"serial\": 109, \"code\": \"reset\" }, { \"serial\": 110, \"code\": \"detected\" }, { \"serial\": 111, \"code\": \"selected\" }, { \"serial\": 112, \"code\": \"auto_started\" }, { \"serial\": 113, \"code\": \"capture\" }, { \"serial\": 114, \"code\": \"locked\" }, { \"serial\": 115, \"code\": \"reset\" }, { \"serial\": 116, \"code\": \"detected\" }, { \"serial\": 117, \"code\": \"selected\" }, { \"serial\": 118, \"code\": \"auto_started\" }, { \"serial\": 119, \"code\": \"capture\" }, { \"serial\": 120, \"code\": \"locked\" }, { \"serial\": 121, \"code\": \"reset\" }] }"
+    ],
+    "606 mechanical lock auto diagonal": [
+      true,
+      "[\"locked\", \"\", { \"state\": \"locked\", \"phase\": \"locked\", \"phase_text\": \"ЗАМОК ЗАКРЫТ\", \"mode\": \"manual\", \"mode_text\": \"РУЧНОЙ\", \"auto_step\": \"\", \"auto_step_text\": \"\", \"detected\": true, \"selected\": true, \"target_id\": \"training-01\", \"target_name\": \"Перигей П‑04\", \"locked\": true, \"reason\": \"\", \"reason_text\": \"\", \"reason_active\": false, \"ready\": false, \"safe_stop\": false, \"clearance_blocker\": \"\", \"clearance_m\": -1.0, \"range_m\": 0.0, \"axial_m\": 0.0, \"closing_mps\": 0.0, \"axial_closing_mps\": 0.0, \"radial_closing_mps\": 0.0, \"speed_mps\": 0.0, \"lateral_m\": 0.0, \"lateral_xy_m\": (0.0, 0.0), \"angle_deg\": 0.0, \"roll_deg\": 0.0, \"angular_deg_s\": 0.0, \"angular_xy_deg\": (0.0, 0.0), \"roll_correction_deg\": 0.0, \"bearing_deg\": (-47.90744, 0.49602), \"target_behind\": false, \"airlock_state\": \"closed\", \"airlock_state_text\": \"ШЛЮЗ ЗАКРЫТ\", \"pressure_ratio\": 0.0, \"event_serial\": 126, \"event_code\": \"locked\", \"events\": [{ \"serial\": 103, \"code\": \"reset\" }, { \"serial\": 104, \"code\": \"detected\" }, { \"serial\": 105, \"code\": \"selected\" }, { \"serial\": 106, \"code\": \"auto_started\" }, { \"serial\": 107, \"code\": \"capture\" }, { \"serial\": 108, \"code\": \"locked\" }, { \"serial\": 109, \"code\": \"reset\" }, { \"serial\": 110, \"code\": \"detected\" }, { \"serial\": 111, \"code\": \"selected\" }, { \"serial\": 112, \"code\": \"auto_started\" }, { \"serial\": 113, \"code\": \"capture\" }, { \"serial\": 114, \"code\": \"locked\" }, { \"serial\": 115, \"code\": \"reset\" }, { \"serial\": 116, \"code\": \"detected\" }, { \"serial\": 117, \"code\": \"selected\" }, { \"serial\": 118, \"code\": \"auto_started\" }, { \"serial\": 119, \"code\": \"capture\" }, { \"serial\": 120, \"code\": \"locked\" }, { \"serial\": 121, \"code\": \"reset\" }, { \"serial\": 122, \"code\": \"detected\" }, { \"serial\": 123, \"code\": \"selected\" }, { \"serial\": 124, \"code\": \"auto_started\" }, { \"serial\": 125, \"code\": \"capture\" }, { \"serial\": 126, \"code\": \"locked\" }] }]"
+    ],
+    "607 actual port-to-port seam matches auto diagonal": [
+      true,
+      "[0.0, 1.0]"
+    ],
+    "608 bounded mechanical capture, no active-flight teleport auto diagonal": [
+      true,
+      "[0.4564171731472, 0.0]"
+    ],
+    "609 locks prevent thrust and drift auto diagonal": [
+      true,
+      "<null>"
+    ],
+    "610 all approach and capture observable from the seat diagonal": [
+      true,
+      "<null>"
+    ],
+    "611 declared repeatable preset moving_away": [
+      true,
+      "<null>"
+    ],
+    "612 real 3D ray to monitor physical control POWER": [
+      true,
+      "[{ \"action\": \"POWER\", \"dist\": 1.55771243572235 }, (1.474423, -0.317932), (31.99997, 32.0), (32.0, 32.0), true]"
+    ],
+    "613 one monitor LMB, same active pilot view POWER": [
+      true,
+      "[\"POWER\", 1]"
+    ],
+    "614 real 3D ray to monitor physical control SCAN": [
+      true,
+      "[{ \"action\": \"SCAN\", \"dist\": 1.55739951133728 }, (1.463194, -0.26011), (32.00001, 32.0), (32.0, 32.0), true]"
+    ],
+    "615 one monitor LMB, same active pilot view SCAN": [
+      true,
+      "[\"SCAN\", 1]"
+    ],
+    "616 auto moving_away monitor detects actual target": [
+      true,
+      "<null>"
+    ],
+    "617 real 3D ray to monitor physical control SELECT": [
+      true,
+      "[{ \"action\": \"SELECT\", \"dist\": 1.53782868385315 }, (1.347498, -0.263499), (31.99999, 32.0), (32.0, 32.0), true]"
+    ],
+    "618 one monitor LMB, same active pilot view SELECT": [
+      true,
+      "[\"SELECT\", 1]"
+    ],
+    "619 auto moving_away monitor selects active docking port": [
+      true,
+      "<null>"
+    ],
+    "620 real 3D ray to monitor physical control FOLLOW": [
+      true,
+      "[{ \"action\": \"FOLLOW\", \"dist\": 1.55771136283875 }, (1.103292, -0.317933), (32.00002, 31.99999), (32.0, 32.0), true]"
+    ],
+    "621 one monitor LMB, same active pilot view FOLLOW": [
+      true,
+      "[\"FOLLOW\", 1]"
+    ],
+    "622 real 3D ray to monitor physical control AUTO": [
+      true,
+      "[{ \"action\": \"AUTO\", \"dist\": 1.53782856464386 }, (1.230217, -0.263499), (31.99999, 32.0), (32.0, 32.0), true]"
+    ],
+    "623 one monitor LMB, same active pilot view AUTO": [
+      true,
+      "[\"AUTO\", 1]"
+    ],
+    "624 moving_away fingers off; cockpit monitor engages real auto": [
+      true,
+      "{ \"state\": \"disconnected\", \"phase\": \"disconnected\", \"phase_text\": \"НЕТ СОЕДИНЕНИЯ\", \"mode\": \"manual\", \"mode_text\": \"РУЧНОЙ\", \"auto_step\": \"\", \"auto_step_text\": \"\", \"detected\": false, \"selected\": false, \"target_id\": \"\", \"target_name\": \"\", \"locked\": false, \"reason\": \"select_target\", \"reason_text\": \"Обнаружьте и выберите порт\", \"reason_active\": false, \"ready\": false, \"safe_stop\": false, \"clearance_blocker\": \"\", \"clearance_m\": -1.0, \"range_m\": 50.9193840026855, \"axial_m\": 48.7499885559082, \"closing_mps\": -5.0, \"axial_closing_mps\": -5.0, \"radial_closing_mps\": -5.06486749649048, \"speed_mps\": 5.0990195274353, \"lateral_m\": 14.7045040130615, \"lateral_xy_m\": (-14.15, 4.0), \"angle_deg\": 60.0000098585284, \"roll_deg\": 7.99998250847501, \"angular_deg_s\": 0.0, \"angular_xy_deg\": (59.89879, 7.254749), \"roll_correction_deg\": -4.18853092193604, \"bearing_deg\": (-21.8313, 2.682771), \"target_behind\": false, \"airlock_state\": \"closed\", \"airlock_state_text\": \"ШЛЮЗ ЗАКРЫТ\", \"pressure_ratio\": 0.0, \"event_serial\": 127, \"event_code\": \"reset\", \"events\": [{ \"serial\": 104, \"code\": \"detected\" }, { \"serial\": 105, \"code\": \"selected\" }, { \"serial\": 106, \"code\": \"auto_started\" }, { \"serial\": 107, \"code\": \"capture\" }, { \"serial\": 108, \"code\": \"locked\" }, { \"serial\": 109, \"code\": \"reset\" }, { \"serial\": 110, \"code\": \"detected\" }, { \"serial\": 111, \"code\": \"selected\" }, { \"serial\": 112, \"code\": \"auto_started\" }, { \"serial\": 113, \"code\": \"capture\" }, { \"serial\": 114, \"code\": \"locked\" }, { \"serial\": 115, \"code\": \"reset\" }, { \"serial\": 116, \"code\": \"detected\" }, { \"serial\": 117, \"code\": \"selected\" }, { \"serial\": 118, \"code\": \"auto_started\" }, { \"serial\": 119, \"code\": \"capture\" }, { \"serial\": 120, \"code\": \"locked\" }, { \"serial\": 121, \"code\": \"reset\" }, { \"serial\": 122, \"code\": \"detected\" }, { \"serial\": 123, \"code\": \"selected\" }, { \"serial\": 124, \"code\": \"auto_started\" }, { \"serial\": 125, \"code\": \"capture\" }, { \"serial\": 126, \"code\": \"locked\" }, { \"serial\": 127, \"code\": \"reset\" }] }"
+    ],
+    "625 mechanical lock auto moving_away": [
+      true,
+      "[\"locked\", \"\", { \"state\": \"locked\", \"phase\": \"locked\", \"phase_text\": \"ЗАМОК ЗАКРЫТ\", \"mode\": \"manual\", \"mode_text\": \"РУЧНОЙ\", \"auto_step\": \"\", \"auto_step_text\": \"\", \"detected\": true, \"selected\": true, \"target_id\": \"training-01\", \"target_name\": \"Перигей П‑04\", \"locked\": true, \"reason\": \"\", \"reason_text\": \"\", \"reason_active\": false, \"ready\": false, \"safe_stop\": false, \"clearance_blocker\": \"\", \"clearance_m\": -1.0, \"range_m\": 0.0, \"axial_m\": 0.0, \"closing_mps\": 0.0, \"axial_closing_mps\": 0.0, \"radial_closing_mps\": 0.0, \"speed_mps\": 0.0, \"lateral_m\": 0.0, \"lateral_xy_m\": (0.0, 0.0), \"angle_deg\": 0.0, \"roll_deg\": 0.0, \"angular_deg_s\": 0.0, \"angular_xy_deg\": (0.0, 0.0), \"roll_correction_deg\": 0.0, \"bearing_deg\": (-47.90744, 0.49602), \"target_behind\": false, \"airlock_state\": \"closed\", \"airlock_state_text\": \"ШЛЮЗ ЗАКРЫТ\", \"pressure_ratio\": 0.0, \"event_serial\": 132, \"event_code\": \"locked\", \"events\": [{ \"serial\": 109, \"code\": \"reset\" }, { \"serial\": 110, \"code\": \"detected\" }, { \"serial\": 111, \"code\": \"selected\" }, { \"serial\": 112, \"code\": \"auto_started\" }, { \"serial\": 113, \"code\": \"capture\" }, { \"serial\": 114, \"code\": \"locked\" }, { \"serial\": 115, \"code\": \"reset\" }, { \"serial\": 116, \"code\": \"detected\" }, { \"serial\": 117, \"code\": \"selected\" }, { \"serial\": 118, \"code\": \"auto_started\" }, { \"serial\": 119, \"code\": \"capture\" }, { \"serial\": 120, \"code\": \"locked\" }, { \"serial\": 121, \"code\": \"reset\" }, { \"serial\": 122, \"code\": \"detected\" }, { \"serial\": 123, \"code\": \"selected\" }, { \"serial\": 124, \"code\": \"auto_started\" }, { \"serial\": 125, \"code\": \"capture\" }, { \"serial\": 126, \"code\": \"locked\" }, { \"serial\": 127, \"code\": \"reset\" }, { \"serial\": 128, \"code\": \"detected\" }, { \"serial\": 129, \"code\": \"selected\" }, { \"serial\": 130, \"code\": \"auto_started\" }, { \"serial\": 131, \"code\": \"capture\" }, { \"serial\": 132, \"code\": \"locked\" }] }]"
+    ],
+    "626 actual port-to-port seam matches auto moving_away": [
+      true,
+      "[0.0, 1.0]"
+    ],
+    "627 bounded mechanical capture, no active-flight teleport auto moving_away": [
+      true,
+      "[0.4489758014679, 0.0]"
+    ],
+    "628 locks prevent thrust and drift auto moving_away": [
+      true,
+      "<null>"
+    ],
+    "629 all approach and capture observable from the seat moving_away": [
+      true,
+      "<null>"
+    ],
+    "630 declared repeatable preset reversed": [
+      true,
+      "<null>"
+    ],
+    "631 real 3D ray to monitor physical control POWER": [
+      true,
+      "[{ \"action\": \"POWER\", \"dist\": 1.55771255493164 }, (1.474424, -0.317932), (32.0, 32.0), (32.0, 32.0), true]"
+    ],
+    "632 one monitor LMB, same active pilot view POWER": [
+      true,
+      "[\"POWER\", 1]"
+    ],
+    "633 real 3D ray to monitor physical control SCAN": [
+      true,
+      "[{ \"action\": \"SCAN\", \"dist\": 1.55739974975586 }, (1.463193, -0.26011), (32.00001, 32.0), (32.0, 32.0), true]"
+    ],
+    "634 one monitor LMB, same active pilot view SCAN": [
+      true,
+      "[\"SCAN\", 1]"
+    ],
+    "635 auto reversed monitor detects actual target": [
+      true,
+      "<null>"
+    ],
+    "636 real 3D ray to monitor physical control SELECT": [
+      true,
+      "[{ \"action\": \"SELECT\", \"dist\": 1.53782939910889 }, (1.347497, -0.263499), (32.00001, 32.0), (32.0, 32.0), true]"
+    ],
+    "637 one monitor LMB, same active pilot view SELECT": [
+      true,
+      "[\"SELECT\", 1]"
+    ],
+    "638 auto reversed monitor selects active docking port": [
+      true,
+      "<null>"
+    ],
+    "639 real 3D ray to monitor physical control FOLLOW": [
+      true,
+      "[{ \"action\": \"FOLLOW\", \"dist\": 1.55771362781525 }, (1.103289, -0.317932), (31.99998, 32.0), (32.0, 32.0), true]"
+    ],
+    "640 one monitor LMB, same active pilot view FOLLOW": [
+      true,
+      "[\"FOLLOW\", 1]"
+    ],
+    "641 real 3D ray to monitor physical control AUTO": [
+      true,
+      "[{ \"action\": \"AUTO\", \"dist\": 1.53782916069031 }, (1.230218, -0.263499), (32.00001, 32.0), (32.0, 32.0), true]"
+    ],
+    "642 one monitor LMB, same active pilot view AUTO": [
+      true,
+      "[\"AUTO\", 1]"
+    ],
+    "643 reversed fingers off; cockpit monitor engages real auto": [
+      true,
+      "{ \"state\": \"disconnected\", \"phase\": \"disconnected\", \"phase_text\": \"НЕТ СОЕДИНЕНИЯ\", \"mode\": \"manual\", \"mode_text\": \"РУЧНОЙ\", \"auto_step\": \"\", \"auto_step_text\": \"\", \"detected\": false, \"selected\": false, \"target_id\": \"\", \"target_name\": \"\", \"locked\": false, \"reason\": \"select_target\", \"reason_text\": \"Обнаружьте и выберите порт\", \"reason_active\": false, \"ready\": false, \"safe_stop\": false, \"clearance_blocker\": \"\", \"clearance_m\": -1.0, \"range_m\": 44.6542282104492, \"axial_m\": 44.0, \"closing_mps\": 0.0, \"axial_closing_mps\": 0.0, \"radial_closing_mps\": 0.0, \"speed_mps\": 0.0, \"lateral_m\": 7.61577320098877, \"lateral_xy_m\": (7.0, 3.0), \"angle_deg\": 168.00000694162, \"roll_deg\": 0.0, \"angular_deg_s\": 0.0, \"angular_xy_deg\": (168.0, 0.0), \"roll_correction_deg\": 0.0, \"bearing_deg\": (47.78851, -4.095706), \"target_behind\": false, \"airlock_state\": \"closed\", \"airlock_state_text\": \"ШЛЮЗ ЗАКРЫТ\", \"pressure_ratio\": 0.0, \"event_serial\": 133, \"event_code\": \"reset\", \"events\": [{ \"serial\": 110, \"code\": \"detected\" }, { \"serial\": 111, \"code\": \"selected\" }, { \"serial\": 112, \"code\": \"auto_started\" }, { \"serial\": 113, \"code\": \"capture\" }, { \"serial\": 114, \"code\": \"locked\" }, { \"serial\": 115, \"code\": \"reset\" }, { \"serial\": 116, \"code\": \"detected\" }, { \"serial\": 117, \"code\": \"selected\" }, { \"serial\": 118, \"code\": \"auto_started\" }, { \"serial\": 119, \"code\": \"capture\" }, { \"serial\": 120, \"code\": \"locked\" }, { \"serial\": 121, \"code\": \"reset\" }, { \"serial\": 122, \"code\": \"detected\" }, { \"serial\": 123, \"code\": \"selected\" }, { \"serial\": 124, \"code\": \"auto_started\" }, { \"serial\": 125, \"code\": \"capture\" }, { \"serial\": 126, \"code\": \"locked\" }, { \"serial\": 127, \"code\": \"reset\" }, { \"serial\": 128, \"code\": \"detected\" }, { \"serial\": 129, \"code\": \"selected\" }, { \"serial\": 130, \"code\": \"auto_started\" }, { \"serial\": 131, \"code\": \"capture\" }, { \"serial\": 132, \"code\": \"locked\" }, { \"serial\": 133, \"code\": \"reset\" }] }"
+    ],
+    "644 mechanical lock auto reversed": [
+      true,
+      "[\"locked\", \"\", { \"state\": \"locked\", \"phase\": \"locked\", \"phase_text\": \"ЗАМОК ЗАКРЫТ\", \"mode\": \"manual\", \"mode_text\": \"РУЧНОЙ\", \"auto_step\": \"\", \"auto_step_text\": \"\", \"detected\": true, \"selected\": true, \"target_id\": \"training-01\", \"target_name\": \"Перигей П‑04\", \"locked\": true, \"reason\": \"\", \"reason_text\": \"\", \"reason_active\": false, \"ready\": false, \"safe_stop\": false, \"clearance_blocker\": \"\", \"clearance_m\": -1.0, \"range_m\": 0.0, \"axial_m\": 0.0, \"closing_mps\": 0.0, \"axial_closing_mps\": 0.0, \"radial_closing_mps\": 0.0, \"speed_mps\": 0.0, \"lateral_m\": 0.0, \"lateral_xy_m\": (0.0, 0.0), \"angle_deg\": 0.0, \"roll_deg\": 0.0, \"angular_deg_s\": 0.0, \"angular_xy_deg\": (0.0, 0.0), \"roll_correction_deg\": 0.0, \"bearing_deg\": (-47.90744, 0.49602), \"target_behind\": false, \"airlock_state\": \"closed\", \"airlock_state_text\": \"ШЛЮЗ ЗАКРЫТ\", \"pressure_ratio\": 0.0, \"event_serial\": 138, \"event_code\": \"locked\", \"events\": [{ \"serial\": 115, \"code\": \"reset\" }, { \"serial\": 116, \"code\": \"detected\" }, { \"serial\": 117, \"code\": \"selected\" }, { \"serial\": 118, \"code\": \"auto_started\" }, { \"serial\": 119, \"code\": \"capture\" }, { \"serial\": 120, \"code\": \"locked\" }, { \"serial\": 121, \"code\": \"reset\" }, { \"serial\": 122, \"code\": \"detected\" }, { \"serial\": 123, \"code\": \"selected\" }, { \"serial\": 124, \"code\": \"auto_started\" }, { \"serial\": 125, \"code\": \"capture\" }, { \"serial\": 126, \"code\": \"locked\" }, { \"serial\": 127, \"code\": \"reset\" }, { \"serial\": 128, \"code\": \"detected\" }, { \"serial\": 129, \"code\": \"selected\" }, { \"serial\": 130, \"code\": \"auto_started\" }, { \"serial\": 131, \"code\": \"capture\" }, { \"serial\": 132, \"code\": \"locked\" }, { \"serial\": 133, \"code\": \"reset\" }, { \"serial\": 134, \"code\": \"detected\" }, { \"serial\": 135, \"code\": \"selected\" }, { \"serial\": 136, \"code\": \"auto_started\" }, { \"serial\": 137, \"code\": \"capture\" }, { \"serial\": 138, \"code\": \"locked\" }] }]"
+    ],
+    "645 actual port-to-port seam matches auto reversed": [
+      true,
+      "[0.0, 1.0]"
+    ],
+    "646 bounded mechanical capture, no active-flight teleport auto reversed": [
+      true,
+      "[0.44981229305267, 0.0]"
+    ],
+    "647 locks prevent thrust and drift auto reversed": [
+      true,
+      "<null>"
+    ],
+    "648 all approach and capture observable from the seat reversed": [
+      true,
+      "<null>"
+    ],
+    "649 declared repeatable preset backside": [
+      true,
+      "<null>"
+    ],
+    "650 real 3D ray to monitor physical control POWER": [
+      true,
+      "[{ \"action\": \"POWER\", \"dist\": 1.55771172046661 }, (1.474426, -0.317933), (32.00001, 32.00001), (32.0, 32.0), true]"
+    ],
+    "651 one monitor LMB, same active pilot view POWER": [
+      true,
+      "[\"POWER\", 1]"
+    ],
+    "652 real 3D ray to monitor physical control SCAN": [
+      true,
+      "[{ \"action\": \"SCAN\", \"dist\": 1.55739951133728 }, (1.463194, -0.260111), (32.00001, 32.0), (32.0, 32.0), true]"
+    ],
+    "653 one monitor LMB, same active pilot view SCAN": [
+      true,
+      "[\"SCAN\", 1]"
+    ],
+    "654 auto backside monitor detects actual target": [
+      true,
+      "<null>"
+    ],
+    "655 real 3D ray to monitor physical control SELECT": [
+      true,
+      "[{ \"action\": \"SELECT\", \"dist\": 1.53782856464386 }, (1.347498, -0.263498), (31.99999, 32.00002), (32.0, 32.0), true]"
+    ],
+    "656 one monitor LMB, same active pilot view SELECT": [
+      true,
+      "[\"SELECT\", 1]"
+    ],
+    "657 auto backside monitor selects active docking port": [
+      true,
+      "<null>"
+    ],
+    "658 real 3D ray to monitor physical control FOLLOW": [
+      true,
+      "[{ \"action\": \"FOLLOW\", \"dist\": 1.55771160125732 }, (1.10329, -0.317932), (31.99998, 32.00001), (32.0, 32.0), true]"
+    ],
+    "659 one monitor LMB, same active pilot view FOLLOW": [
+      true,
+      "[\"FOLLOW\", 1]"
+    ],
+    "660 real 3D ray to monitor physical control AUTO": [
+      true,
+      "[{ \"action\": \"AUTO\", \"dist\": 1.53782844543457 }, (1.230217, -0.263499), (32.0, 32.00001), (32.0, 32.0), true]"
+    ],
+    "661 one monitor LMB, same active pilot view AUTO": [
+      true,
+      "[\"AUTO\", 1]"
+    ],
+    "662 backside fingers off; cockpit monitor engages real auto": [
+      true,
+      "{ \"state\": \"disconnected\", \"phase\": \"disconnected\", \"phase_text\": \"НЕТ СОЕДИНЕНИЯ\", \"mode\": \"manual\", \"mode_text\": \"РУЧНОЙ\", \"auto_step\": \"\", \"auto_step_text\": \"\", \"detected\": false, \"selected\": false, \"target_id\": \"\", \"target_name\": \"\", \"locked\": false, \"reason\": \"select_target\", \"reason_text\": \"Обнаружьте и выберите порт\", \"reason_active\": false, \"ready\": false, \"safe_stop\": false, \"clearance_blocker\": \"\", \"clearance_m\": -1.0, \"range_m\": 72.3195877075195, \"axial_m\": -27.1499977111816, \"closing_mps\": 1.0, \"axial_closing_mps\": 1.0, \"radial_closing_mps\": -0.3754169344902, \"speed_mps\": 1.0, \"lateral_m\": 67.0298461914063, \"lateral_xy_m\": (67.0, -2.0), \"angle_deg\": 31.2001117519284, \"roll_deg\": 17.9999956025203, \"angular_deg_s\": 0.0, \"angular_xy_deg\": (-31.10347, 19.90703), \"roll_correction_deg\": -4.02224779129028, \"bearing_deg\": (123.278, -20.72791), \"target_behind\": true, \"airlock_state\": \"closed\", \"airlock_state_text\": \"ШЛЮЗ ЗАКРЫТ\", \"pressure_ratio\": 0.0, \"event_serial\": 139, \"event_code\": \"reset\", \"events\": [{ \"serial\": 116, \"code\": \"detected\" }, { \"serial\": 117, \"code\": \"selected\" }, { \"serial\": 118, \"code\": \"auto_started\" }, { \"serial\": 119, \"code\": \"capture\" }, { \"serial\": 120, \"code\": \"locked\" }, { \"serial\": 121, \"code\": \"reset\" }, { \"serial\": 122, \"code\": \"detected\" }, { \"serial\": 123, \"code\": \"selected\" }, { \"serial\": 124, \"code\": \"auto_started\" }, { \"serial\": 125, \"code\": \"capture\" }, { \"serial\": 126, \"code\": \"locked\" }, { \"serial\": 127, \"code\": \"reset\" }, { \"serial\": 128, \"code\": \"detected\" }, { \"serial\": 129, \"code\": \"selected\" }, { \"serial\": 130, \"code\": \"auto_started\" }, { \"serial\": 131, \"code\": \"capture\" }, { \"serial\": 132, \"code\": \"locked\" }, { \"serial\": 133, \"code\": \"reset\" }, { \"serial\": 134, \"code\": \"detected\" }, { \"serial\": 135, \"code\": \"selected\" }, { \"serial\": 136, \"code\": \"auto_started\" }, { \"serial\": 137, \"code\": \"capture\" }, { \"serial\": 138, \"code\": \"locked\" }, { \"serial\": 139, \"code\": \"reset\" }] }"
+    ],
+    "663 mechanical lock auto backside": [
+      true,
+      "[\"locked\", \"\", { \"state\": \"locked\", \"phase\": \"locked\", \"phase_text\": \"ЗАМОК ЗАКРЫТ\", \"mode\": \"manual\", \"mode_text\": \"РУЧНОЙ\", \"auto_step\": \"\", \"auto_step_text\": \"\", \"detected\": true, \"selected\": true, \"target_id\": \"training-01\", \"target_name\": \"Перигей П‑04\", \"locked\": true, \"reason\": \"\", \"reason_text\": \"\", \"reason_active\": false, \"ready\": false, \"safe_stop\": false, \"clearance_blocker\": \"\", \"clearance_m\": -1.0, \"range_m\": 0.0, \"axial_m\": 0.0, \"closing_mps\": 0.0, \"axial_closing_mps\": 0.0, \"radial_closing_mps\": 0.0, \"speed_mps\": 0.0, \"lateral_m\": 0.0, \"lateral_xy_m\": (0.0, 0.0), \"angle_deg\": 0.0, \"roll_deg\": 0.0, \"angular_deg_s\": 0.0, \"angular_xy_deg\": (0.0, 0.0), \"roll_correction_deg\": 0.0, \"bearing_deg\": (-47.90744, 0.49602), \"target_behind\": false, \"airlock_state\": \"closed\", \"airlock_state_text\": \"ШЛЮЗ ЗАКРЫТ\", \"pressure_ratio\": 0.0, \"event_serial\": 144, \"event_code\": \"locked\", \"events\": [{ \"serial\": 121, \"code\": \"reset\" }, { \"serial\": 122, \"code\": \"detected\" }, { \"serial\": 123, \"code\": \"selected\" }, { \"serial\": 124, \"code\": \"auto_started\" }, { \"serial\": 125, \"code\": \"capture\" }, { \"serial\": 126, \"code\": \"locked\" }, { \"serial\": 127, \"code\": \"reset\" }, { \"serial\": 128, \"code\": \"detected\" }, { \"serial\": 129, \"code\": \"selected\" }, { \"serial\": 130, \"code\": \"auto_started\" }, { \"serial\": 131, \"code\": \"capture\" }, { \"serial\": 132, \"code\": \"locked\" }, { \"serial\": 133, \"code\": \"reset\" }, { \"serial\": 134, \"code\": \"detected\" }, { \"serial\": 135, \"code\": \"selected\" }, { \"serial\": 136, \"code\": \"auto_started\" }, { \"serial\": 137, \"code\": \"capture\" }, { \"serial\": 138, \"code\": \"locked\" }, { \"serial\": 139, \"code\": \"reset\" }, { \"serial\": 140, \"code\": \"detected\" }, { \"serial\": 141, \"code\": \"selected\" }, { \"serial\": 142, \"code\": \"auto_started\" }, { \"serial\": 143, \"code\": \"capture\" }, { \"serial\": 144, \"code\": \"locked\" }] }]"
+    ],
+    "664 actual port-to-port seam matches auto backside": [
+      true,
+      "[0.0, 1.0]"
+    ],
+    "665 bounded mechanical capture, no active-flight teleport auto backside": [
+      true,
+      "[0.53272068500519, 0.0]"
+    ],
+    "666 locks prevent thrust and drift auto backside": [
+      true,
+      "<null>"
+    ],
+    "667 all approach and capture observable from the seat backside": [
+      true,
+      "<null>"
+    ],
+    "668 declared repeatable preset long": [
+      true,
+      "<null>"
+    ],
+    "669 real 3D ray to monitor physical control POWER": [
+      true,
+      "[{ \"action\": \"POWER\", \"dist\": 1.55771231651306 }, (1.474424, -0.317933), (31.99998, 32.0), (32.0, 32.0), true]"
+    ],
+    "670 one monitor LMB, same active pilot view POWER": [
+      true,
+      "[\"POWER\", 1]"
+    ],
+    "671 real 3D ray to monitor physical control SCAN": [
+      true,
+      "[{ \"action\": \"SCAN\", \"dist\": 1.55739855766296 }, (1.463192, -0.26011), (31.99998, 32.0), (32.0, 32.0), true]"
+    ],
+    "672 one monitor LMB, same active pilot view SCAN": [
+      true,
+      "[\"SCAN\", 1]"
+    ],
+    "673 auto long monitor detects actual target": [
+      true,
+      "<null>"
+    ],
+    "674 real 3D ray to monitor physical control SELECT": [
+      true,
+      "[{ \"action\": \"SELECT\", \"dist\": 1.53782832622528 }, (1.347499, -0.263499), (32.0, 32.0), (32.0, 32.0), true]"
+    ],
+    "675 one monitor LMB, same active pilot view SELECT": [
+      true,
+      "[\"SELECT\", 1]"
+    ],
+    "676 auto long monitor selects active docking port": [
+      true,
+      "<null>"
+    ],
+    "677 real 3D ray to monitor physical control FOLLOW": [
+      true,
+      "[{ \"action\": \"FOLLOW\", \"dist\": 1.55771207809448 }, (1.103291, -0.317932), (31.99999, 32.0), (32.0, 32.0), true]"
+    ],
+    "678 one monitor LMB, same active pilot view FOLLOW": [
+      true,
+      "[\"FOLLOW\", 1]"
+    ],
+    "679 real 3D ray to monitor physical control AUTO": [
+      true,
+      "[{ \"action\": \"AUTO\", \"dist\": 1.53782820701599 }, (1.230216, -0.263499), (31.99999, 32.0), (32.0, 32.0), true]"
+    ],
+    "680 one monitor LMB, same active pilot view AUTO": [
+      true,
+      "[\"AUTO\", 1]"
+    ],
+    "681 long fingers off; cockpit monitor engages real auto": [
+      true,
+      "{ \"state\": \"disconnected\", \"phase\": \"disconnected\", \"phase_text\": \"НЕТ СОЕДИНЕНИЯ\", \"mode\": \"manual\", \"mode_text\": \"РУЧНОЙ\", \"auto_step\": \"\", \"auto_step_text\": \"\", \"detected\": false, \"selected\": false, \"target_id\": \"\", \"target_name\": \"\", \"locked\": false, \"reason\": \"select_target\", \"reason_text\": \"Обнаружьте и выберите порт\", \"reason_active\": false, \"ready\": false, \"safe_stop\": false, \"clearance_blocker\": \"\", \"clearance_m\": -1.0, \"range_m\": 230.252029418945, \"axial_m\": 230.0, \"closing_mps\": 0.0, \"axial_closing_mps\": 0.0, \"radial_closing_mps\": 0.0, \"speed_mps\": 0.0, \"lateral_m\": 10.7703294754028, \"lateral_xy_m\": (10.0, 4.0), \"angle_deg\": 14.2961313343019, \"roll_deg\": 6.9999769108956, \"angular_deg_s\": 0.0, \"angular_xy_deg\": (13.33845, 7.644294), \"roll_correction_deg\": 5.17400741577148, \"bearing_deg\": (-76.71429, -5.20963), \"target_behind\": false, \"airlock_state\": \"closed\", \"airlock_state_text\": \"ШЛЮЗ ЗАКРЫТ\", \"pressure_ratio\": 0.0, \"event_serial\": 145, \"event_code\": \"reset\", \"events\": [{ \"serial\": 122, \"code\": \"detected\" }, { \"serial\": 123, \"code\": \"selected\" }, { \"serial\": 124, \"code\": \"auto_started\" }, { \"serial\": 125, \"code\": \"capture\" }, { \"serial\": 126, \"code\": \"locked\" }, { \"serial\": 127, \"code\": \"reset\" }, { \"serial\": 128, \"code\": \"detected\" }, { \"serial\": 129, \"code\": \"selected\" }, { \"serial\": 130, \"code\": \"auto_started\" }, { \"serial\": 131, \"code\": \"capture\" }, { \"serial\": 132, \"code\": \"locked\" }, { \"serial\": 133, \"code\": \"reset\" }, { \"serial\": 134, \"code\": \"detected\" }, { \"serial\": 135, \"code\": \"selected\" }, { \"serial\": 136, \"code\": \"auto_started\" }, { \"serial\": 137, \"code\": \"capture\" }, { \"serial\": 138, \"code\": \"locked\" }, { \"serial\": 139, \"code\": \"reset\" }, { \"serial\": 140, \"code\": \"detected\" }, { \"serial\": 141, \"code\": \"selected\" }, { \"serial\": 142, \"code\": \"auto_started\" }, { \"serial\": 143, \"code\": \"capture\" }, { \"serial\": 144, \"code\": \"locked\" }, { \"serial\": 145, \"code\": \"reset\" }] }"
+    ],
+    "682 mechanical lock auto long": [
+      true,
+      "[\"locked\", \"\", { \"state\": \"locked\", \"phase\": \"locked\", \"phase_text\": \"ЗАМОК ЗАКРЫТ\", \"mode\": \"manual\", \"mode_text\": \"РУЧНОЙ\", \"auto_step\": \"\", \"auto_step_text\": \"\", \"detected\": true, \"selected\": true, \"target_id\": \"training-01\", \"target_name\": \"Перигей П‑04\", \"locked\": true, \"reason\": \"\", \"reason_text\": \"\", \"reason_active\": false, \"ready\": false, \"safe_stop\": false, \"clearance_blocker\": \"\", \"clearance_m\": -1.0, \"range_m\": 0.0, \"axial_m\": 0.0, \"closing_mps\": 0.0, \"axial_closing_mps\": 0.0, \"radial_closing_mps\": 0.0, \"speed_mps\": 0.0, \"lateral_m\": 0.0, \"lateral_xy_m\": (0.0, 0.0), \"angle_deg\": 0.0, \"roll_deg\": 0.0, \"angular_deg_s\": 0.0, \"angular_xy_deg\": (0.0, 0.0), \"roll_correction_deg\": 0.0, \"bearing_deg\": (-47.90744, 0.49602), \"target_behind\": false, \"airlock_state\": \"closed\", \"airlock_state_text\": \"ШЛЮЗ ЗАКРЫТ\", \"pressure_ratio\": 0.0, \"event_serial\": 150, \"event_code\": \"locked\", \"events\": [{ \"serial\": 127, \"code\": \"reset\" }, { \"serial\": 128, \"code\": \"detected\" }, { \"serial\": 129, \"code\": \"selected\" }, { \"serial\": 130, \"code\": \"auto_started\" }, { \"serial\": 131, \"code\": \"capture\" }, { \"serial\": 132, \"code\": \"locked\" }, { \"serial\": 133, \"code\": \"reset\" }, { \"serial\": 134, \"code\": \"detected\" }, { \"serial\": 135, \"code\": \"selected\" }, { \"serial\": 136, \"code\": \"auto_started\" }, { \"serial\": 137, \"code\": \"capture\" }, { \"serial\": 138, \"code\": \"locked\" }, { \"serial\": 139, \"code\": \"reset\" }, { \"serial\": 140, \"code\": \"detected\" }, { \"serial\": 141, \"code\": \"selected\" }, { \"serial\": 142, \"code\": \"auto_started\" }, { \"serial\": 143, \"code\": \"capture\" }, { \"serial\": 144, \"code\": \"locked\" }, { \"serial\": 145, \"code\": \"reset\" }, { \"serial\": 146, \"code\": \"detected\" }, { \"serial\": 147, \"code\": \"selected\" }, { \"serial\": 148, \"code\": \"auto_started\" }, { \"serial\": 149, \"code\": \"capture\" }, { \"serial\": 150, \"code\": \"locked\" }] }]"
+    ],
+    "683 actual port-to-port seam matches auto long": [
+      true,
+      "[0.0, 1.0]"
+    ],
+    "684 bounded mechanical capture, no active-flight teleport auto long": [
+      true,
+      "[0.45081949234009, 0.0]"
+    ],
+    "685 locks prevent thrust and drift auto long": [
+      true,
+      "<null>"
+    ],
+    "686 all approach and capture observable from the seat long": [
+      true,
+      "<null>"
+    ],
+    "687 late auto real protective brake proven in previous FAST scenario": [
+      true,
+      "<null>"
+    ],
+    "688 physical monitor events keep the existing cockpit view": [
+      true,
+      "[0, 137]"
+    ],
+    "689 independent relative velocity math": [
+      true,
+      "0.0"
+    ],
+    "690 actual module remains stationary in game": [
+      true,
+      "0.0"
+    ],
+    "ring_uv_camera-A": [
+      0.515243172645569,
+      0.344864398241043
+    ],
+    "ring_uv_camera-B": [
+      0.00591579079627991,
+      0.508854866027832
+    ],
+    "ring_uv_camera-C": [
+      0.511057913303375,
+      0.469054758548737
+    ]
+  }
+}

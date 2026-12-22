@@ -1,0 +1,789 @@
+{
+  "checks": 102,
+  "engine": "4.7.2-stable (official)",
+  "engine_input_events": true,
+  "entry": "res://scenes/mission/first_station.tscn",
+  "events": [
+    {
+      "cool": false,
+      "demand": "(0.0, 0.0)",
+      "engine": true,
+      "heat": 54.9148564826181,
+      "s": {
+        "evidence": [
+          "FAULT_STARTED"
+        ],
+        "fault": true,
+        "issue_count": 0,
+        "kit_issued": false,
+        "next_name": "",
+        "next_position": "(0.0, 0.0, 0.0)",
+        "next_range_m": -1.0,
+        "phase": "approach",
+        "ready": true,
+        "repair_count": 0,
+        "repaired": false,
+        "route_unlocked": false,
+        "spare_held": false
+      },
+      "ship_pos": [
+        2.21235513687134,
+        3.92128992080688,
+        244.172912597656
+      ],
+      "sim_s": 0.183333333333333,
+      "tag": "01-start",
+      "walk_pos": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "zone": "HELM"
+    },
+    {
+      "cool": false,
+      "demand": "(0.007046, 0.007046)",
+      "engine": true,
+      "heat": 43.7708108200098,
+      "s": {
+        "evidence": [
+          "FAULT_STARTED"
+        ],
+        "fault": true,
+        "issue_count": 0,
+        "kit_issued": false,
+        "next_name": "",
+        "next_position": "(0.0, 0.0, 0.0)",
+        "next_range_m": -1.0,
+        "phase": "approach",
+        "ready": true,
+        "repair_count": 0,
+        "repaired": false,
+        "route_unlocked": false,
+        "spare_held": false
+      },
+      "ship_pos": [
+        -10.8923463821411,
+        -0.147039845585823,
+        29.9300174713135
+      ],
+      "sim_s": 32.0666666666661,
+      "tag": "02-approach",
+      "walk_pos": [
+        -20.4001445770264,
+        0.340834826231003,
+        -0.0000558492647542153
+      ],
+      "zone": "HELM"
+    },
+    {
+      "cool": false,
+      "demand": "(0.0, 0.0)",
+      "engine": true,
+      "heat": 40.3320611328841,
+      "s": {
+        "evidence": [
+          "FAULT_STARTED",
+          "PHYSICAL_CAPTURE"
+        ],
+        "fault": true,
+        "issue_count": 0,
+        "kit_issued": false,
+        "next_name": "",
+        "next_position": "(0.0, 0.0, 0.0)",
+        "next_range_m": -1.0,
+        "phase": "terminal",
+        "ready": true,
+        "repair_count": 0,
+        "repaired": false,
+        "route_unlocked": false,
+        "spare_held": false
+      },
+      "ship_pos": [
+        -10.8399991989136,
+        -0.140000000596046,
+        12.0000009536743
+      ],
+      "sim_s": 44.8499999999987,
+      "tag": "03-docked",
+      "walk_pos": [
+        -20.4001445770264,
+        0.340834826231003,
+        -0.0000558492647542153
+      ],
+      "zone": "HELM"
+    },
+    {
+      "cool": false,
+      "demand": "(0.0, 0.0)",
+      "engine": false,
+      "heat": 37.9657869698563,
+      "s": {
+        "evidence": [
+          "FAULT_STARTED",
+          "PHYSICAL_CAPTURE"
+        ],
+        "fault": true,
+        "issue_count": 0,
+        "kit_issued": false,
+        "next_name": "",
+        "next_position": "(0.0, 0.0, 0.0)",
+        "next_range_m": -1.0,
+        "phase": "terminal",
+        "ready": true,
+        "repair_count": 0,
+        "repaired": false,
+        "route_unlocked": false,
+        "spare_held": false
+      },
+      "ship_pos": [
+        -10.8399991989136,
+        -0.140000000596046,
+        12.0000009536743
+      ],
+      "sim_s": 55.2833333333315,
+      "tag": "04-airlock",
+      "walk_pos": [
+        -10.8409261703491,
+        0.0973038077354431,
+        3.48275208473206
+      ],
+      "zone": "SHIP_AIRLOCK"
+    },
+    {
+      "cool": false,
+      "demand": "(0.0, 0.0)",
+      "engine": false,
+      "heat": 36.1988738701853,
+      "s": {
+        "evidence": [
+          "FAULT_STARTED",
+          "PHYSICAL_CAPTURE",
+          "ENTERED_STATION"
+        ],
+        "fault": true,
+        "issue_count": 0,
+        "kit_issued": false,
+        "next_name": "",
+        "next_position": "(0.0, 0.0, 0.0)",
+        "next_range_m": -1.0,
+        "phase": "terminal",
+        "ready": true,
+        "repair_count": 0,
+        "repaired": false,
+        "route_unlocked": false,
+        "spare_held": false
+      },
+      "ship_pos": [
+        -10.8399991989136,
+        -0.140000000596046,
+        12.0000009536743
+      ],
+      "sim_s": 64.2999999999976,
+      "tag": "05-terminal-available",
+      "walk_pos": [
+        -10.1988096237183,
+        0.097825288772583,
+        22.5973606109619
+      ],
+      "zone": "MODULE_ROOM"
+    },
+    {
+      "cool": false,
+      "demand": "(0.0, 0.0)",
+      "engine": false,
+      "heat": 36.1866795701304,
+      "s": {
+        "evidence": [
+          "FAULT_STARTED",
+          "PHYSICAL_CAPTURE",
+          "ENTERED_STATION",
+          "KIT_ISSUED"
+        ],
+        "fault": true,
+        "issue_count": 1,
+        "kit_issued": true,
+        "next_name": "",
+        "next_position": "(0.0, 0.0, 0.0)",
+        "next_range_m": -1.0,
+        "phase": "return",
+        "ready": true,
+        "repair_count": 0,
+        "repaired": false,
+        "route_unlocked": false,
+        "spare_held": true
+      },
+      "ship_pos": [
+        -10.8399991989136,
+        -0.140000000596046,
+        12.0000009536743
+      ],
+      "sim_s": 64.3666666666643,
+      "tag": "06-terminal-issued",
+      "walk_pos": [
+        -10.1988096237183,
+        0.097825288772583,
+        22.5973606109619
+      ],
+      "zone": "MODULE_ROOM"
+    },
+    {
+      "cool": false,
+      "demand": "(0.0, 0.0)",
+      "engine": false,
+      "heat": 33.5980856584481,
+      "s": {
+        "evidence": [
+          "FAULT_STARTED",
+          "PHYSICAL_CAPTURE",
+          "ENTERED_STATION",
+          "KIT_ISSUED",
+          "RETURNED_ABOARD"
+        ],
+        "fault": true,
+        "issue_count": 1,
+        "kit_issued": true,
+        "next_name": "",
+        "next_position": "(0.0, 0.0, 0.0)",
+        "next_range_m": -1.0,
+        "phase": "repair",
+        "ready": true,
+        "repair_count": 0,
+        "repaired": false,
+        "route_unlocked": false,
+        "spare_held": true
+      },
+      "ship_pos": [
+        -10.8399991989136,
+        -0.140000000596046,
+        12.0000009536743
+      ],
+      "sim_s": 80.2833333333301,
+      "tag": "08-module-spent",
+      "walk_pos": [
+        -7.57193565368652,
+        -0.262881845235825,
+        0.000320135790389031
+      ],
+      "zone": "SHIP"
+    },
+    {
+      "cool": true,
+      "demand": "(0.0, 0.0)",
+      "engine": false,
+      "heat": 33.531075217994,
+      "s": {
+        "evidence": [
+          "FAULT_STARTED",
+          "PHYSICAL_CAPTURE",
+          "ENTERED_STATION",
+          "KIT_ISSUED",
+          "RETURNED_ABOARD",
+          "CARTRIDGE_INSTALLED",
+          "ROUTE_07_UNLOCKED"
+        ],
+        "fault": false,
+        "issue_count": 1,
+        "kit_issued": true,
+        "next_name": "МАЯК 07",
+        "next_position": "(-1680.0, 130.0, -330.0)",
+        "next_range_m": 1708.79956054688,
+        "phase": "complete",
+        "ready": true,
+        "repair_count": 1,
+        "repaired": true,
+        "route_unlocked": true,
+        "spare_held": false
+      },
+      "ship_pos": [
+        -10.8399991989136,
+        -0.140000000596046,
+        12.0000009536743
+      ],
+      "sim_s": 80.3499999999967,
+      "tag": "09-module-installed",
+      "walk_pos": [
+        -7.57193565368652,
+        -0.262881845235825,
+        0.000320135790389031
+      ],
+      "zone": "SHIP"
+    },
+    {
+      "cool": true,
+      "demand": "(0.0, 0.0)",
+      "engine": false,
+      "heat": 29.2450499734131,
+      "s": {
+        "evidence": [
+          "FAULT_STARTED",
+          "PHYSICAL_CAPTURE",
+          "ENTERED_STATION",
+          "KIT_ISSUED",
+          "RETURNED_ABOARD",
+          "CARTRIDGE_INSTALLED",
+          "ROUTE_07_UNLOCKED"
+        ],
+        "fault": false,
+        "issue_count": 1,
+        "kit_issued": true,
+        "next_name": "МАЯК 07",
+        "next_position": "(-1680.0, 130.0, -330.0)",
+        "next_range_m": 1708.79956054688,
+        "phase": "complete",
+        "ready": true,
+        "repair_count": 1,
+        "repaired": true,
+        "route_unlocked": true,
+        "spare_held": false
+      },
+      "ship_pos": [
+        -10.8399991989136,
+        -0.140000000596046,
+        12.0000009536743
+      ],
+      "sim_s": 86.0333333333297,
+      "tag": "10-next-route",
+      "walk_pos": [
+        -20.4139461517334,
+        0.340822339057922,
+        -0.000106683008198161
+      ],
+      "zone": "HELM"
+    }
+  ],
+  "failures": [],
+  "gameplay_state_injected": false,
+  "headless": true,
+  "natural_thermal_samples": [
+    {
+      "active": false,
+      "demand": "(0.0, 0.0)",
+      "dt": 0.499999999999972,
+      "end": 33.5980856584481,
+      "label": "fault/parked",
+      "rate": -0.144530664382495,
+      "start": 33.6703509906393
+    },
+    {
+      "active": true,
+      "demand": "(0.0, 0.0)",
+      "dt": 0.499999999999972,
+      "end": 33.0431859886857,
+      "label": "repaired/parked",
+      "rate": -0.975778458616686,
+      "start": 33.531075217994
+    }
+  ],
+  "owner_manual_playthrough": false,
+  "results": {
+    "001 loaded physical ship, passage and station from mission entry": [
+      true,
+      "<null>"
+    ],
+    "002 starts without spare or access to next flight": [
+      true,
+      "{ \"phase\": \"approach\", \"issue_count\": 0, \"repair_count\": 0, \"route_unlocked\": false, \"fault\": true, \"spare_held\": false }"
+    ],
+    "003 real ship has cooling failure without module": [
+      true,
+      "<null>"
+    ],
+    "004 default mission starts in flight away from station": [
+      true,
+      "230.252029418945"
+    ],
+    "005 starting ship service point physically reached": [
+      true,
+      "(-7.601783, -0.260233, -0.000098)"
+    ],
+    "006 starting ship service point stands on floor": [
+      true,
+      "(-7.601783, -0.260233, -0.000098)"
+    ],
+    "007 near faulty socket before station refuses repair": [
+      true,
+      "{ \"fault\": true, \"issue_count\": 0, \"repair_count\": 0, \"route_unlocked\": false }"
+    ],
+    "008 back to helm for approach physically reached": [
+      true,
+      "(-20.40014, 0.340835, -0.000056)"
+    ],
+    "009 back to helm for approach stands on floor": [
+      true,
+      "(-20.40014, 0.340835, -0.000056)"
+    ],
+    "010 normal pilot chair reused": [
+      true,
+      "<null>"
+    ],
+    "011 real 3D ray to monitor physical control POWER": [
+      true,
+      "[{ \"action\": \"POWER\", \"dist\": 1.55771231651306 }, (1.474424, -0.317933), (31.99998, 32.0), (32.0, 32.0), true]"
+    ],
+    "012 one monitor LMB, same active pilot view POWER": [
+      true,
+      "[\"POWER\", 1]"
+    ],
+    "013 real 3D ray to monitor physical control SCAN": [
+      true,
+      "[{ \"action\": \"SCAN\", \"dist\": 1.55739855766296 }, (1.463192, -0.26011), (31.99998, 32.0), (32.0, 32.0), true]"
+    ],
+    "014 one monitor LMB, same active pilot view SCAN": [
+      true,
+      "[\"SCAN\", 1]"
+    ],
+    "015 mission approach from start monitor detects actual target": [
+      true,
+      "<null>"
+    ],
+    "016 real 3D ray to monitor physical control SELECT": [
+      true,
+      "[{ \"action\": \"SELECT\", \"dist\": 1.53782832622528 }, (1.347499, -0.263499), (32.0, 32.0), (32.0, 32.0), true]"
+    ],
+    "017 one monitor LMB, same active pilot view SELECT": [
+      true,
+      "[\"SELECT\", 1]"
+    ],
+    "018 mission approach from start monitor selects active docking port": [
+      true,
+      "<null>"
+    ],
+    "019 real 3D ray to monitor physical control AUTO": [
+      true,
+      "[{ \"action\": \"AUTO\", \"dist\": 1.53782820701599 }, (1.230216, -0.263499), (31.99999, 32.0), (32.0, 32.0), true]"
+    ],
+    "020 one monitor LMB, same active pilot view AUTO": [
+      true,
+      "[\"AUTO\", 1]"
+    ],
+    "021 real monitor activated autopilot": [
+      true,
+      "<null>"
+    ],
+    "022 passed 18m toward P-04 in flight": [
+      true,
+      "17.9974994659424"
+    ],
+    "023 mechanical lock mission entry P04": [
+      true,
+      "[\"locked\", \"\", { \"state\": \"locked\", \"phase\": \"locked\", \"phase_text\": \"ЗАМОК ЗАКРЫТ\", \"mode\": \"manual\", \"mode_text\": \"РУЧНОЙ\", \"auto_step\": \"\", \"auto_step_text\": \"\", \"detected\": true, \"selected\": true, \"target_id\": \"training-01\", \"target_name\": \"Перигей П‑04\", \"locked\": true, \"reason\": \"\", \"reason_text\": \"\", \"reason_active\": false, \"ready\": false, \"safe_stop\": false, \"clearance_blocker\": \"\", \"clearance_m\": -1.0, \"range_m\": 0.0, \"axial_m\": 0.0, \"closing_mps\": 0.0, \"axial_closing_mps\": 0.0, \"radial_closing_mps\": 0.0, \"speed_mps\": 0.0, \"lateral_m\": 0.0, \"lateral_xy_m\": (0.0, 0.0), \"angle_deg\": 0.0, \"roll_deg\": 0.0, \"angular_deg_s\": 0.0, \"angular_xy_deg\": (0.0, 0.0), \"roll_correction_deg\": 0.0, \"bearing_deg\": (-47.90744, 0.49602), \"target_behind\": false, \"airlock_state\": \"closed\", \"airlock_state_text\": \"ШЛЮЗ ЗАКРЫТ\", \"pressure_ratio\": 0.0, \"event_serial\": 6, \"event_code\": \"locked\", \"events\": [{ \"serial\": 1, \"code\": \"reset\" }, { \"serial\": 2, \"code\": \"detected\" }, { \"serial\": 3, \"code\": \"selected\" }, { \"serial\": 4, \"code\": \"auto_started\" }, { \"serial\": 5, \"code\": \"capture\" }, { \"serial\": 6, \"code\": \"locked\" }] }]"
+    ],
+    "024 actual port-to-port seam matches mission entry P04": [
+      true,
+      "[0.0, 1.0]"
+    ],
+    "025 bounded mechanical capture, no active-flight teleport mission entry P04": [
+      true,
+      "[0.45081949234009, 0.0]"
+    ],
+    "026 locks prevent thrust and drift mission entry P04": [
+      true,
+      "<null>"
+    ],
+    "027 docking solver reached mechanical lock": [
+      true,
+      "<null>"
+    ],
+    "028 lock exposes station objective but grants no kit": [
+      true,
+      "{ \"phase\": \"terminal\", \"issue_count\": 0, \"spare_held\": false }"
+    ],
+    "029 real emergency cutoff before going on foot": [
+      true,
+      "[false, (0.0, 0.0)]"
+    ],
+    "030 native walk capture active": [
+      true,
+      "<null>"
+    ],
+    "031 original bridge corridor to ship lock physically reached": [
+      true,
+      "(-10.91429, -0.260172, 0.0)"
+    ],
+    "032 original bridge corridor to ship lock stands on floor": [
+      true,
+      "(-10.91429, -0.260172, 0.0)"
+    ],
+    "033 ship-side inner hatch opens physically": [
+      true,
+      "<null>"
+    ],
+    "034 inside pressure chamber physically reached": [
+      true,
+      "(-10.84093, 0.097304, 3.482752)"
+    ],
+    "035 inside pressure chamber stands on floor": [
+      true,
+      "(-10.84093, 0.097304, 3.482752)"
+    ],
+    "036 sealed inner door, automatic pressure cycle interlock": [
+      true,
+      "<null>"
+    ],
+    "037 outer hatch opened; undock blocked": [
+      true,
+      "<null>"
+    ],
+    "038 walk fixture was measured at the active V1.2 port": [
+      true,
+      "[12.0, 12.0]"
+    ],
+    "039 V1.2 custom route has measured path points": [
+      true,
+      "<null>"
+    ],
+    "040 outbound first chamber": [
+      true,
+      "[(-10.84091, 0.097841, 7.457758), 7.44]"
+    ],
+    "041 outbound connects to offset path": [
+      true,
+      "[(-11.50341, 0.097836, 7.457758), -11.47]"
+    ],
+    "042 outbound first shoulder": [
+      true,
+      "[(-11.5034, 0.09784, 8.473572), 8.48]"
+    ],
+    "043 outbound lateral sleeve": [
+      true,
+      "[(-11.72423, 0.09784, 8.473572), -11.73]"
+    ],
+    "044 outbound passes cowl in pressure sleeve": [
+      true,
+      "[(-11.72423, 0.09784, 10.81439), 10.8]"
+    ],
+    "045 outbound second shoulder": [
+      true,
+      "[(-11.5034, 0.097837, 10.81439), -11.51]"
+    ],
+    "046 outbound approaches new port": [
+      true,
+      "[(-11.50339, 0.097821, 11.69773), 11.68]"
+    ],
+    "047 outbound aligns station axis": [
+      true,
+      "[(-10.84089, 0.09784, 11.69761), -10.85]"
+    ],
+    "048 outbound passes V1.2 mating plane": [
+      true,
+      "[(-10.84089, 0.097829, 12.58092), 12.55]"
+    ],
+    "049 native module corridor physically reached": [
+      true,
+      "(-10.84008, 0.097829, 18.76395)"
+    ],
+    "050 native module corridor stands on floor": [
+      true,
+      "(-10.84008, 0.097829, 18.76395)"
+    ],
+    "051 out-of-reach terminal cannot issue": [
+      true,
+      "{ \"issue_count\": 0, \"spare_held\": false }"
+    ],
+    "052 actual technical module terminal approach physically reached": [
+      true,
+      "(-10.19881, 0.097825, 22.59736)"
+    ],
+    "053 actual technical module terminal approach stands on floor": [
+      true,
+      "(-10.19881, 0.097825, 22.59736)"
+    ],
+    "054 physical walk with true boundary crossing": [
+      true,
+      "{ \"is_traversable\": true, \"airlock_state\": \"transfer\", \"airlock_state_text\": \"ПРОХОД ОТКРЫТ\", \"pressure_ratio\": 1.0, \"phase\": \"OPEN\", \"pressure\": 1.0, \"pressure_progress\": 1.0, \"sealed\": false, \"doors_open\": true, \"passage_open\": true, \"can_undock\": false, \"can_equalize\": false, \"ship_hatch_deg\": -105.0, \"door_fraction\": 1.0, \"valid_geometry\": true, \"visits\": 1, \"zone\": \"MODULE_ROOM\", \"reason\": \"\", \"changes\": 3 }"
+    ],
+    "055 normal read and claim reach": [
+      true,
+      "1.11509907245636"
+    ],
+    "056 looking at the floor gives no kit": [
+      true,
+      "{ \"issue_count\": 0 }"
+    ],
+    "057 P04 terminal QA wall really blocks ray": [
+      true,
+      "@StaticBody3D@127:<StaticBody3D#1551254948800>"
+    ],
+    "058 P04 terminal click cannot pass through wall": [
+      true,
+      "{ \"issue_count\": 0, \"repair_count\": 0 }"
+    ],
+    "059 successful single kit enters live ship inventory": [
+      true,
+      "{ \"kit_issued\": true, \"spare_held\": true, \"fault\": true, \"issue_count\": 1, \"repair_count\": 0, \"route_unlocked\": false }"
+    ],
+    "060 issuing part did not repair the pump": [
+      true,
+      "<null>"
+    ],
+    "061 duplicate terminal LMB denied": [
+      true,
+      "{ \"issue_count\": 1, \"spare_held\": true, \"repair_count\": 0 }"
+    ],
+    "062 walk back through P04 hall physically reached": [
+      true,
+      "(-10.8312, 0.097828, 18.85205)"
+    ],
+    "063 walk back through P04 hall stands on floor": [
+      true,
+      "(-10.8312, 0.097828, 18.85205)"
+    ],
+    "064 walk fixture was measured at the active V1.2 port": [
+      true,
+      "[12.0, 12.0]"
+    ],
+    "065 V1.2 custom route has measured path points": [
+      true,
+      "<null>"
+    ],
+    "066 return crosses V1.2 mating plane": [
+      true,
+      "[(-11.00363, 0.097915, 11.31111), 11.31]"
+    ],
+    "067 return first shoulder": [
+      true,
+      "[(-11.48946, 0.09784, 11.31111), -11.46]"
+    ],
+    "068 return enters cowl bypass": [
+      true,
+      "[(-11.48946, 0.097837, 10.78112), 10.81]"
+    ],
+    "069 return maintains pressure sleeve axis": [
+      true,
+      "[(-11.75446, 0.097841, 10.78112), -11.73]"
+    ],
+    "070 return traverses cowl bypass": [
+      true,
+      "[(-11.75445, 0.097841, 8.484464), 8.5]"
+    ],
+    "071 return second shoulder": [
+      true,
+      "[(-11.44528, 0.09784, 8.484464), -11.44]"
+    ],
+    "072 return reaches ship vestibule": [
+      true,
+      "[(-11.44528, 0.09784, 7.424483), 7.44]"
+    ],
+    "073 return aligns native hatch": [
+      true,
+      "[(-10.82694, 0.097824, 7.424555), -10.86]"
+    ],
+    "074 return enters original chamber": [
+      true,
+      "[(-10.82692, 0.09782, 3.802894), 3.8]"
+    ],
+    "075 return to ship airlock physically reached": [
+      true,
+      "(-10.83789, 0.097806, 3.582334)"
+    ],
+    "076 return to ship airlock stands on floor": [
+      true,
+      "(-10.83789, 0.097806, 3.582334)"
+    ],
+    "077 real crossing back to ship": [
+      true,
+      "<null>"
+    ],
+    "078 properly resealed": [
+      true,
+      "<null>"
+    ],
+    "079 inner hatch console again physically reached": [
+      true,
+      "(-10.83996, -0.262672, 1.590062)"
+    ],
+    "080 inner hatch console again stands on floor": [
+      true,
+      "(-10.83996, -0.262672, 1.590062)"
+    ],
+    "081 inner gate accessible on return": [
+      true,
+      "<null>"
+    ],
+    "082 normal reachable corridor physically reached": [
+      true,
+      "(-10.83996, -0.26016, 0.044774)"
+    ],
+    "083 normal reachable corridor stands on floor": [
+      true,
+      "(-10.83996, -0.26016, 0.044774)"
+    ],
+    "084 physical KH2 servicing socket physically reached": [
+      true,
+      "(-7.571936, -0.262882, 0.00032)"
+    ],
+    "085 physical KH2 servicing socket stands on floor": [
+      true,
+      "(-7.571936, -0.262882, 0.00032)"
+    ],
+    "086 KH2 socket QA wall really blocks ray": [
+      true,
+      "@StaticBody3D@129:<StaticBody3D#1800950254565>"
+    ],
+    "087 KH2 socket click cannot pass through wall": [
+      true,
+      "{ \"issue_count\": 1, \"repair_count\": 0 }"
+    ],
+    "088 installed single module and unlocked next goal": [
+      true,
+      "{ \"fault\": false, \"spare_held\": false, \"issue_count\": 1, \"repair_count\": 1, \"route_unlocked\": true, \"phase\": \"complete\" }"
+    ],
+    "089 actual repair service completed": [
+      true,
+      "<null>"
+    ],
+    "090 operative pump follows actual requested power": [
+      true,
+      "true"
+    ],
+    "091 repair preserves heat, throttle and engine state": [
+      true,
+      "[33.5980856584481, 33.531075217994, false, (0.0, 0.0)]"
+    ],
+    "092 second installation is a no-op": [
+      true,
+      "{ \"repair_count\": 1, \"issue_count\": 1, \"spare_held\": false }"
+    ],
+    "093 actual next navigation marker (not just log text)": [
+      true,
+      "[\"МАЯК 07\", 1708.79956054688, true]"
+    ],
+    "094 reach pilot chair after repair physically reached": [
+      true,
+      "(-20.41395, 0.340822, -0.000107)"
+    ],
+    "095 reach pilot chair after repair stands on floor": [
+      true,
+      "(-20.41395, 0.340822, -0.000107)"
+    ],
+    "096 ready to undock without restarting engines": [
+      true,
+      "<null>"
+    ],
+    "097 real 3D ray to monitor physical control UNDOCK": [
+      true,
+      "[{ \"action\": \"UNDOCK\", \"dist\": 1.56061255931854 }, (1.113914, -0.27999), (32.0, 32.0), (32.0, 32.0), true]"
+    ],
+    "098 one monitor LMB, same active pilot view UNDOCK": [
+      true,
+      "[\"UNDOCK\", 1]"
+    ],
+    "099 repaired ship physically disconnects": [
+      true,
+      "<null>"
+    ],
+    "100 undock does not double-issue or retract repair": [
+      true,
+      "{ \"repair_count\": 1, \"issue_count\": 1, \"route_unlocked\": true }"
+    ],
+    "101 single R does not discard mission": [
+      true,
+      "{ \"repair_count\": 1, \"issue_count\": 1, \"route_unlocked\": true }"
+    ],
+    "102 explicit new run resets module, ticket and marker": [
+      true,
+      "{ \"phase\": \"approach\", \"issue_count\": 0, \"repair_count\": 0, \"route_unlocked\": false, \"fault\": true }"
+    ]
+  }
+}

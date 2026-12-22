@@ -1,0 +1,217 @@
+{
+  "continuous": {
+    "file": "mission-uninterrupted-1080p.mp4",
+    "frames": 3083,
+    "fps": 30,
+    "duration_seconds": 102.76666666666667,
+    "bytes": 35947113,
+    "sha256": "e397203f9f541b877ed0258fc156cb1629fc5b9c0c946ba55e451f51b717a339"
+  },
+  "scope": "Изолированный игровой тест, П-04 на стыковочном стенде V1.2, не полная станция.",
+  "source": "Кадры реального окна Godot из хода автоматизированного маршрута. Тест использует ввод клавиатуры и мыши; ручной плейтест владельца не подменяется.",
+  "editing": "Хронологические фрагменты одного непрерывного захвата. Без подмены сцен, постановочных камер и дорисовки. Видео без звука; аудио не проверялось.",
+  "renderer": "NVIDIA GeForce RTX 3070",
+  "rendering_method": "forward_plus",
+  "engine": "4.7.2-stable (official)",
+  "source_frames": 3083,
+  "source_fps": 30,
+  "video_frames": 1020,
+  "video_fps": 30,
+  "video_seconds": 34,
+  "video_resolution": [
+    1920,
+    1080
+  ],
+  "video_file": "mission-first-station-1080p.mp4",
+  "video_sha256": "1417820f469d1efa60b5a33959b96f92f1ec3f2a4082f1a074fc1887666bf3aa",
+  "pictures": [
+    {
+      "file": "01-start.png",
+      "sha256": "379d8be311946e3d1641ae69b32e59b2e28556106cbd8f446bcefc848f532c0d",
+      "source_frame": 5,
+      "mission": {
+        "kit_issued": false,
+        "next_range_m": -1,
+        "phase": "approach",
+        "repaired": false,
+        "route_unlocked": false,
+        "spare_held": false
+      }
+    },
+    {
+      "file": "02-approach.png",
+      "sha256": "0e7155f0e3028b791331b68e031f574d53d3a6fa0847f48f0e8999ab5908b95d",
+      "source_frame": 991,
+      "mission": {
+        "kit_issued": false,
+        "next_range_m": -1,
+        "phase": "approach",
+        "repaired": false,
+        "route_unlocked": false,
+        "spare_held": false
+      }
+    },
+    {
+      "file": "03-docked.png",
+      "sha256": "a56b701f2fbbb98707a3e6b672e4e35ea6bfd1baaa675788b7ae6d4f0e763a47",
+      "source_frame": 1375,
+      "mission": {
+        "kit_issued": false,
+        "next_range_m": -1,
+        "phase": "terminal",
+        "repaired": false,
+        "route_unlocked": false,
+        "spare_held": false
+      }
+    },
+    {
+      "file": "04-airlock.png",
+      "sha256": "2295320eb4291571c2df1f647d792266fc7bed77f9200d5da1fc79518a42da20",
+      "source_frame": 1717,
+      "mission": {
+        "kit_issued": false,
+        "next_range_m": -1,
+        "phase": "terminal",
+        "repaired": false,
+        "route_unlocked": false,
+        "spare_held": false
+      }
+    },
+    {
+      "file": "05-terminal-available.png",
+      "sha256": "59783206dac08f54a1464bd73505fc65945e389a9bfa085185d30673bf0ff3c1",
+      "source_frame": 2017,
+      "mission": {
+        "kit_issued": false,
+        "next_range_m": -1,
+        "phase": "terminal",
+        "repaired": false,
+        "route_unlocked": false,
+        "spare_held": false
+      }
+    },
+    {
+      "file": "06-terminal-issued.png",
+      "sha256": "c90bc242bde3915afafe2120ff9b57bd1fee0a8fd1cd94fb54b47e969efedd76",
+      "source_frame": 2074,
+      "mission": {
+        "kit_issued": true,
+        "next_range_m": -1,
+        "phase": "return",
+        "repaired": false,
+        "route_unlocked": false,
+        "spare_held": true
+      }
+    },
+    {
+      "file": "07-return.png",
+      "sha256": "db7ea1d6b8387966e9061fd59265f497b87a8bad57437aeed076c1f4b63d3e44",
+      "source_frame": 2179,
+      "mission": {
+        "kit_issued": true,
+        "next_range_m": -1,
+        "phase": "return",
+        "repaired": false,
+        "route_unlocked": false,
+        "spare_held": true
+      }
+    },
+    {
+      "file": "08-module-spent.png",
+      "sha256": "40daef093149a2c150bc58bd9d74750af5a3393652ed418fa5410ea26b02b28a",
+      "source_frame": 2635,
+      "mission": {
+        "kit_issued": true,
+        "next_range_m": -1,
+        "phase": "repair",
+        "repaired": false,
+        "route_unlocked": false,
+        "spare_held": true
+      }
+    },
+    {
+      "file": "09-module-installed.png",
+      "sha256": "8a94a5193abbf00a7aa9598ee97dd8cca10000a6f33044dff3451f4ca8b41e93",
+      "source_frame": 2692,
+      "mission": {
+        "kit_issued": true,
+        "next_range_m": 1708.79956054688,
+        "phase": "complete",
+        "repaired": true,
+        "route_unlocked": true,
+        "spare_held": false
+      }
+    },
+    {
+      "file": "10-next-route.png",
+      "sha256": "5068efa4d482f32a0324757f6cd72fcc7ec87567dc2ff03268c07a537bb03b41",
+      "source_frame": 2917,
+      "mission": {
+        "kit_issued": true,
+        "next_range_m": 1708.79956054688,
+        "phase": "complete",
+        "repaired": true,
+        "route_unlocked": true,
+        "spare_held": false
+      }
+    }
+  ],
+  "chapters": [
+    {
+      "title": "Неисправность охлаждения",
+      "raw_start_frame": 2,
+      "raw_end_frame": 55,
+      "video_start_frame": 0,
+      "video_end_frame": 53
+    },
+    {
+      "title": "Подлёт к П-04",
+      "raw_start_frame": 868,
+      "raw_end_frame": 1032,
+      "video_start_frame": 54,
+      "video_end_frame": 218
+    },
+    {
+      "title": "Стыковка",
+      "raw_start_frame": 1296,
+      "raw_end_frame": 1416,
+      "video_start_frame": 219,
+      "video_end_frame": 339
+    },
+    {
+      "title": "Через шлюз",
+      "raw_start_frame": 1669,
+      "raw_end_frame": 1825,
+      "video_start_frame": 340,
+      "video_end_frame": 496
+    },
+    {
+      "title": "Получение РК-042",
+      "raw_start_frame": 1968,
+      "raw_end_frame": 2140,
+      "video_start_frame": 497,
+      "video_end_frame": 669
+    },
+    {
+      "title": "Обратный переход",
+      "raw_start_frame": 2141,
+      "raw_end_frame": 2241,
+      "video_start_frame": 670,
+      "video_end_frame": 770
+    },
+    {
+      "title": "Замена модуля КХ-2",
+      "raw_start_frame": 2590,
+      "raw_end_frame": 2758,
+      "video_start_frame": 771,
+      "video_end_frame": 939
+    },
+    {
+      "title": "Следующий маршрут",
+      "raw_start_frame": 2883,
+      "raw_end_frame": 2962,
+      "video_start_frame": 940,
+      "video_end_frame": 1019
+    }
+  ]
+}

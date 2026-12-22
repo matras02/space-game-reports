@@ -1,0 +1,6 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+KH2 equal inputs, degC/s: { "native": -2.57100000000001, "fault": 0.21900000000002, "repaired": -2.57100000000001, "pump_off": 0.21900000000002, "flat_battery": 0.21900000000002 }
+DOCKING_V12_READY scenario=long
+KH2 actual walkway: (-7.51345, -0.260181, -0.000098) -> (-7.196, 0.256, -0.872)
+MISSION-KH2: 31/31 FAIL 0

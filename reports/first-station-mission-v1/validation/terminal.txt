@@ -1,0 +1,21 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+PASS aligned with real nonrotating physics frame
+PASS inactive module rejects gaze
+PASS front face direct gaze
+PASS wrong direction refused
+PASS reach enforced
+PASS rear face refused
+PASS interior corner of active face
+PASS outside face refused
+PASS intervening solid blocks use
+PASS restored after cover cleared
+PASS correct ready presentation
+PASS cassette in cradle before issue
+PASS issued screen
+PASS cradle empty after issue
+PASS duplicate click never restores stock
+PASS refusal presentation
+PASS undocking immediately makes terminal unavailable
+PASS no orphaned physics after removal
+PX04_TERMINAL_CHECKS 18/18

@@ -1,0 +1,25 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+DOCKING_V12_READY scenario=long
+FIRST_STATION_MISSION_READY scenario=long
+PASS long play entry, not close or locked
+PASS starts with real fault and no item
+PASS unrepaired navigation keeps distant beacon unavailable
+PASS seated input cannot receive goods
+PASS F2 expands journal with real engineering data
+PASS F2 collapse is non-modal
+PASS native walk capture
+PASS click in ship cannot claim
+PASS R on foot does not move or reset ship
+PASS released pointer cannot operate mission
+PASS first click only recaptures
+PASS return to chair preserves flight model
+PASS test preset cannot be invoked in running mission
+PASS single R warns without resetting
+PASS confirmed new mission rebinds ship to fault
+PASS restart clears whole mission once
+PASS synthetic component fixture prepares isolated completed route
+PASS unlocked waypoint is the actual existing visible buoy 07
+PASS shown route range matches rendered navigation geometry
+PASS confirmed restart removes old route and stale entitlement
+FIRST_STATION_RUNTIME_EDGES 20/20 failures=[]
