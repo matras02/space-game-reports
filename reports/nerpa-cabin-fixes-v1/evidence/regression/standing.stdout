@@ -1,0 +1,76 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+DOCKING_V12_READY scenario=long
+COCKPIT_ERGONOMICS_READY panels=["PFD", "NAV", "SYS", "CHART", "DOCK", "THROTTLE", "ENGINE", "LIGHTS", "NAV_KEYS", "FLIGHT_KEYS", "SYSTEM_KEYS"] grip_shapes=4
+N07_BRIDGE_READY res://scenes/nerpa_interior/bridge.tscn dock=(-18.964, 0.907, 1.935) size=(1.94, 1.09125)
+WALK (-20.86, -2.24) -> (-20.85982, 0.340831, -2.208297) floor=true contact=0
+WALK (-22.07, -2.24) -> (-22.05191, 0.340834, -2.239537) floor=true contact=0
+WALK (-22.07, -3.37) -> (-22.05662, 0.340125, -2.541658) floor=true contact=9
+WALK (-22.07, -2.24) -> (-22.06835, 0.340834, -2.276906) floor=true contact=0
+WALK (-20.86, -2.24) -> (-20.87642, 0.340827, -2.240532) floor=true contact=0
+WALK (-20.86, 0.0) -> (-20.86026, 0.340834, -0.032258) floor=true contact=0
+WALK (-20.86, 2.24) -> (-20.86006, 0.340825, 2.220243) floor=true contact=0
+WALK (-22.07, 2.24) -> (-22.0524, 0.339799, 2.239712) floor=true contact=0
+WALK (-22.07, 3.37) -> (-22.05697, 0.340123, 2.541615) floor=true contact=9
+WALK (-22.07, 2.24) -> (-22.06843, 0.340835, 2.27686) floor=true contact=0
+WALK (-20.86, 2.24) -> (-20.87648, 0.340825, 2.240502) floor=true contact=0
+WALK (-20.86, 0.0) -> (-20.8602, 0.340834, 0.032229) floor=true contact=0
+WALK (-20.46, 1.935) -> (-20.46931, 0.340825, 1.890733) floor=true contact=0
+CABIN_CLICK standing POWER picked=true dispatched=true live=true outcome=true
+CABIN_CLICK standing POWER picked=true dispatched=true live=false outcome=true
+CABIN_CLICK standing VIEW_B picked=true dispatched=true live=false outcome=true
+CABIN_CLICK standing VIEW_C picked=true dispatched=true live=false outcome=true
+CABIN_CLICK standing VIEW_A picked=true dispatched=true live=false outcome=true
+CABIN_CLICK standing SCAN picked=true dispatched=true live=false outcome=true
+CABIN_CLICK standing SELECT picked=true dispatched=true live=false outcome=true
+CABIN_CLICK standing AUTO picked=true dispatched=true live=false outcome=true
+CABIN_CLICK standing AUTO picked=true dispatched=true live=false outcome=true
+CABIN_CLICK standing CANCEL picked=true dispatched=true live=false outcome=true
+CABIN_CLICK standing CAPTURE picked=true dispatched=true live=false outcome=false
+CABIN_CLICK standing EQUALIZE picked=true dispatched=true live=false outcome=false
+CABIN_CLICK standing UNDOCK picked=true dispatched=true live=false outcome=false
+CABIN_CLICK standing ABORT picked=true dispatched=true live=false outcome=true
+CABIN_CLICK standing FOLLOW picked=true dispatched=true live=true outcome=true
+WALK (-18.964, 1.935) -> (-19.57172, 0.339977, 1.917129) floor=true contact=9
+WALK (-20.46, 1.935) -> (-20.4107, 0.340823, 1.934007) floor=true contact=0
+WALK (-19.1, 0.0) -> (-19.12222, 0.340831, 0.032818) floor=true contact=0
+WALK (-19.1, -2.36) -> (-19.10048, 0.340834, -2.307913) floor=true contact=0
+WALK (-19.1, -3.47) -> (-19.10027, 0.339728, -2.85235) floor=true contact=9
+WALK (-19.1, 0.0) -> (-19.10014, 0.340831, -0.025685) floor=true contact=0
+WALK (-16.1, 0.0) -> (-16.12209, 0.032107, -0.000192) floor=true contact=0
+WALK (-13.77, 0.0) -> (-13.80533, -0.260201, -0.000003) floor=true contact=0
+WALK (-20.84, 0.0) -> (-20.81658, 0.340834, -0.0) floor=true contact=0
+WALK (-20.46, 1.935) -> (-20.4659, 0.340668, 1.905596) floor=true contact=0
+WALK (-20.84, 0.0) -> (-20.83173, 0.340834, 0.042001) floor=true contact=0
+N07_INTERLOCK locked=true seated=true allowed=true
+CABIN_CLICK seated POWER picked=true dispatched=true live=true outcome=true
+CABIN_CLICK seated POWER picked=true dispatched=true live=false outcome=true
+CABIN_CLICK seated VIEW_B picked=true dispatched=true live=false outcome=true
+CABIN_CLICK seated VIEW_C picked=true dispatched=true live=false outcome=true
+CABIN_CLICK seated VIEW_A picked=true dispatched=true live=false outcome=true
+CABIN_CLICK seated SCAN picked=true dispatched=true live=false outcome=true
+CABIN_CLICK seated SELECT picked=true dispatched=true live=false outcome=true
+CABIN_CLICK seated AUTO picked=true dispatched=true live=false outcome=true
+CABIN_CLICK seated AUTO picked=true dispatched=true live=false outcome=true
+CABIN_CLICK seated CANCEL picked=true dispatched=true live=false outcome=true
+CABIN_CLICK seated CAPTURE picked=true dispatched=true live=false outcome=false
+CABIN_CLICK seated EQUALIZE picked=true dispatched=true live=false outcome=false
+CABIN_CLICK seated UNDOCK picked=true dispatched=true live=false outcome=false
+CABIN_CLICK seated ABORT picked=true dispatched=true live=false outcome=true
+CABIN_CLICK seated FOLLOW picked=true dispatched=true live=true outcome=true
+CABIN_CLICK view4 POWER picked=true dispatched=true live=true outcome=true
+CABIN_CLICK view4 POWER picked=true dispatched=true live=false outcome=true
+CABIN_CLICK view4 VIEW_B picked=true dispatched=true live=false outcome=true
+CABIN_CLICK view4 VIEW_C picked=true dispatched=true live=false outcome=true
+CABIN_CLICK view4 VIEW_A picked=true dispatched=true live=false outcome=true
+CABIN_CLICK view4 SCAN picked=true dispatched=true live=false outcome=true
+CABIN_CLICK view4 SELECT picked=true dispatched=true live=false outcome=true
+CABIN_CLICK view4 AUTO picked=true dispatched=true live=false outcome=true
+CABIN_CLICK view4 AUTO picked=true dispatched=true live=false outcome=true
+CABIN_CLICK view4 CANCEL picked=true dispatched=true live=false outcome=true
+CABIN_CLICK view4 CAPTURE picked=true dispatched=true live=false outcome=false
+CABIN_CLICK view4 EQUALIZE picked=true dispatched=true live=false outcome=false
+CABIN_CLICK view4 UNDOCK picked=true dispatched=true live=false outcome=false
+CABIN_CLICK view4 ABORT picked=true dispatched=true live=false outcome=true
+CABIN_CLICK view4 FOLLOW picked=true dispatched=true live=true outcome=true
+N07_WALK 252/252 m=42.6874306543032 largest_m=0.04443781077862

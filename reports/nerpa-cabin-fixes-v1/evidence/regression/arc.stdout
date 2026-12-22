@@ -1,0 +1,13 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+DOCKING_V12_READY scenario=long
+COCKPIT_ERGONOMICS_READY panels=["PFD", "NAV", "SYS", "CHART", "DOCK", "THROTTLE", "ENGINE", "LIGHTS", "NAV_KEYS", "FLIGHT_KEYS", "SYSTEM_KEYS"] grip_shapes=4
+N07_BRIDGE_READY res://scenes/nerpa_interior/bridge.tscn dock=(-18.964, 0.907, 1.935) size=(1.94, 1.09125)
+GLASS PFD radius_m=1.45499801635742 angle_deg=13.1902985720168
+GLASS NAV radius_m=1.604816198349 angle_deg=8.76333720453743
+GLASS SYS radius_m=1.60481822490692 angle_deg=8.76329237321619
+ROW ["AUTO", "TARGET", "RANGE", "SCAN"] last_in_ship=(-22.71811, 0.101323, 1.327733)
+ROW ["STBD", "CORE", "PORT", "LIMIT"] last_in_ship=(-22.10526, -0.10989, 1.072734)
+ROW ["FUEL", "COOL", "AIR", "POWER"] last_in_ship=(-22.71811, 0.101323, -1.327732)
+ROW ["CABIN", "RED", "SPOT", "DIM"] last_in_ship=(-22.10526, -0.109891, -1.072734)
+N07_ARC 137/137

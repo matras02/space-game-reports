@@ -1,0 +1,32 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+Vulkan 1.4.341 - Forward+ - Using Device #0: NVIDIA - NVIDIA GeForce RTX 3070
+
+DOCKING_V12_READY scenario=long
+COCKPIT_ERGONOMICS_READY panels=["PFD", "NAV", "SYS", "CHART", "DOCK", "THROTTLE", "ENGINE", "LIGHTS", "NAV_KEYS", "FLIGHT_KEYS", "SYSTEM_KEYS"] grip_shapes=4
+N07_BRIDGE_READY res://scenes/nerpa_interior/bridge.tscn dock=(-18.964, 0.907, 1.935) size=(1.94, 1.09125)
+PROFILE NVIDIA GeForce RTX 3070 1920x1080 4.7.2-stable (official)
+CONTEXT pilot slow_frames=22 focus=idle lens=1 lamp=false engaged=true red=false
+MEASURE 1 pilot frames=572 fps=95.27 p95_ms=16.155 peak_ms=22.876 feed=true visible=false
+CONTEXT deck slow_frames=4 focus=idle lens=1 lamp=false engaged=true red=false
+MEASURE 1 deck frames=746 fps=124.28 p95_ms=11.850 peak_ms=19.466 feed=true visible=false
+CONTEXT dock slow_frames=21 focus=idle lens=1 lamp=false engaged=true red=false
+MEASURE 1 dock frames=563 fps=93.77 p95_ms=16.434 peak_ms=19.110 feed=true visible=true
+CONTEXT chart slow_frames=5 focus=idle lens=1 lamp=false engaged=true red=false
+MEASURE 1 chart frames=637 fps=106.10 p95_ms=15.053 peak_ms=19.527 feed=true visible=true
+CONTEXT pilot slow_frames=2 focus=idle lens=1 lamp=false engaged=true red=false
+MEASURE 2 pilot frames=714 fps=118.97 p95_ms=12.384 peak_ms=18.384 feed=true visible=false
+CONTEXT deck slow_frames=1 focus=idle lens=1 lamp=false engaged=true red=false
+MEASURE 2 deck frames=741 fps=123.35 p95_ms=11.768 peak_ms=17.320 feed=true visible=false
+CONTEXT dock slow_frames=3 focus=idle lens=1 lamp=false engaged=true red=false
+MEASURE 2 dock frames=626 fps=104.29 p95_ms=15.083 peak_ms=18.013 feed=true visible=true
+CONTEXT chart slow_frames=17 focus=idle lens=1 lamp=false engaged=true red=false
+MEASURE 2 chart frames=605 fps=100.73 p95_ms=15.971 peak_ms=19.805 feed=true visible=true
+CONTEXT pilot slow_frames=1 focus=idle lens=1 lamp=false engaged=true red=false
+MEASURE 3 pilot frames=691 fps=115.04 p95_ms=12.785 peak_ms=18.324 feed=true visible=false
+CONTEXT deck slow_frames=1 focus=idle lens=1 lamp=false engaged=true red=false
+MEASURE 3 deck frames=713 fps=118.77 p95_ms=12.377 peak_ms=17.676 feed=true visible=false
+CONTEXT dock slow_frames=1 focus=idle lens=1 lamp=false engaged=true red=false
+MEASURE 3 dock frames=632 fps=105.33 p95_ms=14.510 peak_ms=17.557 feed=true visible=true
+CONTEXT chart slow_frames=0 focus=idle lens=1 lamp=false engaged=true red=false
+MEASURE 3 chart frames=639 fps=106.36 p95_ms=14.454 peak_ms=15.905 feed=true visible=true
+PROFILE_END series=12 violations=0

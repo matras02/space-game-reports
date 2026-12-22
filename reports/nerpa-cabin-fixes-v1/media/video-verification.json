@@ -1,0 +1,50 @@
+{
+  "video_fps": 30,
+  "script_frames": 1069,
+  "gameplay_assertion_failures": 0,
+  "commands_succeeded_with_image_off": true,
+  "camera_01_witnesses": [
+    {
+      "point": "7m",
+      "live_native_frame": true,
+      "camera_01_updates": 89,
+      "range_m": 6.99999904632568,
+      "sample_luminance_span": 0.88745886087418,
+      "raw_pixel_sha256": "03adf6122f30e4169555bdaba05be6d7ed1764b77eb59d67c87738e961b0b088"
+    },
+    {
+      "point": "contact",
+      "live_native_frame": true,
+      "camera_01_updates": 883,
+      "range_m": 0.0,
+      "sample_luminance_span": 0.9837474822998,
+      "raw_pixel_sha256": "80e9e53241fd6ea06f29f703375274c25fe554ab2fc061acf934aa88ac71e55a"
+    }
+  ],
+  "chapters": [
+    {
+      "frame": 0,
+      "label": "PFD; normal pilot view"
+    },
+    {
+      "frame": 194,
+      "label": "Systems: fuel pressure responds to pump, separate from cabin air"
+    },
+    {
+      "frame": 351,
+      "label": "Port side: seated shoulder turn, then approach"
+    },
+    {
+      "frame": 526,
+      "label": "Docking: separate physical keys and glass commands; power off"
+    },
+    {
+      "frame": 714,
+      "label": "Camera 01: 7 m to mechanical contact"
+    },
+    {
+      "frame": 1024,
+      "label": "Undock: physical control"
+    }
+  ]
+}

@@ -1,0 +1,717 @@
+[
+	{
+		"cam": 0,
+		"cam01_fov": 103.0,
+		"cam01_projection": 0,
+		"cam01_shift": [
+			0.0,
+			0.0
+		],
+		"dock_detected": false,
+		"dock_locked": false,
+		"dock_phase": "disconnected",
+		"dock_selected": false,
+		"dockcam_live": true,
+		"dockcam_marker_count": 0,
+		"dockcam_policy": "on",
+		"eye": [
+			-20.511999130249,
+			1.14699995517731,
+			1.93499994277954
+		],
+		"forward": [
+			0.983505070209503,
+			-0.180880531668663,
+			0.0000000429903721510527
+		],
+		"fov": 87.0,
+		"id": "04-camera-01-manual-no-target",
+		"keep_aspect": 0,
+		"nav_detected": false,
+		"nav_known": false,
+		"nav_locked": false,
+		"nav_on_screen": false,
+		"nav_range_m": 16.1717414855957,
+		"nav_selected": false,
+		"nav_status": "НЕТ СОЕДИНЕНИЯ",
+		"nav_target": "",
+		"range_m": 6.99999904632568,
+		"res": [
+			1920,
+			1080
+		],
+		"right": [
+			-0.0000000437113882867379,
+			0.0,
+			1.0
+		],
+		"thrust": "(0.0, 0.0)",
+		"up": [
+			0.180880531668663,
+			0.983505070209503,
+			0.00000000790653942317476
+		],
+		"video": true,
+		"view": 4
+	},
+	{
+		"cam": 0,
+		"cam01_fov": 103.0,
+		"cam01_projection": 0,
+		"cam01_shift": [
+			0.0,
+			0.0
+		],
+		"dock_detected": true,
+		"dock_locked": false,
+		"dock_phase": "approach",
+		"dock_selected": true,
+		"dockcam_live": true,
+		"dockcam_marker_count": 3,
+		"dockcam_policy": "on",
+		"eye": [
+			-21.9559993743896,
+			0.86599999666214,
+			0.0
+		],
+		"forward": [
+			-0.91531503200531,
+			-0.402738630771637,
+			0.0000000400096880071033
+		],
+		"fov": 118.0,
+		"id": "02-start-seat",
+		"keep_aspect": 0,
+		"nav_detected": true,
+		"nav_known": true,
+		"nav_locked": false,
+		"nav_on_screen": true,
+		"nav_range_m": 6.99999904632568,
+		"nav_selected": true,
+		"nav_status": "ПОДЛЁТ",
+		"nav_target": "Перигей П‑04",
+		"range_m": 6.99999904632568,
+		"res": [
+			1920,
+			1080
+		],
+		"right": [
+			-0.0000000437113811813106,
+			0.0,
+			-1.0
+		],
+		"thrust": "(0.0, 0.0)",
+		"up": [
+			-0.402738630771637,
+			0.91531503200531,
+			0.0000000176042611599314
+		],
+		"video": true,
+		"view": 1
+	},
+	{
+		"cam": 0,
+		"cam01_fov": 103.0,
+		"cam01_projection": 0,
+		"cam01_shift": [
+			0.0,
+			0.0
+		],
+		"dock_detected": true,
+		"dock_locked": false,
+		"dock_phase": "approach",
+		"dock_selected": true,
+		"dockcam_live": true,
+		"dockcam_marker_count": 3,
+		"dockcam_policy": "on",
+		"eye": [
+			-21.9559993743896,
+			0.934000015258789,
+			0.46000000834465
+		],
+		"forward": [
+			0.896901786327362,
+			-0.00809370540082455,
+			0.442155748605728
+		],
+		"fov": 118.0,
+		"id": "05-seat-left",
+		"keep_aspect": 0,
+		"nav_detected": true,
+		"nav_known": true,
+		"nav_locked": false,
+		"nav_on_screen": false,
+		"nav_range_m": 6.99999904632568,
+		"nav_selected": true,
+		"nav_status": "ПОДЛЁТ",
+		"nav_target": "Перигей П‑04",
+		"range_m": 6.99999904632568,
+		"res": [
+			1920,
+			1080
+		],
+		"right": [
+			-0.442170232534409,
+			0.0,
+			0.896931171417236
+		],
+		"thrust": "(0.0, 0.0)",
+		"up": [
+			0.00725949695333838,
+			0.999967277050018,
+			0.00357879558578134
+		],
+		"video": true,
+		"view": 1
+	},
+	{
+		"cam": 0,
+		"cam01_fov": 103.0,
+		"cam01_projection": 0,
+		"cam01_shift": [
+			0.0,
+			0.0
+		],
+		"dock_detected": true,
+		"dock_locked": false,
+		"dock_phase": "approach",
+		"dock_selected": true,
+		"dockcam_live": true,
+		"dockcam_marker_count": 3,
+		"dockcam_policy": "on",
+		"eye": [
+			-21.9559993743896,
+			0.86599999666214,
+			0.0
+		],
+		"forward": [
+			-0.705124139785767,
+			-0.255130380392075,
+			-0.661595404148102
+		],
+		"fov": 48.0,
+		"id": "03-systems-pressure",
+		"keep_aspect": 0,
+		"nav_detected": true,
+		"nav_known": true,
+		"nav_locked": false,
+		"nav_on_screen": false,
+		"nav_range_m": 6.99999904632568,
+		"nav_selected": true,
+		"nav_status": "ПОДЛЁТ",
+		"nav_target": "Перигей П‑04",
+		"range_m": 6.99999904632568,
+		"res": [
+			1920,
+			1080
+		],
+		"right": [
+			0.684239149093628,
+			0.0,
+			-0.729257702827454
+		],
+		"thrust": "(0.0, 0.0)",
+		"up": [
+			-0.186055794358253,
+			0.966906666755676,
+			-0.174570187926292
+		],
+		"video": true,
+		"view": 1
+	},
+	{
+		"cam": 0,
+		"cam01_fov": 103.0,
+		"cam01_projection": 0,
+		"cam01_shift": [
+			0.0,
+			0.0
+		],
+		"dock_detected": true,
+		"dock_locked": false,
+		"dock_phase": "approach",
+		"dock_selected": true,
+		"dockcam_live": true,
+		"dockcam_marker_count": 3,
+		"dockcam_policy": "on",
+		"eye": [
+			-20.7880001068115,
+			1.49800002574921,
+			-0.128000006079674
+		],
+		"forward": [
+			0.655709862709045,
+			-0.327137351036072,
+			0.680460035800934
+		],
+		"fov": 87.0,
+		"id": "05-standing-approach",
+		"keep_aspect": 0,
+		"nav_detected": true,
+		"nav_known": true,
+		"nav_locked": false,
+		"nav_on_screen": false,
+		"nav_range_m": 6.99999904632568,
+		"nav_selected": true,
+		"nav_status": "ПОДЛЁТ",
+		"nav_target": "Перигей П‑04",
+		"range_m": 6.99999904632568,
+		"res": [
+			1920,
+			1080
+		],
+		"right": [
+			-0.720081150531769,
+			0.0,
+			0.693889856338501
+		],
+		"thrust": "(0.0, 0.0)",
+		"up": [
+			0.226997271180153,
+			0.944976806640625,
+			0.235565423965454
+		],
+		"video": true,
+		"view": 5
+	},
+	{
+		"cam": 0,
+		"cam01_fov": 103.0,
+		"cam01_projection": 0,
+		"cam01_shift": [
+			0.0,
+			0.0
+		],
+		"dock_detected": true,
+		"dock_locked": false,
+		"dock_phase": "approach",
+		"dock_selected": true,
+		"dockcam_live": true,
+		"dockcam_marker_count": 3,
+		"dockcam_policy": "on",
+		"eye": [
+			-22.3099994659424,
+			1.12999999523163,
+			-1.98699998855591
+		],
+		"forward": [
+			0.722106456756592,
+			-0.116118669509888,
+			0.681966841220856
+		],
+		"fov": 93.0,
+		"id": "05-cross-cabin",
+		"keep_aspect": 0,
+		"nav_detected": true,
+		"nav_known": true,
+		"nav_locked": false,
+		"nav_on_screen": false,
+		"nav_range_m": 6.99999904632568,
+		"nav_selected": true,
+		"nav_status": "ПОДЛЁТ",
+		"nav_target": "Перигей П‑04",
+		"range_m": 6.99999904632568,
+		"res": [
+			1920,
+			1080
+		],
+		"right": [
+			-0.686611533164978,
+			0.0,
+			0.727024495601654
+		],
+		"thrust": "(0.0, 0.0)",
+		"up": [
+			0.0844211205840111,
+			0.993235349655151,
+			0.0797284170985222
+		],
+		"video": true,
+		"view": 5
+	},
+	{
+		"cam": 0,
+		"cam01_fov": 103.0,
+		"cam01_projection": 0,
+		"cam01_shift": [
+			0.0,
+			0.0
+		],
+		"dock_detected": true,
+		"dock_locked": false,
+		"dock_phase": "approach",
+		"dock_selected": true,
+		"dockcam_live": true,
+		"dockcam_marker_count": 3,
+		"dockcam_policy": "on",
+		"eye": [
+			-22.3610000610352,
+			0.41100001335144,
+			0.0
+		],
+		"forward": [
+			-0.887984991073608,
+			-0.459872454404831,
+			0.0
+		],
+		"fov": 81.0,
+		"id": "02-pilot-keys",
+		"keep_aspect": 0,
+		"nav_detected": true,
+		"nav_known": true,
+		"nav_locked": false,
+		"nav_on_screen": true,
+		"nav_range_m": 6.99999904632568,
+		"nav_selected": true,
+		"nav_status": "ПОДЛЁТ",
+		"nav_target": "Перигей П‑04",
+		"range_m": 6.99999904632568,
+		"res": [
+			1920,
+			1080
+		],
+		"right": [
+			0.0,
+			0.0,
+			-1.0
+		],
+		"thrust": "(0.0, 0.0)",
+		"up": [
+			-0.459872454404831,
+			0.887984991073608,
+			0.0
+		],
+		"video": true,
+		"view": 5
+	},
+	{
+		"cam": 0,
+		"cam01_fov": 103.0,
+		"cam01_projection": 0,
+		"cam01_shift": [
+			0.0,
+			0.0
+		],
+		"dock_detected": true,
+		"dock_locked": false,
+		"dock_phase": "approach",
+		"dock_selected": true,
+		"dockcam_live": true,
+		"dockcam_marker_count": 3,
+		"dockcam_policy": "on",
+		"eye": [
+			-22.3610000610352,
+			0.41100001335144,
+			0.0
+		],
+		"forward": [
+			-0.887984991073608,
+			-0.459872454404831,
+			0.0
+		],
+		"fov": 81.0,
+		"id": "02-pilot-keys-full",
+		"keep_aspect": 0,
+		"nav_detected": true,
+		"nav_known": true,
+		"nav_locked": false,
+		"nav_on_screen": true,
+		"nav_range_m": 6.99999904632568,
+		"nav_selected": true,
+		"nav_status": "ПОДЛЁТ",
+		"nav_target": "Перигей П‑04",
+		"range_m": 6.99999904632568,
+		"res": [
+			1920,
+			1080
+		],
+		"right": [
+			0.0,
+			0.0,
+			-1.0
+		],
+		"thrust": "(1.0, 1.0)",
+		"up": [
+			-0.459872454404831,
+			0.887984991073608,
+			0.0
+		],
+		"video": true,
+		"view": 5
+	},
+	{
+		"cam": 0,
+		"cam01_fov": 103.0,
+		"cam01_projection": 0,
+		"cam01_shift": [
+			0.0,
+			0.0
+		],
+		"dock_detected": true,
+		"dock_locked": false,
+		"dock_phase": "approach",
+		"dock_selected": true,
+		"dockcam_live": true,
+		"dockcam_marker_count": 3,
+		"dockcam_policy": "on",
+		"eye": [
+			-20.5799999237061,
+			1.07500004768372,
+			1.93499994277954
+		],
+		"forward": [
+			0.99126535654068,
+			-0.131882548332214,
+			0.0
+		],
+		"fov": 87.0,
+		"id": "01-dock-and-hardware",
+		"keep_aspect": 0,
+		"nav_detected": true,
+		"nav_known": true,
+		"nav_locked": false,
+		"nav_on_screen": false,
+		"nav_range_m": 6.99999904632568,
+		"nav_selected": true,
+		"nav_status": "ПОДЛЁТ",
+		"nav_target": "Перигей П‑04",
+		"range_m": 6.99999904632568,
+		"res": [
+			1920,
+			1080
+		],
+		"right": [
+			0.0,
+			0.0,
+			1.0
+		],
+		"thrust": "(0.0, 0.0)",
+		"up": [
+			0.131882548332214,
+			0.99126535654068,
+			0.0
+		],
+		"video": true,
+		"view": 5
+	},
+	{
+		"cam": 0,
+		"cam01_fov": 103.0,
+		"cam01_projection": 0,
+		"cam01_shift": [
+			0.0,
+			0.0
+		],
+		"dock_detected": true,
+		"dock_locked": false,
+		"dock_phase": "approach",
+		"dock_selected": true,
+		"dockcam_live": true,
+		"dockcam_marker_count": 3,
+		"dockcam_policy": "on",
+		"eye": [
+			-20.511999130249,
+			1.14699995517731,
+			1.93499994277954
+		],
+		"forward": [
+			0.983505070209503,
+			-0.180880531668663,
+			0.0000000429903721510527
+		],
+		"fov": 87.0,
+		"id": "04-camera-01-7m",
+		"keep_aspect": 0,
+		"nav_detected": true,
+		"nav_known": true,
+		"nav_locked": false,
+		"nav_on_screen": false,
+		"nav_range_m": 6.99999904632568,
+		"nav_selected": true,
+		"nav_status": "ПОДЛЁТ",
+		"nav_target": "Перигей П‑04",
+		"range_m": 6.99999904632568,
+		"res": [
+			1920,
+			1080
+		],
+		"right": [
+			-0.0000000437113882867379,
+			0.0,
+			1.0
+		],
+		"thrust": "(0.0, 0.0)",
+		"up": [
+			0.180880531668663,
+			0.983505070209503,
+			0.00000000790653942317476
+		],
+		"video": true,
+		"view": 4
+	},
+	{
+		"cam": 0,
+		"cam01_fov": 103.0,
+		"cam01_projection": 0,
+		"cam01_shift": [
+			0.0,
+			0.0
+		],
+		"dock_detected": true,
+		"dock_locked": false,
+		"dock_phase": "approach",
+		"dock_selected": true,
+		"dockcam_live": false,
+		"dockcam_marker_count": 0,
+		"dockcam_policy": "off",
+		"eye": [
+			-20.511999130249,
+			1.14699995517731,
+			1.93499994277954
+		],
+		"forward": [
+			0.983505070209503,
+			-0.180880531668663,
+			0.0000000429903721510527
+		],
+		"fov": 87.0,
+		"id": "01-live-commands-video-off",
+		"keep_aspect": 0,
+		"nav_detected": true,
+		"nav_known": true,
+		"nav_locked": false,
+		"nav_on_screen": false,
+		"nav_range_m": 6.99999904632568,
+		"nav_selected": true,
+		"nav_status": "ПОДЛЁТ",
+		"nav_target": "Перигей П‑04",
+		"range_m": 6.99999904632568,
+		"res": [
+			1920,
+			1080
+		],
+		"right": [
+			-0.0000000437113882867379,
+			0.0,
+			1.0
+		],
+		"thrust": "(0.0, 0.0)",
+		"up": [
+			0.180880531668663,
+			0.983505070209503,
+			0.00000000790653942317476
+		],
+		"video": false,
+		"view": 4
+	},
+	{
+		"cam": 0,
+		"cam01_fov": 103.0,
+		"cam01_projection": 0,
+		"cam01_shift": [
+			0.0,
+			0.0
+		],
+		"dock_detected": true,
+		"dock_locked": false,
+		"dock_phase": "capture",
+		"dock_selected": true,
+		"dockcam_live": true,
+		"dockcam_marker_count": 2,
+		"dockcam_policy": "on",
+		"eye": [
+			-20.511999130249,
+			1.14699995517731,
+			1.93499994277954
+		],
+		"forward": [
+			0.983505070209503,
+			-0.180880531668663,
+			0.0000000429903721510527
+		],
+		"fov": 87.0,
+		"id": "04-camera-01-near",
+		"keep_aspect": 0,
+		"nav_detected": true,
+		"nav_known": true,
+		"nav_locked": false,
+		"nav_on_screen": false,
+		"nav_range_m": 6.99999904632568,
+		"nav_selected": true,
+		"nav_status": "ПОДЛЁТ",
+		"nav_target": "Перигей П‑04",
+		"range_m": 0.342268943786621,
+		"res": [
+			1920,
+			1080
+		],
+		"right": [
+			-0.0000000437113882867379,
+			0.0,
+			1.0
+		],
+		"thrust": "(0.0, 0.0)",
+		"up": [
+			0.180880531668663,
+			0.983505070209503,
+			0.00000000790653942317476
+		],
+		"video": true,
+		"view": 4
+	},
+	{
+		"cam": 0,
+		"cam01_fov": 103.0,
+		"cam01_projection": 0,
+		"cam01_shift": [
+			0.0,
+			0.0
+		],
+		"dock_detected": true,
+		"dock_locked": true,
+		"dock_phase": "locked",
+		"dock_selected": true,
+		"dockcam_live": true,
+		"dockcam_marker_count": 2,
+		"dockcam_policy": "on",
+		"eye": [
+			-20.511999130249,
+			1.14699995517731,
+			1.93499994277954
+		],
+		"forward": [
+			0.983505070209503,
+			-0.180880531668663,
+			0.0000000429903721510527
+		],
+		"fov": 87.0,
+		"id": "04-camera-01-contact",
+		"keep_aspect": 0,
+		"nav_detected": true,
+		"nav_known": true,
+		"nav_locked": false,
+		"nav_on_screen": false,
+		"nav_range_m": 6.99999904632568,
+		"nav_selected": true,
+		"nav_status": "ПОДЛЁТ",
+		"nav_target": "Перигей П‑04",
+		"range_m": 0.0,
+		"res": [
+			1920,
+			1080
+		],
+		"right": [
+			-0.0000000437113882867379,
+			0.0,
+			1.0
+		],
+		"thrust": "(0.0, 0.0)",
+		"up": [
+			0.180880531668663,
+			0.983505070209503,
+			0.00000000790653942317476
+		],
+		"video": true,
+		"view": 4
+	}
+]

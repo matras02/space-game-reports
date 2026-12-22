@@ -1,0 +1,44 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+Vulkan 1.4.341 - Forward+ - Using Device #0: NVIDIA - NVIDIA GeForce RTX 3070
+
+DOCKING_V12_READY scenario=long
+COCKPIT_ERGONOMICS_READY panels=["PFD", "NAV", "SYS", "CHART", "DOCK", "THROTTLE", "ENGINE", "LIGHTS", "NAV_KEYS", "FLIGHT_KEYS", "SYSTEM_KEYS"] grip_shapes=4
+N07_BRIDGE_READY res://scenes/nerpa_interior/bridge.tscn dock=(-18.964, 0.907, 1.935) size=(1.94, 1.09125)
+PROFILE NVIDIA GeForce RTX 3070 1920x1080 4.7.2-stable (official)
+CONTEXT dark slow_frames=0 focus=idle lens=1 lamp=false engaged=true red=false
+MEASURE 1 dark frames=744 fps=123.95 p95_ms=10.304 peak_ms=11.888 feed=false visible=false
+CONTEXT alarm slow_frames=1 focus=idle lens=1 lamp=false engaged=true red=true
+MEASURE 1 alarm frames=727 fps=121.13 p95_ms=11.630 peak_ms=17.382 feed=true visible=false
+CONTEXT window slow_frames=0 focus=idle lens=1 lamp=false engaged=true red=false
+MEASURE 1 window frames=931 fps=155.15 p95_ms=9.792 peak_ms=13.777 feed=true visible=false
+CONTEXT focus slow_frames=6 focus=focused lens=1 lamp=false engaged=true red=false
+MEASURE 1 focus frames=571 fps=95.12 p95_ms=15.733 peak_ms=17.235 feed=true visible=true
+CONTEXT automatic_03 slow_frames=11 focus=idle lens=3 lamp=false engaged=true red=false
+MEASURE 1 automatic_03 frames=507 fps=84.48 p95_ms=16.227 peak_ms=19.031 feed=true visible=true
+CONTEXT seam_02 slow_frames=50 focus=idle lens=2 lamp=true engaged=true red=false
+MEASURE 1 seam_02 frames=476 fps=79.25 p95_ms=17.823 peak_ms=22.523 feed=true visible=true
+CONTEXT dark slow_frames=0 focus=idle lens=1 lamp=false engaged=true red=false
+MEASURE 2 dark frames=692 fps=115.26 p95_ms=11.598 peak_ms=14.626 feed=false visible=false
+CONTEXT alarm slow_frames=0 focus=idle lens=1 lamp=false engaged=true red=true
+MEASURE 2 alarm frames=743 fps=123.79 p95_ms=11.398 peak_ms=16.623 feed=true visible=false
+CONTEXT window slow_frames=0 focus=idle lens=1 lamp=false engaged=true red=false
+MEASURE 2 window frames=956 fps=159.33 p95_ms=9.147 peak_ms=12.962 feed=true visible=false
+CONTEXT focus slow_frames=5 focus=focused lens=1 lamp=false engaged=true red=false
+MEASURE 2 focus frames=573 fps=95.40 p95_ms=15.657 peak_ms=18.621 feed=true visible=true
+CONTEXT automatic_03 slow_frames=6 focus=idle lens=3 lamp=false engaged=true red=false
+MEASURE 2 automatic_03 frames=529 fps=88.08 p95_ms=15.983 peak_ms=17.293 feed=true visible=true
+CONTEXT seam_02 slow_frames=4 focus=idle lens=2 lamp=true engaged=true red=false
+MEASURE 2 seam_02 frames=526 fps=87.46 p95_ms=15.694 peak_ms=17.106 feed=true visible=true
+CONTEXT dark slow_frames=0 focus=idle lens=1 lamp=false engaged=true red=false
+MEASURE 3 dark frames=730 fps=121.50 p95_ms=10.685 peak_ms=13.799 feed=false visible=false
+CONTEXT alarm slow_frames=3 focus=idle lens=1 lamp=false engaged=true red=true
+MEASURE 3 alarm frames=675 fps=112.36 p95_ms=13.097 peak_ms=18.753 feed=true visible=false
+CONTEXT window slow_frames=0 focus=idle lens=1 lamp=false engaged=true red=false
+MEASURE 3 window frames=951 fps=158.44 p95_ms=9.099 peak_ms=13.414 feed=true visible=false
+CONTEXT focus slow_frames=10 focus=focused lens=1 lamp=false engaged=true red=false
+MEASURE 3 focus frames=567 fps=94.37 p95_ms=15.791 peak_ms=18.984 feed=true visible=true
+CONTEXT automatic_03 slow_frames=17 focus=idle lens=3 lamp=false engaged=true red=false
+MEASURE 3 automatic_03 frames=516 fps=85.91 p95_ms=16.262 peak_ms=20.685 feed=true visible=true
+CONTEXT seam_02 slow_frames=7 focus=idle lens=2 lamp=true engaged=true red=false
+MEASURE 3 seam_02 frames=524 fps=87.25 p95_ms=15.996 peak_ms=17.716 feed=true visible=true
+PROFILE_END series=18 violations=1

@@ -1,0 +1,24 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+DOCKING_V12_READY scenario=long
+COCKPIT_ERGONOMICS_READY panels=["PFD", "NAV", "SYS", "CHART", "DOCK", "THROTTLE", "ENGINE", "LIGHTS", "NAV_KEYS", "FLIGHT_KEYS", "SYSTEM_KEYS"] grip_shapes=4
+N07_BRIDGE_READY res://scenes/nerpa_interior/bridge.tscn dock=(-18.964, 0.907, 1.935) size=(1.94, 1.09125)
+N07_DISPLAY PFD dimensions_m=(1.2446, 0.6132) area_px2=103504.84375 corners=[(720.1714, 620.579), (1199.829, 620.579), (1184.268, 397.5546), (735.7324, 397.5547)]
+N07_DISPLAY_MASK PFD {  }
+N07_PFD_NATIVE on_glass=7/7 blocked=0
+N07_DISPLAY_BLOCKERS PFD grid=101x49 {  }
+N07_DISPLAY NAV dimensions_m=(0.889, 0.438) area_px2=122044.34765625 corners=[(170.9558, 643.6924), (693.8888, 535.2136), (652.1862, 361.6592), (63.54132, 397.4214)]
+N07_DISPLAY_MASK NAV {  }
+N07_DISPLAY_BLOCKERS NAV grid=9x7 {  }
+N07_DISPLAY SYS dimensions_m=(0.889, 0.438) area_px2=122044.234375 corners=[(1226.111, 535.2144), (1749.044, 643.6935), (1856.458, 397.4227), (1267.814, 361.6601)]
+N07_DISPLAY_MASK SYS {  }
+N07_DISPLAY_BLOCKERS SYS grid=9x7 {  }
+N07_DISPLAY_RATIO 0.84809246617483
+N07_KEYS 546/546 at 21 synchronous + 21 opposite thrust positions
+N07_DOCK_EDGE seat rays=55 blocked={  }
+N07_DOCK_EDGE view4 rays=55 blocked={  }
+N07_DOCK_EDGE dock_front rays=55 blocked={  }
+N07_DOCK_EDGE oblique_side rays=55 blocked={  }
+N07_DOCK_EDGE cross_cabin rays=55 blocked={  }
+N07_DOCK_EDGE last_step rays=55 blocked={  }
+N07_FIX_GEOMETRY 559/559

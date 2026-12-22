@@ -1,0 +1,322 @@
+[
+  {
+    "file": "registry/chart_real_refusal.png",
+    "bytes": 1342139,
+    "sha256": "addb0157bad754f3eaa3e34bcb5b832e2ef9ecb2e1a37cd8c6cc2f2e456781e1"
+  },
+  {
+    "file": "registry/dock_real_refusal.png",
+    "bytes": 2064407,
+    "sha256": "2092441f53e18299064d9fe29a1d5d25b9b58e49c4d0e2d25322aa555963f74a"
+  },
+  {
+    "file": "registry/dock_user_off.png",
+    "bytes": 2045810,
+    "sha256": "16707917103c2af8fa6da14c87c214885483537d08ddda191e54553fafb1e0ff"
+  },
+  {
+    "file": "registry/focus_chart_warning.png",
+    "bytes": 1026503,
+    "sha256": "2414e308c30ff06b41e9f0018a3ad2ac5783ae75d1b381d85b7c3ada2fb6185a"
+  },
+  {
+    "file": "registry/focus_chart.png",
+    "bytes": 1022488,
+    "sha256": "6fdfe421c30372e7f2e83cf21a28c56a6651fd7ff72b9441e3817ce0336f0aef"
+  },
+  {
+    "file": "registry/focus_dock_warning.png",
+    "bytes": 1665357,
+    "sha256": "de8a2bd8ce6b68a8837d7d5a87588aedc3352d843919af6ea6986dfe898d224b"
+  },
+  {
+    "file": "registry/focus_dock.png",
+    "bytes": 1659771,
+    "sha256": "9744ee9a507f7f6775388f4719458e13e82013d7d944fe601d952f42e2391604"
+  },
+  {
+    "file": "registry/focus_engine.png",
+    "bytes": 1515305,
+    "sha256": "d7f5f64c385b0c72cb109d2ca89645298f6f48a2ecc0eb552dba59c2dff4b7a6"
+  },
+  {
+    "file": "registry/focus_flight_keys.png",
+    "bytes": 1344626,
+    "sha256": "bfe31553a113122e565e0393ab1712547696155a0087591d40505cb69a746fae"
+  },
+  {
+    "file": "registry/focus_lights.png",
+    "bytes": 1527289,
+    "sha256": "1370457e66e0738cccd26eb34b27366b5ef4f1133c031346816a7e8be2315729"
+  },
+  {
+    "file": "registry/focus_nav_keys.png",
+    "bytes": 1496755,
+    "sha256": "62e8faab09525e4ac823f382689819428175f684cb0d662449620d516c360a7c"
+  },
+  {
+    "file": "registry/focus_nav.png",
+    "bytes": 1191374,
+    "sha256": "17ec975bf0b3ec42ff304fb6dd67e05b9798193672b554800be58fce50fd384e"
+  },
+  {
+    "file": "registry/focus_pfd.png",
+    "bytes": 1150807,
+    "sha256": "070e247f7df382837bd911969cffcd75c377166b2c9c548e03ca2ae2d589ab55"
+  },
+  {
+    "file": "registry/focus_sys_details.png",
+    "bytes": 855892,
+    "sha256": "14e67fafb38e44552c73c0004db5cc76d454d167b13fd9ea07d125254ebc0f1c"
+  },
+  {
+    "file": "registry/focus_sys_warning.png",
+    "bytes": 1112497,
+    "sha256": "9bbeb904e3160c906ca35fa8946fec3d945549c1fa256a9f6b6f90fda69eb06a"
+  },
+  {
+    "file": "registry/focus_sys.png",
+    "bytes": 1056732,
+    "sha256": "96f770bef1a678de8679a46a77268e5d7d9608be2b1b54a6726c02ccd1ceb53c"
+  },
+  {
+    "file": "registry/focus_system_keys.png",
+    "bytes": 1182087,
+    "sha256": "90dd8ea373070a8e116a864f1c6ede03fb462c48071b56672f9b925f21611b7c"
+  },
+  {
+    "file": "registry/focus_throttle.png",
+    "bytes": 1658627,
+    "sha256": "44f386b823938252c307658dfb6eeea8b8ea04d75efa5b57991133fa44c46125"
+  },
+  {
+    "file": "registry/legacy_chart4.png",
+    "bytes": 1340209,
+    "sha256": "7eb04bb646717096823f226bf2eea8c7935f92ed19381bd8f3d00c065018fb5b"
+  },
+  {
+    "file": "registry/legacy_view2.png",
+    "bytes": 2312240,
+    "sha256": "0eff3a8632c883b2e00d910c5481268ff89b4fb3268e520a67b167b2a7dc3438"
+  },
+  {
+    "file": "registry/nav_rear.png",
+    "bytes": 2230887,
+    "sha256": "fad79839a44ad415c1f22e04ad341a80dd0b0e1a462f3ee458de616fd0b08d8e"
+  },
+  {
+    "file": "registry/neutral_view1.png",
+    "bytes": 2071515,
+    "sha256": "85a882509b76a9b1fe1f3f1a8be134dfba1aed535586e9c36bced0dc87d3e5c8"
+  },
+  {
+    "file": "registry/normal_dock.png",
+    "bytes": 2062997,
+    "sha256": "574597022a46c1c6a04ed430f271d545fed34935177015892a7cf3a1e40592c0"
+  },
+  {
+    "file": "registry/normal_flight_keys.png",
+    "bytes": 2173405,
+    "sha256": "1a9ac2c7cb3e82bb4f7cbc211006be9ed8045dab96d7cfa2bd435a52a2743d98"
+  },
+  {
+    "file": "registry/normal_left.png",
+    "bytes": 2196773,
+    "sha256": "b5f3d4a2a527e8acc934f1017f793386db0772efd4bcc9d9a72ede6ce4ef4685"
+  },
+  {
+    "file": "registry/normal_lower.png",
+    "bytes": 2234554,
+    "sha256": "1f308ffaf12e2d5490737a9a44501710da99a54382bafde7b4620513cffdba0c"
+  },
+  {
+    "file": "registry/normal_move.png",
+    "bytes": 2277938,
+    "sha256": "34640295c9b56ecae9431cae751c643d026943ab41d147ac6876264e2922b55f"
+  },
+  {
+    "file": "registry/normal_nav.png",
+    "bytes": 2210922,
+    "sha256": "effe0aa7247134b270c692bad1f804e8d1d3ac8341a143e8f997e0bc8c3c9714"
+  },
+  {
+    "file": "registry/normal_pfd.png",
+    "bytes": 2039688,
+    "sha256": "973d8d302f9bd07f101113fdf1e46aae2aba827f0365cb3c8a52618a4b57b11d"
+  },
+  {
+    "file": "registry/normal_right.png",
+    "bytes": 2060827,
+    "sha256": "8252423f4ba1632209e8061389a20d0cf3018ffd0c140586c2abc7240609b94e"
+  },
+  {
+    "file": "registry/normal_steer.png",
+    "bytes": 2232622,
+    "sha256": "c5af055c6ff1f666967b1d7d08ba6ad1f9315c42a10c1e779ee9de0a6ecec386"
+  },
+  {
+    "file": "registry/normal_sys.png",
+    "bytes": 2025594,
+    "sha256": "4086cfcc82dfcdf71442c2875b6e48cd962e2d0b73b125400b5b967d89d2dbaf"
+  },
+  {
+    "file": "registry/normal_system_keys.png",
+    "bytes": 2124031,
+    "sha256": "1fa7654d80c7d98d3f1c828b7a41bf8f93d7c21d645affa1443b63f29d0720ed"
+  },
+  {
+    "file": "registry/owner_left_dock.png",
+    "bytes": 2201330,
+    "sha256": "4a1de683452e33c9853f9ab090064683c533e6315888a09f228716e195cf0001"
+  },
+  {
+    "file": "registry/owner_right_low.png",
+    "bytes": 2135333,
+    "sha256": "e7d71ff500670c24a77f235bbb546390678e075e57ba9265d6219f973946da6d"
+  },
+  {
+    "file": "registry/sys_details.png",
+    "bytes": 2031437,
+    "sha256": "57d97bdb0f754125472bb1ba3b5b7f7f9d0311e3f68dbe6dd6bfb921cc302fc1"
+  },
+  {
+    "file": "registry/sys_live_warning.png",
+    "bytes": 2029050,
+    "sha256": "b181a30c721cd9423a568dfc5b24ae2053ab2afcba5df9ce08f9b7e85b204a5a"
+  },
+  {
+    "file": "focus/after-chart-focus.png",
+    "bytes": 1023568,
+    "sha256": "1fbfe952a4dbe2cbf513bb7100fd880e8476600d28235e0c72e3f752de2e3edf"
+  },
+  {
+    "file": "focus/after-chart-normal.png",
+    "bytes": 1340664,
+    "sha256": "96ce323d07c4f462d9769734ce2745db59c2e4fbeabd0790ff2493e9878996b1"
+  },
+  {
+    "file": "focus/after-dock-focus.png",
+    "bytes": 1659903,
+    "sha256": "fefc2ef8f36404a0200d3e3dbad83ac0dd8c5ae3594f3166433484064f908cbb"
+  },
+  {
+    "file": "focus/after-dock-normal.png",
+    "bytes": 2019990,
+    "sha256": "1f7f9840fe1845ab8b4103be60fc0aa6e4857c9f859655dde469ed675bc0e8ea"
+  },
+  {
+    "file": "focus/after-engine-focus.png",
+    "bytes": 1518559,
+    "sha256": "d6c8dceed485bd39ce4f4e4b6b269a8890e52c14881370504cf2c984e1d260d7"
+  },
+  {
+    "file": "focus/after-engine-normal.png",
+    "bytes": 2341049,
+    "sha256": "e9f905ec8afbfd6c3666a977c5a4a1f8ca9a211b71af3d306accc2afe8042982"
+  },
+  {
+    "file": "focus/after-flight_keys-focus.png",
+    "bytes": 1344626,
+    "sha256": "bfe31553a113122e565e0393ab1712547696155a0087591d40505cb69a746fae"
+  },
+  {
+    "file": "focus/after-flight_keys-normal.png",
+    "bytes": 2191743,
+    "sha256": "decc1afdaa10161973719d5d264b5fac92b71f9ac73fa46cde1c2c1d339d04ec"
+  },
+  {
+    "file": "focus/after-flight-keys-focus-high-throttle.png",
+    "bytes": 1608002,
+    "sha256": "bd9c5b30001f302129cf928cf9c1502ac7fee113eb18b5760d304538ea52c9a4"
+  },
+  {
+    "file": "focus/after-lights-focus.png",
+    "bytes": 1527295,
+    "sha256": "2a4e2e320865dc9c26f7cd89302dfa928e1f17b03bda18241e8d8431cf53f9e6"
+  },
+  {
+    "file": "focus/after-lights-normal.png",
+    "bytes": 2270768,
+    "sha256": "0770c98c4c6553ddb922c9712a3c237b55f4825e9dc25ea8324a3b64e5b5173f"
+  },
+  {
+    "file": "focus/after-nav_keys-focus.png",
+    "bytes": 1496755,
+    "sha256": "62e8faab09525e4ac823f382689819428175f684cb0d662449620d516c360a7c"
+  },
+  {
+    "file": "focus/after-nav_keys-normal.png",
+    "bytes": 2249416,
+    "sha256": "7901db1c26f3bbe4cc43a57c09b9278eacaecd26b6f363ba104590a3c90373a8"
+  },
+  {
+    "file": "focus/after-nav-focus.png",
+    "bytes": 1103551,
+    "sha256": "d731cc968d181c227e612a86416f0455731d207a3b60daaccdd968cc4cd97b26"
+  },
+  {
+    "file": "focus/after-nav-normal.png",
+    "bytes": 2194973,
+    "sha256": "d87aa4a30604e5b44a68debf8637a5c55670513e98f9f47fb81633dcb111f6d6"
+  },
+  {
+    "file": "focus/after-nav-rear-live.png",
+    "bytes": 2312273,
+    "sha256": "4f4f45194d70f4c5d5a1a8fb1e1244dc5e622e0c37b617e58def356518eecb2b"
+  },
+  {
+    "file": "focus/after-neutral.png",
+    "bytes": 2053211,
+    "sha256": "7d01f9d5b8b22b5bc10dca9d98f3fbfcdf20d815b05c2850b75540985c3748d3"
+  },
+  {
+    "file": "focus/after-owner-left-locked-c.png",
+    "bytes": 2067621,
+    "sha256": "3e17a297e7d0abd6dbee342a9371012824c2f001539a8fb04b3461e2e819ec01"
+  },
+  {
+    "file": "focus/after-owner-right.png",
+    "bytes": 2048260,
+    "sha256": "3ee64b72da171cffad0b557f1d24002e294acc7b4fcf276791a73008ec367409"
+  },
+  {
+    "file": "focus/after-pfd-focus.png",
+    "bytes": 1150807,
+    "sha256": "070e247f7df382837bd911969cffcd75c377166b2c9c548e03ca2ae2d589ab55"
+  },
+  {
+    "file": "focus/after-pfd-normal.png",
+    "bytes": 2064400,
+    "sha256": "40174cc153b4c561d55810fdc92a94f9cb0c32649a75eed423b5eb8fa63d8b72"
+  },
+  {
+    "file": "focus/after-sys-focus.png",
+    "bytes": 1057755,
+    "sha256": "597b8c61f074e8c5d4b4e1a66e1eaee63716b1454d4b674967518fad57948749"
+  },
+  {
+    "file": "focus/after-sys-normal.png",
+    "bytes": 1993346,
+    "sha256": "00c05e756fc72743092a1f5f31a45a1daad761bf3ab6986ed2a888ef20a371d4"
+  },
+  {
+    "file": "focus/after-system_keys-focus.png",
+    "bytes": 1182087,
+    "sha256": "90dd8ea373070a8e116a864f1c6ede03fb462c48071b56672f9b925f21611b7c"
+  },
+  {
+    "file": "focus/after-system_keys-normal.png",
+    "bytes": 2138351,
+    "sha256": "aa051092e7399e53b89bf83bf3f3bb4201a043667298f2d7b8927d452d284a22"
+  },
+  {
+    "file": "focus/after-throttle-focus.png",
+    "bytes": 1658627,
+    "sha256": "44f386b823938252c307658dfb6eeea8b8ea04d75efa5b57991133fa44c46125"
+  },
+  {
+    "file": "focus/after-throttle-normal.png",
+    "bytes": 2392518,
+    "sha256": "bb21d4b9d9a3ae45567e7f60d339fc466719b1182aeb718134dc0925fea9b919"
+  }
+]

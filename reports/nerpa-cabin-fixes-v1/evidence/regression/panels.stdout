@@ -1,0 +1,79 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+CABINET_NODE name=DockMonitorCase class=MeshInstance3D parent=НЕРПА   _   07 index=7
+CABINET_NODE name=StaticBody3D class=StaticBody3D parent=DockMonitorCase index=0
+CABINET_NODE name=CollisionShape3D class=CollisionShape3D parent=StaticBody3D index=0
+CABINET_NODE name=DockMonitorMount class=MeshInstance3D parent=НЕРПА   _   07 index=8
+CABINET_NODE name=StaticBody3D class=StaticBody3D parent=DockMonitorMount index=0
+CABINET_NODE name=CollisionShape3D class=CollisionShape3D parent=StaticBody3D index=0
+PASS candidate imported 
+DOCKING_V12_READY scenario=long
+PASS legacy exact native scene 
+PASS legacy original physical glass raster 
+PASS legacy original scripts no ergonomic opt-in 
+PASS legacy action coordinates not changed 
+PASS legacy preserves original rear texture swap 
+ENTRY res://scenes/nerpa_interior/bridge.tscn
+DOCKING_V12_READY scenario=long
+COCKPIT_ERGONOMICS_READY panels=["PFD", "NAV", "SYS", "CHART", "DOCK", "THROTTLE", "ENGINE", "LIGHTS", "NAV_KEYS", "FLIGHT_KEYS", "SYSTEM_KEYS"] grip_shapes=4
+N07_BRIDGE_READY res://scenes/nerpa_interior/bridge.tscn dock=(-18.964, 0.907, 1.935) size=(1.94, 1.09125)
+PASS ergonomics exact native scene and input registry 
+PASS native instruments opted per scene 
+PASS two visible cabinet pieces have exact fixed-deck colliders 
+PASS real retained camera/video settings 
+PASS high resolution is only 2D glass 
+PASS instrument rasters and actual shared CHART compositor 
+PASS only real v12 optics remain 
+PASS glass centre is blank/focusable 
+PASS docking monitor logical painted key SCAN 
+PASS standby policy SCAN 
+PASS chart same command SCAN 
+PASS docking monitor logical painted key SELECT 
+PASS standby policy SELECT 
+PASS chart same command SELECT 
+PASS docking monitor logical painted key AUTO 
+PASS standby policy AUTO 
+PASS chart same command AUTO 
+PASS docking monitor logical painted key EQUALIZE 
+PASS standby policy EQUALIZE 
+PASS chart same command EQUALIZE 
+PASS exactly one painted physical or glass control: POWER 
+PASS exactly one painted physical or glass control: FOLLOW 
+PASS exactly one painted physical or glass control: VIEW_A 
+PASS exactly one painted physical or glass control: VIEW_B 
+PASS exactly one painted physical or glass control: VIEW_C 
+PASS exactly one painted physical or glass control: CAPTURE 
+PASS exactly one painted physical or glass control: CANCEL 
+PASS exactly one painted physical or glass control: ABORT 
+PASS exactly one painted physical or glass control: UNDOCK 
+PASS exactly one painted physical or glass control: SCAN 
+PASS exactly one painted physical or glass control: SELECT 
+PASS exactly one painted physical or glass control: AUTO 
+PASS exactly one painted physical or glass control: EQUALIZE 
+PASS no phantom removed control PREV 
+PASS no phantom removed control NEXT 
+PASS native PFD and SYS deliberate softkeys 
+PASS readout pixel regions present 
+PASS hardware POWER turns single live feed on 
+PASS real camera live button VIEW_A 
+PASS camera pose remains on exact physical marker VIEW_A 
+PASS real camera live button VIEW_B 
+PASS camera pose remains on exact physical marker VIEW_B 
+PASS real camera live button VIEW_C 
+PASS camera pose remains on exact physical marker VIEW_C 
+PASS pilot camera preserved when camera buttons pressed 
+PASS forced OFF, painted command remains live without image 
+PASS standby fixed off large phase mirrors actual toggle 
+PASS actual repeatable close preset 
+PASS automatic wait state uses no fake selection 
+PASS live unselected large search phase 
+PASS actual detected phase in monitor glass 
+PASS actual chosen phase in monitor glass 
+PASS actual auto pilot short phase 
+PASS actual abort short phase and detailed refusal preserved 
+PASS confirmed actual ready data large phase ready
+PASS actual latch closure and large lock phase locked
+PASS NAV rear live texture remains on instrument canvas 
+PASS NAV rear softkeys still explicitly painted 
+PASS NAV real chart entry not fake proxy 
+ERGONOMIC_PANEL_ASSERTIONS 65/65

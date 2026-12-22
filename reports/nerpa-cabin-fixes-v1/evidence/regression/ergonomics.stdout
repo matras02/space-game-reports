@@ -1,0 +1,664 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+Vulkan 1.4.341 - Forward+ - Using Device #0: NVIDIA - NVIDIA GeForce RTX 3070
+
+ENTRY res://scenes/nerpa_interior/bridge.tscn
+DOCKING_V12_READY scenario=long
+COCKPIT_ERGONOMICS_READY panels=["PFD", "NAV", "SYS", "CHART", "DOCK", "THROTTLE", "ENGINE", "LIGHTS", "NAV_KEYS", "FLIGHT_KEYS", "SYSTEM_KEYS"] grip_shapes=4
+N07_BRIDGE_READY res://scenes/nerpa_interior/bridge.tscn dock=(-18.964, 0.907, 1.935) size=(1.94, 1.09125)
+[OK] native gameplay begins with the original pilot Camera3D res://scenes/nerpa_interior/bridge.tscn
+[OK] declared repeatable preset close <null>
+[OK] production Vulkan viewport 1920x1080 NVIDIA GeForce RTX 3070
+[OK] all 11 actual focus areas registered ["PFD", "NAV", "SYS", "CHART", "DOCK", "THROTTLE", "ENGINE", "LIGHTS", "NAV_KEYS", "FLIGHT_KEYS", "SYSTEM_KEYS"]
+[OK] actual native frame after-neutral.png <null>
+[OK] actual native frame after-owner-right.png <null>
+[OK] PFD physically reachable labelled glass or panel frame with a blank face <null>
+[OK] actual native frame after-pfd-normal.png <null>
+[OK] PFD first physical blank-face LMB begins focus entering
+[OK] PFD face LMB dispatches no stock or docking actuator <null>
+[OK] PFD enter from 1 0.30–0.50s without a snap [26, 0.43333333333333, "focused"]
+[OK] PFD enter from 1 unchanged active native camera instance <null>
+[OK] PFD enter from 1 continuous scene-safe camera movement [0.02993036620319, 0.01461597904563, true]
+[OK] PFD enlarges physical surface, not HUD [118.0, 66.2628936767578]
+[OK] PFD real entry not silently truncated by geometry 0
+[OK] PFD continuous actual simulation without pause/reload 0.46666666666667
+[OK] actual native frame after-pfd-focus.png <null>
+[OK] PFD blank physical surface still clickable after approach <null>
+[OK] PFD same begins native return exiting
+[OK] PFD returned with same 0.30–0.50s without a snap [25, 0.41666666666667, "idle"]
+[OK] PFD returned with same unchanged active native camera instance <null>
+[OK] PFD returned with same continuous scene-safe camera movement [0.02993036620319, 0.01096194144338, true]
+[OK] PFD exact prior native view restored [0.0, 0.0, 118.0, 118.0]
+[OK] PFD physically reachable labelled glass or panel frame with a blank face <null>
+[OK] PFD first physical blank-face LMB begins focus entering
+[OK] PFD face LMB dispatches no stock or docking actuator <null>
+[OK] PFD enter from 1 0.30–0.50s without a snap [25, 0.41666666666667, "focused"]
+[OK] PFD enter from 1 unchanged active native camera instance <null>
+[OK] PFD enter from 1 continuous scene-safe camera movement [0.02993036620319, 0.01461597904563, true]
+[OK] PFD enlarges physical surface, not HUD [118.0, 66.2628936767578]
+[OK] PFD real entry not silently truncated by geometry 0
+[OK] PFD continuous actual simulation without pause/reload 0.41666666666667
+[OK] PFD actual deliberate native propulsion works during focus 0.07041549682617
+[OK] PFD esc begins native return exiting
+[OK] PFD returned with esc 0.30–0.50s without a snap [25, 0.41666666666667, "idle"]
+[OK] PFD returned with esc unchanged active native camera instance <null>
+[OK] PFD returned with esc continuous scene-safe camera movement [0.02993036620319, 0.01461597904563, true]
+[OK] PFD exact prior native view restored [0.0, 0.0, 118.0, 118.0]
+[OK] NAV physically reachable labelled glass or panel frame with a blank face <null>
+[OK] actual native frame after-nav-normal.png <null>
+[OK] NAV first physical blank-face LMB begins focus entering
+[OK] NAV face LMB dispatches no stock or docking actuator <null>
+[OK] NAV enter from 1 0.30–0.50s without a snap [26, 0.43333333333333, "focused"]
+[OK] NAV enter from 1 unchanged active native camera instance <null>
+[OK] NAV enter from 1 continuous scene-safe camera movement [0.02993050590158, 0.0059402063489, true]
+[OK] NAV enlarges physical surface, not HUD [118.0, 50.176342010498]
+[OK] NAV real entry not silently truncated by geometry 0
+[OK] NAV continuous actual simulation without pause/reload 0.46666666666667
+[OK] actual native frame after-nav-focus.png <null>
+[OK] NAV blank physical surface still clickable after approach <null>
+[OK] NAV same begins native return exiting
+[OK] NAV returned with same 0.30–0.50s without a snap [25, 0.41666666666667, "idle"]
+[OK] NAV returned with same unchanged active native camera instance <null>
+[OK] NAV returned with same continuous scene-safe camera movement [0.02993049658835, 0.00267442734912, true]
+[OK] NAV exact prior native view restored [0.0, 0.0, 118.0, 118.0]
+[OK] NAV physically reachable labelled glass or panel frame with a blank face <null>
+[OK] NAV first physical blank-face LMB begins focus entering
+[OK] NAV face LMB dispatches no stock or docking actuator <null>
+[OK] NAV enter from 1 0.30–0.50s without a snap [25, 0.41666666666667, "focused"]
+[OK] NAV enter from 1 unchanged active native camera instance <null>
+[OK] NAV enter from 1 continuous scene-safe camera movement [0.02993050590158, 0.0059402063489, true]
+[OK] NAV enlarges physical surface, not HUD [118.0, 50.176342010498]
+[OK] NAV real entry not silently truncated by geometry 0
+[OK] NAV continuous actual simulation without pause/reload 0.41666666666667
+[OK] NAV esc begins native return exiting
+[OK] NAV returned with esc 0.30–0.50s without a snap [25, 0.41666666666667, "idle"]
+[OK] NAV returned with esc unchanged active native camera instance <null>
+[OK] NAV returned with esc continuous scene-safe camera movement [0.02993049658835, 0.0059402063489, true]
+[OK] NAV exact prior native view restored [0.0, 0.0, 118.0, 118.0]
+[OK] SYS physically reachable labelled glass or panel frame with a blank face <null>
+[OK] actual native frame after-sys-normal.png <null>
+[OK] SYS first physical blank-face LMB begins focus entering
+[OK] SYS face LMB dispatches no stock or docking actuator <null>
+[OK] SYS enter from 1 0.30–0.50s without a snap [26, 0.43333333333333, "focused"]
+[OK] SYS enter from 1 unchanged active native camera instance <null>
+[OK] SYS enter from 1 continuous scene-safe camera movement [0.02993171848357, 0.00258374214172, true]
+[OK] SYS enlarges physical surface, not HUD [118.0, 50.1762657165527]
+[OK] SYS real entry not silently truncated by geometry 0
+[OK] SYS continuous actual simulation without pause/reload 0.46666666666667
+[OK] actual native frame after-sys-focus.png <null>
+[OK] SYS blank physical surface still clickable after approach <null>
+[OK] SYS same begins native return exiting
+[OK] SYS returned with same 0.30–0.50s without a snap [25, 0.41666666666667, "idle"]
+[OK] SYS returned with same unchanged active native camera instance <null>
+[OK] SYS returned with same continuous scene-safe camera movement [0.0299317073077, 0.00431238673627, true]
+[OK] SYS exact prior native view restored [0.0, 0.0, 118.0, 118.0]
+[OK] SYS physically reachable labelled glass or panel frame with a blank face <null>
+[OK] SYS first physical blank-face LMB begins focus entering
+[OK] SYS face LMB dispatches no stock or docking actuator <null>
+[OK] SYS enter from 1 0.30–0.50s without a snap [25, 0.41666666666667, "focused"]
+[OK] SYS enter from 1 unchanged active native camera instance <null>
+[OK] SYS enter from 1 continuous scene-safe camera movement [0.02993171848357, 0.00258374214172, true]
+[OK] SYS enlarges physical surface, not HUD [118.0, 50.1762657165527]
+[OK] SYS real entry not silently truncated by geometry 0
+[OK] SYS continuous actual simulation without pause/reload 0.41666666666667
+[OK] SYS esc begins native return exiting
+[OK] SYS returned with esc 0.30–0.50s without a snap [25, 0.41666666666667, "idle"]
+[OK] SYS returned with esc unchanged active native camera instance <null>
+[OK] SYS returned with esc continuous scene-safe camera movement [0.0299317073077, 0.00258374214172, true]
+[OK] SYS exact prior native view restored [0.0, 0.0, 118.0, 118.0]
+[OK] declared repeatable preset close <null>
+[OK] actual native point/ray selects monitor command POWER { "action": "POWER", "kind": "action", "panel": "DOCK" }
+[OK] one native LMB, same playing camera for actual POWER ["POWER", 1]
+[OK] actual native point/ray selects monitor command SCAN { "action": "SCAN", "kind": "action", "panel": "DOCK" }
+[OK] one native LMB, same playing camera for actual SCAN ["SCAN", 1]
+[OK] live production monitor for normal and focused frame monitor detects actual target <null>
+[OK] actual native point/ray selects monitor command SELECT { "action": "SELECT", "kind": "action", "panel": "DOCK" }
+[OK] one native LMB, same playing camera for actual SELECT ["SELECT", 1]
+[OK] live production monitor for normal and focused frame monitor selects active docking port <null>
+[OK] actual native point/ray selects monitor command VIEW_A { "action": "VIEW_A", "kind": "action", "panel": "DOCK" }
+[OK] one native LMB, same playing camera for actual VIEW_A ["VIEW_A", 1]
+[OK] DOCK physically reachable labelled glass or panel frame with a blank face <null>
+[OK] actual native frame after-dock-normal.png <null>
+[OK] DOCK first physical blank-face LMB begins focus entering
+[OK] DOCK face LMB dispatches no stock or docking actuator <null>
+[OK] DOCK enter from 1 0.30–0.50s without a snap [26, 0.43333333333333, "focused"]
+[OK] DOCK enter from 1 unchanged active native camera instance <null>
+[OK] DOCK enter from 1 continuous scene-safe camera movement [0.02993070706725, 0.00458048796281, true]
+[OK] DOCK enlarges physical surface, not HUD [118.0, 61.008171081543]
+[OK] DOCK real entry not silently truncated by geometry 0
+[OK] DOCK continuous actual simulation without pause/reload 0.46666666666667
+[OK] actual native frame after-dock-focus.png <null>
+[OK] DOCK blank physical surface still clickable after approach <null>
+[OK] DOCK same begins native return exiting
+[OK] DOCK returned with same 0.30–0.50s without a snap [25, 0.41666666666667, "idle"]
+[OK] DOCK returned with same unchanged active native camera instance <null>
+[OK] DOCK returned with same continuous scene-safe camera movement [0.02993070706725, 0.00468343356624, true]
+[OK] DOCK exact prior native view restored [0.0, 0.00069053395418, 118.0, 118.0]
+[OK] DOCK physically reachable labelled glass or panel frame with a blank face <null>
+[OK] DOCK first physical blank-face LMB begins focus entering
+[OK] DOCK face LMB dispatches no stock or docking actuator <null>
+[OK] DOCK enter from 1 0.30–0.50s without a snap [25, 0.41666666666667, "focused"]
+[OK] DOCK enter from 1 unchanged active native camera instance <null>
+[OK] DOCK enter from 1 continuous scene-safe camera movement [0.02993070706725, 0.00458048796281, true]
+[OK] DOCK enlarges physical surface, not HUD [118.0, 61.008171081543]
+[OK] DOCK real entry not silently truncated by geometry 0
+[OK] DOCK continuous actual simulation without pause/reload 0.41666666666667
+[OK] DOCK esc begins native return exiting
+[OK] DOCK returned with esc 0.30–0.50s without a snap [25, 0.41666666666667, "idle"]
+[OK] DOCK returned with esc unchanged active native camera instance <null>
+[OK] DOCK returned with esc continuous scene-safe camera movement [0.02993070706725, 0.00458048796281, true]
+[OK] DOCK exact prior native view restored [0.0, 0.00069053395418, 118.0, 118.0]
+[OK] CHART physically reachable labelled glass or panel frame with a blank face <null>
+[OK] actual native frame after-chart-normal.png <null>
+[OK] CHART first physical blank-face LMB begins focus entering
+[OK] CHART face LMB dispatches no stock or docking actuator <null>
+[OK] CHART enter from 4 0.30–0.50s without a snap [26, 0.43333333333333, "focused"]
+[OK] CHART enter from 4 unchanged active native camera instance <null>
+[OK] CHART enter from 4 continuous scene-safe camera movement [0.00812231190503, 0.00258374214172, true]
+[OK] CHART enlarges physical surface, not HUD [87.0, 68.3193893432617]
+[OK] CHART real entry not silently truncated by geometry 0
+[OK] CHART continuous actual simulation without pause/reload 0.46666666666667
+[OK] actual native frame after-chart-focus.png <null>
+[OK] CHART blank physical surface still clickable after approach <null>
+[OK] CHART same begins native return exiting
+[OK] CHART returned with same 0.30–0.50s without a snap [25, 0.41666666666667, "idle"]
+[OK] CHART returned with same unchanged active native camera instance <null>
+[OK] CHART returned with same continuous scene-safe camera movement [0.00812231190503, 0.00258374214172, true]
+[OK] CHART exact prior native view restored [0.0, 0.0, 87.0, 87.0]
+[OK] CHART physically reachable labelled glass or panel frame with a blank face <null>
+[OK] CHART first physical blank-face LMB begins focus entering
+[OK] CHART face LMB dispatches no stock or docking actuator <null>
+[OK] CHART enter from 4 0.30–0.50s without a snap [25, 0.41666666666667, "focused"]
+[OK] CHART enter from 4 unchanged active native camera instance <null>
+[OK] CHART enter from 4 continuous scene-safe camera movement [0.00812231190503, 0.00258374214172, true]
+[OK] CHART enlarges physical surface, not HUD [87.0, 68.3193893432617]
+[OK] CHART real entry not silently truncated by geometry 0
+[OK] CHART continuous actual simulation without pause/reload 0.41666666666667
+[OK] CHART esc begins native return exiting
+[OK] CHART returned with esc 0.30–0.50s without a snap [25, 0.41666666666667, "idle"]
+[OK] CHART returned with esc unchanged active native camera instance <null>
+[OK] CHART returned with esc continuous scene-safe camera movement [0.00812231190503, 0.00258374214172, true]
+[OK] CHART exact prior native view restored [0.0, 0.0, 87.0, 87.0]
+[OK] THROTTLE physically reachable labelled glass or panel frame with a blank face <null>
+[OK] actual native frame after-throttle-normal.png <null>
+[OK] THROTTLE first physical blank-face LMB begins focus entering
+[OK] THROTTLE face LMB dispatches no stock or docking actuator <null>
+[OK] THROTTLE enter from 1 0.30–0.50s without a snap [26, 0.43333333333333, "focused"]
+[OK] THROTTLE enter from 1 unchanged active native camera instance <null>
+[OK] THROTTLE enter from 1 continuous scene-safe camera movement [0.02992980927229, 0.01308384444565, true]
+[OK] THROTTLE enlarges physical surface, not HUD [118.0, 62.6778869628906]
+[OK] THROTTLE real entry not silently truncated by geometry 0
+[OK] THROTTLE continuous actual simulation without pause/reload 0.46666666666667
+[OK] actual native frame after-throttle-focus.png <null>
+[OK] THROTTLE blank physical surface still clickable after approach <null>
+[OK] THROTTLE same begins native return exiting
+[OK] THROTTLE returned with same 0.30–0.50s without a snap [25, 0.41666666666667, "idle"]
+[OK] THROTTLE returned with same unchanged active native camera instance <null>
+[OK] THROTTLE returned with same continuous scene-safe camera movement [0.02992980927229, 0.01040398981422, true]
+[OK] THROTTLE exact prior native view restored [0.0, 0.0, 118.0, 118.0]
+[OK] THROTTLE physically reachable labelled glass or panel frame with a blank face <null>
+[OK] THROTTLE first physical blank-face LMB begins focus entering
+[OK] THROTTLE face LMB dispatches no stock or docking actuator <null>
+[OK] THROTTLE enter from 1 0.30–0.50s without a snap [25, 0.41666666666667, "focused"]
+[OK] THROTTLE enter from 1 unchanged active native camera instance <null>
+[OK] THROTTLE enter from 1 continuous scene-safe camera movement [0.02992980927229, 0.01308384444565, true]
+[OK] THROTTLE enlarges physical surface, not HUD [118.0, 62.6778869628906]
+[OK] THROTTLE real entry not silently truncated by geometry 0
+[OK] THROTTLE continuous actual simulation without pause/reload 0.41666666666667
+[OK] THROTTLE esc begins native return exiting
+[OK] THROTTLE returned with esc 0.30–0.50s without a snap [25, 0.41666666666667, "idle"]
+[OK] THROTTLE returned with esc unchanged active native camera instance <null>
+[OK] THROTTLE returned with esc continuous scene-safe camera movement [0.02992980927229, 0.01308384444565, true]
+[OK] THROTTLE exact prior native view restored [0.0, 0.0, 118.0, 118.0]
+[OK] ENGINE physically reachable labelled glass or panel frame with a blank face <null>
+[OK] actual native frame after-engine-normal.png <null>
+[OK] ENGINE first physical blank-face LMB begins focus entering
+[OK] ENGINE face LMB dispatches no stock or docking actuator <null>
+[OK] ENGINE enter from 1 0.30–0.50s without a snap [26, 0.43333333333333, "focused"]
+[OK] ENGINE enter from 1 unchanged active native camera instance <null>
+[OK] ENGINE enter from 1 continuous scene-safe camera movement [0.0299307089299, 0.0113045880571, true]
+[OK] ENGINE enlarges physical surface, not HUD [118.0, 52.1076927185059]
+[OK] ENGINE real entry not silently truncated by geometry 0
+[OK] ENGINE continuous actual simulation without pause/reload 0.46666666666667
+[OK] actual native frame after-engine-focus.png <null>
+[OK] ENGINE blank physical surface still clickable after approach <null>
+[OK] ENGINE same begins native return exiting
+[OK] ENGINE returned with same 0.30–0.50s without a snap [25, 0.41666666666667, "idle"]
+[OK] ENGINE returned with same unchanged active native camera instance <null>
+[OK] ENGINE returned with same continuous scene-safe camera movement [0.02993072010577, 0.00876192189753, true]
+[OK] ENGINE exact prior native view restored [0.0, 0.0, 118.0, 118.0]
+[OK] ENGINE physically reachable labelled glass or panel frame with a blank face <null>
+[OK] ENGINE first physical blank-face LMB begins focus entering
+[OK] ENGINE face LMB dispatches no stock or docking actuator <null>
+[OK] ENGINE enter from 1 0.30–0.50s without a snap [25, 0.41666666666667, "focused"]
+[OK] ENGINE enter from 1 unchanged active native camera instance <null>
+[OK] ENGINE enter from 1 continuous scene-safe camera movement [0.0299307089299, 0.0113045880571, true]
+[OK] ENGINE enlarges physical surface, not HUD [118.0, 52.1076927185059]
+[OK] ENGINE real entry not silently truncated by geometry 0
+[OK] ENGINE continuous actual simulation without pause/reload 0.41666666666669
+[OK] ENGINE esc begins native return exiting
+[OK] ENGINE returned with esc 0.30–0.50s without a snap [25, 0.41666666666667, "idle"]
+[OK] ENGINE returned with esc unchanged active native camera instance <null>
+[OK] ENGINE returned with esc continuous scene-safe camera movement [0.02993072010577, 0.0112834777683, true]
+[OK] ENGINE exact prior native view restored [0.0, 0.0, 118.0, 118.0]
+[OK] LIGHTS physically reachable labelled glass or panel frame with a blank face <null>
+[OK] actual native frame after-lights-normal.png <null>
+[OK] LIGHTS first physical blank-face LMB begins focus entering
+[OK] LIGHTS face LMB dispatches no stock or docking actuator <null>
+[OK] LIGHTS enter from 1 0.30–0.50s without a snap [26, 0.43333333333333, "focused"]
+[OK] LIGHTS enter from 1 unchanged active native camera instance <null>
+[OK] LIGHTS enter from 1 continuous scene-safe camera movement [0.02993100322783, 0.01042688172311, true]
+[OK] LIGHTS enlarges physical surface, not HUD [118.0, 51.932559967041]
+[OK] LIGHTS real entry not silently truncated by geometry 0
+[OK] LIGHTS continuous actual simulation without pause/reload 0.46666666666669
+[OK] actual native frame after-lights-focus.png <null>
+[OK] LIGHTS blank physical surface still clickable after approach <null>
+[OK] LIGHTS same begins native return exiting
+[OK] LIGHTS returned with same 0.30–0.50s without a snap [25, 0.41666666666667, "idle"]
+[OK] LIGHTS returned with same unchanged active native camera instance <null>
+[OK] LIGHTS returned with same continuous scene-safe camera movement [0.02993100322783, 0.00837230402976, true]
+[OK] LIGHTS exact prior native view restored [0.0, 0.0, 118.0, 118.0]
+[OK] LIGHTS physically reachable labelled glass or panel frame with a blank face <null>
+[OK] LIGHTS first physical blank-face LMB begins focus entering
+[OK] LIGHTS face LMB dispatches no stock or docking actuator <null>
+[OK] LIGHTS enter from 1 0.30–0.50s without a snap [25, 0.41666666666667, "focused"]
+[OK] LIGHTS enter from 1 unchanged active native camera instance <null>
+[OK] LIGHTS enter from 1 continuous scene-safe camera movement [0.02993100322783, 0.01042688172311, true]
+[OK] LIGHTS enlarges physical surface, not HUD [118.0, 51.932559967041]
+[OK] LIGHTS real entry not silently truncated by geometry 0
+[OK] LIGHTS continuous actual simulation without pause/reload 0.41666666666669
+[OK] LIGHTS esc begins native return exiting
+[OK] LIGHTS returned with esc 0.30–0.50s without a snap [25, 0.41666666666667, "idle"]
+[OK] LIGHTS returned with esc unchanged active native camera instance <null>
+[OK] LIGHTS returned with esc continuous scene-safe camera movement [0.02993100322783, 0.01044972240925, true]
+[OK] LIGHTS exact prior native view restored [0.0, 0.0, 118.0, 118.0]
+[OK] NAV_KEYS physically reachable labelled glass or panel frame with a blank face <null>
+[OK] actual native frame after-nav_keys-normal.png <null>
+[OK] NAV_KEYS first physical blank-face LMB begins focus entering
+[OK] NAV_KEYS face LMB dispatches no stock or docking actuator <null>
+[OK] NAV_KEYS enter from 1 0.30–0.50s without a snap [26, 0.43333333333333, "focused"]
+[OK] NAV_KEYS enter from 1 unchanged active native camera instance <null>
+[OK] NAV_KEYS enter from 1 continuous scene-safe camera movement [0.02993046492338, 0.01374156028032, true]
+[OK] NAV_KEYS enlarges physical surface, not HUD [118.0, 57.3201942443848]
+[OK] NAV_KEYS real entry not silently truncated by geometry 0
+[OK] NAV_KEYS continuous actual simulation without pause/reload 0.46666666666669
+[OK] actual native frame after-nav_keys-focus.png <null>
+[OK] NAV_KEYS blank physical surface still clickable after approach <null>
+[OK] NAV_KEYS same begins native return exiting
+[OK] NAV_KEYS returned with same 0.30–0.50s without a snap [25, 0.41666666666667, "idle"]
+[OK] NAV_KEYS returned with same unchanged active native camera instance <null>
+[OK] NAV_KEYS returned with same continuous scene-safe camera movement [0.02993049658835, 0.00384473288432, true]
+[OK] NAV_KEYS exact prior native view restored [0.0, 0.0, 118.0, 118.0]
+[OK] NAV_KEYS physically reachable labelled glass or panel frame with a blank face <null>
+[OK] NAV_KEYS first physical blank-face LMB begins focus entering
+[OK] NAV_KEYS face LMB dispatches no stock or docking actuator <null>
+[OK] NAV_KEYS enter from 1 0.30–0.50s without a snap [25, 0.41666666666667, "focused"]
+[OK] NAV_KEYS enter from 1 unchanged active native camera instance <null>
+[OK] NAV_KEYS enter from 1 continuous scene-safe camera movement [0.02993046492338, 0.01374156028032, true]
+[OK] NAV_KEYS enlarges physical surface, not HUD [118.0, 57.3201942443848]
+[OK] NAV_KEYS real entry not silently truncated by geometry 0
+[OK] NAV_KEYS continuous actual simulation without pause/reload 0.41666666666669
+[OK] NAV_KEYS esc begins native return exiting
+[OK] NAV_KEYS returned with esc 0.30–0.50s without a snap [25, 0.41666666666667, "idle"]
+[OK] NAV_KEYS returned with esc unchanged active native camera instance <null>
+[OK] NAV_KEYS returned with esc continuous scene-safe camera movement [0.02993049658835, 0.01374156028032, true]
+[OK] NAV_KEYS exact prior native view restored [0.0, 0.0, 118.0, 118.0]
+[OK] FLIGHT_KEYS physically reachable labelled glass or panel frame with a blank face <null>
+[OK] actual native frame after-flight_keys-normal.png <null>
+[OK] FLIGHT_KEYS first physical blank-face LMB begins focus entering
+[OK] FLIGHT_KEYS face LMB dispatches no stock or docking actuator <null>
+[OK] FLIGHT_KEYS enter from 1 0.30–0.50s without a snap [26, 0.43333333333333, "focused"]
+[OK] FLIGHT_KEYS enter from 1 unchanged active native camera instance <null>
+[OK] FLIGHT_KEYS enter from 1 continuous scene-safe camera movement [0.0, 0.0061763334088, true]
+[OK] FLIGHT_KEYS enlarges physical surface, not HUD [118.0, 50.4756088256836]
+[OK] FLIGHT_KEYS real entry not silently truncated by geometry 0
+[OK] FLIGHT_KEYS continuous actual simulation without pause/reload 0.46666666666665
+[OK] actual native frame after-flight_keys-focus.png <null>
+[OK] FLIGHT_KEYS blank physical surface still clickable after approach <null>
+[OK] FLIGHT_KEYS same begins native return exiting
+[OK] FLIGHT_KEYS returned with same 0.30–0.50s without a snap [25, 0.41666666666667, "idle"]
+[OK] FLIGHT_KEYS returned with same unchanged active native camera instance <null>
+[OK] FLIGHT_KEYS returned with same continuous scene-safe camera movement [0.0, 0.0, true]
+[OK] FLIGHT_KEYS exact prior native view restored [0.0, 0.0009765625, 118.0, 118.0]
+[OK] FLIGHT_KEYS physically reachable labelled glass or panel frame with a blank face <null>
+[OK] FLIGHT_KEYS first physical blank-face LMB begins focus entering
+[OK] FLIGHT_KEYS face LMB dispatches no stock or docking actuator <null>
+[OK] FLIGHT_KEYS enter from 1 0.30–0.50s without a snap [25, 0.41666666666667, "focused"]
+[OK] FLIGHT_KEYS enter from 1 unchanged active native camera instance <null>
+[OK] FLIGHT_KEYS enter from 1 continuous scene-safe camera movement [0.0, 0.0061763334088, true]
+[OK] FLIGHT_KEYS enlarges physical surface, not HUD [118.0, 50.4756088256836]
+[OK] FLIGHT_KEYS real entry not silently truncated by geometry 0
+[OK] FLIGHT_KEYS continuous actual simulation without pause/reload 0.41666666666664
+[OK] FLIGHT_KEYS esc begins native return exiting
+[OK] FLIGHT_KEYS returned with esc 0.30–0.50s without a snap [25, 0.41666666666667, "idle"]
+[OK] FLIGHT_KEYS returned with esc unchanged active native camera instance <null>
+[OK] FLIGHT_KEYS returned with esc continuous scene-safe camera movement [0.0, 0.0061763334088, true]
+[OK] FLIGHT_KEYS exact prior native view restored [0.0, 0.0009765625, 118.0, 118.0]
+[OK] SYSTEM_KEYS physically reachable labelled glass or panel frame with a blank face <null>
+[OK] actual native frame after-system_keys-normal.png <null>
+[OK] SYSTEM_KEYS first physical blank-face LMB begins focus entering
+[OK] SYSTEM_KEYS face LMB dispatches no stock or docking actuator <null>
+[OK] SYSTEM_KEYS enter from 1 0.30–0.50s without a snap [26, 0.43333333333333, "focused"]
+[OK] SYSTEM_KEYS enter from 1 unchanged active native camera instance <null>
+[OK] SYSTEM_KEYS enter from 1 continuous scene-safe camera movement [0.02993048913777, 0.00613760994747, true]
+[OK] SYSTEM_KEYS enlarges physical surface, not HUD [118.0, 57.3204002380371]
+[OK] SYSTEM_KEYS real entry not silently truncated by geometry 0
+[OK] SYSTEM_KEYS continuous actual simulation without pause/reload 0.46666666666664
+[OK] actual native frame after-system_keys-focus.png <null>
+[OK] SYSTEM_KEYS blank physical surface still clickable after approach <null>
+[OK] SYSTEM_KEYS same begins native return exiting
+[OK] SYSTEM_KEYS returned with same 0.30–0.50s without a snap [25, 0.41666666666667, "idle"]
+[OK] SYSTEM_KEYS returned with same unchanged active native camera instance <null>
+[OK] SYSTEM_KEYS returned with same continuous scene-safe camera movement [0.02993051894009, 0.00897697173059, true]
+[OK] SYSTEM_KEYS exact prior native view restored [0.0, 0.0, 118.0, 118.0]
+[OK] SYSTEM_KEYS physically reachable labelled glass or panel frame with a blank face <null>
+[OK] SYSTEM_KEYS first physical blank-face LMB begins focus entering
+[OK] SYSTEM_KEYS face LMB dispatches no stock or docking actuator <null>
+[OK] SYSTEM_KEYS enter from 1 0.30–0.50s without a snap [25, 0.41666666666667, "focused"]
+[OK] SYSTEM_KEYS enter from 1 unchanged active native camera instance <null>
+[OK] SYSTEM_KEYS enter from 1 continuous scene-safe camera movement [0.02993048913777, 0.00613760994747, true]
+[OK] SYSTEM_KEYS enlarges physical surface, not HUD [118.0, 57.3204002380371]
+[OK] SYSTEM_KEYS real entry not silently truncated by geometry 0
+[OK] SYSTEM_KEYS continuous actual simulation without pause/reload 0.41666666666664
+[OK] SYSTEM_KEYS esc begins native return exiting
+[OK] SYSTEM_KEYS returned with esc 0.30–0.50s without a snap [25, 0.41666666666667, "idle"]
+[OK] SYSTEM_KEYS returned with esc unchanged active native camera instance <null>
+[OK] SYSTEM_KEYS returned with esc continuous scene-safe camera movement [0.02993051894009, 0.00613760994747, true]
+[OK] SYSTEM_KEYS exact prior native view restored [0.0, 0.0, 118.0, 118.0]
+[OK] declared repeatable preset close <null>
+[OK] declared repeatable preset close <null>
+[OK] unowned cockpit/window is not reported as an interactive surface { "kind": "unowned" }
+[OK] ordinary windshield/structure never operates a hidden control or starts zoom (0.0, 0.27)
+[OK] unowned cockpit/window is not reported as an interactive surface { "kind": "unowned" }
+[OK] ordinary windshield/structure never operates a hidden control or starts zoom (-1.48, 0.2)
+[OK] unowned cockpit/window is not reported as an interactive surface { "kind": "unowned" }
+[OK] ordinary windshield/structure never operates a hidden control or starts zoom (1.81, 0.22)
+[OK] START exact action wins actual 3D ray { "depth": 1.38415017075431, "local_uv": (0.499999, 0.500004), "world_hit": (23.04374, 0.098666, -0.379331), "anchor": INTERACT_START:<Node3D#59072579545>, &"mesh_witness": "Handle_START", &"kind": "action", &"id": "START", &"panel": "", &"source": "stock" }
+[OK] intentional physical Пуск still dispatches itself, never focus 0
+[OK] second direct Пуск toggles it back; not a zoom gesture <null>
+[OK] SYS zoomed direct-control regression precondition <null>
+[OK] COOL exact action wins actual 3D ray { "depth": 1.15082915029867, "local_uv": (0.500001, 0.500008), "world_hit": (22.99283, 0.118644, 0.960337), "anchor": INTERACT_COOL:<Node3D#58820921290>, &"mesh_witness": "Legend_COOL", &"kind": "action", &"id": "COOL", &"panel": "", &"source": "stock" }
+[OK] real cooling switch changes state from inside focus without dismissing it <null>
+[OK] focused cooling switch can be intentionally restored <null>
+[OK] Esc cancels focus not opening another mode after a real control <null>
+[OK] declared repeatable preset close <null>
+[OK] START independent actual nearest direct control in normal seat <null>
+[OK] START labelled direct action never opens focus <null>
+[OK] START actual direct action changes state or acknowledged by the native press feedback [true, 0.11]
+[OK] declared repeatable preset close <null>
+[OK] SYNC independent actual nearest direct control in normal seat <null>
+[OK] SYNC labelled direct action never opens focus <null>
+[OK] SYNC actual direct action changes state or acknowledged by the native press feedback [true, 0.11]
+[OK] declared repeatable preset close <null>
+[OK] BOOST independent actual nearest direct control in normal seat <null>
+[OK] BOOST labelled direct action never opens focus <null>
+[OK] BOOST actual direct action changes state or acknowledged by the native press feedback [true, 0.11]
+[OK] declared repeatable preset close <null>
+[OK] BRAKE independent actual nearest direct control in normal seat <null>
+[OK] BRAKE labelled direct action never opens focus <null>
+[OK] BRAKE actual direct action changes state or acknowledged by the native press feedback [false, 0.11]
+[OK] declared repeatable preset close <null>
+[OK] STOP independent actual nearest direct control in normal seat <null>
+[OK] STOP labelled direct action never opens focus <null>
+[OK] STOP actual direct action changes state or acknowledged by the native press feedback [true, 0.11]
+[OK] declared repeatable preset close <null>
+[OK] HOLD independent actual nearest direct control in normal seat <null>
+[OK] HOLD labelled direct action never opens focus <null>
+[OK] HOLD expected training-stand veto remains without bypassing the port controller [0.11, ["(0.0, 0.0)", { "START": true, "SYNC": true, "FUEL": true, "COOL": true, "AIR": true, "POWER": true, "PORT": true, "STBD": true, "CORE": true, "CABIN": true, "RED": false, "SPOT": false, "BOOST": false, "AUTO": false, "HOLD": false, "BRAKE": false, "SCAN": false }, "", false, 4, "follow", 0, 0, "manual", false, false]]
+[OK] declared repeatable preset close <null>
+[OK] FUEL independent actual nearest direct control in normal seat <null>
+[OK] FUEL labelled direct action never opens focus <null>
+[OK] FUEL actual direct action changes state or acknowledged by the native press feedback [true, 0.11]
+[OK] declared repeatable preset close <null>
+[OK] COOL independent actual nearest direct control in normal seat <null>
+[OK] COOL labelled direct action never opens focus <null>
+[OK] COOL actual direct action changes state or acknowledged by the native press feedback [true, 0.11]
+[OK] declared repeatable preset close <null>
+[OK] AIR independent actual nearest direct control in normal seat <null>
+[OK] AIR labelled direct action never opens focus <null>
+[OK] AIR actual direct action changes state or acknowledged by the native press feedback [true, 0.11]
+[OK] declared repeatable preset close <null>
+[OK] POWER independent actual nearest direct control in normal seat <null>
+[OK] POWER labelled direct action never opens focus <null>
+[OK] POWER actual direct action changes state or acknowledged by the native press feedback [true, 0.11]
+[OK] declared repeatable preset close <null>
+[OK] PORT independent actual nearest direct control in normal seat <null>
+[OK] PORT labelled direct action never opens focus <null>
+[OK] PORT actual direct action changes state or acknowledged by the native press feedback [true, 0.11]
+[OK] declared repeatable preset close <null>
+[OK] CORE independent actual nearest direct control in normal seat <null>
+[OK] CORE labelled direct action never opens focus <null>
+[OK] CORE actual direct action changes state or acknowledged by the native press feedback [true, 0.11]
+[OK] declared repeatable preset close <null>
+[OK] STBD independent actual nearest direct control in normal seat <null>
+[OK] STBD labelled direct action never opens focus <null>
+[OK] STBD actual direct action changes state or acknowledged by the native press feedback [true, 0.11]
+[OK] declared repeatable preset close <null>
+[OK] CABIN independent actual nearest direct control in normal seat <null>
+[OK] CABIN labelled direct action never opens focus <null>
+[OK] CABIN actual direct action changes state or acknowledged by the native press feedback [true, 0.11]
+[OK] declared repeatable preset close <null>
+[OK] RED independent actual nearest direct control in normal seat <null>
+[OK] RED labelled direct action never opens focus <null>
+[OK] RED actual direct action changes state or acknowledged by the native press feedback [true, 0.11]
+[OK] declared repeatable preset close <null>
+[OK] SPOT independent actual nearest direct control in normal seat <null>
+[OK] SPOT labelled direct action never opens focus <null>
+[OK] SPOT actual direct action changes state or acknowledged by the native press feedback [true, 0.11]
+[OK] declared repeatable preset close <null>
+[OK] SCAN independent actual nearest direct control in normal seat <null>
+[OK] SCAN labelled direct action never opens focus <null>
+[OK] SCAN expected training-stand veto remains without bypassing the port controller [0.11, ["(0.0, 0.0)", { "START": true, "SYNC": true, "FUEL": true, "COOL": true, "AIR": true, "POWER": true, "PORT": true, "STBD": true, "CORE": true, "CABIN": true, "RED": false, "SPOT": false, "BOOST": false, "AUTO": false, "HOLD": false, "BRAKE": false, "SCAN": false }, "", false, 4, "follow", 0, 0, "manual", false, false]]
+[OK] declared repeatable preset close <null>
+[OK] RANGE independent actual nearest direct control in normal seat <null>
+[OK] RANGE labelled direct action never opens focus <null>
+[OK] RANGE actual direct action changes state or acknowledged by the native press feedback [true, 0.11]
+[OK] declared repeatable preset close <null>
+[OK] TARGET independent actual nearest direct control in normal seat <null>
+[OK] TARGET labelled direct action never opens focus <null>
+[OK] TARGET expected training-stand veto remains without bypassing the port controller [0.11, ["(0.0, 0.0)", { "START": true, "SYNC": true, "FUEL": true, "COOL": true, "AIR": true, "POWER": true, "PORT": true, "STBD": true, "CORE": true, "CABIN": true, "RED": false, "SPOT": false, "BOOST": false, "AUTO": false, "HOLD": false, "BRAKE": false, "SCAN": false }, "", false, 4, "follow", 0, 0, "manual", false, false]]
+[OK] declared repeatable preset close <null>
+[OK] AUTO independent actual nearest direct control in normal seat <null>
+[OK] AUTO labelled direct action never opens focus <null>
+[OK] AUTO expected training-stand veto remains without bypassing the port controller [0.11, ["(0.0, 0.0)", { "START": true, "SYNC": true, "FUEL": true, "COOL": true, "AIR": true, "POWER": true, "PORT": true, "STBD": true, "CORE": true, "CABIN": true, "RED": false, "SPOT": false, "BOOST": false, "AUTO": false, "HOLD": false, "BRAKE": false, "SCAN": false }, "", false, 4, "follow", 0, 0, "manual", false, false]]
+[OK] declared repeatable preset close <null>
+[OK] THR_L independent actual nearest direct control in normal seat <null>
+[OK] THR_L press captures this exact native control, no focus <null>
+[OK] THR_L physical press starts at existing value <null>
+[OK] THR_L actual drag advances its value/stick, not pilot look (0.0, 0.0)
+[OK] THR_L native release clears only the grabbed control <null>
+[OK] declared repeatable preset close <null>
+[OK] THR_R independent actual nearest direct control in normal seat <null>
+[OK] THR_R press captures this exact native control, no focus <null>
+[OK] THR_R physical press starts at existing value <null>
+[OK] THR_R actual drag advances its value/stick, not pilot look (0.0, 0.0)
+[OK] THR_R native release clears only the grabbed control <null>
+[OK] declared repeatable preset close <null>
+[OK] MOVE independent actual nearest direct control in normal seat <null>
+[OK] MOVE press captures this exact native control, no focus <null>
+[OK] MOVE physical press starts at existing value <null>
+[OK] MOVE actual drag advances its value/stick, not pilot look (0.5625, -0.4875)
+[OK] MOVE native release clears only the grabbed control <null>
+[OK] declared repeatable preset close <null>
+[OK] STEER independent actual nearest direct control in normal seat <null>
+[OK] STEER press captures this exact native control, no focus <null>
+[OK] STEER physical press starts at existing value <null>
+[OK] STEER actual drag advances its value/stick, not pilot look (0.5625, -0.4875)
+[OK] STEER native release clears only the grabbed control <null>
+[OK] declared repeatable preset close <null>
+[OK] LIMIT independent actual nearest direct control in normal seat <null>
+[OK] LIMIT press captures this exact native control, no focus <null>
+[OK] LIMIT physical press starts at existing value <null>
+[OK] LIMIT actual drag advances its value/stick, not pilot look (0.0, 0.0)
+[OK] LIMIT native release clears only the grabbed control <null>
+[OK] declared repeatable preset close <null>
+[OK] DIM independent actual nearest direct control in normal seat <null>
+[OK] DIM press captures this exact native control, no focus <null>
+[OK] DIM physical press starts at existing value <null>
+[OK] DIM actual drag advances its value/stick, not pilot look (0.0, 0.0)
+[OK] DIM native release clears only the grabbed control <null>
+[OK] declared repeatable preset close <null>
+[OK] windshield wheel does not alter thrust or start zoom <null>
+[OK] declared repeatable preset close <null>
+[OK] wheel only deliberately over native THR_L <null>
+[OK] declared repeatable preset close <null>
+[OK] wheel only deliberately over native THR_R <null>
+[OK] declared repeatable preset close <null>
+[OK] wheel only deliberately over native LIMIT <null>
+[OK] declared repeatable preset close <null>
+[OK] wheel only deliberately over native DIM <null>
+[OK] declared repeatable preset close <null>
+[OK] declared repeatable preset close <null>
+[OK] PFD_SIGHTS exact action wins actual 3D ray { "depth": 1.56060192576221, "local_uv": (0.8125, 0.901786), "world_hit": (23.27251, 0.123707, 0.388936), "anchor": Screen_PFD:<Node3D#60028880914>, &"kind": "action", &"id": "PFD_SIGHTS", &"panel": "PFD", &"source": "stock_glass" }
+[OK] direct PFD sight button remains an intentional action <null>
+[OK] SYS_DETAILS exact action wins actual 3D ray { "depth": 1.71063704855572, "local_uv": (0.795758, 0.901785), "world_hit": (22.94481, 0.31579, 1.282886), "anchor": Screen_SYS:<Node3D#60045658131>, &"kind": "action", &"id": "SYS_DETAILS", &"panel": "SYS", &"source": "stock_glass" }
+[OK] direct SYS details switch remains distinct from focus <null>
+[OK] REAR exact action wins actual 3D ray { "depth": 1.63242891282897, "local_uv": (0.768972, 0.895089), "world_hit": (23.22618, 0.318625, -0.867099), "anchor": Screen_NAV:<Node3D#60012103697>, &"kind": "action", &"id": "REAR", &"panel": "NAV", &"source": "dock_panel" }
+[OK] actual rear-view panel toggles its camera <null>
+[OK] actual native frame after-nav-rear-live.png <null>
+[OK] REAR exact action wins actual 3D ray { "depth": 1.63242891282897, "local_uv": (0.768972, 0.895089), "world_hit": (23.22618, 0.318625, -0.867099), "anchor": Screen_NAV:<Node3D#60012103697>, &"kind": "action", &"id": "REAR", &"panel": "NAV", &"source": "dock_panel" }
+[OK] new real bezel action remains visible while the rear video is active <null>
+[OK] INSTRUMENT exact action wins actual 3D ray { "depth": 1.70203742927955, "local_uv": (0.236607, 0.895089), "world_hit": (22.96153, 0.318625, -1.259459), "anchor": Screen_NAV:<Node3D#60012103697>, &"kind": "action", &"id": "INSTRUMENT", &"panel": "NAV", &"source": "dock_panel" }
+[OK] real NAV command opens the physical instrument via view 4 <null>
+[OK] SCAN present on actual labelled panel <null>
+[OK] SCAN exact action wins actual 3D ray { "depth": 1.68348857945026, "local_uv": (0.252929, 0.847223), "world_hit": (19.01987, 0.532223, -1.455685), "anchor": Screen_CHART:<Node3D#59995326480>, &"kind": "action", &"id": "SCAN", &"panel": "CHART", &"source": "dock_monitor" }
+[OK] SCAN dispatched once in dedicated view 
+[OK] SELECT present on actual labelled panel <null>
+[OK] SELECT exact action wins actual 3D ray { "depth": 1.68348868750544, "local_uv": (0.747071, 0.847223), "world_hit": (19.01987, 0.532223, -2.414319), "anchor": Screen_CHART:<Node3D#59995326480>, &"kind": "action", &"id": "SELECT", &"panel": "CHART", &"source": "dock_monitor" }
+[OK] SELECT dispatched once in dedicated view 
+[OK] CAPTURE present on actual labelled panel <null>
+[OK] CAPTURE exact action wins actual 3D ray { "depth": 1.6762651287286, "local_uv": (0.499998, 0.499994), "world_hit": (19.19904, 0.278543, -2.511001), "anchor": DockBtn3:<Node3D#95059708784>, &"kind": "action", &"id": "CAPTURE", &"panel": "DOCK", &"source": "dock_monitor" }
+[OK] CAPTURE dispatched once in dedicated view distance
+[OK] CAPTURE rejects unsafe command <null>
+[OK] AUTO present on actual labelled panel <null>
+[OK] AUTO exact action wins actual 3D ray { "depth": 1.7112680903648, "local_uv": (0.25293, 0.942708), "world_hit": (19.03442, 0.429045, -1.455685), "anchor": Screen_CHART:<Node3D#59995326480>, &"kind": "action", &"id": "AUTO", &"panel": "CHART", &"source": "dock_monitor" }
+[OK] AUTO dispatched once in dedicated view 
+[OK] automatic docking starts <null>
+[OK] CANCEL present on actual labelled panel <null>
+[OK] CANCEL exact action wins actual 3D ray { "depth": 1.74979569951624, "local_uv": (0.499998, 0.499993), "world_hit": (19.19904, 0.278543, -2.699001), "anchor": DockBtn4:<Node3D#95093263218>, &"kind": "action", &"id": "CANCEL", &"panel": "DOCK", &"source": "dock_monitor" }
+[OK] CANCEL dispatched once in dedicated view cancelled
+[OK] returns to manual <null>
+[OK] ABORT present on actual labelled panel <null>
+[OK] ABORT exact action wins actual 3D ray { "depth": 1.59838066298299, "local_uv": (0.5, 0.499994), "world_hit": (19.19904, 0.278543, -1.658002), "anchor": MonitorAbort:<Node3D#95294589830>, &"kind": "action", &"id": "ABORT", &"panel": "DOCK", &"source": "dock_monitor" }
+[OK] ABORT dispatched once in dedicated view abort
+[OK] EQUALIZE present on actual labelled panel <null>
+[OK] EQUALIZE exact action wins actual 3D ray { "depth": 1.7112680903648, "local_uv": (0.74707, 0.942708), "world_hit": (19.03442, 0.429045, -2.414318), "anchor": Screen_CHART:<Node3D#59995326480>, &"kind": "action", &"id": "EQUALIZE", &"panel": "CHART", &"source": "dock_monitor" }
+[OK] EQUALIZE dispatched once in dedicated view not_locked
+[OK] EQUALIZE rejects unsafe command <null>
+[OK] UNDOCK present on actual labelled panel <null>
+[OK] UNDOCK exact action wins actual 3D ray { "depth": 1.83967193809469, "local_uv": (0.499998, 0.499993), "world_hit": (19.19904, 0.278543, -2.887001), "anchor": DockBtn5:<Node3D#95126817652>, &"kind": "action", &"id": "UNDOCK", &"panel": "DOCK", &"source": "dock_monitor" }
+[OK] UNDOCK dispatched once in dedicated view not_locked
+[OK] UNDOCK rejects unsafe command <null>
+[OK] declared repeatable preset close <null>
+[OK] actual native point/ray selects monitor command POWER { "action": "POWER", "kind": "action", "panel": "DOCK" }
+[OK] one native LMB, same playing camera for actual POWER ["POWER", 1]
+[OK] actual native point/ray selects monitor command SCAN { "action": "SCAN", "kind": "action", "panel": "DOCK" }
+[OK] one native LMB, same playing camera for actual SCAN ["SCAN", 1]
+[OK] normal physical monitor controls monitor detects actual target <null>
+[OK] actual native point/ray selects monitor command SELECT { "action": "SELECT", "kind": "action", "panel": "DOCK" }
+[OK] one native LMB, same playing camera for actual SELECT ["SELECT", 1]
+[OK] normal physical monitor controls monitor selects active docking port <null>
+[OK] actual native point/ray selects monitor command VIEW_A { "action": "VIEW_A", "kind": "action", "panel": "DOCK" }
+[OK] one native LMB, same playing camera for actual VIEW_A ["VIEW_A", 1]
+[OK] VIEW_A selects the real camera index 0 <null>
+[OK] actual native point/ray selects monitor command VIEW_B { "action": "VIEW_B", "kind": "action", "panel": "DOCK" }
+[OK] one native LMB, same playing camera for actual VIEW_B ["VIEW_B", 1]
+[OK] VIEW_B selects the real camera index 1 <null>
+[OK] actual native point/ray selects monitor command VIEW_C { "action": "VIEW_C", "kind": "action", "panel": "DOCK" }
+[OK] one native LMB, same playing camera for actual VIEW_C ["VIEW_C", 1]
+[OK] VIEW_C selects the real camera index 2 <null>
+[OK] actual native point/ray selects monitor command VIEW_B { "action": "VIEW_B", "kind": "action", "panel": "DOCK" }
+[OK] one native LMB, same playing camera for actual VIEW_B ["VIEW_B", 1]
+[OK] physical previous-camera case button <null>
+[OK] actual native point/ray selects monitor command VIEW_C { "action": "VIEW_C", "kind": "action", "panel": "DOCK" }
+[OK] one native LMB, same playing camera for actual VIEW_C ["VIEW_C", 1]
+[OK] physical next-camera case button <null>
+[OK] actual native point/ray selects monitor command FOLLOW { "action": "FOLLOW", "kind": "action", "panel": "DOCK" }
+[OK] one native LMB, same playing camera for actual FOLLOW ["FOLLOW", 1]
+[OK] physical AUTO power follows a genuinely selected near target <null>
+[OK] declared repeatable preset close <null>
+[OK] declared repeatable preset long <null>
+[OK] real W input sets ≥97% thrust on both physical levers (0.970668, 0.970668)
+[OK] real FLIGHT_KEYS free panel still sharable at ≥97% thrust <null>
+[OK] focused high-throttle flight row does not collide with upright levers <null>
+[OK] SYNC real action remains available through the same eye with actual ≥97% thrust <null>
+[OK] BOOST real action remains available through the same eye with actual ≥97% thrust <null>
+[OK] actual native frame after-flight-keys-focus-high-throttle.png <null>
+[OK] declared repeatable preset close <null>
+[OK] declared repeatable preset close <null>
+[OK] actual native point/ray selects monitor command POWER { "action": "POWER", "kind": "action", "panel": "DOCK" }
+[OK] one native LMB, same playing camera for actual POWER ["POWER", 1]
+[OK] actual native point/ray selects monitor command SCAN { "action": "SCAN", "kind": "action", "panel": "DOCK" }
+[OK] one native LMB, same playing camera for actual SCAN ["SCAN", 1]
+[OK] physical monitor ready for focus-actuator verification monitor detects actual target <null>
+[OK] actual native point/ray selects monitor command SELECT { "action": "SELECT", "kind": "action", "panel": "DOCK" }
+[OK] one native LMB, same playing camera for actual SELECT ["SELECT", 1]
+[OK] physical monitor ready for focus-actuator verification monitor selects active docking port <null>
+[OK] physically selected port and native monitor live <null>
+[OK] native MONITOR blank focus while powered on <null>
+[OK] powered monitor CAPTURE still an actual ray target in focus { "depth": 3.05689204646264, "local_uv": (0.500006, 0.499999), "world_hit": (19.19904, 0.278543, -2.511003), "anchor": DockBtn3:<Node3D#95059708784>, &"kind": "action", &"id": "CAPTURE", &"panel": "DOCK", &"source": "dock_monitor" }
+[OK] at 7m an intentional real CAPTURE reports distance refusal, leaves focus and lock safe ["focused", "distance"]
+[OK] real command does not close zoom <null>
+[OK] context change test precondition for native 2 <null>
+[OK] native 2 during focus exits rather than hijacking view [2, "idle"]
+[OK] context change test precondition for native 3 <null>
+[OK] native 3 during focus exits rather than hijacking view [3, "idle"]
+[OK] context change test precondition for native 4 <null>
+[OK] native 4 during focus exits rather than hijacking view [4, "idle"]
+[OK] context change test precondition for native 5 <null>
+[OK] native 5 during focus exits rather than hijacking view [5, "idle"]
+[OK] context change test precondition for native 6 <null>
+[OK] native 6 during focus exits rather than hijacking view [6, "idle"]
+[OK] context change test precondition for native 1 <null>
+[OK] native 1 during focus exits rather than hijacking view [1, "idle"]
+[OK] help activation focus precondition <null>
+[OK] native F1 opens original help while focus active <null>
+[OK] F1 help closed by its original Esc safety priority <null>
+[OK] no nested/persistent zoom after Help <null>
+[OK] declared repeatable preset close <null>
+[OK] actual native point/ray selects monitor command POWER { "action": "POWER", "kind": "action", "panel": "DOCK" }
+[OK] one native LMB, same playing camera for actual POWER ["POWER", 1]
+[OK] actual native point/ray selects monitor command SCAN { "action": "SCAN", "kind": "action", "panel": "DOCK" }
+[OK] one native LMB, same playing camera for actual SCAN ["SCAN", 1]
+[OK] real owner-like locked viewport before/after monitor detects actual target <null>
+[OK] actual native point/ray selects monitor command SELECT { "action": "SELECT", "kind": "action", "panel": "DOCK" }
+[OK] one native LMB, same playing camera for actual SELECT ["SELECT", 1]
+[OK] real owner-like locked viewport before/after monitor selects active docking port <null>
+[OK] actual native point/ray selects monitor command VIEW_C { "action": "VIEW_C", "kind": "action", "panel": "DOCK" }
+[OK] one native LMB, same playing camera for actual VIEW_C ["VIEW_C", 1]
+[OK] actual native point/ray selects monitor command AUTO { "action": "AUTO", "kind": "action", "panel": "DOCK" }
+[OK] one native LMB, same playing camera for actual AUTO ["AUTO", 1]
+[OK] actual native AUTO starts while seated <null>
+[OK] DOCK physically reachable labelled glass or panel frame with a blank face <null>
+[OK] DOCK first physical blank-face LMB begins focus entering
+[OK] DOCK face LMB dispatches no stock or docking actuator <null>
+[OK] DOCK enter from 1 0.30–0.50s without a snap [25, 0.41666666666667, "focused"]
+[OK] DOCK enter from 1 unchanged active native camera instance <null>
+[OK] DOCK enter from 1 continuous scene-safe camera movement [0.02993070706725, 0.00458048796281, true]
+[OK] DOCK enlarges physical surface, not HUD [118.0, 61.008171081543]
+[OK] DOCK real entry not silently truncated by geometry 0
+[OK] DOCK continuous actual simulation without pause/reload 0.41666666666667
+[OK] DOCK esc begins native return exiting
+[OK] DOCK returned with esc 0.30–0.50s without a snap [25, 0.41666666666667, "idle"]
+[OK] DOCK returned with esc unchanged active native camera instance <null>
+[OK] DOCK returned with esc continuous scene-safe camera movement [0.02993070706725, 0.00458048796281, true]
+[OK] DOCK exact prior native view restored [0.0, 0.00069053395418, 118.0, 118.0]
+[OK] AUTO remains physically in motion during focus/exit, including a safe outward leg from a close start [7.02166652679443, 9.88717555999756]
+[OK] real C and physical lock, no fake telemetry ["locked", 0.0, 2]
+[OK] actual native frame after-owner-left-locked-c.png <null>
+[OK] DOCK physically reachable labelled glass or panel frame with a blank face <null>
+[OK] DOCK first physical blank-face LMB begins focus entering
+[OK] DOCK face LMB dispatches no stock or docking actuator <null>
+[OK] DOCK enter from 1 0.30–0.50s without a snap [25, 0.41666666666667, "focused"]
+[OK] DOCK enter from 1 unchanged active native camera instance <null>
+[OK] DOCK enter from 1 continuous scene-safe camera movement [0.02993070706725, 0.00458048796281, true]
+[OK] DOCK enlarges physical surface, not HUD [118.0, 61.008171081543]
+[OK] DOCK real entry not silently truncated by geometry 0
+[OK] DOCK continuous actual simulation without pause/reload 0.41666666666664
+[OK] DOCK blank physical surface still clickable after approach <null>
+[OK] DOCK same begins native return exiting
+[OK] DOCK returned with same 0.30–0.50s without a snap [25, 0.41666666666667, "idle"]
+[OK] DOCK returned with same unchanged active native camera instance <null>
+[OK] DOCK returned with same continuous scene-safe camera movement [0.02993070706725, 0.00468343356624, true]
+[OK] DOCK exact prior native view restored [0.0, 0.00069053395418, 118.0, 118.0]
+[OK] focus/exit cannot alter a real lock or airlock <null>
+INDEPENDENT ERG --erg-accept 656/656 failed=[]

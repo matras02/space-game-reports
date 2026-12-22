@@ -1,0 +1,227 @@
+[
+  {
+    "file": "before/01-dock-and-hardware.png",
+    "bytes": 1365952,
+    "sha256": "21cbc21017a1280bc203ebd3857e64d5b4ae32455f4ee2244aaff9accea6d5f0"
+  },
+  {
+    "file": "before/01-live-commands-video-off.png",
+    "bytes": 1146425,
+    "sha256": "0d6682dcb4b237d4e438f6c0d670536efec7a828bdccda56fe57c219a061b2d2"
+  },
+  {
+    "file": "before/02-start-seat.png",
+    "bytes": 2063803,
+    "sha256": "48c581b2b470dfede35d44dce208b464f774d11653accea5f3d3c0475748e92b"
+  },
+  {
+    "file": "before/02-pilot-keys.png",
+    "bytes": 1373088,
+    "sha256": "b9bb51b5469ac0d10f32715f72fdbde6d98ee079a92bfe5b396e7fec0da4d759"
+  },
+  {
+    "file": "before/02-pilot-keys-full.png",
+    "bytes": 1382710,
+    "sha256": "bfa407383c4704a6814378695bc4ab42e095cee9d073ddc8463b4e1fe27c9982"
+  },
+  {
+    "file": "before/03-systems-pressure.png",
+    "bytes": 1113355,
+    "sha256": "16397a262d87552b64714996be869941a8b2cd11a0fdd4d39395ec35eead318b"
+  },
+  {
+    "file": "before/04-camera-01-7m.png",
+    "bytes": 1374073,
+    "sha256": "73911132fc38eaaf9d6c224fab13d447dd9d8c177036547e9fd5320f31d0522c"
+  },
+  {
+    "file": "before/04-camera-01-near.png",
+    "bytes": 1417972,
+    "sha256": "a99c00c74c03df8e099c7f9d6b9edc2d4ef01abda0083128eab493494175e957"
+  },
+  {
+    "file": "before/04-camera-01-contact.png",
+    "bytes": 1406636,
+    "sha256": "008dab0ee66480cd16724631ac9291e1dc8271d6a41116f878adc2719323b816"
+  },
+  {
+    "file": "before/05-seat-left.png",
+    "bytes": 2097999,
+    "sha256": "c9f45700e6fc4ae2e9f715de26aa571ee9daf4d68361d988da344457a5ebb583"
+  },
+  {
+    "file": "before/05-standing-approach.png",
+    "bytes": 2047636,
+    "sha256": "64de66ed4a8bee0ebae95b7842690d0ce479437d4f16cc91258ebb2d4e27067d"
+  },
+  {
+    "file": "before/05-cross-cabin.png",
+    "bytes": 2178004,
+    "sha256": "3556151c19d7ff9dc21ec1244dbcce94d63855126bf080b631ad6f6ee58362c4"
+  },
+  {
+    "file": "before/04-camera-01-manual-no-target.png",
+    "bytes": 1335183,
+    "sha256": "8be1177166e4b9bd5142350a2298c62279a53840b449bea061d939c5349d554f"
+  },
+  {
+    "file": "before/04-native-feed-7m.png",
+    "bytes": 396353,
+    "sha256": "5a6ebc9417c391534a9afcde2637d88f9ca874590cd7359035af4af7de1e45bb"
+  },
+  {
+    "file": "before/04-native-feed-near.png",
+    "bytes": 373769,
+    "sha256": "ac8316daaf8d8b523b845bb68a69177a8f09a9d3c389aeb7ebb9b0b16316d9bc"
+  },
+  {
+    "file": "before/04-native-feed-contact.png",
+    "bytes": 354867,
+    "sha256": "398600329c0fbf7eb0ef8f0cf1a56dbd5edd3c51a133fec808975bdb4a06e770"
+  },
+  {
+    "file": "before/04-native-feed-manual-no-target.png",
+    "bytes": 396359,
+    "sha256": "60c0efc22718674b81ce9a6b0f0c6b57a3fca8dca21793ee96885d94e25cbac2"
+  },
+  {
+    "file": "before/camera-poses.json",
+    "bytes": 12988,
+    "sha256": "d638d7ba3e32e5cdd98bb66230a61d9d7adaf46ca9f8aca807f120c8cdfdca27"
+  },
+  {
+    "file": "after/01-dock-and-hardware.png",
+    "bytes": 1361528,
+    "sha256": "5f04a77372f38ecba4cfbc67fa469be1983933238e44598b65a54f748ab62c3f"
+  },
+  {
+    "file": "after/01-live-commands-video-off.png",
+    "bytes": 1121888,
+    "sha256": "d609a9893a664c075af100dfcdaf4fe25a49cbb1a2b08d7798a54acd1e7a6129"
+  },
+  {
+    "file": "after/02-start-seat.png",
+    "bytes": 2091949,
+    "sha256": "7831b022abce396057480a2e02280503795af0ac5d57bde5ef24da0d4c6c11bc"
+  },
+  {
+    "file": "after/02-pilot-keys.png",
+    "bytes": 1450774,
+    "sha256": "2f8a6a3ddd1239c4cb4da7ca9751882c4e15f29c47b110644ac3ecdf30db3e18"
+  },
+  {
+    "file": "after/02-pilot-keys-full.png",
+    "bytes": 1440593,
+    "sha256": "bb2178635b9d0c63476fa10843e2748f5e7d594e217884966fee68e261130ae4"
+  },
+  {
+    "file": "after/03-systems-pressure.png",
+    "bytes": 1157360,
+    "sha256": "39b113c81b7a727d9d6b2dc0cd9c16758fea6dec37ec1369534437c6efd24974"
+  },
+  {
+    "file": "after/04-camera-01-7m.png",
+    "bytes": 1362506,
+    "sha256": "c0413e289f6d2b31500b420ecf35e6a99b2b34ac64e168d58313a7b9fbaeb8b5"
+  },
+  {
+    "file": "after/04-camera-01-near.png",
+    "bytes": 1396023,
+    "sha256": "bfc7e0afdb32128b9b72cc782c6cfdd57ae5c0699cc5e20c3cd78db65c398131"
+  },
+  {
+    "file": "after/04-camera-01-contact.png",
+    "bytes": 1402060,
+    "sha256": "f9f5b4dfc28bfcb5fcd85f946dcc22a45d037534da548648175c4c67a2bc45f2"
+  },
+  {
+    "file": "after/05-seat-left.png",
+    "bytes": 2093005,
+    "sha256": "74e88afad909479f3c1ddca4f7dd3ed2c03d2c68deb41909fbeb096242905094"
+  },
+  {
+    "file": "after/05-standing-approach.png",
+    "bytes": 2043936,
+    "sha256": "a25b34a1420c91d1715c8ff717fa69417abba9d14abe9f52de5c7f77020630ef"
+  },
+  {
+    "file": "after/05-cross-cabin.png",
+    "bytes": 2173750,
+    "sha256": "5a6e6fee8b3b707b0a2ac394225bc3d61f81f31e2eb85cbb25b12a3a2d901701"
+  },
+  {
+    "file": "after/04-camera-01-manual-no-target.png",
+    "bytes": 1321157,
+    "sha256": "f0f156b1f29b9f4e0905ee9fd0016779b7ef5f2a7043cb4e05b0f876b4c4e132"
+  },
+  {
+    "file": "after/04-native-feed-7m.png",
+    "bytes": 373981,
+    "sha256": "724a62cd45eb60612c437b9f225364587344905996a66da706528cb00601e9f2"
+  },
+  {
+    "file": "after/04-native-feed-near.png",
+    "bytes": 394561,
+    "sha256": "13cac041e9622eb97171e71dfcf3f0c765b7aae9834a09c60b7d72a8bd5c441e"
+  },
+  {
+    "file": "after/04-native-feed-contact.png",
+    "bytes": 384928,
+    "sha256": "287c354b209aa79305eff47811a5f5fb9d35092c3e05ab81f1a5258221bd783a"
+  },
+  {
+    "file": "after/04-native-feed-manual-no-target.png",
+    "bytes": 374000,
+    "sha256": "ff0d35fa7dd6f30da6c292b095fac33aa529139859827f8965bf434a3b8005cd"
+  },
+  {
+    "file": "after/camera-poses.json",
+    "bytes": 13336,
+    "sha256": "f6bd8254df5600028392bfda30d1e4564533cb39adcc9870eb921719cc788d52"
+  },
+  {
+    "file": "pairs/01-dock-and-hardware.jpg",
+    "bytes": 295668,
+    "sha256": "5e76f3b2a1f77b2cda2c3bf3a83859552555f79000337a1d91b681bbc5506897"
+  },
+  {
+    "file": "pairs/02-start-seat.jpg",
+    "bytes": 379823,
+    "sha256": "6a2ab0a80ed7e512d7ddbbfb41d419ec97acb9868e6e909e35a87d312e41c19f"
+  },
+  {
+    "file": "pairs/03-systems-pressure.jpg",
+    "bytes": 287159,
+    "sha256": "dec758d70cb6568336277bebd6b6f32bfdb28dbaadfc8b1ff5c485f80dc1369f"
+  },
+  {
+    "file": "pairs/04-camera-01-7m.jpg",
+    "bytes": 294369,
+    "sha256": "e779e058031a6848ba6e63a000cb2df8a8eb7a974ce0bebfe13f59cd4a7cf143"
+  },
+  {
+    "file": "pairs/05-standing-approach.jpg",
+    "bytes": 290486,
+    "sha256": "61d6a4c423a04cff7ea89700d79aab02249295d7092dfa7e87f9241132d3968e"
+  },
+  {
+    "file": "README.md",
+    "bytes": 5507,
+    "sha256": "c5d78315668a6e200c40374afe86382fae75a256edcdad46800fb32a225dfc1f"
+  },
+  {
+    "file": "cabin-checks-1080p.mp4",
+    "bytes": 32660780,
+    "sha256": "ea896bf4dce123ba3a5552bfc29754af758301a9ea3efd3f1519b9e6dc31bb79"
+  },
+  {
+    "file": "pair-verification.json",
+    "bytes": 7093,
+    "sha256": "7ef7874e67fcf92eb0cabb1b1057effab460bcac8843d1136e2dfdf25aa9e24f"
+  },
+  {
+    "file": "video-verification.json",
+    "bytes": 1327,
+    "sha256": "5eed233f2e85106e3d5b0d79c0771f4ac943ff4cd2b562fa13b9cb2498c9d563"
+  }
+]
