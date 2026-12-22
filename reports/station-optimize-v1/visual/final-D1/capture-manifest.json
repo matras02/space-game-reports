@@ -1,0 +1,944 @@
+{
+  "device": {
+    "gpu": "NVIDIA GeForce RTX 3070",
+    "api": "forward_plus",
+    "driver": "vulkan",
+    "engine": "4.7.2-stable (official)",
+    "viewport": [
+      1920,
+      1080
+    ],
+    "render_scale": 1.0,
+    "msaa": 2,
+    "vsync": 0
+  },
+  "order": [
+    "00-airlock-north.png",
+    "01-airlock-panel.png",
+    "02-airlock-reverse.png",
+    "03-airlock-threshold.png",
+    "04-gallery-forward.png",
+    "05-gallery-hatch.png",
+    "06-gallery-junction.png",
+    "07-gallery-return.png",
+    "08-cabin-entry.png",
+    "09-cabin-port.png",
+    "10-cabin-starboard.png",
+    "11-cabin-desk.png",
+    "12-cabin-reverse.png",
+    "13-cabin-overhead.png",
+    "14-bay-00-junction.png",
+    "15-bay-01-garden.png",
+    "16-bay-02-mess.png",
+    "17-mess-interior.png",
+    "18-mess-door.png",
+    "19-bay-03-residential.png",
+    "20-bay-04-power.png",
+    "21-bay-05-up.png",
+    "22-bay-06-signals.png",
+    "23-bay-07-atlas.png",
+    "24-bay-08-lookout.png",
+    "25-lookout-interior.png",
+    "26-lookout-door.png",
+    "27-lookout-window.png",
+    "28-bay-09-atlas.png",
+    "29-bay-10-down.png",
+    "30-bay-11-shop.png",
+    "31-shop-interior.png",
+    "32-shop-door.png",
+    "33-bay-12-trunks.png",
+    "34-bay-13-power.png",
+    "35-bay-14-stores.png",
+    "36-stores-interior.png",
+    "37-stores-door.png",
+    "38-bay-15-trunks.png",
+    "39-exterior-tab.png"
+  ],
+  "poses": {
+    "00-airlock-north.png": {
+      "camera": "/root/Orbital/Walker/Eyes",
+      "camera_pos": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.996195, -0.087156), Z: (0.0, 0.087156, 0.996195), O: (0.0, 1.62, -1.16)]",
+      "fov": 63.0,
+      "id": "00-airlock-north",
+      "keep_aspect": 1,
+      "pose": {
+        "label": "airlock-north",
+        "pitch": -5.0,
+        "type": "static",
+        "xyz": [
+          0.0,
+          0.0,
+          -1.1599999666214
+        ],
+        "yaw": 0.0
+      },
+      "size": [
+        1920,
+        1080
+      ]
+    },
+    "01-airlock-panel.png": {
+      "camera": "/root/Orbital/Walker/Eyes",
+      "camera_pos": "[X: (-0.97437, 0.0, 0.224951), Y: (0.027415, 0.992546, 0.118746), Z: (-0.223274, 0.121869, -0.967107), O: (-0.5, 1.62, -3.22)]",
+      "fov": 63.0,
+      "id": "01-airlock-panel",
+      "keep_aspect": 1,
+      "pose": {
+        "label": "airlock-panel",
+        "pitch": -7.0,
+        "type": "static",
+        "xyz": [
+          -0.5,
+          0.0,
+          -3.22000002861023
+        ],
+        "yaw": -167.0
+      },
+      "size": [
+        1920,
+        1080
+      ]
+    },
+    "02-airlock-reverse.png": {
+      "camera": "/root/Orbital/Walker/Eyes",
+      "camera_pos": "[X: (-0.819152, 0.0, -0.573576), Y: (-0.148453, 0.965926, 0.212012), Z: (0.554032, 0.258819, -0.79124), O: (0.7, 1.62, -2.5)]",
+      "fov": 63.0,
+      "id": "02-airlock-reverse",
+      "keep_aspect": 1,
+      "pose": {
+        "label": "airlock-reverse",
+        "pitch": -15.0,
+        "type": "static",
+        "xyz": [
+          0.699999988079071,
+          0.0,
+          -2.5
+        ],
+        "yaw": 145.0
+      },
+      "size": [
+        1920,
+        1080
+      ]
+    },
+    "03-airlock-threshold.png": {
+      "camera": "/root/Orbital/Walker/Eyes",
+      "camera_pos": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.981627, -0.190809), Z: (0.0, 0.190809, 0.981627), O: (0.0, 1.62, -4.05)]",
+      "fov": 63.0,
+      "id": "03-airlock-threshold",
+      "keep_aspect": 1,
+      "pose": {
+        "label": "airlock-threshold",
+        "pitch": -11.0,
+        "type": "static",
+        "xyz": [
+          0.0,
+          0.0,
+          -4.05000019073486
+        ],
+        "yaw": 0.0
+      },
+      "size": [
+        1920,
+        1080
+      ]
+    },
+    "04-gallery-forward.png": {
+      "camera": "/root/Orbital/Walker/Eyes",
+      "camera_pos": "[X: (0.777146, 0.0, 0.62932), Y: (0.065782, 0.994522, -0.081234), Z: (-0.625873, 0.104528, 0.772889), O: (-0.55, 1.62, -6.76)]",
+      "fov": 63.0,
+      "id": "04-gallery-forward",
+      "keep_aspect": 1,
+      "pose": {
+        "label": "gallery-forward",
+        "pitch": -6.0,
+        "type": "static",
+        "xyz": [
+          -0.550000011920929,
+          0.0,
+          -6.76000022888184
+        ],
+        "yaw": -39.0
+      },
+      "size": [
+        1920,
+        1080
+      ]
+    },
+    "05-gallery-hatch.png": {
+      "camera": "/root/Orbital/Walker/Eyes",
+      "camera_pos": "[X: (0.087156, 0.0, -0.996195), Y: (-0.190083, 0.981627, -0.01663), Z: (0.977892, 0.190809, 0.085555), O: (0.8, 1.62, -8.25)]",
+      "fov": 63.0,
+      "id": "05-gallery-hatch",
+      "keep_aspect": 1,
+      "pose": {
+        "label": "gallery-hatch",
+        "pitch": -11.0,
+        "type": "static",
+        "xyz": [
+          0.800000011920929,
+          0.0,
+          -8.25
+        ],
+        "yaw": 85.0
+      },
+      "size": [
+        1920,
+        1080
+      ]
+    },
+    "06-gallery-junction.png": {
+      "camera": "/root/Orbital/Walker/Eyes",
+      "camera_pos": "[X: (0.601815, 0.0, 0.798636), Y: (0.08348, 0.994522, -0.062907), Z: (-0.794261, 0.104528, 0.598518), O: (0.0, 1.62, -9.6)]",
+      "fov": 63.0,
+      "id": "06-gallery-junction",
+      "keep_aspect": 1,
+      "pose": {
+        "label": "gallery-junction",
+        "pitch": -6.0,
+        "type": "static",
+        "xyz": [
+          0.0,
+          0.0,
+          -9.60000038146973
+        ],
+        "yaw": -53.0
+      },
+      "size": [
+        1920,
+        1080
+      ]
+    },
+    "07-gallery-return.png": {
+      "camera": "/root/Orbital/Walker/Eyes",
+      "camera_pos": "[X: (-0.981627, 0.0, -0.190809), Y: (-0.009986, 0.99863, 0.051374), Z: (0.190548, 0.052336, -0.980282), O: (0.28, 1.62, -7.1)]",
+      "fov": 63.0,
+      "id": "07-gallery-return",
+      "keep_aspect": 1,
+      "pose": {
+        "label": "gallery-return",
+        "pitch": -3.0,
+        "type": "static",
+        "xyz": [
+          0.280000001192093,
+          0.0,
+          -7.09999990463257
+        ],
+        "yaw": 169.0
+      },
+      "size": [
+        1920,
+        1080
+      ]
+    },
+    "08-cabin-entry.png": {
+      "camera": "/root/Orbital/Walker/Eyes",
+      "camera_pos": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.992546, -0.121869), Z: (0.0, 0.121869, 0.992546), O: (0.0, 1.62, -12.5)]",
+      "fov": 63.0,
+      "id": "08-cabin-entry",
+      "keep_aspect": 1,
+      "pose": {
+        "label": "cabin-entry",
+        "pitch": -7.0,
+        "type": "static",
+        "xyz": [
+          0.0,
+          0.0,
+          -12.5
+        ],
+        "yaw": 0.0
+      },
+      "size": [
+        1920,
+        1080
+      ]
+    },
+    "09-cabin-port.png": {
+      "camera": "/root/Orbital/Walker/Eyes",
+      "camera_pos": "[X: (-0.0, 0.0, -1.0), Y: (-0.156434, 0.987688, 0.0), Z: (0.987688, 0.156434, -0.0), O: (0.48, 1.62, -14.48)]",
+      "fov": 63.0,
+      "id": "09-cabin-port",
+      "keep_aspect": 1,
+      "pose": {
+        "label": "cabin-port",
+        "pitch": -9.0,
+        "type": "static",
+        "xyz": [
+          0.479999989271164,
+          0.0,
+          -14.4799995422363
+        ],
+        "yaw": 90.0
+      },
+      "size": [
+        1920,
+        1080
+      ]
+    },
+    "10-cabin-starboard.png": {
+      "camera": "/root/Orbital/Walker/Eyes",
+      "camera_pos": "[X: (-0.0, 0.0, 1.0), Y: (0.156434, 0.987688, 0.0), Z: (-0.987688, 0.156434, -0.0), O: (-0.48, 1.62, -14.48)]",
+      "fov": 63.0,
+      "id": "10-cabin-starboard",
+      "keep_aspect": 1,
+      "pose": {
+        "label": "cabin-starboard",
+        "pitch": -9.0,
+        "type": "static",
+        "xyz": [
+          -0.479999989271164,
+          0.0,
+          -14.4799995422363
+        ],
+        "yaw": -90.0
+      },
+      "size": [
+        1920,
+        1080
+      ]
+    },
+    "11-cabin-desk.png": {
+      "camera": "/root/Orbital/Walker/Eyes",
+      "camera_pos": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.994522, -0.104528), Z: (0.0, 0.104528, 0.994522), O: (0.0, 1.62, -14.65)]",
+      "fov": 63.0,
+      "id": "11-cabin-desk",
+      "keep_aspect": 1,
+      "pose": {
+        "label": "cabin-desk",
+        "pitch": -6.0,
+        "type": "static",
+        "xyz": [
+          0.0,
+          0.0,
+          -14.6499996185303
+        ],
+        "yaw": 0.0
+      },
+      "size": [
+        1920,
+        1080
+      ]
+    },
+    "12-cabin-reverse.png": {
+      "camera": "/root/Orbital/Walker/Eyes",
+      "camera_pos": "[X: (-1.0, 0.0, 0.0), Y: (0.0, 0.987688, 0.156434), Z: (-0.0, 0.156434, -0.987688), O: (0.0, 1.62, -14.98)]",
+      "fov": 63.0,
+      "id": "12-cabin-reverse",
+      "keep_aspect": 1,
+      "pose": {
+        "label": "cabin-reverse",
+        "pitch": -9.0,
+        "type": "static",
+        "xyz": [
+          0.0,
+          0.0,
+          -14.9799995422363
+        ],
+        "yaw": 180.0
+      },
+      "size": [
+        1920,
+        1080
+      ]
+    },
+    "13-cabin-overhead.png": {
+      "camera": "/root/Orbital/Walker/Eyes",
+      "camera_pos": "[X: (0.325568, 0.0, 0.945519), Y: (-0.212695, 0.97437, 0.073237), Z: (-0.921285, -0.224951, 0.317224), O: (0.0, 1.62, -14.1)]",
+      "fov": 63.0,
+      "id": "13-cabin-overhead",
+      "keep_aspect": 1,
+      "pose": {
+        "label": "cabin-overhead",
+        "pitch": 13.0,
+        "type": "static",
+        "xyz": [
+          0.0,
+          0.0,
+          -14.1000003814697
+        ],
+        "yaw": -71.0
+      },
+      "size": [
+        1920,
+        1080
+      ]
+    },
+    "14-bay-00-junction.png": {
+      "camera": "/root/Orbital/Walker/Eyes",
+      "camera_pos": "[X: (-0.087156, 0.0, 0.996195), Y: (0.138644, 0.990268, 0.01213), Z: (-0.9865, 0.139173, -0.086308), O: (0.0, 1.62, -11.0)]",
+      "fov": 63.0,
+      "id": "14-bay-00-junction",
+      "keep_aspect": 1,
+      "pose": {
+        "label": "bay-00-junction",
+        "pitch": -8.0,
+        "type": "static",
+        "xyz": [
+          0.0,
+          0.0,
+          -11.0
+        ],
+        "yaw": -95.0
+      },
+      "size": [
+        1920,
+        1080
+      ]
+    },
+    "15-bay-01-garden.png": {
+      "camera": "/root/Orbital/Walker/Eyes",
+      "camera_pos": "[X: (0.300706, 0.0, 0.953717), Y: (0.132732, 0.990268, -0.04185), Z: (-0.944435, 0.139173, 0.297779), O: (8.036352, 1.62, -12.59853)]",
+      "fov": 63.0,
+      "id": "15-bay-01-garden",
+      "keep_aspect": 1,
+      "pose": {
+        "label": "bay-01-garden",
+        "pitch": -8.0,
+        "type": "static",
+        "xyz": [
+          8.03635215759277,
+          0.0,
+          -12.5985298156738
+        ],
+        "yaw": -72.5
+      },
+      "size": [
+        1920,
+        1080
+      ]
+    },
+    "16-bay-02-mess.png": {
+      "camera": "/root/Orbital/Walker/Eyes",
+      "camera_pos": "[X: (0.642788, 0.0, 0.766044), Y: (0.106613, 0.990268, -0.089459), Z: (-0.758589, 0.139173, 0.636532), O: (14.84924, 1.62, -17.15076)]",
+      "fov": 63.0,
+      "id": "16-bay-02-mess",
+      "keep_aspect": 1,
+      "pose": {
+        "label": "bay-02-mess",
+        "pitch": -8.0,
+        "type": "static",
+        "xyz": [
+          14.8492422103882,
+          0.0,
+          -17.1507568359375
+        ],
+        "yaw": -50.0
+      },
+      "size": [
+        1920,
+        1080
+      ]
+    },
+    "17-mess-interior.png": {
+      "camera": "/root/Orbital/Walker/Eyes",
+      "camera_pos": "[X: (-0.75471, 0.0, 0.656059), Y: (0.068577, 0.994522, 0.078889), Z: (-0.652465, 0.104528, -0.750575), O: (13.78151, 1.62, -18.21849)]",
+      "fov": 63.0,
+      "id": "17-mess-interior",
+      "keep_aspect": 1,
+      "pose": {
+        "label": "mess-interior",
+        "pitch": -6.0,
+        "type": "static",
+        "xyz": [
+          13.7815113067627,
+          0.0,
+          -18.2184886932373
+        ],
+        "yaw": 221.0
+      },
+      "size": [
+        1920,
+        1080
+      ]
+    },
+    "18-mess-door.png": {
+      "camera": "/root/Orbital/Walker/Eyes",
+      "camera_pos": "[X: (0.882948, 0.0, -0.469472), Y: (-0.065338, 0.990268, -0.122883), Z: (0.464903, 0.139173, 0.874355), O: (14.42498, 1.62, -15.80725)]",
+      "fov": 63.0,
+      "id": "18-mess-door",
+      "keep_aspect": 1,
+      "pose": {
+        "label": "mess-door",
+        "pitch": -8.0,
+        "type": "static",
+        "xyz": [
+          14.4249782562256,
+          0.0,
+          -15.8072538375854
+        ],
+        "yaw": 28.0
+      },
+      "size": [
+        1920,
+        1080
+      ]
+    },
+    "19-bay-03-residential.png": {
+      "camera": "/root/Orbital/Walker/Eyes",
+      "camera_pos": "[X: (0.887011, 0.0, 0.461749), Y: (0.064263, 0.990268, -0.123448), Z: (-0.457255, 0.139173, 0.878379), O: (19.40147, 1.62, -23.96365)]",
+      "fov": 63.0,
+      "id": "19-bay-03-residential",
+      "keep_aspect": 1,
+      "pose": {
+        "label": "bay-03-residential",
+        "pitch": -8.0,
+        "type": "static",
+        "xyz": [
+          19.4014701843262,
+          0.0,
+          -23.9636478424072
+        ],
+        "yaw": -27.5
+      },
+      "size": [
+        1920,
+        1080
+      ]
+    },
+    "20-bay-04-power.png": {
+      "camera": "/root/Orbital/Walker/Eyes",
+      "camera_pos": "[X: (0.996195, 0.0, 0.087156), Y: (0.01213, 0.990268, -0.138643), Z: (-0.086308, 0.139173, 0.9865), O: (21.0, 1.62, -32.0)]",
+      "fov": 63.0,
+      "id": "20-bay-04-power",
+      "keep_aspect": 1,
+      "pose": {
+        "label": "bay-04-power",
+        "pitch": -8.0,
+        "type": "static",
+        "xyz": [
+          21.0,
+          0.0,
+          -32.0
+        ],
+        "yaw": -5.0
+      },
+      "size": [
+        1920,
+        1080
+      ]
+    },
+    "21-bay-05-up.png": {
+      "camera": "/root/Orbital/Walker/Eyes",
+      "camera_pos": "[X: (0.953717, 0.0, -0.300706), Y: (-0.04185, 0.990268, -0.132732), Z: (0.297779, 0.139173, 0.944435), O: (19.40147, 1.98, -40.03635)]",
+      "fov": 63.0,
+      "id": "21-bay-05-up",
+      "keep_aspect": 1,
+      "pose": {
+        "label": "bay-05-up",
+        "pitch": -8.0,
+        "type": "static",
+        "xyz": [
+          19.4014701843262,
+          0.360000014305115,
+          -40.0363502502441
+        ],
+        "yaw": 17.5
+      },
+      "size": [
+        1920,
+        1080
+      ]
+    },
+    "22-bay-06-signals.png": {
+      "camera": "/root/Orbital/Walker/Eyes",
+      "camera_pos": "[X: (0.766044, 0.0, -0.642788), Y: (-0.089459, 0.990268, -0.106613), Z: (0.636532, 0.139173, 0.758589), O: (14.84924, 2.34, -46.84924)]",
+      "fov": 63.0,
+      "id": "22-bay-06-signals",
+      "keep_aspect": 1,
+      "pose": {
+        "label": "bay-06-signals",
+        "pitch": -8.0,
+        "type": "static",
+        "xyz": [
+          14.8492422103882,
+          0.720000028610229,
+          -46.8492431640625
+        ],
+        "yaw": 40.0
+      },
+      "size": [
+        1920,
+        1080
+      ]
+    },
+    "23-bay-07-atlas.png": {
+      "camera": "/root/Orbital/Walker/Eyes",
+      "camera_pos": "[X: (0.461749, 0.0, -0.887011), Y: (-0.123448, 0.990268, -0.064263), Z: (0.878379, 0.139173, 0.457255), O: (8.036352, 2.34, -51.40147)]",
+      "fov": 63.0,
+      "id": "23-bay-07-atlas",
+      "keep_aspect": 1,
+      "pose": {
+        "label": "bay-07-atlas",
+        "pitch": -8.0,
+        "type": "static",
+        "xyz": [
+          8.03635215759277,
+          0.720000028610229,
+          -51.4014701843262
+        ],
+        "yaw": 62.5
+      },
+      "size": [
+        1920,
+        1080
+      ]
+    },
+    "24-bay-08-lookout.png": {
+      "camera": "/root/Orbital/Walker/Eyes",
+      "camera_pos": "[X: (0.087156, 0.0, -0.996195), Y: (-0.138643, 0.990268, -0.01213), Z: (0.9865, 0.139173, 0.086308), O: (0.0, 2.34, -53.0)]",
+      "fov": 63.0,
+      "id": "24-bay-08-lookout",
+      "keep_aspect": 1,
+      "pose": {
+        "label": "bay-08-lookout",
+        "pitch": -8.0,
+        "type": "static",
+        "xyz": [
+          2.57167334302699e-15,
+          0.720000028610229,
+          -53.0
+        ],
+        "yaw": 85.0
+      },
+      "size": [
+        1920,
+        1080
+      ]
+    },
+    "25-lookout-interior.png": {
+      "camera": "/root/Orbital/Walker/Eyes",
+      "camera_pos": "[X: (0.997564, 0.0, 0.069756), Y: (0.007292, 0.994522, -0.104274), Z: (-0.069374, 0.104528, 0.992099), O: (0.0, 2.34, -51.49)]",
+      "fov": 63.0,
+      "id": "25-lookout-interior",
+      "keep_aspect": 1,
+      "pose": {
+        "label": "lookout-interior",
+        "pitch": -6.0,
+        "type": "static",
+        "xyz": [
+          1.32008395326011e-07,
+          0.720000028610229,
+          -51.4900016784668
+        ],
+        "yaw": 356.0
+      },
+      "size": [
+        1920,
+        1080
+      ]
+    },
+    "26-lookout-door.png": {
+      "camera": "/root/Orbital/Walker/Eyes",
+      "camera_pos": "[X: (-0.956305, 0.0, -0.292372), Y: (-0.04069, 0.990268, 0.133092), Z: (0.289526, 0.139173, -0.946998), O: (1.25, 2.34, -53.65)]",
+      "fov": 63.0,
+      "id": "26-lookout-door",
+      "keep_aspect": 1,
+      "pose": {
+        "label": "lookout-door",
+        "pitch": -8.0,
+        "type": "static",
+        "xyz": [
+          1.25,
+          0.720000028610229,
+          -53.6500015258789
+        ],
+        "yaw": 163.0
+      },
+      "size": [
+        1920,
+        1080
+      ]
+    },
+    "27-lookout-window.png": {
+      "camera": "/root/Orbital/Walker/Eyes",
+      "camera_pos": "[X: (-1.0, 0.0, 0.0), Y: (0.0, 0.997564, 0.069756), Z: (-0.0, 0.069756, -0.997564), O: (-0.0, 2.34, -54.34)]",
+      "fov": 63.0,
+      "id": "27-lookout-window",
+      "keep_aspect": 1,
+      "pose": {
+        "label": "lookout-window",
+        "pitch": -4.0,
+        "type": "static",
+        "xyz": [
+          -1.17146520040023e-07,
+          0.720000028610229,
+          -54.3400001525879
+        ],
+        "yaw": 180.0
+      },
+      "size": [
+        1920,
+        1080
+      ]
+    },
+    "28-bay-09-atlas.png": {
+      "camera": "/root/Orbital/Walker/Eyes",
+      "camera_pos": "[X: (-0.300706, 0.0, -0.953717), Y: (-0.132732, 0.990268, 0.04185), Z: (0.944435, 0.139173, -0.297779), O: (-8.036352, 2.34, -51.40147)]",
+      "fov": 63.0,
+      "id": "28-bay-09-atlas",
+      "keep_aspect": 1,
+      "pose": {
+        "label": "bay-09-atlas",
+        "pitch": -8.0,
+        "type": "static",
+        "xyz": [
+          -8.03635215759277,
+          0.720000028610229,
+          -51.4014701843262
+        ],
+        "yaw": 107.5
+      },
+      "size": [
+        1920,
+        1080
+      ]
+    },
+    "29-bay-10-down.png": {
+      "camera": "/root/Orbital/Walker/Eyes",
+      "camera_pos": "[X: (-0.642788, 0.0, -0.766044), Y: (-0.106613, 0.990268, 0.089459), Z: (0.758589, 0.139173, -0.636532), O: (-14.84924, 1.98, -46.84924)]",
+      "fov": 63.0,
+      "id": "29-bay-10-down",
+      "keep_aspect": 1,
+      "pose": {
+        "label": "bay-10-down",
+        "pitch": -8.0,
+        "type": "static",
+        "xyz": [
+          -14.8492422103882,
+          0.360000014305115,
+          -46.8492431640625
+        ],
+        "yaw": 130.0
+      },
+      "size": [
+        1920,
+        1080
+      ]
+    },
+    "30-bay-11-shop.png": {
+      "camera": "/root/Orbital/Walker/Eyes",
+      "camera_pos": "[X: (-0.887011, 0.0, -0.461749), Y: (-0.064263, 0.990268, 0.123448), Z: (0.457255, 0.139173, -0.878379), O: (-19.40147, 1.62, -40.03635)]",
+      "fov": 63.0,
+      "id": "30-bay-11-shop",
+      "keep_aspect": 1,
+      "pose": {
+        "label": "bay-11-shop",
+        "pitch": -8.0,
+        "type": "static",
+        "xyz": [
+          -19.4014701843262,
+          0.0,
+          -40.0363502502441
+        ],
+        "yaw": 152.5
+      },
+      "size": [
+        1920,
+        1080
+      ]
+    },
+    "31-shop-interior.png": {
+      "camera": "/root/Orbital/Walker/Eyes",
+      "camera_pos": "[X: (0.446198, 0.0, -0.894934), Y: (-0.093546, 0.994522, -0.04664), Z: (0.890032, 0.104528, 0.443753), O: (-18.00641, 1.62, -39.4585)]",
+      "fov": 63.0,
+      "id": "31-shop-interior",
+      "keep_aspect": 1,
+      "pose": {
+        "label": "shop-interior",
+        "pitch": -6.0,
+        "type": "static",
+        "xyz": [
+          -18.0064125061035,
+          0.0,
+          -39.4584999084473
+        ],
+        "yaw": 423.5
+      },
+      "size": [
+        1920,
+        1080
+      ]
+    },
+    "32-shop-door.png": {
+      "camera": "/root/Orbital/Walker/Eyes",
+      "camera_pos": "[X: (-0.636078, 0.0, 0.771625), Y: (0.107389, 0.990268, 0.088525), Z: (-0.764115, 0.139173, -0.629888), O: (-19.52364, 1.62, -41.43995)]",
+      "fov": 63.0,
+      "id": "32-shop-door",
+      "keep_aspect": 1,
+      "pose": {
+        "label": "shop-door",
+        "pitch": -8.0,
+        "type": "static",
+        "xyz": [
+          -19.5236377716064,
+          0.0,
+          -41.4399452209473
+        ],
+        "yaw": 230.5
+      },
+      "size": [
+        1920,
+        1080
+      ]
+    },
+    "33-bay-12-trunks.png": {
+      "camera": "/root/Orbital/Walker/Eyes",
+      "camera_pos": "[X: (-0.996195, 0.0, -0.087156), Y: (-0.01213, 0.990268, 0.138643), Z: (0.086307, 0.139173, -0.9865), O: (-21.0, 1.62, -32.0)]",
+      "fov": 63.0,
+      "id": "33-bay-12-trunks",
+      "keep_aspect": 1,
+      "pose": {
+        "label": "bay-12-trunks",
+        "pitch": -8.0,
+        "type": "static",
+        "xyz": [
+          -21.0,
+          0.0,
+          -32.0
+        ],
+        "yaw": 175.0
+      },
+      "size": [
+        1920,
+        1080
+      ]
+    },
+    "34-bay-13-power.png": {
+      "camera": "/root/Orbital/Walker/Eyes",
+      "camera_pos": "[X: (-0.953717, 0.0, 0.300706), Y: (0.04185, 0.990268, 0.132732), Z: (-0.297779, 0.139173, -0.944435), O: (-19.40147, 1.62, -23.96365)]",
+      "fov": 63.0,
+      "id": "34-bay-13-power",
+      "keep_aspect": 1,
+      "pose": {
+        "label": "bay-13-power",
+        "pitch": -8.0,
+        "type": "static",
+        "xyz": [
+          -19.4014701843262,
+          0.0,
+          -23.9636478424072
+        ],
+        "yaw": 197.5
+      },
+      "size": [
+        1920,
+        1080
+      ]
+    },
+    "35-bay-14-stores.png": {
+      "camera": "/root/Orbital/Walker/Eyes",
+      "camera_pos": "[X: (-0.766044, 0.0, 0.642788), Y: (0.089459, 0.990268, 0.106613), Z: (-0.636532, 0.139173, -0.758589), O: (-14.84924, 1.62, -17.15076)]",
+      "fov": 63.0,
+      "id": "35-bay-14-stores",
+      "keep_aspect": 1,
+      "pose": {
+        "label": "bay-14-stores",
+        "pitch": -8.0,
+        "type": "static",
+        "xyz": [
+          -14.8492422103882,
+          0.0,
+          -17.1507568359375
+        ],
+        "yaw": 220.0
+      },
+      "size": [
+        1920,
+        1080
+      ]
+    },
+    "36-stores-interior.png": {
+      "camera": "/root/Orbital/Walker/Eyes",
+      "camera_pos": "[X: (-0.656059, 0.0, -0.75471), Y: (-0.078889, 0.994522, 0.068577), Z: (0.750575, 0.104528, -0.652465), O: (-13.78151, 1.62, -18.21849)]",
+      "fov": 63.0,
+      "id": "36-stores-interior",
+      "keep_aspect": 1,
+      "pose": {
+        "label": "stores-interior",
+        "pitch": -6.0,
+        "type": "static",
+        "xyz": [
+          -13.7815113067627,
+          0.0,
+          -18.2184886932373
+        ],
+        "yaw": 491.0
+      },
+      "size": [
+        1920,
+        1080
+      ]
+    },
+    "37-stores-door.png": {
+      "camera": "/root/Orbital/Walker/Eyes",
+      "camera_pos": "[X: (0.469472, 0.0, 0.882948), Y: (0.122882, 0.990268, -0.065338), Z: (-0.874355, 0.139173, 0.464903), O: (-16.19275, 1.62, -17.57502)]",
+      "fov": 63.0,
+      "id": "37-stores-door",
+      "keep_aspect": 1,
+      "pose": {
+        "label": "stores-door",
+        "pitch": -8.0,
+        "type": "static",
+        "xyz": [
+          -16.1927452087402,
+          0.0,
+          -17.5750217437744
+        ],
+        "yaw": 298.0
+      },
+      "size": [
+        1920,
+        1080
+      ]
+    },
+    "38-bay-15-trunks.png": {
+      "camera": "/root/Orbital/Walker/Eyes",
+      "camera_pos": "[X: (-0.461749, 0.0, 0.887011), Y: (0.123448, 0.990268, 0.064263), Z: (-0.878378, 0.139173, -0.457255), O: (-8.036352, 1.62, -12.59853)]",
+      "fov": 63.0,
+      "id": "38-bay-15-trunks",
+      "keep_aspect": 1,
+      "pose": {
+        "label": "bay-15-trunks",
+        "pitch": -8.0,
+        "type": "static",
+        "xyz": [
+          -8.03635215759277,
+          0.0,
+          -12.5985298156738
+        ],
+        "yaw": 242.5
+      },
+      "size": [
+        1920,
+        1080
+      ]
+    },
+    "39-exterior-tab.png": {
+      "camera": "/root/Orbital/ScaleStudy/Overview",
+      "camera_pos": "[X: (0.936329, 0.0, -0.351123), Y: (-0.126508, 0.932838, -0.337355), Z: (0.327541, 0.360296, 0.873444), O: (30.0, 24.0, 48.0)]",
+      "fov": 28.0,
+      "id": "39-exterior-tab",
+      "keep_aspect": 1,
+      "pose": {
+        "label": "exterior-tab",
+        "pitch": -5.0,
+        "type": "tab",
+        "xyz": [
+          0.0,
+          0.0,
+          -1.1599999666214
+        ],
+        "yaw": 0.0
+      },
+      "size": [
+        1920,
+        1080
+      ]
+    }
+  },
+  "source_capture_json_hashes": [
+    "7d8f5d2cac42ad8afe9a356f5777d7baab29f975efc282d11d3945921fca418f",
+    "f46a6e76969f4ea58e2419818023fb5a8d8600537662e7a4e1f4aed8208b4be6",
+    "bb766b0def02d1d4fb0e1ca6f0ef81ce296b30928f3a3945477437a5fb4b8be9"
+  ]
+}

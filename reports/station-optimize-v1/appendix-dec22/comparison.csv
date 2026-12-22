@@ -1,0 +1,31 @@
+wave,size,label,pairs,loFps,hiFps,pairedPct,pairMinPct,pairMaxPct,maxBgGap,decision,day,cohort
+legacy-common,1600x900,shared-flight-airlock-cabin,3,116.882715,102.851189,-10.916594,-12.636185,-9.591868,1,устойчиво ниже,2026-12-22,2026-12-22 / station-common-route-control-v1
+legacy-common,1600x900,airlock-north,3,126.190058,115.54634,-8.774782,-9.399547,-8.434673,1,устойчиво ниже,2026-12-22,2026-12-22 / station-common-route-control-v1
+legacy-common,1600x900,airlock-panel,3,112.546131,117.074209,4.023308,2.915606,4.25118,1,не отделено от разброса,2026-12-22,2026-12-22 / station-common-route-control-v1
+legacy-common,1600x900,airlock-reverse,3,124.722846,126.475378,1.036762,0.532299,1.405141,1,не отделено от разброса,2026-12-22,2026-12-22 / station-common-route-control-v1
+legacy-common,1600x900,airlock-threshold,3,123.658516,114.72034,-7.900814,-8.130087,-7.228111,1,устойчиво ниже,2026-12-22,2026-12-22 / station-common-route-control-v1
+legacy-common,1600x900,gallery-forward,3,115.573534,113.373426,-2.524929,-3.35376,-0.583323,1,не отделено от разброса,2026-12-22,2026-12-22 / station-common-route-control-v1
+legacy-common,1600x900,gallery-hatch,3,169.292235,158.152321,-6.695605,-9.159656,-6.580287,1,устойчиво ниже,2026-12-22,2026-12-22 / station-common-route-control-v1
+legacy-common,1600x900,gallery-junction,3,136.131706,86.587686,-36.466719,-37.339827,-36.177503,1,устойчиво ниже,2026-12-22,2026-12-22 / station-common-route-control-v1
+legacy-common,1600x900,gallery-return,3,119.784084,120.668614,0.738437,-1.919302,15.841974,1,не отделено от разброса,2026-12-22,2026-12-22 / station-common-route-control-v1
+legacy-common,1600x900,cabin-entry,3,83.67507,57.623889,-31.133742,-33.776026,-3.334666,1,устойчиво ниже,2026-12-22,2026-12-22 / station-common-route-control-v1
+legacy-common,1600x900,cabin-port,3,107.942296,74.352458,-31.266222,-31.649057,-20.221039,1,устойчиво ниже,2026-12-22,2026-12-22 / station-common-route-control-v1
+legacy-common,1600x900,cabin-starboard,3,118.648912,77.54736,-34.982178,-38.207495,-34.209028,1,устойчиво ниже,2026-12-22,2026-12-22 / station-common-route-control-v1
+legacy-common,1600x900,cabin-desk,3,109.039309,92.992586,-14.744904,-19.282878,-14.711013,1,устойчиво ниже,2026-12-22,2026-12-22 / station-common-route-control-v1
+legacy-common,1600x900,cabin-reverse,3,118.208581,74.76882,-37.231991,-37.274568,-36.553168,1,устойчиво ниже,2026-12-22,2026-12-22 / station-common-route-control-v1
+legacy-common,1600x900,cabin-overhead,3,118.942257,74.806879,-37.03104,-38.068813,-36.537078,1,устойчиво ниже,2026-12-22,2026-12-22 / station-common-route-control-v1
+legacy-common,1920x1080,shared-flight-airlock-cabin,3,90.068979,78.320015,-10.974975,-13.518452,-10.058419,10,устойчиво ниже,2026-12-22,2026-12-22 / station-common-route-control-v1
+legacy-common,1920x1080,airlock-north,3,95.609773,85.581568,-9.588843,-13.974614,-9.124981,10,устойчиво ниже,2026-12-22,2026-12-22 / station-common-route-control-v1
+legacy-common,1920x1080,airlock-panel,3,84.391067,86.826625,2.886038,2.865715,3.888771,10,устойчиво выше,2026-12-22,2026-12-22 / station-common-route-control-v1
+legacy-common,1920x1080,airlock-reverse,3,96.019553,98.194647,3.193914,2.265261,3.333533,10,устойчиво выше,2026-12-22,2026-12-22 / station-common-route-control-v1
+legacy-common,1920x1080,airlock-threshold,3,94.919191,88.320001,-5.759295,-7.798375,-4.979225,10,устойчиво ниже,2026-12-22,2026-12-22 / station-common-route-control-v1
+legacy-common,1920x1080,gallery-forward,3,87.874024,86.322715,-0.279411,-3.942212,-0.196491,10,не отделено от разброса,2026-12-22,2026-12-22 / station-common-route-control-v1
+legacy-common,1920x1080,gallery-hatch,3,128.047531,119.906625,-5.195531,-8.381944,-4.188611,10,устойчиво ниже,2026-12-22,2026-12-22 / station-common-route-control-v1
+legacy-common,1920x1080,gallery-junction,3,102.714895,67.906977,-33.123542,-36.276809,-32.257228,10,устойчиво ниже,2026-12-22,2026-12-22 / station-common-route-control-v1
+legacy-common,1920x1080,gallery-return,3,91.7799,90.005245,-0.649761,-2.175304,-0.390039,10,не отделено от разброса,2026-12-22,2026-12-22 / station-common-route-control-v1
+legacy-common,1920x1080,cabin-entry,3,64.827262,46.418692,-27.767103,-28.39634,-26.962071,10,устойчиво ниже,2026-12-22,2026-12-22 / station-common-route-control-v1
+legacy-common,1920x1080,cabin-port,3,83.367817,56.45587,-31.360547,-32.280979,-31.088373,10,устойчиво ниже,2026-12-22,2026-12-22 / station-common-route-control-v1
+legacy-common,1920x1080,cabin-starboard,3,91.820389,60.314408,-34.093899,-34.31262,-33.941112,10,устойчиво ниже,2026-12-22,2026-12-22 / station-common-route-control-v1
+legacy-common,1920x1080,cabin-desk,3,80.849508,69.782763,-13.598802,-13.688079,-11.736073,10,устойчиво ниже,2026-12-22,2026-12-22 / station-common-route-control-v1
+legacy-common,1920x1080,cabin-reverse,3,91.46704,57.995588,-35.910825,-36.594003,-35.221404,10,устойчиво ниже,2026-12-22,2026-12-22 / station-common-route-control-v1
+legacy-common,1920x1080,cabin-overhead,3,90.010879,57.444073,-35.123656,-36.607834,-34.679349,10,устойчиво ниже,2026-12-22,2026-12-22 / station-common-route-control-v1

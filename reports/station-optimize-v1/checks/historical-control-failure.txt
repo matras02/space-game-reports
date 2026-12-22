@@ -1,0 +1,6 @@
+FAIL key S, travel 0.408 m at (0.038702, 0.000837, -14.34502)
+FAIL closed hatch collision at (0.943702, -0.000123, -14.34502)
+FAIL bottle rack collision at (0.853705, -0.000078, -8.995847)
+FAIL key S, travel 3.838 m at (-0.330462, 0.000016, -5.157512)
+FAIL return to docking hatch at (-0.330462, 0.000016, -5.157512)
+FAILURES 5
