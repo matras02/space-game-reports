@@ -1,0 +1,128 @@
+{
+  "hatch_pose_note": "same route direction, same aim point",
+  "comparison": "matching capture cues from the physical gameplay route at native 1920x1080; brightness distributions are descriptive only",
+  "frames": [
+    {
+      "cue": "04b-threshold",
+      "original_sha256": "b65ca855e1c3ac2d82ed318f9455b2c6012de8d203a80b14a0288fa56f57e5fa",
+      "final_sha256": "50cfc72584ac2dbde3c5fed0a0bcf4f86e59ba1304014e3598e00cf1d0bac281",
+      "sheet_sha256": "b69608418a0163524bb4da448bf207e86a0bb9593e199660fc2528098cf76ddd",
+      "sheet": "hatch-before-after.jpg",
+      "old_roi": {
+        "left": {
+          "rect": [
+            675,
+            280,
+            765,
+            740
+          ],
+          "p10": 0,
+          "median": 1,
+          "p90": 8,
+          "dark_fraction": 0.953,
+          "clipped_fraction": 0
+        },
+        "right": {
+          "rect": [
+            1155,
+            280,
+            1265,
+            740
+          ],
+          "p10": 0,
+          "median": 1,
+          "p90": 17,
+          "dark_fraction": 0.891,
+          "clipped_fraction": 0
+        },
+        "ceiling": {
+          "rect": [
+            875,
+            35,
+            1025,
+            130
+          ],
+          "p10": 0,
+          "median": 0,
+          "p90": 0,
+          "dark_fraction": 1,
+          "clipped_fraction": 0
+        },
+        "floor": {
+          "rect": [
+            875,
+            905,
+            1045,
+            1035
+          ],
+          "p10": 0,
+          "median": 0,
+          "p90": 0,
+          "dark_fraction": 1,
+          "clipped_fraction": 0
+        }
+      },
+      "new_roi": {
+        "left": {
+          "rect": [
+            675,
+            280,
+            765,
+            740
+          ],
+          "p10": 8,
+          "median": 39,
+          "p90": 66,
+          "dark_fraction": 0.131,
+          "clipped_fraction": 0
+        },
+        "right": {
+          "rect": [
+            1155,
+            280,
+            1265,
+            740
+          ],
+          "p10": 124,
+          "median": 151,
+          "p90": 171,
+          "dark_fraction": 0,
+          "clipped_fraction": 0
+        },
+        "ceiling": {
+          "rect": [
+            875,
+            35,
+            1025,
+            130
+          ],
+          "p10": 0,
+          "median": 1,
+          "p90": 150,
+          "dark_fraction": 0.526,
+          "clipped_fraction": 0
+        },
+        "floor": {
+          "rect": [
+            875,
+            905,
+            1045,
+            1035
+          ],
+          "p10": 62,
+          "median": 69,
+          "p90": 73,
+          "dark_fraction": 0,
+          "clipped_fraction": 0
+        }
+      }
+    },
+    {
+      "cue": "05-terminal-available",
+      "original_sha256": "bf7a5fadf1126d5ff0b1bd76a9681477c35cf5d8b84799473be841d7e9a036d9",
+      "final_sha256": "b9b263c0fbd0a2d5d115d5a23d1c2c1526b113d605e0cc69169790f4ef055644",
+      "sheet_sha256": "b4258caa1f2983a557b5c79eb9ac7f154b8320e0f5150f636822b0adaea1d7a1",
+      "sheet": "kiosk-before-after.jpg"
+    }
+  ]
+}

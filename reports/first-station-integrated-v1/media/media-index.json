@@ -1,0 +1,1103 @@
+{
+  "scope": "Изолированное превью первой миссии. Запись действующего окна Godot, без съёмки рабочего стола.",
+  "input": "Маршрут управляется тестом игрового ввода. Не ручной плейтест владельца. В записи есть отрицательные проверки: тест кратковременно ставит препятствие перед терминалом, чтобы проверить запрет взаимодействия сквозь стену.",
+  "timing": "Фиксированный шаг симуляции 60/с, записывается каждый второй игровой кадр. Не замер производительности. Звук не записывался.",
+  "adapter": "NVIDIA GeForce RTX 3070",
+  "renderer": "forward_plus",
+  "engine": "4.7.2-stable (official)",
+  "route_checks": 153,
+  "runtime_signature_sha256": "b79dddaabf56c0520f8e98124735f01af621368db44b6d91ab86a815447cd1a9",
+  "continuous": {
+    "file": "flight-station-repair-continuous.mp4",
+    "sha256": "18e329cea185322fd3176b076a148d0be0faa3971262efff83aa4171106fdf57",
+    "bytes": 57054941,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "frames": 4210,
+    "seconds": 140.33333333333334,
+    "codec": "h264",
+    "full_decode": true
+  },
+  "highlights": {
+    "file": "flight-station-highlights.mp4",
+    "sha256": "ea7deb797678fa77bea177692fb50861414eae3fef65d96d33f3c7b07f25bcf3",
+    "bytes": 21379309,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "frames": 1323,
+    "seconds": 44.1,
+    "codec": "h264",
+    "full_decode": true
+  },
+  "highlights_source_ranges": [
+    {
+      "tag": "01b-exterior",
+      "from": 26,
+      "end": 85
+    },
+    {
+      "tag": "02-approach",
+      "from": 982,
+      "end": 1087
+    },
+    {
+      "tag": "03-docked",
+      "from": 1374,
+      "end": 1470
+    },
+    {
+      "tag": "03-ring-overview",
+      "from": 1471,
+      "end": 1510
+    },
+    {
+      "tag": "03-port-junction",
+      "from": 1513,
+      "end": 1567
+    },
+    {
+      "tag": "04-airlock",
+      "from": 1851,
+      "end": 1928
+    },
+    {
+      "tag": "04b-threshold",
+      "from": 2040,
+      "end": 2121
+    },
+    {
+      "tag": "04b-sealed",
+      "from": 2133,
+      "end": 2277
+    },
+    {
+      "tag": "04b-reopened",
+      "from": 2368,
+      "end": 2499
+    },
+    {
+      "tag": "04c-gallery",
+      "from": 2500,
+      "end": 2584
+    },
+    {
+      "tag": "04d-store",
+      "from": 2814,
+      "end": 2888
+    },
+    {
+      "tag": "05-terminal-available",
+      "from": 2907,
+      "end": 2978
+    },
+    {
+      "tag": "06-terminal-issued",
+      "from": 2979,
+      "end": 3040
+    },
+    {
+      "tag": "07-return",
+      "from": 3364,
+      "end": 3439
+    },
+    {
+      "tag": "09-module-installed",
+      "from": 3794,
+      "end": 3881
+    },
+    {
+      "tag": "10-next-route",
+      "from": 4028,
+      "end": 4097
+    }
+  ],
+  "chapters_s": {
+    "01-start": 0.1,
+    "01b-exterior": 1.17,
+    "02-approach": 34.93,
+    "03-docked": 47.7,
+    "03-ring-overview": 48.73,
+    "03-port-junction": 50.63,
+    "04-airlock": 62.9,
+    "04b-threshold": 69.4,
+    "04b-sealed": 75.3,
+    "04b-reopened": 82.53,
+    "04c-gallery": 84.77,
+    "04d-store": 95,
+    "05-terminal-available": 98.07,
+    "06-terminal-issued": 99.67,
+    "07-return": 113.53,
+    "08-module-spent": 126.17,
+    "09-module-installed": 127.77,
+    "10-next-route": 134.97
+  },
+  "pictures": [
+    {
+      "file": "01-start.png",
+      "title": "Старт первой миссии",
+      "sha256": "3667823c3285f42e0544084b706bb223cd7e457f06cfd72de039d7e424fee069",
+      "width": 1920,
+      "height": 1080,
+      "source_frame": 3,
+      "pose": {
+        "active_camera": "@Camera3D@51",
+        "active_on_foot": false,
+        "eye_wrt_ship": [
+          -22.0799999237061,
+          0.788000106811523,
+          -4.76837158203125e-7
+        ],
+        "eye_wrt_station": [
+          23.6147727966309,
+          2.02299737930298,
+          239.027008056641
+        ],
+        "forward_wrt_station": [
+          0.825361967086792,
+          -0.508484721183777,
+          -0.245399653911591
+        ],
+        "fov": 111,
+        "hatch_fraction": 0,
+        "projected_ring_sector_centres_in_frame": 0,
+        "seal_fraction": 0,
+        "transfer_state": "SEALED",
+        "view": 1
+      },
+      "seconds": 0.1,
+      "mission": {
+        "kit_issued": false,
+        "next_range_m": -1,
+        "phase": "approach",
+        "repaired": false,
+        "route_unlocked": false,
+        "spare_held": false
+      }
+    },
+    {
+      "file": "01b-exterior.png",
+      "title": "Корабль и кольцевая станция: штатная внешняя камера",
+      "sha256": "ae3d27e89c167659b509a0b8bad390dd216c08553a4bbe9605ab0c43858cf843",
+      "width": 1920,
+      "height": 1080,
+      "source_frame": 35,
+      "pose": {
+        "active_camera": "@Camera3D@51",
+        "active_on_foot": false,
+        "eye_wrt_ship": [
+          23.7957897186279,
+          12.4999990463257,
+          -46.6996650695801
+        ],
+        "eye_wrt_station": [
+          -8.50888442993164,
+          14.2627964019775,
+          295.955688476563
+        ],
+        "forward_wrt_station": [
+          -0.0170744452625513,
+          -0.178592100739479,
+          -0.983775019645691
+        ],
+        "fov": 67,
+        "hatch_fraction": 0,
+        "projected_ring_sector_centres_in_frame": 16,
+        "seal_fraction": 0,
+        "transfer_state": "SEALED",
+        "view": 3
+      },
+      "seconds": 1.17,
+      "mission": {
+        "kit_issued": false,
+        "next_range_m": -1,
+        "phase": "approach",
+        "repaired": false,
+        "route_unlocked": false,
+        "spare_held": false
+      }
+    },
+    {
+      "file": "02-approach.png",
+      "title": "Подлёт к кольцевой станции",
+      "sha256": "5eaf0114189300668b66c8223e878193cf6b5189bad4a0c161acd378bae10ed3",
+      "width": 1920,
+      "height": 1080,
+      "source_frame": 1048,
+      "pose": {
+        "active_camera": "@Camera3D@51",
+        "active_on_foot": false,
+        "eye_wrt_ship": [
+          -22.0800018310547,
+          0.788000166416168,
+          -1.49011611938477e-8
+        ],
+        "eye_wrt_station": [
+          11.1841449737549,
+          0.694789528846741,
+          29.9995918273926
+        ],
+        "forward_wrt_station": [
+          0.278714209794998,
+          -0.169370532035828,
+          -0.945321142673492
+        ],
+        "fov": 111,
+        "hatch_fraction": 0,
+        "projected_ring_sector_centres_in_frame": 16,
+        "seal_fraction": 0,
+        "transfer_state": "SEALED",
+        "view": 1
+      },
+      "seconds": 34.93,
+      "mission": {
+        "kit_issued": false,
+        "next_range_m": -1,
+        "phase": "approach",
+        "repaired": false,
+        "route_unlocked": false,
+        "spare_held": false
+      }
+    },
+    {
+      "file": "03-docked.png",
+      "title": "Стыковка корабля",
+      "sha256": "020b409c1c11246c23e1096d78f20f3eaa10ad128bc94d8809924ac417f429af",
+      "width": 1920,
+      "height": 1080,
+      "source_frame": 1431,
+      "pose": {
+        "active_camera": "@Camera3D@51",
+        "active_on_foot": false,
+        "eye_wrt_ship": [
+          -22.0799999237061,
+          0.787999987602234,
+          0
+        ],
+        "eye_wrt_station": [
+          11.2400007247925,
+          0.648000001907349,
+          11.9999990463257
+        ],
+        "forward_wrt_station": [
+          0.274242639541626,
+          -0.168463334441185,
+          -0.946789920330048
+        ],
+        "fov": 111,
+        "hatch_fraction": 0,
+        "projected_ring_sector_centres_in_frame": 14,
+        "seal_fraction": 1,
+        "transfer_state": "SEALED",
+        "view": 1
+      },
+      "seconds": 47.7,
+      "mission": {
+        "kit_issued": false,
+        "next_range_m": -1,
+        "phase": "terminal",
+        "repaired": false,
+        "route_unlocked": false,
+        "spare_held": false
+      }
+    },
+    {
+      "file": "03-ring-overview.png",
+      "title": "Станция и корабль у механического замка",
+      "sha256": "ccf5476da9528919be9ae7a0cb5af2e524403151674e74ff80a08042ceca5a4d",
+      "width": 1920,
+      "height": 1080,
+      "source_frame": 1462,
+      "pose": {
+        "active_camera": "@Camera3D@51",
+        "active_on_foot": false,
+        "eye_wrt_ship": [
+          41.5702362060547,
+          21,
+          -53.7685394287109
+        ],
+        "eye_wrt_station": [
+          -52.4102325439453,
+          20.8600006103516,
+          65.7685470581055
+        ],
+        "forward_wrt_station": [
+          0.576952874660492,
+          -0.287123799324036,
+          -0.764647245407104
+        ],
+        "fov": 46,
+        "hatch_fraction": 0,
+        "projected_ring_sector_centres_in_frame": 16,
+        "seal_fraction": 1,
+        "transfer_state": "SEALED",
+        "view": 6
+      },
+      "seconds": 48.73,
+      "mission": {
+        "kit_issued": false,
+        "next_range_m": -1,
+        "phase": "terminal",
+        "repaired": false,
+        "route_unlocked": false,
+        "spare_held": false
+      }
+    },
+    {
+      "file": "03-port-junction.png",
+      "title": "Соединённые корабельный переход и порт станции",
+      "sha256": "f011113196e7889d3a5d422379ca9a63c167f3ed68652039b14c1d6df72785ff",
+      "width": 1920,
+      "height": 1080,
+      "source_frame": 1519,
+      "pose": {
+        "active_camera": "@Camera3D@51",
+        "active_on_foot": false,
+        "eye_wrt_ship": [
+          -35.3027191162109,
+          12.5,
+          9.08034896850586
+        ],
+        "eye_wrt_station": [
+          24.462718963623,
+          12.3599996566772,
+          2.91964912414551
+        ],
+        "forward_wrt_station": [
+          -0.950580418109894,
+          -0.251196056604385,
+          0.18247589468956
+        ],
+        "fov": 67,
+        "hatch_fraction": 0,
+        "projected_ring_sector_centres_in_frame": 0,
+        "seal_fraction": 1,
+        "transfer_state": "SEALED",
+        "view": 3
+      },
+      "seconds": 50.63,
+      "mission": {
+        "kit_issued": false,
+        "next_range_m": -1,
+        "phase": "terminal",
+        "repaired": false,
+        "route_unlocked": false,
+        "spare_held": false
+      }
+    },
+    {
+      "file": "04-airlock.png",
+      "title": "Корабельный шлюз",
+      "sha256": "1b2fe4522b0c599028c6de3a49351dea4e78bf5e68237d1a5d1fb53da0e3929b",
+      "width": 1920,
+      "height": 1080,
+      "source_frame": 1887,
+      "pose": {
+        "active_camera": "WalkingView",
+        "active_on_foot": true,
+        "eye_wrt_ship": [
+          -10.8409261703491,
+          0.807303786277771,
+          3.48275208473206
+        ],
+        "eye_wrt_station": [
+          0.000926971435546875,
+          0.667303800582886,
+          8.51724815368652
+        ],
+        "forward_wrt_station": [
+          -0.0209441613405943,
+          -0.0599640123546124,
+          -0.997980833053589
+        ],
+        "fov": 74,
+        "hatch_fraction": 1,
+        "projected_ring_sector_centres_in_frame": 16,
+        "seal_fraction": 1,
+        "transfer_state": "OPEN",
+        "view": 5
+      },
+      "seconds": 62.9,
+      "mission": {
+        "kit_issued": false,
+        "next_range_m": -1,
+        "phase": "terminal",
+        "repaired": false,
+        "route_unlocked": false,
+        "spare_held": false
+      }
+    },
+    {
+      "file": "04b-threshold.png",
+      "title": "Порог стыковочного перехода",
+      "sha256": "50cfc72584ac2dbde3c5fed0a0bcf4f86e59ba1304014e3598e00cf1d0bac281",
+      "width": 1920,
+      "height": 1080,
+      "source_frame": 2082,
+      "pose": {
+        "active_camera": "WalkingView",
+        "active_on_foot": true,
+        "eye_wrt_ship": [
+          -10.8400382995605,
+          0.250823050737381,
+          14.7548379898071
+        ],
+        "eye_wrt_station": [
+          0.00003814697265625,
+          0.110823050141335,
+          -2.75483798980713
+        ],
+        "forward_wrt_station": [
+          -0.0000164452922035707,
+          -0.0480273105204105,
+          0.998846054077148
+        ],
+        "fov": 74,
+        "hatch_fraction": 1,
+        "projected_ring_sector_centres_in_frame": 0,
+        "seal_fraction": 1,
+        "transfer_state": "OPEN",
+        "view": 5
+      },
+      "seconds": 69.4,
+      "mission": {
+        "kit_issued": false,
+        "next_range_m": -1,
+        "phase": "terminal",
+        "repaired": false,
+        "route_unlocked": false,
+        "spare_held": false
+      }
+    },
+    {
+      "file": "04b-sealed.png",
+      "title": "Люк станции закрыт: прежняя точка наблюдения",
+      "sha256": "a427c05134e6b907afcc19b673767b3f252cea35f0241ba21753c31513477374",
+      "width": 1920,
+      "height": 1080,
+      "source_frame": 2259,
+      "pose": {
+        "active_camera": "WalkingView",
+        "active_on_foot": true,
+        "eye_wrt_ship": [
+          -10.8400020599365,
+          0.250822395086288,
+          14.8873338699341
+        ],
+        "eye_wrt_station": [
+          0.0000019073486328125,
+          0.110822394490242,
+          -2.88733386993408
+        ],
+        "forward_wrt_station": [
+          -6.94415007274074e-7,
+          -0.04542176425457,
+          0.998967885971069
+        ],
+        "fov": 74,
+        "hatch_fraction": 1.096e-29,
+        "projected_ring_sector_centres_in_frame": 0,
+        "seal_fraction": 1,
+        "transfer_state": "SEALED",
+        "view": 5
+      },
+      "seconds": 75.3,
+      "mission": {
+        "kit_issued": false,
+        "next_range_m": -1,
+        "phase": "terminal",
+        "repaired": false,
+        "route_unlocked": false,
+        "spare_held": false
+      }
+    },
+    {
+      "file": "04b-reopened.png",
+      "title": "Тот же люк открыт: взгляд на настоящий корабельный переход",
+      "sha256": "b41adea3ebeb26b72a321479737ff824e16ef56504dd7e6b2155c223a49d559e",
+      "width": 1920,
+      "height": 1080,
+      "source_frame": 2476,
+      "pose": {
+        "active_camera": "WalkingView",
+        "active_on_foot": true,
+        "eye_wrt_ship": [
+          -10.8400020599365,
+          0.250824630260468,
+          14.8873414993286
+        ],
+        "eye_wrt_station": [
+          0.0000019073486328125,
+          0.110824629664421,
+          -2.88734149932861
+        ],
+        "forward_wrt_station": [
+          -6.94412563007063e-7,
+          -0.0454225391149521,
+          0.998967885971069
+        ],
+        "fov": 74,
+        "hatch_fraction": 1,
+        "projected_ring_sector_centres_in_frame": 0,
+        "seal_fraction": 1,
+        "transfer_state": "OPEN",
+        "view": 5
+      },
+      "seconds": 82.53,
+      "mission": {
+        "kit_issued": false,
+        "next_range_m": -1,
+        "phase": "terminal",
+        "repaired": false,
+        "route_unlocked": false,
+        "spare_held": false
+      }
+    },
+    {
+      "file": "04c-gallery.png",
+      "title": "Галерея станции",
+      "sha256": "1a8f672c2f3e1be4d9fe1064df4919231cc4a55bea4abde7cf575ec2959d9e00",
+      "width": 1920,
+      "height": 1080,
+      "source_frame": 2543,
+      "pose": {
+        "active_camera": "WalkingView",
+        "active_on_foot": true,
+        "eye_wrt_ship": [
+          -10.8400020599365,
+          0.25082528591156,
+          18.4648494720459
+        ],
+        "eye_wrt_station": [
+          9.5367431640625e-7,
+          0.110825285315514,
+          -6.46484851837158
+        ],
+        "forward_wrt_station": [
+          0,
+          -0.0599640049040318,
+          -0.998200535774231
+        ],
+        "fov": 74,
+        "hatch_fraction": 1,
+        "projected_ring_sector_centres_in_frame": 16,
+        "seal_fraction": 1,
+        "transfer_state": "OPEN",
+        "view": 5
+      },
+      "seconds": 84.77,
+      "mission": {
+        "kit_issued": false,
+        "next_range_m": -1,
+        "phase": "terminal",
+        "repaired": false,
+        "route_unlocked": false,
+        "spare_held": false
+      }
+    },
+    {
+      "file": "04d-store.png",
+      "title": "Складской сектор",
+      "sha256": "c28431cbf3ed81414694341031d671c56791b100e15adab4fb0137b466f4f374",
+      "width": 1920,
+      "height": 1080,
+      "source_frame": 2850,
+      "pose": {
+        "active_camera": "WalkingView",
+        "active_on_foot": true,
+        "eye_wrt_ship": [
+          3.97227001190186,
+          0.250935912132263,
+          29.9379978179932
+        ],
+        "eye_wrt_station": [
+          -14.8122720718384,
+          0.110935911536217,
+          -17.9379959106445
+        ],
+        "forward_wrt_station": [
+          -0.727044224739075,
+          -0.0599640049040318,
+          -0.683967113494873
+        ],
+        "fov": 74,
+        "hatch_fraction": 1,
+        "projected_ring_sector_centres_in_frame": 4,
+        "seal_fraction": 1,
+        "transfer_state": "OPEN",
+        "view": 5
+      },
+      "seconds": 95,
+      "mission": {
+        "kit_issued": false,
+        "next_range_m": -1,
+        "phase": "terminal",
+        "repaired": false,
+        "route_unlocked": false,
+        "spare_held": false
+      }
+    },
+    {
+      "file": "05-terminal-available.png",
+      "title": "Рабочий терминал до выдачи",
+      "sha256": "b9b263c0fbd0a2d5d115d5a23d1c2c1526b113d605e0cc69169790f4ef055644",
+      "width": 1920,
+      "height": 1080,
+      "source_frame": 2942,
+      "pose": {
+        "active_camera": "WalkingView",
+        "active_on_foot": true,
+        "eye_wrt_ship": [
+          2.81684803962708,
+          0.250833034515381,
+          32.0994491577148
+        ],
+        "eye_wrt_station": [
+          -13.656849861145,
+          0.110833033919334,
+          -20.0994491577148
+        ],
+        "forward_wrt_station": [
+          -0.65195631980896,
+          -0.197402521967888,
+          -0.73211008310318
+        ],
+        "fov": 74,
+        "hatch_fraction": 1,
+        "projected_ring_sector_centres_in_frame": 5,
+        "seal_fraction": 1,
+        "transfer_state": "OPEN",
+        "view": 5
+      },
+      "seconds": 98.07,
+      "mission": {
+        "kit_issued": false,
+        "next_range_m": -1,
+        "phase": "terminal",
+        "repaired": false,
+        "route_unlocked": false,
+        "spare_held": false
+      }
+    },
+    {
+      "file": "06-terminal-issued.png",
+      "title": "Рабочий терминал после выдачи",
+      "sha256": "fde096adaf7c357a88e6d7360e9028c4d3eba6cd1ec721c82ddeaa883dde55a2",
+      "width": 1920,
+      "height": 1080,
+      "source_frame": 2990,
+      "pose": {
+        "active_camera": "WalkingView",
+        "active_on_foot": true,
+        "eye_wrt_ship": [
+          2.81684803962708,
+          0.250833034515381,
+          32.0994491577148
+        ],
+        "eye_wrt_station": [
+          -13.656849861145,
+          0.110833033919334,
+          -20.0994491577148
+        ],
+        "forward_wrt_station": [
+          -0.65195631980896,
+          -0.197402521967888,
+          -0.73211008310318
+        ],
+        "fov": 74,
+        "hatch_fraction": 1,
+        "projected_ring_sector_centres_in_frame": 5,
+        "seal_fraction": 1,
+        "transfer_state": "OPEN",
+        "view": 5
+      },
+      "seconds": 99.67,
+      "mission": {
+        "kit_issued": true,
+        "next_range_m": -1,
+        "phase": "return",
+        "repaired": false,
+        "route_unlocked": false,
+        "spare_held": true
+      }
+    },
+    {
+      "file": "07-return.png",
+      "title": "Обратный переход",
+      "sha256": "9ec072bb42edf42b156ec20487d5d3f47c35d374b0ebd92a2fd8ab947c95f2ea",
+      "width": 1920,
+      "height": 1080,
+      "source_frame": 3406,
+      "pose": {
+        "active_camera": "WalkingView",
+        "active_on_foot": true,
+        "eye_wrt_ship": [
+          -10.8399896621704,
+          0.707314074039459,
+          12.3630924224854
+        ],
+        "eye_wrt_station": [
+          -0.0000104904174804688,
+          0.567314088344574,
+          -0.363092422485352
+        ],
+        "forward_wrt_station": [
+          0.00000420256355937454,
+          -0.0599640049040318,
+          0.998200535774231
+        ],
+        "fov": 74,
+        "hatch_fraction": 1,
+        "projected_ring_sector_centres_in_frame": 0,
+        "seal_fraction": 1,
+        "transfer_state": "OPEN",
+        "view": 5
+      },
+      "seconds": 113.53,
+      "mission": {
+        "kit_issued": true,
+        "next_range_m": -1,
+        "phase": "return",
+        "repaired": false,
+        "route_unlocked": false,
+        "spare_held": true
+      }
+    },
+    {
+      "file": "08-module-spent.png",
+      "title": "КХ-2 до ремонта",
+      "sha256": "8f4357519c049bda07e76cb50108e8d840880dbac2bb354ff48534316a721c45",
+      "width": 1920,
+      "height": 1080,
+      "source_frame": 3785,
+      "pose": {
+        "active_camera": "WalkingView",
+        "active_on_foot": true,
+        "eye_wrt_ship": [
+          -7.57188177108765,
+          0.44729009270668,
+          0.000149267143569887
+        ],
+        "eye_wrt_station": [
+          -3.26811742782593,
+          0.307290077209473,
+          11.9998512268066
+        ],
+        "forward_wrt_station": [
+          -0.387997180223465,
+          -0.197455823421478,
+          0.900260806083679
+        ],
+        "fov": 74,
+        "hatch_fraction": 1.096e-29,
+        "projected_ring_sector_centres_in_frame": 0,
+        "seal_fraction": 1,
+        "transfer_state": "SEALED",
+        "view": 5
+      },
+      "seconds": 126.17,
+      "mission": {
+        "kit_issued": true,
+        "next_range_m": -1,
+        "phase": "repair",
+        "repaired": false,
+        "route_unlocked": false,
+        "spare_held": true
+      }
+    },
+    {
+      "file": "09-module-installed.png",
+      "title": "КХ-2 после ремонта",
+      "sha256": "4f8d1cd8c7dc5d78ba8332cc8ff2fbb1d0e9d2405f986f924bf17fc2c07a5586",
+      "width": 1920,
+      "height": 1080,
+      "source_frame": 3833,
+      "pose": {
+        "active_camera": "WalkingView",
+        "active_on_foot": true,
+        "eye_wrt_ship": [
+          -7.57188177108765,
+          0.44729009270668,
+          0.000149267143569887
+        ],
+        "eye_wrt_station": [
+          -3.26811742782593,
+          0.307290077209473,
+          11.9998512268066
+        ],
+        "forward_wrt_station": [
+          -0.387997180223465,
+          -0.197455823421478,
+          0.900260806083679
+        ],
+        "fov": 74,
+        "hatch_fraction": 1.096e-29,
+        "projected_ring_sector_centres_in_frame": 0,
+        "seal_fraction": 1,
+        "transfer_state": "SEALED",
+        "view": 5
+      },
+      "seconds": 127.77,
+      "mission": {
+        "kit_issued": true,
+        "next_range_m": 1708.79956054688,
+        "phase": "complete",
+        "repaired": true,
+        "route_unlocked": true,
+        "spare_held": false
+      }
+    },
+    {
+      "file": "10-next-route.png",
+      "title": "Открыт следующий маршрут",
+      "sha256": "d4338c05a1256e0695147e0c850bd9cfe8d7061ca29247b882701be84b391c4f",
+      "width": 1920,
+      "height": 1080,
+      "source_frame": 4049,
+      "pose": {
+        "active_camera": "@Camera3D@51",
+        "active_on_foot": false,
+        "eye_wrt_ship": [
+          -22.0799999237061,
+          0.787999987602234,
+          0
+        ],
+        "eye_wrt_station": [
+          11.2400007247925,
+          0.648000001907349,
+          11.9999990463257
+        ],
+        "forward_wrt_station": [
+          0.91531503200531,
+          -0.402738630771637,
+          -1.20029071126737e-7
+        ],
+        "fov": 111,
+        "hatch_fraction": 1.096e-29,
+        "projected_ring_sector_centres_in_frame": 0,
+        "seal_fraction": 1,
+        "transfer_state": "SEALED",
+        "view": 1
+      },
+      "seconds": 134.97,
+      "mission": {
+        "kit_issued": true,
+        "next_range_m": 1708.79956054688,
+        "phase": "complete",
+        "repaired": true,
+        "route_unlocked": true,
+        "spare_held": false
+      }
+    }
+  ],
+  "manual": {
+    "file": "manual-capture-undock-1080p.mp4",
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "frames": 734,
+    "seconds": 24.466666666666665,
+    "codec": "h264",
+    "full_decode": true,
+    "bytes": 4095515,
+    "sha256": "c9a92f64a9b69e8d639f9ee654b2d0d3b4b0388e4095d965449d427b361ff0d2",
+    "checks": 36,
+    "runtime_signature_sha256": "b79dddaabf56c0520f8e98124735f01af621368db44b6d91ab86a815447cd1a9",
+    "notes": "Отдельный прогон со штатной ближней тренировочной позиции. Тест нажимал клавиши ручного сближения, захвата и расцепления. Автостыковка не включалась. Без склеек; не ручной плейтест владельца.",
+    "events": [
+      {
+        "tag": "manual-start",
+        "frame": 3,
+        "seconds": 0.1,
+        "file": "manual/manual-start.png",
+        "sha256": "f1778b594a2e0372ccd43c7a9485da46c288470a6654069b418b7f9aa1fcc7c3",
+        "pose": {
+          "active_camera": "@Camera3D@51",
+          "active_on_foot": false,
+          "eye_wrt_ship": [
+            -22.0799999237061,
+            0.787999987602234,
+            0
+          ],
+          "eye_wrt_station": [
+            11.2400007247925,
+            0.648000001907349,
+            18.9999980926514
+          ],
+          "forward_wrt_station": [
+            0.91531503200531,
+            -0.402738630771637,
+            -1.20029071126737e-7
+          ],
+          "fov": 111,
+          "hatch_fraction": 0,
+          "projected_ring_sector_centres_in_frame": 0,
+          "seal_fraction": 0,
+          "transfer_state": "SEALED",
+          "view": 1
+        }
+      },
+      {
+        "tag": "manual-relative-ready",
+        "frame": 400,
+        "seconds": 13.333333333333334,
+        "file": "manual/manual-relative-ready.png",
+        "sha256": "5ae6e350884a108cdcf0fb701b95a7adfd2d07d70150ef0313d6446808a05c28",
+        "pose": {
+          "active_camera": "@Camera3D@51",
+          "active_on_foot": false,
+          "eye_wrt_ship": [
+            -22.0799999237061,
+            0.787999987602234,
+            0
+          ],
+          "eye_wrt_station": [
+            11.2400007247925,
+            0.648000001907349,
+            12.4797611236572
+          ],
+          "forward_wrt_station": [
+            0.102633640170097,
+            -0.276346147060394,
+            -0.955562233924866
+          ],
+          "fov": 111,
+          "hatch_fraction": 0,
+          "projected_ring_sector_centres_in_frame": 16,
+          "seal_fraction": 0,
+          "transfer_state": "SEALED",
+          "view": 1
+        }
+      },
+      {
+        "tag": "manual-locked",
+        "frame": 468,
+        "seconds": 15.6,
+        "file": "manual/manual-locked.png",
+        "sha256": "d10048dd155c772ac3cc3d1a9f3224258842980ee54cfd66a01fc735aed43e4d",
+        "pose": {
+          "active_camera": "@Camera3D@51",
+          "active_on_foot": false,
+          "eye_wrt_ship": [
+            -22.0799999237061,
+            0.787999987602234,
+            0
+          ],
+          "eye_wrt_station": [
+            11.2400007247925,
+            0.648000001907349,
+            11.9999990463257
+          ],
+          "forward_wrt_station": [
+            0.102633640170097,
+            -0.276346147060394,
+            -0.955562233924866
+          ],
+          "fov": 111,
+          "hatch_fraction": 0,
+          "projected_ring_sector_centres_in_frame": 16,
+          "seal_fraction": 1,
+          "transfer_state": "SEALED",
+          "view": 1
+        }
+      },
+      {
+        "tag": "manual-ring-overview",
+        "frame": 499,
+        "seconds": 16.633333333333333,
+        "file": "manual/manual-ring-overview.png",
+        "sha256": "dc16b47d1c6181a04809beeae1e048d8cd9633ac1092a6eeda47365a3e755ca6",
+        "pose": {
+          "active_camera": "@Camera3D@51",
+          "active_on_foot": false,
+          "eye_wrt_ship": [
+            41.5702362060547,
+            21,
+            -53.7685394287109
+          ],
+          "eye_wrt_station": [
+            -52.4102325439453,
+            20.8600006103516,
+            65.7685470581055
+          ],
+          "forward_wrt_station": [
+            0.576952874660492,
+            -0.287123799324036,
+            -0.764647245407104
+          ],
+          "fov": 46,
+          "hatch_fraction": 0,
+          "projected_ring_sector_centres_in_frame": 16,
+          "seal_fraction": 1,
+          "transfer_state": "SEALED",
+          "view": 6
+        }
+      },
+      {
+        "tag": "manual-port-junction",
+        "frame": 556,
+        "seconds": 18.533333333333335,
+        "file": "manual/manual-port-junction.png",
+        "sha256": "de946e6183a067bdf7022942c7a96354f1188b0d39a1a3af783a20ae5983e523",
+        "pose": {
+          "active_camera": "@Camera3D@51",
+          "active_on_foot": false,
+          "eye_wrt_ship": [
+            -35.3027191162109,
+            12.5,
+            9.08034896850586
+          ],
+          "eye_wrt_station": [
+            24.462718963623,
+            12.3599996566772,
+            2.91964912414551
+          ],
+          "forward_wrt_station": [
+            -0.950580418109894,
+            -0.251196056604385,
+            0.18247589468956
+          ],
+          "fov": 67,
+          "hatch_fraction": 0,
+          "projected_ring_sector_centres_in_frame": 0,
+          "seal_fraction": 1,
+          "transfer_state": "SEALED",
+          "view": 3
+        }
+      },
+      {
+        "tag": "manual-undocked",
+        "frame": 710,
+        "seconds": 23.666666666666668,
+        "file": "manual/manual-undocked.png",
+        "sha256": "a244bae2916e12073b4779519fc2ae9809b6c69585812889c2bd1b7488e5d687",
+        "pose": {
+          "active_camera": "@Camera3D@51",
+          "active_on_foot": false,
+          "eye_wrt_ship": [
+            -22.0799999237061,
+            0.787999987602234,
+            0
+          ],
+          "eye_wrt_station": [
+            11.2400007247925,
+            0.648000001907349,
+            12.5683650970459
+          ],
+          "forward_wrt_station": [
+            0.423972815275192,
+            -0.276346206665039,
+            -0.862484693527222
+          ],
+          "fov": 111,
+          "hatch_fraction": 0,
+          "projected_ring_sector_centres_in_frame": 11,
+          "seal_fraction": 0,
+          "transfer_state": "SEALED",
+          "view": 1
+        }
+      }
+    ]
+  }
+}

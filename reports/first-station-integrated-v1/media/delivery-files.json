@@ -1,0 +1,305 @@
+{
+  "scope": "Список проверенных файлов публичного медиапакета, НЕ исходного проекта. Сам список не включает собственную контрольную сумму.",
+  "files": 59,
+  "png": 44,
+  "mp4": 4,
+  "relative_links_checked": 76,
+  "total_bytes": 204852346,
+  "entries": [
+    {
+      "file": "01-start.png",
+      "bytes": 1998726,
+      "sha256": "3667823c3285f42e0544084b706bb223cd7e457f06cfd72de039d7e424fee069"
+    },
+    {
+      "file": "01b-exterior.png",
+      "bytes": 1967997,
+      "sha256": "ae3d27e89c167659b509a0b8bad390dd216c08553a4bbe9605ab0c43858cf843"
+    },
+    {
+      "file": "02-approach.png",
+      "bytes": 2017712,
+      "sha256": "5eaf0114189300668b66c8223e878193cf6b5189bad4a0c161acd378bae10ed3"
+    },
+    {
+      "file": "03-docked.png",
+      "bytes": 1991638,
+      "sha256": "020b409c1c11246c23e1096d78f20f3eaa10ad128bc94d8809924ac417f429af"
+    },
+    {
+      "file": "03-port-junction.png",
+      "bytes": 2087280,
+      "sha256": "f011113196e7889d3a5d422379ca9a63c167f3ed68652039b14c1d6df72785ff"
+    },
+    {
+      "file": "03-ring-overview.png",
+      "bytes": 1927965,
+      "sha256": "ccf5476da9528919be9ae7a0cb5af2e524403151674e74ff80a08042ceca5a4d"
+    },
+    {
+      "file": "04-airlock.png",
+      "bytes": 1550892,
+      "sha256": "1b2fe4522b0c599028c6de3a49351dea4e78bf5e68237d1a5d1fb53da0e3929b"
+    },
+    {
+      "file": "04b-reopened.png",
+      "bytes": 2225100,
+      "sha256": "b41adea3ebeb26b72a321479737ff824e16ef56504dd7e6b2155c223a49d559e"
+    },
+    {
+      "file": "04b-sealed.png",
+      "bytes": 2622050,
+      "sha256": "a427c05134e6b907afcc19b673767b3f252cea35f0241ba21753c31513477374"
+    },
+    {
+      "file": "04b-threshold.png",
+      "bytes": 2073879,
+      "sha256": "50cfc72584ac2dbde3c5fed0a0bcf4f86e59ba1304014e3598e00cf1d0bac281"
+    },
+    {
+      "file": "04c-gallery.png",
+      "bytes": 2532158,
+      "sha256": "1a8f672c2f3e1be4d9fe1064df4919231cc4a55bea4abde7cf575ec2959d9e00"
+    },
+    {
+      "file": "04d-store.png",
+      "bytes": 1776932,
+      "sha256": "c28431cbf3ed81414694341031d671c56791b100e15adab4fb0137b466f4f374"
+    },
+    {
+      "file": "05-terminal-available.png",
+      "bytes": 1658771,
+      "sha256": "b9b263c0fbd0a2d5d115d5a23d1c2c1526b113d605e0cc69169790f4ef055644"
+    },
+    {
+      "file": "06-terminal-issued.png",
+      "bytes": 1652662,
+      "sha256": "fde096adaf7c357a88e6d7360e9028c4d3eba6cd1ec721c82ddeaa883dde55a2"
+    },
+    {
+      "file": "07-return.png",
+      "bytes": 2120730,
+      "sha256": "9ec072bb42edf42b156ec20487d5d3f47c35d374b0ebd92a2fd8ab947c95f2ea"
+    },
+    {
+      "file": "08-module-spent.png",
+      "bytes": 2317852,
+      "sha256": "8f4357519c049bda07e76cb50108e8d840880dbac2bb354ff48534316a721c45"
+    },
+    {
+      "file": "09-module-installed.png",
+      "bytes": 2313994,
+      "sha256": "4f8d1cd8c7dc5d78ba8332cc8ff2fbb1d0e9d2405f986f924bf17fc2c07a5586"
+    },
+    {
+      "file": "10-next-route.png",
+      "bytes": 2038441,
+      "sha256": "d4338c05a1256e0695147e0c850bd9cfe8d7061ca29247b882701be84b391c4f"
+    },
+    {
+      "file": "comparison/compare.json",
+      "bytes": 3077,
+      "sha256": "ad44caaa9efadf1f373f655fc72127ed57cda1666eef353986cbb48b99ce2b3c"
+    },
+    {
+      "file": "comparison/hatch-before-after.jpg",
+      "bytes": 239094,
+      "sha256": "b69608418a0163524bb4da448bf207e86a0bb9593e199660fc2528098cf76ddd"
+    },
+    {
+      "file": "comparison/hatch-v3-to-final.jpg",
+      "bytes": 290878,
+      "sha256": "5e29104c2202324b4abf93e41fc4ec0184c54ddfb3ecc1787b55278681c6fa73"
+    },
+    {
+      "file": "comparison/hatch-v3-to-final.json",
+      "bytes": 1060,
+      "sha256": "add5decc42755d9e307e6dd981e4f3b40b9e7535b2395a390af9a5bec9e28454"
+    },
+    {
+      "file": "comparison/kiosk-before-after.jpg",
+      "bytes": 282076,
+      "sha256": "b4258caa1f2983a557b5c79eb9ac7f154b8320e0f5150f636822b0adaea1d7a1"
+    },
+    {
+      "file": "control-v3/03-port-junction.png",
+      "bytes": 2087226,
+      "sha256": "d3afac415419d4f8965b6f4904c0608d3a102c1dca6cf3a47018d87ffcab1c13"
+    },
+    {
+      "file": "control-v3/04b-reopened.png",
+      "bytes": 2253754,
+      "sha256": "a2e0ba51280838c7db4786fe4c7b985775081937b58075eff641a29dc632464b"
+    },
+    {
+      "file": "control-v3/04b-sealed.png",
+      "bytes": 2622042,
+      "sha256": "96853ac3dd6eb6ea4d854ad0d8d26adef1f92928e08f00be45025aecc2c3fb3f"
+    },
+    {
+      "file": "control-v3/05-terminal-available.png",
+      "bytes": 1658781,
+      "sha256": "afb4210e2a3d09f5925de6b812e96e8bdd253ebc6be6cadae3cde0d21ee7c08b"
+    },
+    {
+      "file": "control-v3/control-index.json",
+      "bytes": 2820,
+      "sha256": "54f549509f87304ba318bd501f3c2d2a848a94309e6ae2a8218a41169da32be2"
+    },
+    {
+      "file": "control-v3/README.md",
+      "bytes": 1224,
+      "sha256": "0802e74f51cc5ec932b6fadd5a76dffb35be90aaab77e75941ed5e362f7b72ce"
+    },
+    {
+      "file": "diagnostic-before/01-start.png",
+      "bytes": 1998726,
+      "sha256": "3667823c3285f42e0544084b706bb223cd7e457f06cfd72de039d7e424fee069"
+    },
+    {
+      "file": "diagnostic-before/01b-exterior.png",
+      "bytes": 1967997,
+      "sha256": "ae3d27e89c167659b509a0b8bad390dd216c08553a4bbe9605ab0c43858cf843"
+    },
+    {
+      "file": "diagnostic-before/02-approach.png",
+      "bytes": 2017712,
+      "sha256": "5eaf0114189300668b66c8223e878193cf6b5189bad4a0c161acd378bae10ed3"
+    },
+    {
+      "file": "diagnostic-before/03-docked.png",
+      "bytes": 1991608,
+      "sha256": "b25f2243acf94f32037391179c293e137ef42652108f464966df9eab9f842658"
+    },
+    {
+      "file": "diagnostic-before/04-airlock.png",
+      "bytes": 1551434,
+      "sha256": "375f35a560c8a201bb5f8aa41fb1ed54e6ddff250677915ccd1f7a3a1f68a7d4"
+    },
+    {
+      "file": "diagnostic-before/04b-reopened.png",
+      "bytes": 1983030,
+      "sha256": "edb750d47425e9a59a3dbbcc3e020ade2f60140add1588b2bff523cb4799b0a6"
+    },
+    {
+      "file": "diagnostic-before/04b-sealed.png",
+      "bytes": 2656799,
+      "sha256": "17e06c51e386f97b3d385380f6d0b5b2903b2c94f3f436f44211cc747b1457b9"
+    },
+    {
+      "file": "diagnostic-before/04b-threshold.png",
+      "bytes": 1884419,
+      "sha256": "b65ca855e1c3ac2d82ed318f9455b2c6012de8d203a80b14a0288fa56f57e5fa"
+    },
+    {
+      "file": "diagnostic-before/04c-gallery.png",
+      "bytes": 2538395,
+      "sha256": "98b74ff9bcdec95e4415b5d6397f3c34c4b60957532550e6752cad99055ff156"
+    },
+    {
+      "file": "diagnostic-before/04d-store.png",
+      "bytes": 1776616,
+      "sha256": "bace0f4a9d88619c19b3197b7fcab23e71662f383be68ffb07daaf2e62f74f5e"
+    },
+    {
+      "file": "diagnostic-before/05-terminal-available.png",
+      "bytes": 1656985,
+      "sha256": "bf7a5fadf1126d5ff0b1bd76a9681477c35cf5d8b84799473be841d7e9a036d9"
+    },
+    {
+      "file": "diagnostic-before/06-terminal-issued.png",
+      "bytes": 1651077,
+      "sha256": "5760453c468d686b0fc4972553554a58ec4ecb383b967e8e617c8df9c8f27f23"
+    },
+    {
+      "file": "diagnostic-before/07-return.png",
+      "bytes": 2119863,
+      "sha256": "857125b9dc4708b57a3bc2f8fa1c5ca1b8298b4e24b39d463dd78598e08d7d4f"
+    },
+    {
+      "file": "diagnostic-before/08-module-spent.png",
+      "bytes": 2318294,
+      "sha256": "6e08f9eb1f086fd415250f8d4d93502155ea943dea86fa379aaabef90f758607"
+    },
+    {
+      "file": "diagnostic-before/09-module-installed.png",
+      "bytes": 2314593,
+      "sha256": "614cceb00cac055616b88d8cd5b1d9f8a30bd85fd40e36bc119974ac5c30d6dc"
+    },
+    {
+      "file": "diagnostic-before/10-next-route.png",
+      "bytes": 2038595,
+      "sha256": "3695b3b6595b681c09d2d6ed028b75abe6bba037d94100b4161b25cf39d4388b"
+    },
+    {
+      "file": "diagnostic-before/diagnostic-before-continuous.mp4",
+      "bytes": 31147437,
+      "sha256": "0b0868f9e27a5e17b45ccd2498017a3ec6c150424d0ca03b8efdb4c6600e8488"
+    },
+    {
+      "file": "diagnostic-before/diagnostic-index.json",
+      "bytes": 4088,
+      "sha256": "7e20ddaa7f2f660495f62acf051cb9122aa50848df0c60ecb743741ce9b5dac6"
+    },
+    {
+      "file": "diagnostic-before/README.md",
+      "bytes": 2252,
+      "sha256": "8944ac5e34e3f491259b20057594551bd97143858c37312741de87c5a7239a3f"
+    },
+    {
+      "file": "flight-station-highlights.mp4",
+      "bytes": 21379309,
+      "sha256": "ea7deb797678fa77bea177692fb50861414eae3fef65d96d33f3c7b07f25bcf3"
+    },
+    {
+      "file": "flight-station-repair-continuous.mp4",
+      "bytes": 57054941,
+      "sha256": "18e329cea185322fd3176b076a148d0be0faa3971262efff83aa4171106fdf57"
+    },
+    {
+      "file": "manual/manual-locked.png",
+      "bytes": 2169179,
+      "sha256": "d10048dd155c772ac3cc3d1a9f3224258842980ee54cfd66a01fc735aed43e4d"
+    },
+    {
+      "file": "manual/manual-port-junction.png",
+      "bytes": 2087081,
+      "sha256": "de946e6183a067bdf7022942c7a96354f1188b0d39a1a3af783a20ae5983e523"
+    },
+    {
+      "file": "manual/manual-relative-ready.png",
+      "bytes": 2176132,
+      "sha256": "5ae6e350884a108cdcf0fb701b95a7adfd2d07d70150ef0313d6446808a05c28"
+    },
+    {
+      "file": "manual/manual-ring-overview.png",
+      "bytes": 1927959,
+      "sha256": "dc16b47d1c6181a04809beeae1e048d8cd9633ac1092a6eeda47365a3e755ca6"
+    },
+    {
+      "file": "manual/manual-start.png",
+      "bytes": 2038111,
+      "sha256": "f1778b594a2e0372ccd43c7a9485da46c288470a6654069b418b7f9aa1fcc7c3"
+    },
+    {
+      "file": "manual/manual-undocked.png",
+      "bytes": 1949254,
+      "sha256": "a244bae2916e12073b4779519fc2ae9809b6c69585812889c2bd1b7488e5d687"
+    },
+    {
+      "file": "manual-capture-undock-1080p.mp4",
+      "bytes": 4095515,
+      "sha256": "c9a92f64a9b69e8d639f9ee654b2d0d3b4b0388e4095d965449d427b361ff0d2"
+    },
+    {
+      "file": "media-index.json",
+      "bytes": 30914,
+      "sha256": "234af8a3713b249320c512e4e9ad4f9dd07b1c81bcd64d10ddfc63ee5cf2d22c"
+    },
+    {
+      "file": "README.md",
+      "bytes": 7220,
+      "sha256": "b606be63b564cc70a2563396976997633ada0bdbda60808acaabf72ca85d00da"
+    }
+  ]
+}

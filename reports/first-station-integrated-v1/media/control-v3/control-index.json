@@ -1,0 +1,88 @@
+{
+  "scope": "Промежуточный визуальный контроль v3 после первой доработки и до окончательной фиксации версии. Это не финальная серия приёмочных кадров.",
+  "checks": 87,
+  "failures": [],
+  "input": "Штатные клавиши и мышь; действующий viewport Godot, 1920 × 1080. Посещение до терминала, без видео.",
+  "pictures": [
+    {
+      "id": "03-ring-overview",
+      "title": "Станция и корабль у механического замка",
+      "file": "../03-ring-overview.png",
+      "sha256": "ccf5476da9528919be9ae7a0cb5af2e524403151674e74ff80a08042ceca5a4d",
+      "width": 1920,
+      "height": 1080,
+      "exact_duplicate_of_final": true,
+      "eye_wrt_ship": [
+        41.5702362060547,
+        21,
+        -53.7685394287109
+      ],
+      "seal": 1,
+      "hatch": 0
+    },
+    {
+      "id": "03-port-junction",
+      "title": "Вид на соединение сбоку",
+      "file": "03-port-junction.png",
+      "sha256": "d3afac415419d4f8965b6f4904c0608d3a102c1dca6cf3a47018d87ffcab1c13",
+      "width": 1920,
+      "height": 1080,
+      "exact_duplicate_of_final": false,
+      "eye_wrt_ship": [
+        -35.3027191162109,
+        12.5,
+        9.08034896850586
+      ],
+      "seal": 1,
+      "hatch": 0
+    },
+    {
+      "id": "04b-sealed",
+      "title": "Люк в закрытом положении",
+      "file": "04b-sealed.png",
+      "sha256": "96853ac3dd6eb6ea4d854ad0d8d26adef1f92928e08f00be45025aecc2c3fb3f",
+      "width": 1920,
+      "height": 1080,
+      "exact_duplicate_of_final": false,
+      "eye_wrt_ship": [
+        -10.8400020599365,
+        0.25082239508629,
+        14.8873338699341
+      ],
+      "seal": 1,
+      "hatch": 0
+    },
+    {
+      "id": "04b-reopened",
+      "title": "Визуальный контроль открытого проёма",
+      "file": "04b-reopened.png",
+      "sha256": "a2e0ba51280838c7db4786fe4c7b985775081937b58075eff641a29dc632464b",
+      "width": 1920,
+      "height": 1080,
+      "exact_duplicate_of_final": false,
+      "eye_wrt_ship": [
+        -10.8400020599365,
+        0.25082463026047,
+        14.8873414993286
+      ],
+      "seal": 1,
+      "hatch": 1
+    },
+    {
+      "id": "05-terminal-available",
+      "title": "Рабочий терминал в секторе 14",
+      "file": "05-terminal-available.png",
+      "sha256": "afb4210e2a3d09f5925de6b812e96e8bdd253ebc6be6cadae3cde0d21ee7c08b",
+      "width": 1920,
+      "height": 1080,
+      "exact_duplicate_of_final": false,
+      "eye_wrt_ship": [
+        2.81685042381287,
+        0.25004783272743,
+        32.0994491577148
+      ],
+      "seal": 1,
+      "hatch": 1
+    }
+  ]
+}

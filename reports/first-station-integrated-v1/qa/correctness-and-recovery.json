@@ -1,0 +1,356 @@
+{
+  "runtime": "ac24ff853ead1caca966fb5f9e1dfce767059064",
+  "human_player_acceptance": false,
+  "correctness_fixed_step_is_not_fps": true,
+  "game_input_full_auto": {
+    "checks": 310,
+    "failed": [],
+    "gameplay_state_injected": false,
+    "walking": {
+      "distance_m": 359.748564410955,
+      "max_consecutive_off_floor_ticks": 0,
+      "maximum_m_per_physics_tick": 0.0460317246615887,
+      "maximum_m_s": 2.76190347969532,
+      "motion_frames": 10309
+    }
+  },
+  "game_input_manual": {
+    "checks": 35,
+    "failed": [],
+    "gameplay_state_injected": false
+  },
+  "hatch_triangle_checks": {
+    "airlock sealed graphic reproduced in front of operator": {
+      "pass": true,
+      "detail": [
+        77,
+        77
+      ]
+    },
+    "airlock no fixed graphic across aperture": {
+      "pass": true,
+      "detail": {
+        "rays": 77,
+        "blocked": 0,
+        "min": 0,
+        "max": 0,
+        "triangles": 248220,
+        "candidates": 1,
+        "meshes": [
+          "Fixed_airlock",
+          "UncoveredStock_airlock"
+        ]
+      }
+    },
+    "airlock inside original pressure vestibule actual visible graphic and lens geometry": {
+      "pass": true,
+      "detail": {
+        "visible": 2,
+        "blocked": 0,
+        "original": [],
+        "split": [
+          "Fixed_airlock",
+          "Moving_airlock"
+        ]
+      }
+    },
+    "airlock moving leaf is a transformed visible mesh, not a toggled invisible seal, at inside original pressure vestibule": {
+      "pass": true,
+      "detail": {
+        "origin_shift_m": 2.4460268132166805,
+        "maximum_basis_change": 1.0000000437113883
+      }
+    },
+    "airlock unchanged geometry outside local cut unchanged": {
+      "pass": true,
+      "detail": [
+        110,
+        110
+      ]
+    },
+    "hull sealed graphic reproduced in front of operator": {
+      "pass": true,
+      "detail": [
+        77,
+        77
+      ]
+    },
+    "hull no fixed graphic across aperture": {
+      "pass": true,
+      "detail": {
+        "rays": 77,
+        "blocked": 0,
+        "min": 0,
+        "max": 0,
+        "triangles": 380158,
+        "candidates": 1,
+        "meshes": [
+          "Fixed_hull"
+        ]
+      }
+    },
+    "hull locked and sealed actual visible graphic and lens geometry": {
+      "pass": true,
+      "detail": {
+        "visible": 1,
+        "blocked": 77,
+        "original": [
+          "Orbital • flight assembly"
+        ],
+        "split": []
+      }
+    },
+    "hull opened for transfer actual visible graphic and lens geometry": {
+      "pass": true,
+      "detail": {
+        "visible": 2,
+        "blocked": 0,
+        "original": [],
+        "split": [
+          "Fixed_hull",
+          "Moving_hull"
+        ]
+      }
+    },
+    "hull moving leaf is a transformed visible mesh, not a toggled invisible seal, at opened for transfer": {
+      "pass": true,
+      "detail": {
+        "origin_shift_m": 4.555024811753542,
+        "maximum_basis_change": 1.0000000437113883
+      }
+    },
+    "hull inside original pressure vestibule actual visible graphic and lens geometry": {
+      "pass": true,
+      "detail": {
+        "visible": 2,
+        "blocked": 0,
+        "original": [],
+        "split": [
+          "Fixed_hull",
+          "Moving_hull"
+        ]
+      }
+    },
+    "hull moving leaf is a transformed visible mesh, not a toggled invisible seal, at inside original pressure vestibule": {
+      "pass": true,
+      "detail": {
+        "origin_shift_m": 4.555024811753542,
+        "maximum_basis_change": 1.0000000437113883
+      }
+    },
+    "hull closed again on return actual visible graphic and lens geometry": {
+      "pass": true,
+      "detail": {
+        "visible": 1,
+        "blocked": 77,
+        "original": [
+          "Orbital • flight assembly"
+        ],
+        "split": []
+      }
+    },
+    "hull bore continuous in hull through to gallery (source triangles only)": {
+      "pass": true,
+      "detail": {
+        "rays": 77,
+        "blocked": 0,
+        "min": 0,
+        "max": 0,
+        "triangles": 380158,
+        "candidates": 1,
+        "meshes": [
+          "Fixed_hull"
+        ]
+      }
+    },
+    "hull unchanged geometry outside local cut unchanged": {
+      "pass": true,
+      "detail": [
+        110,
+        110
+      ]
+    },
+    "hull aux geometry outside local cut unchanged": {
+      "pass": true,
+      "detail": [
+        77,
+        77
+      ]
+    },
+    "airlock moving leaf versus fixed graphics (strict intersection screen)": {
+      "pass": true,
+      "detail": [
+        {
+          "pose": 0.0101010101010101,
+          "observed": true,
+          "strict_witnesses": 0
+        },
+        {
+          "pose": 0.101010101010101,
+          "observed": true,
+          "strict_witnesses": 0
+        },
+        {
+          "pose": 0.202020202020202,
+          "observed": true,
+          "strict_witnesses": 0
+        },
+        {
+          "pose": 0.303030303030303,
+          "observed": true,
+          "strict_witnesses": 0
+        },
+        {
+          "pose": 0.404040404040404,
+          "observed": true,
+          "strict_witnesses": 0
+        },
+        {
+          "pose": 0.505050505050505,
+          "observed": true,
+          "strict_witnesses": 0
+        },
+        {
+          "pose": 0.606060606060606,
+          "observed": true,
+          "strict_witnesses": 0
+        },
+        {
+          "pose": 0.707070707070706,
+          "observed": true,
+          "strict_witnesses": 0
+        },
+        {
+          "pose": 0.808080808080807,
+          "observed": true,
+          "strict_witnesses": 0
+        },
+        {
+          "pose": 0.909090909090908,
+          "observed": true,
+          "strict_witnesses": 0
+        },
+        {
+          "pose": 1,
+          "observed": true,
+          "strict_witnesses": 0
+        }
+      ]
+    },
+    "hull moving leaf versus fixed graphics (strict intersection screen)": {
+      "pass": true,
+      "detail": [
+        {
+          "pose": 0.0101010101010101,
+          "observed": true,
+          "strict_witnesses": 0
+        },
+        {
+          "pose": 0.101010101010101,
+          "observed": true,
+          "strict_witnesses": 0
+        },
+        {
+          "pose": 0.202020202020202,
+          "observed": true,
+          "strict_witnesses": 0
+        },
+        {
+          "pose": 0.303030303030303,
+          "observed": true,
+          "strict_witnesses": 0
+        },
+        {
+          "pose": 0.404040404040404,
+          "observed": true,
+          "strict_witnesses": 0
+        },
+        {
+          "pose": 0.505050505050505,
+          "observed": true,
+          "strict_witnesses": 0
+        },
+        {
+          "pose": 0.606060606060606,
+          "observed": true,
+          "strict_witnesses": 0
+        },
+        {
+          "pose": 0.707070707070706,
+          "observed": true,
+          "strict_witnesses": 0
+        },
+        {
+          "pose": 0.808080808080807,
+          "observed": true,
+          "strict_witnesses": 0
+        },
+        {
+          "pose": 0.909090909090908,
+          "observed": true,
+          "strict_witnesses": 0
+        },
+        {
+          "pose": 1,
+          "observed": true,
+          "strict_witnesses": 0
+        }
+      ]
+    },
+    "All approved runtime station GLB binaries intact (legacy unused ring.glb not part of runtime)": {
+      "pass": true,
+      "detail": 18
+    }
+  },
+  "hatch_local_cover_only": {
+    "tests": {
+      "both_local_bands_populated": true,
+      "all_substrate_vertices_limited_to_floor_and_right_jamb": true,
+      "substrate_restored_in_closed_station_view": true,
+      "only_substrate_hidden_on_opening": true,
+      "substrate_off_whenever_hatch_moves": true
+    },
+    "total_vertices": 20145,
+    "threshold_vertices": 5064,
+    "right_jamb_vertices": 15081,
+    "other_vertices": 0
+  },
+  "legacy": [
+    {
+      "name": "legacy-docking-ordinary",
+      "checks": 690,
+      "failed": []
+    },
+    {
+      "name": "legacy-route",
+      "checks": 102,
+      "failed": []
+    },
+    {
+      "name": "legacy-revisit",
+      "checks": 156,
+      "failed": []
+    }
+  ],
+  "protected_assets": {
+    "station": 57,
+    "station_mismatches": [],
+    "mission_art": 79,
+    "mission_mismatches": [],
+    "changed_existing_scripts": [
+      "scripts/docking/transfer/airlock_transfer.gd",
+      "scripts/mission/first_station.gd"
+    ]
+  },
+  "private_recovery": {
+    "runtime_sha": "ac24ff853ead1caca966fb5f9e1dfce767059064",
+    "remote_branch": "dot/first-station-integrated-v1",
+    "independent_empty_lfs_store": true,
+    "ref_matches": true,
+    "tracked_lfs_paths": 148,
+    "unique_objects": 106,
+    "hash_verified": 106,
+    "bytes": 459350474,
+    "method": "Git LFS fetched every object reachable from this commit from the authenticated private remote into a freshly created empty object store. Each full content was hashed and compared with its 64-hex SHA-256 pointer. This is data-restore verification, not a second gameplay pass."
+  }
+}

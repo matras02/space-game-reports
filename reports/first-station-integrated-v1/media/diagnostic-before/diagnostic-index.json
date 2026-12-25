@@ -1,0 +1,119 @@
+{
+  "classification": "ДИАГНОСТИКА ДО ИСПРАВЛЕНИЙ. Не свидетельство приёмки текущей сборки.",
+  "limitations": "До финальной коррекции кармана створки, профиля уплотнения, облицовки проёма и маркировки терминала. У исходного прогона нет контрольного снимка SHA всего игрового состояния до/после запуска; не приписывать финальному хэшу.",
+  "input": "Настоящий Godot viewport; автоматизированный игровой ввод, не плейтест владельца. Без звука и склеек.",
+  "engine": "4.7.2-stable (official)",
+  "renderer": "forward_plus",
+  "adapter": "NVIDIA GeForce RTX 3070",
+  "driver_checks": 143,
+  "driver_failures": 0,
+  "video": {
+    "file": "diagnostic-before-continuous.mp4",
+    "sha256": "0b0868f9e27a5e17b45ccd2498017a3ec6c150424d0ca03b8efdb4c6600e8488",
+    "width": 1920,
+    "height": 1080,
+    "frames": 4004,
+    "fps": 30,
+    "duration_s": 133.46666666666667,
+    "bytes": 31147437,
+    "full_decode": true
+  },
+  "pictures": [
+    {
+      "file": "01-start.png",
+      "frame": 3,
+      "time_s": 0.1,
+      "sha256": "3667823c3285f42e0544084b706bb223cd7e457f06cfd72de039d7e424fee069"
+    },
+    {
+      "file": "01b-exterior.png",
+      "frame": 35,
+      "time_s": 1.16666666666667,
+      "sha256": "ae3d27e89c167659b509a0b8bad390dd216c08553a4bbe9605ab0c43858cf843"
+    },
+    {
+      "file": "02-approach.png",
+      "frame": 1048,
+      "time_s": 34.9333333333333,
+      "sha256": "5eaf0114189300668b66c8223e878193cf6b5189bad4a0c161acd378bae10ed3"
+    },
+    {
+      "file": "03-docked.png",
+      "frame": 1431,
+      "time_s": 47.7,
+      "sha256": "b25f2243acf94f32037391179c293e137ef42652108f464966df9eab9f842658"
+    },
+    {
+      "file": "04-airlock.png",
+      "frame": 1770,
+      "time_s": 59,
+      "sha256": "375f35a560c8a201bb5f8aa41fb1ed54e6ddff250677915ccd1f7a3a1f68a7d4"
+    },
+    {
+      "file": "04b-threshold.png",
+      "frame": 1965,
+      "time_s": 65.5,
+      "sha256": "b65ca855e1c3ac2d82ed318f9455b2c6012de8d203a80b14a0288fa56f57e5fa"
+    },
+    {
+      "file": "04b-sealed.png",
+      "frame": 2093,
+      "time_s": 69.7666666666667,
+      "sha256": "17e06c51e386f97b3d385380f6d0b5b2903b2c94f3f436f44211cc747b1457b9"
+    },
+    {
+      "file": "04b-reopened.png",
+      "frame": 2268,
+      "time_s": 75.6,
+      "sha256": "edb750d47425e9a59a3dbbcc3e020ade2f60140add1588b2bff523cb4799b0a6"
+    },
+    {
+      "file": "04c-gallery.png",
+      "frame": 2337,
+      "time_s": 77.9,
+      "sha256": "98b74ff9bcdec95e4415b5d6397f3c34c4b60957532550e6752cad99055ff156"
+    },
+    {
+      "file": "04d-store.png",
+      "frame": 2644,
+      "time_s": 88.1333333333333,
+      "sha256": "bace0f4a9d88619c19b3197b7fcab23e71662f383be68ffb07daaf2e62f74f5e"
+    },
+    {
+      "file": "05-terminal-available.png",
+      "frame": 2736,
+      "time_s": 91.2,
+      "sha256": "bf7a5fadf1126d5ff0b1bd76a9681477c35cf5d8b84799473be841d7e9a036d9"
+    },
+    {
+      "file": "06-terminal-issued.png",
+      "frame": 2784,
+      "time_s": 92.8,
+      "sha256": "5760453c468d686b0fc4972553554a58ec4ecb383b967e8e617c8df9c8f27f23"
+    },
+    {
+      "file": "07-return.png",
+      "frame": 3200,
+      "time_s": 106.666666666667,
+      "sha256": "857125b9dc4708b57a3bc2f8fa1c5ca1b8298b4e24b39d463dd78598e08d7d4f"
+    },
+    {
+      "file": "08-module-spent.png",
+      "frame": 3579,
+      "time_s": 119.3,
+      "sha256": "6e08f9eb1f086fd415250f8d4d93502155ea943dea86fa379aaabef90f758607"
+    },
+    {
+      "file": "09-module-installed.png",
+      "frame": 3627,
+      "time_s": 120.9,
+      "sha256": "614cceb00cac055616b88d8cd5b1d9f8a30bd85fd40e36bc119974ac5c30d6dc"
+    },
+    {
+      "file": "10-next-route.png",
+      "frame": 3843,
+      "time_s": 128.1,
+      "sha256": "3695b3b6595b681c09d2d6ed028b75abe6bba037d94100b4161b25cf39d4388b"
+    }
+  ]
+}
