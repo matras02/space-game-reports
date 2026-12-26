@@ -1,0 +1,932 @@
+{
+  "method": "actual mission input, Windows Godot native viewport 1920x1080, 60Hz fixed simulation and 30fps recording, not an FPS benchmark",
+  "max_eye_delta_m": 0.0012346123361479363,
+  "rows": [
+    {
+      "camera": "WalkingView",
+      "pre_stage": "SEALED",
+      "tag": "01-sealed",
+      "post_fraction": 0.0,
+      "pre_fraction": 0.0,
+      "pre_sha256": "E80B8AFA5C89866FB2E974587F1ECFD4C57D93BD5359BBFD18DB8331A7930EB0",
+      "post_sha256": "057321118DD17C295D17BB7DA5513F66A1B3351443C167E270D7C96ED8222AD7",
+      "post_stage": "SEALED",
+      "set": "before-01",
+      "pre_size": [
+        1920,
+        1080
+      ],
+      "max_delta_look_rad": 0.0,
+      "post_size": [
+        1920,
+        1080
+      ],
+      "delta_eye_m": 0.0002511719079881799
+    },
+    {
+      "camera": "WalkingView",
+      "pre_stage": "OPENING",
+      "tag": "02-unseating",
+      "post_fraction": 0.191919191919192,
+      "pre_fraction": 0.191919191919192,
+      "pre_sha256": "9B62F721DA88E637C234AEA9B8052BAEC02A91A2E5217B9E89019432A44B8E89",
+      "post_sha256": "01E481E6B3E2D84FE55CA9B292B7F97CA89E0215AE91E24367BDB0602C76FB73",
+      "post_stage": "OPENING",
+      "set": "before-01",
+      "pre_size": [
+        1920,
+        1080
+      ],
+      "max_delta_look_rad": 0.0,
+      "post_size": [
+        1920,
+        1080
+      ],
+      "delta_eye_m": 0.0002511719079881799
+    },
+    {
+      "camera": "WalkingView",
+      "pre_stage": "OPENING",
+      "tag": "03-half",
+      "post_fraction": 0.545454545454546,
+      "pre_fraction": 0.545454545454546,
+      "pre_sha256": "50AF20F42A284BAF69A5228B25C62C71D83B4500EBA5BC402E1201866F867F86",
+      "post_sha256": "EA48F87DBE889E8BCCF2BC14133506B54744B9B2A3EAA8807B32C85AF943E38C",
+      "post_stage": "OPENING",
+      "set": "before-01",
+      "pre_size": [
+        1920,
+        1080
+      ],
+      "max_delta_look_rad": 0.0,
+      "post_size": [
+        1920,
+        1080
+      ],
+      "delta_eye_m": 0.0002511719079881799
+    },
+    {
+      "camera": "WalkingView",
+      "pre_stage": "OPEN",
+      "tag": "04-open",
+      "post_fraction": 1.0,
+      "pre_fraction": 1.0,
+      "pre_sha256": "0577C441EB95145B51816BBE234B317F461E08B5E2BACE9FB362992E44A39A23",
+      "post_sha256": "D755B0F3571336C39720ABD045E35EB5A81DE47482AB6CCB2CD4EF062A4B1393",
+      "post_stage": "OPEN",
+      "set": "before-01",
+      "pre_size": [
+        1920,
+        1080
+      ],
+      "max_delta_look_rad": 0.0,
+      "post_size": [
+        1920,
+        1080
+      ],
+      "delta_eye_m": 0.0002511719079881799
+    },
+    {
+      "camera": "WalkingView",
+      "pre_stage": "OPEN",
+      "tag": "05-ship",
+      "post_fraction": 1.0,
+      "pre_fraction": 1.0,
+      "pre_sha256": "4A844A290DA6D3B5C2CD476AE649DDA47B7A643C70C1A661B14112840B00B718",
+      "post_sha256": "E093D820108EF94DC420A361B9738149A3477B5FE9A02E11AB8711FC1BAAECF7",
+      "post_stage": "OPEN",
+      "set": "before-01",
+      "pre_size": [
+        1920,
+        1080
+      ],
+      "max_delta_look_rad": 0.0,
+      "post_size": [
+        1920,
+        1080
+      ],
+      "delta_eye_m": 0.0012346123361479363
+    },
+    {
+      "camera": "WalkingView",
+      "pre_stage": "OPEN",
+      "tag": "05-ship-up",
+      "post_fraction": 1.0,
+      "pre_fraction": 1.0,
+      "pre_sha256": "43AF572E96B574C42E5D1BFB29BB9F7AE5C59A7D693E8A78C6A9FBBFBF5FDA1B",
+      "post_sha256": "BD2459A5CE9DEA953F892C6FF65259FBE9721A45BB9C69CC7591213BD3AF630C",
+      "post_stage": "OPEN",
+      "set": "before-01",
+      "pre_size": [
+        1920,
+        1080
+      ],
+      "max_delta_look_rad": 0.0,
+      "post_size": [
+        1920,
+        1080
+      ],
+      "delta_eye_m": 0.0012346123361479363
+    },
+    {
+      "camera": "WalkingView",
+      "pre_stage": "OPEN",
+      "tag": "05-station",
+      "post_fraction": 1.0,
+      "pre_fraction": 1.0,
+      "pre_sha256": "10B2177E98BCD57B94259CEBD7810BE33740A62A1BB3AA6C38A0E4C4922A11E7",
+      "post_sha256": "EC4613A5E3EE8DD136A892A6016042ECB44D9E9FA69E815D7FCE1D2FD3D32B84",
+      "post_stage": "OPEN",
+      "set": "before-01",
+      "pre_size": [
+        1920,
+        1080
+      ],
+      "max_delta_look_rad": 0.0,
+      "post_size": [
+        1920,
+        1080
+      ],
+      "delta_eye_m": 0.0012346123361479363
+    },
+    {
+      "camera": "WalkingView",
+      "pre_stage": "OPEN",
+      "tag": "05-station-up",
+      "post_fraction": 1.0,
+      "pre_fraction": 1.0,
+      "pre_sha256": "B0A093F55DDAB8A7D1BA18D567D6CCC08E5C946C631449DF803918BCA882E75F",
+      "post_sha256": "1D4336A43E91EDEBB8E87A6F4F02A612982B082EEDF5A9EC631B77F52880FE90",
+      "post_stage": "OPEN",
+      "set": "before-01",
+      "pre_size": [
+        1920,
+        1080
+      ],
+      "max_delta_look_rad": 0.0,
+      "post_size": [
+        1920,
+        1080
+      ],
+      "delta_eye_m": 0.0012346123361479363
+    },
+    {
+      "camera": "WalkingView",
+      "pre_stage": "OPEN",
+      "tag": "06-ship",
+      "post_fraction": 1.0,
+      "pre_fraction": 1.0,
+      "pre_sha256": "6F8E1E105E3CB67F1BCDFA33C6FAEFFDDA4DACEE3BF11ADA58612D4AD550FBD2",
+      "post_sha256": "089F3C029253A10E7F55B252D507F20501D5DE337D52D0DAC0374CBE422A2240",
+      "post_stage": "OPEN",
+      "set": "before-01",
+      "pre_size": [
+        1920,
+        1080
+      ],
+      "max_delta_look_rad": 0.0,
+      "post_size": [
+        1920,
+        1080
+      ],
+      "delta_eye_m": 6.485730367305679E-05
+    },
+    {
+      "camera": "WalkingView",
+      "pre_stage": "OPEN",
+      "tag": "06-ship-up",
+      "post_fraction": 1.0,
+      "pre_fraction": 1.0,
+      "pre_sha256": "CCA8BFAF2604035DD110FC70A3AD9A29D4C17C2DC2C0A5A24F80AA6AE013FED6",
+      "post_sha256": "00201B06BFFCC450C930CBEE66E481D1EC4CA6A05D06E2A2542DC96E4919AD67",
+      "post_stage": "OPEN",
+      "set": "before-01",
+      "pre_size": [
+        1920,
+        1080
+      ],
+      "max_delta_look_rad": 0.0,
+      "post_size": [
+        1920,
+        1080
+      ],
+      "delta_eye_m": 6.485730367305679E-05
+    },
+    {
+      "camera": "WalkingView",
+      "pre_stage": "OPEN",
+      "tag": "06-station",
+      "post_fraction": 1.0,
+      "pre_fraction": 1.0,
+      "pre_sha256": "E3A2B8A19C45627C9437F9182CBDE2F826F4668C4C9E015E64976068A4D43879",
+      "post_sha256": "5DBA8C695C1EDB68AE50DA57AE8690219BBBADAF04796BB7E6692D23A2C2AB3C",
+      "post_stage": "OPEN",
+      "set": "before-01",
+      "pre_size": [
+        1920,
+        1080
+      ],
+      "max_delta_look_rad": 0.0,
+      "post_size": [
+        1920,
+        1080
+      ],
+      "delta_eye_m": 6.485730367305679E-05
+    },
+    {
+      "camera": "WalkingView",
+      "pre_stage": "OPEN",
+      "tag": "06-station-up",
+      "post_fraction": 1.0,
+      "pre_fraction": 1.0,
+      "pre_sha256": "F6368DF004EBEC7E5EB5CB3CAA88A3631A3C95DC616EE1443A911E70C0F10148",
+      "post_sha256": "6DD455CBBE471B11D7CAFE26452380B719C7F71FA87DD5DDC26CC7E6533EE714",
+      "post_stage": "OPEN",
+      "set": "before-01",
+      "pre_size": [
+        1920,
+        1080
+      ],
+      "max_delta_look_rad": 0.0,
+      "post_size": [
+        1920,
+        1080
+      ],
+      "delta_eye_m": 6.485730367305679E-05
+    },
+    {
+      "camera": "WalkingView",
+      "pre_stage": "OPEN",
+      "tag": "07-ship",
+      "post_fraction": 1.0,
+      "pre_fraction": 1.0,
+      "pre_sha256": "0C8F7C2CE5FDDB5A8AE6DE8B303153282BB13DFFC94D07446F4AD67AB02982C6",
+      "post_sha256": "4314D14B1444DD8804794218DC01DCAA1981EAF1AD8797F1050308933B950131",
+      "post_stage": "OPEN",
+      "set": "before-01",
+      "pre_size": [
+        1920,
+        1080
+      ],
+      "max_delta_look_rad": 0.0,
+      "post_size": [
+        1920,
+        1080
+      ],
+      "delta_eye_m": 5.7537966256921394E-05
+    },
+    {
+      "camera": "WalkingView",
+      "pre_stage": "OPEN",
+      "tag": "07-ship-up",
+      "post_fraction": 1.0,
+      "pre_fraction": 1.0,
+      "pre_sha256": "4C5E292D299E2BDF1E318334712D0C283D8E18568F1FC9B894B098AAAED23DF3",
+      "post_sha256": "078C890B0FBD136EA8F6ADEC9FEB5C1C85E4DFA966ACD37C1DB3D208AA870DEB",
+      "post_stage": "OPEN",
+      "set": "before-01",
+      "pre_size": [
+        1920,
+        1080
+      ],
+      "max_delta_look_rad": 0.0,
+      "post_size": [
+        1920,
+        1080
+      ],
+      "delta_eye_m": 5.7537966256921394E-05
+    },
+    {
+      "camera": "WalkingView",
+      "pre_stage": "OPEN",
+      "tag": "07-station",
+      "post_fraction": 1.0,
+      "pre_fraction": 1.0,
+      "pre_sha256": "19ED8E156D4AE890CBF6788209526A3BF12C07129921CDA130DE64265A329BFB",
+      "post_sha256": "B725472F796799C20931EEBFB22E1CDE7254AFC2D86D1964433CE8DEC53CB934",
+      "post_stage": "OPEN",
+      "set": "before-01",
+      "pre_size": [
+        1920,
+        1080
+      ],
+      "max_delta_look_rad": 0.0,
+      "post_size": [
+        1920,
+        1080
+      ],
+      "delta_eye_m": 5.7537966256921394E-05
+    },
+    {
+      "camera": "WalkingView",
+      "pre_stage": "OPEN",
+      "tag": "07-station-up",
+      "post_fraction": 1.0,
+      "pre_fraction": 1.0,
+      "pre_sha256": "34A9E5FE7CD9A30D7DCC57AA55E9BD88ABCBA5D30704C0C0BFBFD3154BEE83F7",
+      "post_sha256": "E9AC5BB92D6432AFBDF7BC0F130B1ABF9DF8BB400F11FA2C8F229187444098DD",
+      "post_stage": "OPEN",
+      "set": "before-01",
+      "pre_size": [
+        1920,
+        1080
+      ],
+      "max_delta_look_rad": 0.0,
+      "post_size": [
+        1920,
+        1080
+      ],
+      "delta_eye_m": 5.7537966256921394E-05
+    },
+    {
+      "camera": "WalkingView",
+      "pre_stage": "OPEN",
+      "tag": "08-ship",
+      "post_fraction": 1.0,
+      "pre_fraction": 1.0,
+      "pre_sha256": "26A90D724FEF21D75B5F3000FC7EEC6249F2FB1214B3D2CB3985696FB22944AD",
+      "post_sha256": "DE8F8B614016561D401A7F7D3FDA40C338B7878CBCF1D8D559A8DDDCDCC3D51C",
+      "post_stage": "OPEN",
+      "set": "before-01",
+      "pre_size": [
+        1920,
+        1080
+      ],
+      "max_delta_look_rad": 0.0,
+      "post_size": [
+        1920,
+        1080
+      ],
+      "delta_eye_m": 5.482619776478269E-05
+    },
+    {
+      "camera": "WalkingView",
+      "pre_stage": "OPEN",
+      "tag": "08-ship-up",
+      "post_fraction": 1.0,
+      "pre_fraction": 1.0,
+      "pre_sha256": "52FE150CE8C6CB15B1AE77075D41EC24A466D2D17EE0B6791AC86ED43E534603",
+      "post_sha256": "702FC0D08C652DFC6F8C1DF1672BB637C05C3454A702CC73BA137B1F07686116",
+      "post_stage": "OPEN",
+      "set": "before-01",
+      "pre_size": [
+        1920,
+        1080
+      ],
+      "max_delta_look_rad": 0.0,
+      "post_size": [
+        1920,
+        1080
+      ],
+      "delta_eye_m": 5.482619776478269E-05
+    },
+    {
+      "camera": "WalkingView",
+      "pre_stage": "OPEN",
+      "tag": "08-station",
+      "post_fraction": 1.0,
+      "pre_fraction": 1.0,
+      "pre_sha256": "B8691BC436788AD9B07ECA54102C7DB5CCAC45DDAAEF9FE247AC57E2EEFC3DD0",
+      "post_sha256": "EA91FD669772D1D0A5CBF2DE78994F1B36FEDB2CFBF85F300514BE080C160B12",
+      "post_stage": "OPEN",
+      "set": "before-01",
+      "pre_size": [
+        1920,
+        1080
+      ],
+      "max_delta_look_rad": 0.0,
+      "post_size": [
+        1920,
+        1080
+      ],
+      "delta_eye_m": 5.482619776478269E-05
+    },
+    {
+      "camera": "WalkingView",
+      "pre_stage": "OPEN",
+      "tag": "08-station-up",
+      "post_fraction": 1.0,
+      "pre_fraction": 1.0,
+      "pre_sha256": "569FD28945B6B088D673FD5C02E69F09DE7C12432602D8995ECAC454CD595042",
+      "post_sha256": "D37E8811F213E1D43F3824E24F7C9DC758BFFE7DD3DC9B1476ABB46AB7360584",
+      "post_stage": "OPEN",
+      "set": "before-01",
+      "pre_size": [
+        1920,
+        1080
+      ],
+      "max_delta_look_rad": 0.0,
+      "post_size": [
+        1920,
+        1080
+      ],
+      "delta_eye_m": 5.482619776478269E-05
+    },
+    {
+      "camera": "WalkingView",
+      "pre_stage": "OPEN",
+      "tag": "09-ship",
+      "post_fraction": 1.0,
+      "pre_fraction": 1.0,
+      "pre_sha256": "D6804696F21BD8693FDD15D0FB244D87F817CC195C424377BC41E5931BECF5B8",
+      "post_sha256": "4492501C94D97E7FC97E321D1392ADDA97E8FE8DCF4E592ADA8AA65A2A3C231B",
+      "post_stage": "OPEN",
+      "set": "before-01",
+      "pre_size": [
+        1920,
+        1080
+      ],
+      "max_delta_look_rad": 0.0,
+      "post_size": [
+        1920,
+        1080
+      ],
+      "delta_eye_m": 0.00017143841838737744
+    },
+    {
+      "camera": "WalkingView",
+      "pre_stage": "OPEN",
+      "tag": "09-ship-up",
+      "post_fraction": 1.0,
+      "pre_fraction": 1.0,
+      "pre_sha256": "0BA706F00EB36D5FB646E8607E190315850112036FEB5EF4C02BCA4D32CBBBC7",
+      "post_sha256": "5BD517A64C2E06C17517B819770264F31512966FEC65670968A8CA23CDCD6D40",
+      "post_stage": "OPEN",
+      "set": "before-01",
+      "pre_size": [
+        1920,
+        1080
+      ],
+      "max_delta_look_rad": 0.0,
+      "post_size": [
+        1920,
+        1080
+      ],
+      "delta_eye_m": 0.00017143841838737744
+    },
+    {
+      "camera": "WalkingView",
+      "pre_stage": "OPEN",
+      "tag": "09-station",
+      "post_fraction": 1.0,
+      "pre_fraction": 1.0,
+      "pre_sha256": "EDB1896918EADD7BE03061C694EBFC5D856AFC9C44BB1C8C0AF9EF899D405AED",
+      "post_sha256": "AB592D3F8037E7091E1D25EDDF850FD0A0E4CD3A6B72D1D431A2C6868B87C622",
+      "post_stage": "OPEN",
+      "set": "before-01",
+      "pre_size": [
+        1920,
+        1080
+      ],
+      "max_delta_look_rad": 0.0,
+      "post_size": [
+        1920,
+        1080
+      ],
+      "delta_eye_m": 0.00017143841838737744
+    },
+    {
+      "camera": "WalkingView",
+      "pre_stage": "OPEN",
+      "tag": "09-station-up",
+      "post_fraction": 1.0,
+      "pre_fraction": 1.0,
+      "pre_sha256": "A4D04D7DDA1D6625F2913881D6499CFC25F9A1785E222D33CC7CAABC1BBE990B",
+      "post_sha256": "E402FBE191DAA8221C94C074E5868BEAAEF557A82F5581BA0DB510761EA7F649",
+      "post_stage": "OPEN",
+      "set": "before-01",
+      "pre_size": [
+        1920,
+        1080
+      ],
+      "max_delta_look_rad": 0.0,
+      "post_size": [
+        1920,
+        1080
+      ],
+      "delta_eye_m": 0.00017143841838737744
+    },
+    {
+      "camera": "WalkingView",
+      "pre_stage": "OPEN",
+      "tag": "10-gallery-to-ship",
+      "post_fraction": 1.0,
+      "pre_fraction": 1.0,
+      "pre_sha256": "A892D394EAF30568455C5137FDA4C169C7B0B118E7ECF97123837BD71CE68FD6",
+      "post_sha256": "EABDD3DB24A0BFE2BF1EA7576CF72D60FFFD71EAA87D9312C1C46F34470860C5",
+      "post_stage": "OPEN",
+      "set": "before-01",
+      "pre_size": [
+        1920,
+        1080
+      ],
+      "max_delta_look_rad": 2.85184383219672E-07,
+      "post_size": [
+        1920,
+        1080
+      ],
+      "delta_eye_m": 0.0001666082034515968
+    },
+    {
+      "camera": "WalkingView",
+      "pre_stage": "OPEN",
+      "tag": "10-gallery-to-ship-up",
+      "post_fraction": 1.0,
+      "pre_fraction": 1.0,
+      "pre_sha256": "12DCBF02735069E2D94BC79006BC2627ADA155A9D2C497F2F7516B59C56BA19A",
+      "post_sha256": "01743E6D12C30E03257B675DBE5C6334B8ADDAC810373CCC2B4918B8A8E41F5E",
+      "post_stage": "OPEN",
+      "set": "before-01",
+      "pre_size": [
+        1920,
+        1080
+      ],
+      "max_delta_look_rad": 4.1019632069573796E-15,
+      "post_size": [
+        1920,
+        1080
+      ],
+      "delta_eye_m": 0.0001666082034515968
+    },
+    {
+      "camera": "WalkingView",
+      "pre_stage": "OPEN",
+      "tag": "11-gallery-open",
+      "post_fraction": 1.0,
+      "pre_fraction": 1.0,
+      "pre_sha256": "3D49567C3D9C1AFD8C601C857BA6A33D4ED5A50C54563612378C8F0ABFE30438",
+      "post_sha256": "D6103867280C35F6C3C7F4547706EB88B4D7D07DFB4D6E81F407BD6F3300416D",
+      "post_stage": "OPEN",
+      "set": "before-gallery-01",
+      "pre_size": [
+        1920,
+        1080
+      ],
+      "max_delta_look_rad": 1.408763230514865E-07,
+      "post_size": [
+        1920,
+        1080
+      ],
+      "delta_eye_m": 0.00013583253833257758
+    },
+    {
+      "camera": "WalkingView",
+      "pre_stage": "CLOSING",
+      "tag": "12-gallery-closing",
+      "post_fraction": 0.565656565656568,
+      "pre_fraction": 0.565656565656568,
+      "pre_sha256": "B2572039F6A20C808FA3A6F13AE568AD7459A4830B34732063F5F555D532C024",
+      "post_sha256": "F45534BBB864F3D1117E8BA607E698824BBB59CFFFA8963B12FBD4FA1D4DB160",
+      "post_stage": "CLOSING",
+      "set": "before-gallery-01",
+      "pre_size": [
+        1920,
+        1080
+      ],
+      "max_delta_look_rad": 1.408763230514865E-07,
+      "post_size": [
+        1920,
+        1080
+      ],
+      "delta_eye_m": 0.00013583253833257758
+    },
+    {
+      "camera": "WalkingView",
+      "pre_stage": "SEALED",
+      "tag": "13-gallery-closed",
+      "post_fraction": 0.0,
+      "pre_fraction": 0.0,
+      "pre_sha256": "A71A4B24831935DAB6C915B083F57C584C791FB12CFF81ADF5BF4BAF9852CAC9",
+      "post_sha256": "5E996ACEA7A270F51596A2C4CDA3AA3130D9BC3D8F5DADBD3FDDD4241A5EBAF0",
+      "post_stage": "SEALED",
+      "set": "before-gallery-01",
+      "pre_size": [
+        1920,
+        1080
+      ],
+      "max_delta_look_rad": 1.408763230514865E-07,
+      "post_size": [
+        1920,
+        1080
+      ],
+      "delta_eye_m": 0.00013583253833257758
+    },
+    {
+      "camera": "WalkingView",
+      "pre_stage": "OPENING",
+      "tag": "14-gallery-unseat",
+      "post_fraction": 0.191919191919192,
+      "pre_fraction": 0.191919191919192,
+      "pre_sha256": "13CD15E2B5C219DF8BB80B82A2277DF080624EC445485DCD2D38F39480B63FEC",
+      "post_sha256": "DAD136C2E02F0CD1AF085C2ECB8D7E58AC54EEC0AB8C94A71D5F24D68DFEF082",
+      "post_stage": "OPENING",
+      "set": "before-gallery-01",
+      "pre_size": [
+        1920,
+        1080
+      ],
+      "max_delta_look_rad": 1.408763230514865E-07,
+      "post_size": [
+        1920,
+        1080
+      ],
+      "delta_eye_m": 0.00013583253833257758
+    },
+    {
+      "camera": "WalkingView",
+      "pre_stage": "OPENING",
+      "tag": "15-gallery-half",
+      "post_fraction": 0.565656565656566,
+      "pre_fraction": 0.565656565656566,
+      "pre_sha256": "CC374D5BD4675D5887069D077AF2171E2B6FFC742FCA709543B3DEB3F9D7EF80",
+      "post_sha256": "6FA8345E9E7CB64E2BC658FF6C53C3E144A92ADE29C7289FD126B7507438748B",
+      "post_stage": "OPENING",
+      "set": "before-gallery-01",
+      "pre_size": [
+        1920,
+        1080
+      ],
+      "max_delta_look_rad": 1.408763230514865E-07,
+      "post_size": [
+        1920,
+        1080
+      ],
+      "delta_eye_m": 0.00013583253833257758
+    },
+    {
+      "camera": "WalkingView",
+      "pre_stage": "OPEN",
+      "tag": "16-gallery-reopen",
+      "post_fraction": 1.0,
+      "pre_fraction": 1.0,
+      "pre_sha256": "A7DFEA5F6018F2F7D72E0131D72C16A631CACC09C9AE6231BF79017001163B09",
+      "post_sha256": "60255A78D9FD3D8D2F047BA8BA920A9F64C38EDCA9D4F7FB99564AA28A4C814C",
+      "post_stage": "OPEN",
+      "set": "before-gallery-01",
+      "pre_size": [
+        1920,
+        1080
+      ],
+      "max_delta_look_rad": 1.408763230514865E-07,
+      "post_size": [
+        1920,
+        1080
+      ],
+      "delta_eye_m": 0.00013583253833257758
+    },
+    {
+      "camera": "WalkingView",
+      "pre_stage": "OPEN",
+      "tag": "17-oblique-left",
+      "post_fraction": 1.0,
+      "pre_fraction": 1.0,
+      "pre_sha256": "A2088FD3EBF1E9CA104BD8B9400AFCA02D2320444D071D633BA01649AD9D3E4A",
+      "post_sha256": "112290D42E08770188C621C12C05293B7C4AE1281A36FDBFCD2F32919A628564",
+      "post_stage": "OPEN",
+      "set": "before-moving-01",
+      "pre_size": [
+        1920,
+        1080
+      ],
+      "max_delta_look_rad": 0.0,
+      "post_size": [
+        1920,
+        1080
+      ],
+      "delta_eye_m": 4.060699567612225E-05
+    },
+    {
+      "camera": "WalkingView",
+      "pre_stage": "OPEN",
+      "tag": "18-oblique-right",
+      "post_fraction": 1.0,
+      "pre_fraction": 1.0,
+      "pre_sha256": "B4C4A3EA4FE0DA826298BA23D127A2F251106393A153C0AFD4CF27FD43B3BF93",
+      "post_sha256": "B14D80DF493017AEC50C242F1C72CE42DD058565A46DC34303B841EF860F4A42",
+      "post_stage": "OPEN",
+      "set": "before-moving-01",
+      "pre_size": [
+        1920,
+        1080
+      ],
+      "max_delta_look_rad": 0.0,
+      "post_size": [
+        1920,
+        1080
+      ],
+      "delta_eye_m": 4.060699567612225E-05
+    },
+    {
+      "camera": "WalkingView",
+      "pre_stage": "OPEN",
+      "tag": "19-gallery-threshold",
+      "post_fraction": 1.0,
+      "pre_fraction": 1.0,
+      "pre_sha256": "C6E2396B533DDC12553F01BB5109A59C61C7CCFF040DA39BE2854981E8810F40",
+      "post_sha256": "B77E76E707AC4A1D41EF9DCDC332E9A2C3BA3CF5071B4571FE1A2965C29A313C",
+      "post_stage": "OPEN",
+      "set": "before-moving-01",
+      "pre_size": [
+        1920,
+        1080
+      ],
+      "max_delta_look_rad": 6.03705645474404E-08,
+      "post_size": [
+        1920,
+        1080
+      ],
+      "delta_eye_m": 0.00012832253299665587
+    },
+    {
+      "camera": "WalkingView",
+      "pre_stage": "OPEN",
+      "tag": "20-gallery-roof-left",
+      "post_fraction": 1.0,
+      "pre_fraction": 1.0,
+      "pre_sha256": "036FDD0B7F95025356372271F698479053B48105717296AEF419678860A9D425",
+      "post_sha256": "CA670E1056DD9053B91709389028F57E269B64DC9615FB282ED8A9DDEF4B1EB9",
+      "post_stage": "OPEN",
+      "set": "before-moving-01",
+      "pre_size": [
+        1920,
+        1080
+      ],
+      "max_delta_look_rad": 6.583333017617932E-09,
+      "post_size": [
+        1920,
+        1080
+      ],
+      "delta_eye_m": 0.00012832253299665587
+    },
+    {
+      "camera": "WalkingView",
+      "pre_stage": "OPEN",
+      "tag": "21-gallery-roof-right",
+      "post_fraction": 1.0,
+      "pre_fraction": 1.0,
+      "pre_sha256": "3ABDD4E54D7918CFB3BAAEDF3CE230CD67C28E3E678EEA67D177D3DB6950B083",
+      "post_sha256": "D042E03438AB0DB0E35F6A39A193A796A8FC030806E3CC72F4691A8076FF9FE3",
+      "post_stage": "OPEN",
+      "set": "before-moving-01",
+      "pre_size": [
+        1920,
+        1080
+      ],
+      "max_delta_look_rad": 6.583332989862356E-09,
+      "post_size": [
+        1920,
+        1080
+      ],
+      "delta_eye_m": 0.00012832253299665587
+    }
+  ],
+  "max_look_difference_rad": 2.85184383219672E-07,
+  "runs": [
+    {
+      "camera_assertions": [
+        "PASSAGE_VISUAL_QA 83/83 failures=[]"
+      ],
+      "negative_assertions": [],
+      "errors": [],
+      "name": "before-01",
+      "capture": {
+        "adapter": "NVIDIA GeForce RTX 3070",
+        "audio": "none",
+        "closed": true,
+        "cues": [],
+        "engine": "4.7.2-stable (official)",
+        "errors": [],
+        "height": 1080,
+        "recorded_fps": 30,
+        "recorded_frames": 178,
+        "rendered_draws": 356,
+        "rendering_method": "forward_plus",
+        "simulation_fps": 60,
+        "source": "Godot root viewport; scoped QA driver, real events and simulation",
+        "width": 1920
+      }
+    },
+    {
+      "camera_assertions": [
+        "PASSAGE_VISUAL_QA 83/83 failures=[]"
+      ],
+      "negative_assertions": [],
+      "errors": [],
+      "name": "after-01",
+      "capture": {
+        "adapter": "NVIDIA GeForce RTX 3070",
+        "audio": "none",
+        "closed": true,
+        "cues": [],
+        "engine": "4.7.2-stable (official)",
+        "errors": [],
+        "height": 1080,
+        "recorded_fps": 30,
+        "recorded_frames": 178,
+        "rendered_draws": 356,
+        "rendering_method": "forward_plus",
+        "simulation_fps": 60,
+        "source": "Godot root viewport; scoped QA driver, real events and simulation",
+        "width": 1920
+      }
+    },
+    {
+      "camera_assertions": [
+        "GALLERY_QA 67/67 failures=[]"
+      ],
+      "negative_assertions": [],
+      "errors": [],
+      "name": "before-gallery-01",
+      "capture": {
+        "adapter": "NVIDIA GeForce RTX 3070",
+        "audio": "none",
+        "closed": true,
+        "cues": [],
+        "engine": "4.7.2-stable (official)",
+        "errors": [],
+        "height": 1080,
+        "recorded_fps": 30,
+        "recorded_frames": 293,
+        "rendered_draws": 586,
+        "rendering_method": "forward_plus",
+        "simulation_fps": 60,
+        "source": "Godot root viewport; scoped QA driver, real events and simulation",
+        "width": 1920
+      }
+    },
+    {
+      "camera_assertions": [
+        "GALLERY_QA 67/67 failures=[]"
+      ],
+      "negative_assertions": [],
+      "errors": [],
+      "name": "after-gallery-02",
+      "capture": {
+        "adapter": "NVIDIA GeForce RTX 3070",
+        "audio": "none",
+        "closed": true,
+        "cues": [],
+        "engine": "4.7.2-stable (official)",
+        "errors": [],
+        "height": 1080,
+        "recorded_fps": 30,
+        "recorded_frames": 293,
+        "rendered_draws": 586,
+        "rendering_method": "forward_plus",
+        "simulation_fps": 60,
+        "source": "Godot root viewport; scoped QA driver, real events and simulation",
+        "width": 1920
+      }
+    },
+    {
+      "camera_assertions": [
+        "MOVING_QA 75/75 failures=[]"
+      ],
+      "negative_assertions": [],
+      "errors": [],
+      "name": "before-moving-01",
+      "capture": {
+        "adapter": "NVIDIA GeForce RTX 3070",
+        "audio": "none",
+        "closed": true,
+        "cues": [],
+        "engine": "4.7.2-stable (official)",
+        "errors": [],
+        "height": 1080,
+        "recorded_fps": 30,
+        "recorded_frames": 326,
+        "rendered_draws": 651,
+        "rendering_method": "forward_plus",
+        "simulation_fps": 60,
+        "source": "Godot root viewport; scoped QA driver, real events and simulation",
+        "width": 1920
+      }
+    },
+    {
+      "camera_assertions": [
+        "MOVING_QA 75/75 failures=[]"
+      ],
+      "negative_assertions": [],
+      "errors": [],
+      "name": "after-moving-01",
+      "capture": {
+        "adapter": "NVIDIA GeForce RTX 3070",
+        "audio": "none",
+        "closed": true,
+        "cues": [],
+        "engine": "4.7.2-stable (official)",
+        "errors": [],
+        "height": 1080,
+        "recorded_fps": 30,
+        "recorded_frames": 326,
+        "rendered_draws": 651,
+        "rendering_method": "forward_plus",
+        "simulation_fps": 60,
+        "source": "Godot root viewport; scoped QA driver, real events and simulation",
+        "width": 1920
+      }
+    }
+  ],
+  "bad_resolution": 0,
+  "pose_pairs": 37
+}

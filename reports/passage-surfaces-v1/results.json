@@ -1,0 +1,133 @@
+{
+  "runtime_commit": "fdfa5bf8c2af127b07e4c35b896256e3f229f25d",
+  "baseline": "e4f73f5db7800209481348fcb9b1081fdc07d6ec",
+  "owner_visual_acceptance": "pending",
+  "main_branch_updated": false,
+  "benchmark_60fps": "not_measured",
+  "functional": [
+    {
+      "test": "route",
+      "exit": 0,
+      "stable_runtime_files": 72,
+      "output": [
+        "INDEPENDENT_PHYSICAL_REPAIR 339/339 fail=[]"
+      ]
+    },
+    {
+      "test": "manual",
+      "exit": 0,
+      "stable_runtime_files": 72,
+      "output": [
+        "INDEPENDENT_PHYSICAL_REPAIR 35/35 fail=[]"
+      ]
+    },
+    {
+      "test": "revisit",
+      "exit": 0,
+      "stable_runtime_files": 72,
+      "output": [
+        "INDEPENDENT_PHYSICAL_REPAIR 418/418 fail=[]"
+      ]
+    },
+    {
+      "test": "tray",
+      "exit": 0,
+      "stable_runtime_files": 72,
+      "output": [
+        "INDEPENDENT_PHYSICAL_REPAIR 216/216 fail=[]"
+      ]
+    },
+    {
+      "test": "pressure",
+      "exit": 0,
+      "stable_runtime_files": 72,
+      "output": []
+    },
+    {
+      "test": "integrated",
+      "exit": 0,
+      "stable_runtime_files": 72,
+      "output": [
+        "INDEPENDENT_INTEGRATED_STATION 310/310 failures=[]"
+      ]
+    },
+    {
+      "test": "v12",
+      "exit": 0,
+      "stable_runtime_files": 72,
+      "output": []
+    },
+    {
+      "test": "seal",
+      "exit": 0,
+      "stable_runtime_files": 72,
+      "output": []
+    },
+    {
+      "test": "smoke",
+      "exit": 0,
+      "stable_runtime_files": 72,
+      "output": []
+    },
+    {
+      "test": "edge",
+      "exit": 0,
+      "stable_runtime_files": 72,
+      "output": [
+        "INDEPENDENT_INTEGRATED_STATION 67/67 failures=[]"
+      ]
+    },
+    {
+      "test": "native",
+      "exit": 0,
+      "stable_runtime_files": 72,
+      "output": []
+    }
+  ],
+  "capture": [
+    {
+      "series": "after-01",
+      "frames": 178,
+      "encoded_fps": 30,
+      "simulation_fps": 60,
+      "viewport": [
+        1920,
+        1080
+      ],
+      "engine": "4.7.2-stable (official)",
+      "adapter": "NVIDIA GeForce RTX 3070",
+      "rendering": "forward_plus",
+      "png_count": 26
+    },
+    {
+      "series": "after-moving-01",
+      "frames": 326,
+      "encoded_fps": 30,
+      "simulation_fps": 60,
+      "viewport": [
+        1920,
+        1080
+      ],
+      "engine": "4.7.2-stable (official)",
+      "adapter": "NVIDIA GeForce RTX 3070",
+      "rendering": "forward_plus",
+      "png_count": 5
+    },
+    {
+      "series": "after-gallery-02",
+      "frames": 293,
+      "encoded_fps": 30,
+      "simulation_fps": 60,
+      "viewport": [
+        1920,
+        1080
+      ],
+      "engine": "4.7.2-stable (official)",
+      "adapter": "NVIDIA GeForce RTX 3070",
+      "rendering": "forward_plus",
+      "png_count": 6
+    }
+  ],
+  "private_lfs_recovered": 7,
+  "private_lfs_total_bytes": 19064050
+}

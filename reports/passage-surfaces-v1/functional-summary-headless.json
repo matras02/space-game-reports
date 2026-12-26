@@ -1,0 +1,799 @@
+{
+  "runtime_commit": "fdfa5bf8c2af127b07e4c35b896256e3f229f25d",
+  "runtime_manifest_sha256": "6aafce9b26c065e43a7f25ac78f3886b3e6db567ca4d87874e78b63109c16df5",
+  "scope": "Headless independent automated game input route checks; selected files verified before and after each run; overlapping suites not summed; no owner playtest, no FPS benchmark in this package",
+  "results": [
+    {
+      "test": "route",
+      "run": "final-c-route",
+      "passed": 339,
+      "total": 339,
+      "head": "fdfa5bf8c2af127b07e4c35b896256e3f229f25d",
+      "runtime_sha_count": 72,
+      "runtime_sha_stable": true,
+      "completion_timestamp": "2026-12-26T17:15:37.7130609+05:00",
+      "exit": 0,
+      "observations": [
+        "PHYSICAL_REPAIR_READY case=none fault=true",
+        "INDEPENDENT_PHYSICAL_REPAIR 339/339 fail=[]"
+      ],
+      "file_manifest": [
+        {
+          "name": "before-hash.json",
+          "bytes": 8731,
+          "sha256": "6aafce9b26c065e43a7f25ac78f3886b3e6db567ca4d87874e78b63109c16df5"
+        },
+        {
+          "name": "godot.log",
+          "bytes": 39393,
+          "sha256": "e57e77422766b5936ab6eb2a8ffd8c634bc13cc43242844398dde31cda04799a"
+        },
+        {
+          "name": "physical-repair-route.json",
+          "bytes": 152844,
+          "sha256": "09e2ca6e241db230b89985c587d184a1162ac252ba0f7c9f9b39728478c9e86f"
+        },
+        {
+          "name": "summary.json",
+          "bytes": 972,
+          "sha256": "b513c22d90e331efcf32831fab54ad7a3a80e90b6f0e6d41e7cdfc048e717111"
+        }
+      ]
+    },
+    {
+      "test": "manual",
+      "run": "final-c-manual",
+      "passed": 35,
+      "total": 35,
+      "head": "fdfa5bf8c2af127b07e4c35b896256e3f229f25d",
+      "runtime_sha_count": 72,
+      "runtime_sha_stable": true,
+      "completion_timestamp": "2026-12-26T17:15:45.4072982+05:00",
+      "exit": 0,
+      "observations": [
+        "PHYSICAL_REPAIR_READY case=none fault=true",
+        "INDEPENDENT_PHYSICAL_REPAIR 35/35 fail=[]"
+      ],
+      "file_manifest": [
+        {
+          "name": "before-hash.json",
+          "bytes": 8731,
+          "sha256": "6aafce9b26c065e43a7f25ac78f3886b3e6db567ca4d87874e78b63109c16df5"
+        },
+        {
+          "name": "godot.log",
+          "bytes": 8799,
+          "sha256": "377c63cf9437863944df598df8ad2254af23b54c08fc52f4c0d3246585299130"
+        },
+        {
+          "name": "physical-repair-route.json",
+          "bytes": 22399,
+          "sha256": "466359ecdd7dd222eb5854358c56149226395718e33d8d606c249f0cc2f893ff"
+        },
+        {
+          "name": "summary.json",
+          "bytes": 1024,
+          "sha256": "72395ee5407adf2657322860d9c1c3363de8c23f063cb2bea8abbfc4e9e60bbf"
+        }
+      ]
+    },
+    {
+      "test": "revisit",
+      "run": "final-c-revisit",
+      "passed": 418,
+      "total": 418,
+      "head": "fdfa5bf8c2af127b07e4c35b896256e3f229f25d",
+      "runtime_sha_count": 72,
+      "runtime_sha_stable": true,
+      "completion_timestamp": "2026-12-26T17:16:09.094694+05:00",
+      "exit": 0,
+      "observations": [
+        "PHYSICAL_REPAIR_READY case=none fault=true",
+        "INDEPENDENT_PHYSICAL_REPAIR 418/418 fail=[]"
+      ],
+      "file_manifest": [
+        {
+          "name": "before-hash.json",
+          "bytes": 8731,
+          "sha256": "6aafce9b26c065e43a7f25ac78f3886b3e6db567ca4d87874e78b63109c16df5"
+        },
+        {
+          "name": "godot.log",
+          "bytes": 46380,
+          "sha256": "0def728842db1853d6cf01651d28d5965ff8d047a6dfdf35d3094658b3a30bc5"
+        },
+        {
+          "name": "physical-repair-route.json",
+          "bytes": 169326,
+          "sha256": "54e705b4f2e817cda4e4a442d4fa089b193fff48702bd3700f40eea48f41861f"
+        },
+        {
+          "name": "summary.json",
+          "bytes": 980,
+          "sha256": "c61340e0e3c435ef30410b045813911d5e90ab95e47c5c3d727d81fa3fa9c8a8"
+        }
+      ]
+    },
+    {
+      "test": "tray",
+      "run": "final-c-tray",
+      "passed": 216,
+      "total": 216,
+      "head": "fdfa5bf8c2af127b07e4c35b896256e3f229f25d",
+      "runtime_sha_count": 72,
+      "runtime_sha_stable": true,
+      "completion_timestamp": "2026-12-26T17:16:29.5491396+05:00",
+      "exit": 0,
+      "observations": [
+        "PHYSICAL_REPAIR_READY case=none fault=true",
+        "INDEPENDENT_PHYSICAL_REPAIR 216/216 fail=[]"
+      ],
+      "file_manifest": [
+        {
+          "name": "before-hash.json",
+          "bytes": 8731,
+          "sha256": "6aafce9b26c065e43a7f25ac78f3886b3e6db567ca4d87874e78b63109c16df5"
+        },
+        {
+          "name": "godot.log",
+          "bytes": 23961,
+          "sha256": "0cde0dce7b98e5d32070e064365324efb74d0f57cf4214ab29b5d16cd4c7a2a8"
+        },
+        {
+          "name": "physical-repair-route.json",
+          "bytes": 84219,
+          "sha256": "191ad54d4ff8dfdc151aa81eb835ece65a23dcb385354c0af598b2f1a294ca58"
+        },
+        {
+          "name": "summary.json",
+          "bytes": 995,
+          "sha256": "932080110bd5257c262ca9293ed2ee7649cee04960e6f7a1ae455c550bd3af02"
+        }
+      ]
+    },
+    {
+      "test": "integrated",
+      "run": "final-c-integrated",
+      "passed": 310,
+      "total": 310,
+      "head": "fdfa5bf8c2af127b07e4c35b896256e3f229f25d",
+      "runtime_sha_count": 72,
+      "runtime_sha_stable": true,
+      "completion_timestamp": "2026-12-26T17:16:58.098203+05:00",
+      "exit": 0,
+      "observations": [
+        "INDEPENDENT_INTEGRATED_STATION 310/310 failures=[]"
+      ],
+      "file_manifest": [
+        {
+          "name": "before-hash.json",
+          "bytes": 8731,
+          "sha256": "6aafce9b26c065e43a7f25ac78f3886b3e6db567ca4d87874e78b63109c16df5"
+        },
+        {
+          "name": "fixtures.json",
+          "bytes": 1018508,
+          "sha256": "1fb91d6c6649a425a5fe71ea521b1edb145b2899bf32d213b4a733200f70b1ef"
+        },
+        {
+          "name": "godot.log",
+          "bytes": 30863,
+          "sha256": "77429e7f34bebcaac3bb8b9928903f12003336e48fc61d41dda613ad295743ad"
+        },
+        {
+          "name": "integrated-route-headless.json",
+          "bytes": 176275,
+          "sha256": "1c37b80df73486c8d0588ad40de6025f931ffef45b292717c6888b9ca14b5c63"
+        },
+        {
+          "name": "summary.json",
+          "bytes": 1036,
+          "sha256": "7bafe878e744fbee9e392458f403b96bad82aeea3b51d2539296d6953f8a705f"
+        }
+      ]
+    },
+    {
+      "test": "v12",
+      "run": "final-c-v12",
+      "passed": 690,
+      "total": 690,
+      "head": "fdfa5bf8c2af127b07e4c35b896256e3f229f25d",
+      "runtime_sha_count": 72,
+      "runtime_sha_stable": true,
+      "completion_timestamp": "2026-12-26T17:18:14.8033643+05:00",
+      "exit": 0,
+      "observations": [
+        "MISSION_DOCK_REGRESSION res://scenes/docking/docking_test.tscn 690/690"
+      ],
+      "file_manifest": [
+        {
+          "name": "before-hash.json",
+          "bytes": 8731,
+          "sha256": "6aafce9b26c065e43a7f25ac78f3886b3e6db567ca4d87874e78b63109c16df5"
+        },
+        {
+          "name": "docking-ordinary.json",
+          "bytes": 191072,
+          "sha256": "6102094bb475cb5314603333e518496e711166779e0ea1a59bfd3eef069661b7"
+        },
+        {
+          "name": "godot.log",
+          "bytes": 153051,
+          "sha256": "cef90e223efda898baaab93286711a13fb86a7200bb6eebd15f103a824a23401"
+        },
+        {
+          "name": "summary.json",
+          "bytes": 975,
+          "sha256": "42ddd5c450bb4c1de4e0e9c4bfebdfff221c219012c84f9b17f7241f84bfdc28"
+        }
+      ]
+    },
+    {
+      "test": "pressure",
+      "run": "final-c-pressure",
+      "passed": 9,
+      "total": 9,
+      "head": "fdfa5bf8c2af127b07e4c35b896256e3f229f25d",
+      "runtime_sha_count": 72,
+      "runtime_sha_stable": true,
+      "completion_timestamp": "2026-12-26T17:15:05.5861098+05:00",
+      "exit": 0,
+      "observations": [
+        "INTEGRATED_PRESSURE_GUARD 9/9 intermediate_lock_ticks=19"
+      ],
+      "file_manifest": [
+        {
+          "name": "before-hash.json",
+          "bytes": 8731,
+          "sha256": "6aafce9b26c065e43a7f25ac78f3886b3e6db567ca4d87874e78b63109c16df5"
+        },
+        {
+          "name": "godot.log",
+          "bytes": 728,
+          "sha256": "e98b058add8033376d106388002957d3f2d659313f549742ad3c23175c2eeb0c"
+        },
+        {
+          "name": "summary.json",
+          "bytes": 936,
+          "sha256": "015b16f69beca687e61491796635f2b70a2f03877a01b768059da4f23f4bfd45"
+        }
+      ]
+    },
+    {
+      "test": "seal",
+      "run": "final-c-seal",
+      "passed": 10800,
+      "total": 10800,
+      "head": "fdfa5bf8c2af127b07e4c35b896256e3f229f25d",
+      "runtime_sha_count": 72,
+      "runtime_sha_stable": true,
+      "completion_timestamp": "2026-12-26T17:15:06.3847965+05:00",
+      "exit": 0,
+      "observations": [
+        "SEAL_GEOMETRY_DEPLOYED_FACES=6144 stowed during capture, extended after lock, retracted while locked at 17/60 s; export for BVH validation"
+      ],
+      "file_manifest": [
+        {
+          "name": "before-hash.json",
+          "bytes": 8731,
+          "sha256": "6aafce9b26c065e43a7f25ac78f3886b3e6db567ca4d87874e78b63109c16df5"
+        },
+        {
+          "name": "blender.log",
+          "bytes": 1199,
+          "sha256": "ac98e6ef20696d64b34be963097177577e933832ed750ea246ee72123625537c"
+        },
+        {
+          "name": "blender.stderr.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "name": "godot.log",
+          "bytes": 212,
+          "sha256": "bf032e01ec208ede6d22ad7f7a9b096c1525a209298a98f4c6888ec82f686748"
+        },
+        {
+          "name": "seal-confirmation.json",
+          "bytes": 1036,
+          "sha256": "809c28ad77f800c49855d0b0812a400050a4da4c904d22f507253ce2f68005bf"
+        },
+        {
+          "name": "seal-input-hashes.json",
+          "bytes": 1502,
+          "sha256": "10b6667a64a7f4414cda2e66ce9aff435c8f31ebddc43ded20aa1f8cfcd65656"
+        },
+        {
+          "name": "seal-profile.json",
+          "bytes": 693,
+          "sha256": "eb629cbec1002de35bee9cc73062dd1f2b7061df285b6063b6de76fd0094f306"
+        },
+        {
+          "name": "summary.json",
+          "bytes": 1028,
+          "sha256": "2318ae70dfd125545cda9367756482f7c99c2c9d2606b59cc8f711b41b52579a"
+        }
+      ]
+    },
+    {
+      "test": "smoke",
+      "run": "final-c-smoke",
+      "passed": 1,
+      "total": 1,
+      "head": "fdfa5bf8c2af127b07e4c35b896256e3f229f25d",
+      "runtime_sha_count": 72,
+      "runtime_sha_stable": true,
+      "completion_timestamp": "2026-12-26T17:15:18.3047274+05:00",
+      "exit": 0,
+      "observations": [
+        "PHYSICAL_REPAIR_READY case=none fault=true"
+      ],
+      "file_manifest": [
+        {
+          "name": "before-hash.json",
+          "bytes": 8731,
+          "sha256": "6aafce9b26c065e43a7f25ac78f3886b3e6db567ca4d87874e78b63109c16df5"
+        },
+        {
+          "name": "smoke.log",
+          "bytes": 279,
+          "sha256": "338d7c4b2af58b181de0eafef519863d751b508df6cf14fed2b82a853c37cf3d"
+        },
+        {
+          "name": "summary.json",
+          "bytes": 419,
+          "sha256": "14a0e899323d995824f640b1b58bca0dbda9981cff230ebef5383bf93c743ebf"
+        }
+      ]
+    },
+    {
+      "test": "edge",
+      "run": "final-c2-edge",
+      "passed": 67,
+      "total": 67,
+      "head": "fdfa5bf8c2af127b07e4c35b896256e3f229f25d",
+      "runtime_sha_count": 72,
+      "runtime_sha_stable": true,
+      "completion_timestamp": "2026-12-26T17:16:31.6430975+05:00",
+      "exit": 0,
+      "observations": [
+        "INDEPENDENT_INTEGRATED_STATION 67/67 failures=[]"
+      ],
+      "file_manifest": [
+        {
+          "name": "before-hash.json",
+          "bytes": 8731,
+          "sha256": "6aafce9b26c065e43a7f25ac78f3886b3e6db567ca4d87874e78b63109c16df5"
+        },
+        {
+          "name": "godot.log",
+          "bytes": 17811,
+          "sha256": "a7cbdb03408e377aa52067bb5ee7aeafff1ef3e87aa9f9502096526eafb5a5b3"
+        },
+        {
+          "name": "integrated-route-headless.json",
+          "bytes": 103977,
+          "sha256": "07f704d563cfbe63a4cba091463694fc4ef1bf40edaae29451a0d098cc1e10b6"
+        },
+        {
+          "name": "summary.json",
+          "bytes": 943,
+          "sha256": "579ec7304c56470ee04c43bd4b32765f5dcafe377ebba166562c8c999db8faad"
+        }
+      ]
+    }
+  ],
+  "repair_motion": {
+    "max_air_ticks": 0,
+    "max_step": 0.0460281111299992,
+    "meters": 116.191748991609,
+    "peak_speed": 2.76168666779995,
+    "ticks": 4631
+  },
+  "repair_thermal": [
+    {
+      "active": false,
+      "dt": 0.599999999999966,
+      "end": 29.6840939107633,
+      "label": "fresh fitted, pump stopped",
+      "pump": false,
+      "rate": -0.0856569944507561,
+      "start": 29.7354881074338,
+      "thrust": "(0.0, 0.0)"
+    },
+    {
+      "active": true,
+      "dt": 0.599999999999966,
+      "end": 28.9619931550586,
+      "label": "fresh unit running under normal ship integration",
+      "pump": true,
+      "rate": -0.538257326968412,
+      "start": 29.2849475512396,
+      "thrust": "(0.0, 0.0)"
+    }
+  ],
+  "station_motion": {
+    "distance_m": 359.741205256432,
+    "max_consecutive_off_floor_ticks": 0,
+    "maximum_m_per_physics_tick": 0.0456512123346329,
+    "maximum_m_s": 2.73907274007797,
+    "motion_frames": 10309
+  },
+  "seal": {
+    "status": "PASS",
+    "positions": 10800,
+    "rays_per_position": 5,
+    "fail_count": 0,
+    "minimum_station_overlap_m": 0.003998100757598877,
+    "minimum_ship_compression_m": 0.003999590873718262,
+    "minimum_open_hull_overlap_m": 0.003998100757598877
+  },
+  "side_hold": [
+    {
+      "edge_hold": {
+        "actual_xz": [
+          6.67572021484375E-06,
+          0.515973567962646
+        ],
+        "allow_wall_stop": false,
+        "floor_ticks": 45,
+        "max_foot_grade_difference_m": 0.0135849529485893,
+        "max_idle_drift_m": 0.0,
+        "reached": true,
+        "requested_xz": [
+          0.0,
+          0.52
+        ],
+        "same_body": true,
+        "samples": [
+          {
+            "authored_center": [
+              6.67572021484375E-06,
+              1.37411677837372,
+              0.515973567962646
+            ],
+            "foot_height_m": 0.474116778373718,
+            "grade_m": 0.460531825425129,
+            "on_floor": true
+          },
+          {
+            "authored_center": [
+              6.67572021484375E-06,
+              1.37411677837372,
+              0.515973567962646
+            ],
+            "foot_height_m": 0.474116778373718,
+            "grade_m": 0.460531825425129,
+            "on_floor": true
+          },
+          {
+            "authored_center": [
+              6.67572021484375E-06,
+              1.37411677837372,
+              0.515973567962646
+            ],
+            "foot_height_m": 0.474116778373718,
+            "grade_m": 0.460531825425129,
+            "on_floor": true
+          }
+        ]
+      },
+      "phase": "port centre before side walking"
+    },
+    {
+      "edge_hold": {
+        "actual_xz": [
+          -0.618308067321777,
+          0.513318538665771
+        ],
+        "allow_wall_stop": false,
+        "floor_ticks": 45,
+        "max_foot_grade_difference_m": 0.0135491778253879,
+        "max_idle_drift_m": 0.0,
+        "reached": true,
+        "requested_xz": [
+          -0.66,
+          0.52
+        ],
+        "same_body": true,
+        "samples": [
+          {
+            "authored_center": [
+              -0.618308067321777,
+              1.3733001947403,
+              0.513318538665771
+            ],
+            "foot_height_m": 0.473300194740295,
+            "grade_m": 0.459751016914908,
+            "on_floor": true
+          },
+          {
+            "authored_center": [
+              -0.618308067321777,
+              1.3733001947403,
+              0.513318538665771
+            ],
+            "foot_height_m": 0.473300194740295,
+            "grade_m": 0.459751016914908,
+            "on_floor": true
+          },
+          {
+            "authored_center": [
+              -0.618308067321777,
+              1.3733001947403,
+              0.513318538665771
+            ],
+            "foot_height_m": 0.473300194740295,
+            "grade_m": 0.459751016914908,
+            "on_floor": true
+          }
+        ]
+      },
+      "phase": "port side -1 reaches support pan"
+    },
+    {
+      "edge_hold": {
+        "actual_xz": [
+          -0.794975280761719,
+          0.517125606536865
+        ],
+        "allow_wall_stop": true,
+        "floor_ticks": 45,
+        "max_foot_grade_difference_m": 0.00857720281909102,
+        "max_idle_drift_m": 0.0,
+        "reached": true,
+        "requested_xz": [
+          -0.84,
+          0.52
+        ],
+        "same_body": true,
+        "samples": [
+          {
+            "authored_center": [
+              -0.794975280761719,
+              1.36944782733917,
+              0.517125606536865
+            ],
+            "foot_height_m": 0.469447827339172,
+            "grade_m": 0.460870624520081,
+            "on_floor": true
+          },
+          {
+            "authored_center": [
+              -0.794975280761719,
+              1.36944782733917,
+              0.517125606536865
+            ],
+            "foot_height_m": 0.469447827339172,
+            "grade_m": 0.460870624520081,
+            "on_floor": true
+          },
+          {
+            "authored_center": [
+              -0.794975280761719,
+              1.36944782733917,
+              0.517125606536865
+            ],
+            "foot_height_m": 0.469447827339172,
+            "grade_m": 0.460870624520081,
+            "on_floor": true
+          }
+        ]
+      },
+      "phase": "port side -1 approaches usable rim"
+    },
+    {
+      "edge_hold": {
+        "actual_xz": [
+          -0.0448179244995117,
+          0.511807918548584
+        ],
+        "allow_wall_stop": false,
+        "floor_ticks": 45,
+        "max_foot_grade_difference_m": 0.0135705955932358,
+        "max_idle_drift_m": 0.0,
+        "reached": true,
+        "requested_xz": [
+          0.0,
+          0.52
+        ],
+        "same_body": true,
+        "samples": [
+          {
+            "authored_center": [
+              -0.0448179244995117,
+              1.37287735939026,
+              0.511807918548584
+            ],
+            "foot_height_m": 0.472877359390259,
+            "grade_m": 0.459306763797023,
+            "on_floor": true
+          },
+          {
+            "authored_center": [
+              -0.0448179244995117,
+              1.37287735939026,
+              0.511807918548584
+            ],
+            "foot_height_m": 0.472877359390259,
+            "grade_m": 0.459306763797023,
+            "on_floor": true
+          },
+          {
+            "authored_center": [
+              -0.0448179244995117,
+              1.37287735939026,
+              0.511807918548584
+            ],
+            "foot_height_m": 0.472877359390259,
+            "grade_m": 0.459306763797023,
+            "on_floor": true
+          }
+        ]
+      },
+      "phase": "port centre recovered from -1"
+    },
+    {
+      "edge_hold": {
+        "actual_xz": [
+          0.617649078369141,
+          0.512569904327393
+        ],
+        "allow_wall_stop": false,
+        "floor_ticks": 45,
+        "max_foot_grade_difference_m": 0.0125538832282818,
+        "max_idle_drift_m": 0.0,
+        "reached": true,
+        "requested_xz": [
+          0.66,
+          0.52
+        ],
+        "same_body": true,
+        "samples": [
+          {
+            "authored_center": [
+              0.617649078369141,
+              1.37208473682404,
+              0.512569904327393
+            ],
+            "foot_height_m": 0.472084736824036,
+            "grade_m": 0.459530853595754,
+            "on_floor": true
+          },
+          {
+            "authored_center": [
+              0.617649078369141,
+              1.37208473682404,
+              0.512569904327393
+            ],
+            "foot_height_m": 0.472084736824036,
+            "grade_m": 0.459530853595754,
+            "on_floor": true
+          },
+          {
+            "authored_center": [
+              0.617649078369141,
+              1.37208473682404,
+              0.512569904327393
+            ],
+            "foot_height_m": 0.472084736824036,
+            "grade_m": 0.459530853595754,
+            "on_floor": true
+          }
+        ]
+      },
+      "phase": "port side 1 reaches support pan"
+    },
+    {
+      "edge_hold": {
+        "actual_xz": [
+          0.794416427612305,
+          0.516677379608154
+        ],
+        "allow_wall_stop": true,
+        "floor_ticks": 45,
+        "max_foot_grade_difference_m": 0.00857955905930408,
+        "max_idle_drift_m": 0.0,
+        "reached": true,
+        "requested_xz": [
+          0.84,
+          0.52
+        ],
+        "same_body": true,
+        "samples": [
+          {
+            "authored_center": [
+              0.794416427612305,
+              1.36931836605072,
+              0.516677379608154
+            ],
+            "foot_height_m": 0.46931836605072,
+            "grade_m": 0.460738806991416,
+            "on_floor": true
+          },
+          {
+            "authored_center": [
+              0.794416427612305,
+              1.36931836605072,
+              0.516677379608154
+            ],
+            "foot_height_m": 0.46931836605072,
+            "grade_m": 0.460738806991416,
+            "on_floor": true
+          },
+          {
+            "authored_center": [
+              0.794416427612305,
+              1.36931836605072,
+              0.516677379608154
+            ],
+            "foot_height_m": 0.46931836605072,
+            "grade_m": 0.460738806991416,
+            "on_floor": true
+          }
+        ]
+      },
+      "phase": "port side 1 approaches usable rim"
+    },
+    {
+      "edge_hold": {
+        "actual_xz": [
+          0.0442619323730469,
+          0.511864185333252
+        ],
+        "allow_wall_stop": false,
+        "floor_ticks": 45,
+        "max_foot_grade_difference_m": 0.0135802743301471,
+        "max_idle_drift_m": 0.0,
+        "reached": true,
+        "requested_xz": [
+          0.0,
+          0.52
+        ],
+        "same_body": true,
+        "samples": [
+          {
+            "authored_center": [
+              0.0442619323730469,
+              1.37290358543396,
+              0.511864185333252
+            ],
+            "foot_height_m": 0.47290358543396,
+            "grade_m": 0.459323311103813,
+            "on_floor": true
+          },
+          {
+            "authored_center": [
+              0.0442619323730469,
+              1.37290358543396,
+              0.511864185333252
+            ],
+            "foot_height_m": 0.47290358543396,
+            "grade_m": 0.459323311103813,
+            "on_floor": true
+          },
+          {
+            "authored_center": [
+              0.0442619323730469,
+              1.37290358543396,
+              0.511864185333252
+            ],
+            "foot_height_m": 0.47290358543396,
+            "grade_m": 0.459323311103813,
+            "on_floor": true
+          }
+        ]
+      },
+      "phase": "port centre recovered from 1"
+    }
+  ],
+  "side_route_motion": {
+    "distance_m": 27.7807485898957,
+    "max_consecutive_off_floor_ticks": 0,
+    "maximum_m_per_physics_tick": 0.0450880862772465,
+    "maximum_m_s": 2.70528517663479,
+    "motion_frames": 1310
+  },
+  "qa_harness_note": "First new edge probe was not executed due to GDScript variable type inference error in QA-only script. Explicit integer type fixed it without touching game or assertion criteria; recorded successful run is final-c2-edge.",
+  "native_no_arg_check": "Recorded separately after GPU allocated; not claimed in this headless summary."
+}
