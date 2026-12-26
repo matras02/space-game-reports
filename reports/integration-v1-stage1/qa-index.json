@@ -196,152 +196,152 @@
       "file": "qa/interface-bridge-docking-690.txt",
       "source_relative": ".cache/integration-v1/interfaces/bridge-docking-690.log",
       "source_sha256": "aff378d9703b3446eb8a3710de01ca67df34a5b4522eae539b4efb03f3c7c125",
-      "public_sha256": "aff378d9703b3446eb8a3710de01ca67df34a5b4522eae539b4efb03f3c7c125",
-      "public_bytes": 179812,
+      "public_sha256": "807d30ee9dcb9e5a56143bac73a091f14adb68c48cdb0c67db3f37c5778a2c71",
+      "public_bytes": 179114,
       "redactions": 0
     },
     {
       "file": "qa/interface-bridge-first-flight.txt",
       "source_relative": ".cache/integration-v1/interfaces/bridge-first-flight.log",
       "source_sha256": "4fead36d4b109013889c94d4b29a7fe24adff0758c903d26cd38ca6cbc694d2a",
-      "public_sha256": "4fead36d4b109013889c94d4b29a7fe24adff0758c903d26cd38ca6cbc694d2a",
-      "public_bytes": 393,
+      "public_sha256": "2c4e20d2e4cf5a78df4bd13927fcfb63435ab0ac19370b0e612a4fe893fde8d1",
+      "public_bytes": 386,
       "redactions": 0
     },
     {
       "file": "qa/interface-bridge-helm.txt",
       "source_relative": ".cache/integration-v1/interfaces/bridge-helm.log",
       "source_sha256": "e36ecc5f538fd278de3b733a40c8428f6bfe0f3339d33c687a3adff67d4ee91a",
-      "public_sha256": "e36ecc5f538fd278de3b733a40c8428f6bfe0f3339d33c687a3adff67d4ee91a",
-      "public_bytes": 236,
+      "public_sha256": "10085c7e1c7015c1c350522717c19fb5e1dfb65de404357ffd74d9a8f671aa80",
+      "public_bytes": 231,
       "redactions": 0
     },
     {
       "file": "qa/interface-bridge-panel.txt",
       "source_relative": ".cache/integration-v1/interfaces/bridge-panel.log",
       "source_sha256": "f349ef7731e2e3d42375b758e3bd511e808debff57c55cf5cf9d40dcefd848a2",
-      "public_sha256": "f349ef7731e2e3d42375b758e3bd511e808debff57c55cf5cf9d40dcefd848a2",
-      "public_bytes": 4216,
+      "public_sha256": "c9472f63a84b8cd2badeda9658a6a4339c8ad5ca7f54d1d30d1caa3f0f91a50a",
+      "public_bytes": 4136,
       "redactions": 0
     },
     {
       "file": "qa/interface-bridge-walk.txt",
       "source_relative": ".cache/integration-v1/interfaces/bridge-walk.log",
       "source_sha256": "c336e1034dd2f8fffd7fd0732d34a4112e99a7c7d13be1d39f42b46323cc6531",
-      "public_sha256": "c336e1034dd2f8fffd7fd0732d34a4112e99a7c7d13be1d39f42b46323cc6531",
-      "public_bytes": 817,
+      "public_sha256": "2749ea9b43e0af5ad2cb904ddafd7c6e285807da77d2da02e2fdf103bb629a47",
+      "public_bytes": 801,
       "redactions": 0
     },
     {
       "file": "qa/interface-combined-arc.txt",
       "source_relative": ".cache/integration-v1/interfaces/combined-arc.log",
       "source_sha256": "d80b895396f43926119135895b109162cbc674bcffa3dc909d6ee09e0049dc68",
-      "public_sha256": "d80b895396f43926119135895b109162cbc674bcffa3dc909d6ee09e0049dc68",
-      "public_bytes": 1334,
+      "public_sha256": "0e31ca0bc5dcd7685610a2ffa5ba356a86b13b892bda7d0da1131c7234a70046",
+      "public_bytes": 1315,
       "redactions": 0
     },
     {
       "file": "qa/interface-combined-corridor-native.txt",
       "source_relative": ".cache/integration-v1/interfaces/combined-corridor-native.log",
       "source_sha256": "3003afcb2dc8d1c05b409b180964bd3a99755c57c0968e2ebf765fbd6e07621d",
-      "public_sha256": "3003afcb2dc8d1c05b409b180964bd3a99755c57c0968e2ebf765fbd6e07621d",
-      "public_bytes": 3753,
+      "public_sha256": "f1a4d528450ee9e95db81804f36d2a7601a76c5e5c0071cc9664c392cecf4236",
+      "public_bytes": 3703,
       "redactions": 0
     },
     {
       "file": "qa/interface-combined-corridor.txt",
       "source_relative": ".cache/integration-v1/interfaces/combined-corridor.log",
       "source_sha256": "c148df083951ceacc0cec98e06f8b20c07ae41f5334bd4fde6c7e6e39f389a4b",
-      "public_sha256": "c148df083951ceacc0cec98e06f8b20c07ae41f5334bd4fde6c7e6e39f389a4b",
-      "public_bytes": 3456,
+      "public_sha256": "a51f27ed77daf72e04a0503d24a88e939bc87f89af51558300a2dd425c460cea",
+      "public_bytes": 3410,
       "redactions": 0
     },
     {
       "file": "qa/interface-legacy-arc-stderr.txt",
       "source_relative": ".cache/integration-v1/interfaces/legacy-arc.err",
       "source_sha256": "23f60e542ff9a09a2b8f942ac0d8006dec22bbf92f6fdcfa1562f5d46b28f1fe",
-      "public_sha256": "23f60e542ff9a09a2b8f942ac0d8006dec22bbf92f6fdcfa1562f5d46b28f1fe",
-      "public_bytes": 133,
+      "public_sha256": "9e2ab4e47a34b3ea04e249930eab8e7920772ac79ef434b2354b5f019068a56b",
+      "public_bytes": 131,
       "redactions": 0
     },
     {
       "file": "qa/interface-legacy-arc.txt",
       "source_relative": ".cache/integration-v1/interfaces/legacy-arc.log",
       "source_sha256": "559593af915749106afd823a26d4376a73808d42221ab5acf0a06eda89b34e1f",
-      "public_sha256": "559593af915749106afd823a26d4376a73808d42221ab5acf0a06eda89b34e1f",
-      "public_bytes": 1147,
+      "public_sha256": "4019c235993468ec926cc9d132db4af40c23aae9ac567bf8424fd3b0c17bfa6c",
+      "public_bytes": 1131,
       "redactions": 0
     },
     {
       "file": "qa/interface-legacy-bridge-walk.txt",
       "source_relative": ".cache/integration-v1/interfaces/legacy-bridge-walk.log",
       "source_sha256": "73215f227c07f91141d3bbd51fe60cdf85cbfd0d575f8a899c5a27cdeee00389",
-      "public_sha256": "73215f227c07f91141d3bbd51fe60cdf85cbfd0d575f8a899c5a27cdeee00389",
-      "public_bytes": 5972,
+      "public_sha256": "c89e4af053fada45bea67bd5c5798afb9920e6830c5765b3caf9d7e0e4b0d2e9",
+      "public_bytes": 5895,
       "redactions": 0
     },
     {
       "file": "qa/interface-legacy-cabin-fix-geometry.txt",
       "source_relative": ".cache/integration-v1/interfaces/legacy-cabin-fix-geometry.log",
       "source_sha256": "098e41b02466387c7ef58db6eee7f31694cfc7e75e4c128da902348b28bd4fee",
-      "public_sha256": "098e41b02466387c7ef58db6eee7f31694cfc7e75e4c128da902348b28bd4fee",
-      "public_bytes": 1693,
+      "public_sha256": "78eaa1fcce4d50e8b5f3f1fe01adf19693f1ff16215a0d7c164d0a1b54ae1951",
+      "public_bytes": 1666,
       "redactions": 0
     },
     {
       "file": "qa/interface-legacy-cabin-optics-pressure.txt",
       "source_relative": ".cache/integration-v1/interfaces/legacy-cabin-optics-pressure.log",
       "source_sha256": "a30220cba5c8d361b1fd7b109adfae53c0469facc23df2c353d8c51c666600a6",
-      "public_sha256": "a30220cba5c8d361b1fd7b109adfae53c0469facc23df2c353d8c51c666600a6",
-      "public_bytes": 2871,
+      "public_sha256": "d2102ad357cea961470209d1839338409388647327280a9c7b3437683e7a1b78",
+      "public_bytes": 2836,
       "redactions": 0
     },
     {
       "file": "qa/interface-legacy-corridor-native.txt",
       "source_relative": ".cache/integration-v1/interfaces/legacy-corridor-native.log",
       "source_sha256": "bd9ff024ce7f07aef042dcbb738881e92a9de0be1ed583fc051c115217e87317",
-      "public_sha256": "bd9ff024ce7f07aef042dcbb738881e92a9de0be1ed583fc051c115217e87317",
-      "public_bytes": 3559,
+      "public_sha256": "c805d1849fd36479761942e8df100588719dd78766ee2a667c374e8bbc0bde0d",
+      "public_bytes": 3512,
       "redactions": 0
     },
     {
       "file": "qa/interface-legacy-corridor.txt",
       "source_relative": ".cache/integration-v1/interfaces/legacy-corridor.log",
       "source_sha256": "c148df083951ceacc0cec98e06f8b20c07ae41f5334bd4fde6c7e6e39f389a4b",
-      "public_sha256": "c148df083951ceacc0cec98e06f8b20c07ae41f5334bd4fde6c7e6e39f389a4b",
-      "public_bytes": 3456,
+      "public_sha256": "a51f27ed77daf72e04a0503d24a88e939bc87f89af51558300a2dd425c460cea",
+      "public_bytes": 3410,
       "redactions": 0
     },
     {
       "file": "qa/interface-legacy-ergonomics-native.txt",
       "source_relative": ".cache/integration-v1/interfaces/legacy-ergonomics-native.log",
       "source_sha256": "9bbb63a8d5a1f359b9482860583d8c076a4e319233fb3d5686d83141fc29b265",
-      "public_sha256": "9bbb63a8d5a1f359b9482860583d8c076a4e319233fb3d5686d83141fc29b265",
-      "public_bytes": 54314,
+      "public_sha256": "a1f58d69c775bce16a37d07da52993d1170edc5a490ea9a58fd801a6ed9e0108",
+      "public_bytes": 53649,
       "redactions": 0
     },
     {
       "file": "qa/interface-legacy-first-flight.txt",
       "source_relative": ".cache/integration-v1/interfaces/legacy-first-flight.log",
       "source_sha256": "2a76b5d2fd796fbb55dd839502dc226d9f95fe3c586d941d5abf6fb1f8dba319",
-      "public_sha256": "2a76b5d2fd796fbb55dd839502dc226d9f95fe3c586d941d5abf6fb1f8dba319",
-      "public_bytes": 338,
+      "public_sha256": "94e18203e2328597ce0e6ee65cbea052aeb3985ba490e483522d8804b8e64d21",
+      "public_bytes": 332,
       "redactions": 0
     },
     {
       "file": "qa/interface-legacy-helm.txt",
       "source_relative": ".cache/integration-v1/interfaces/legacy-helm.log",
       "source_sha256": "47df6cfffe8f14e613d86eebb98c37228e172b7a7b380c8bca3bf7bc55d44676",
-      "public_sha256": "47df6cfffe8f14e613d86eebb98c37228e172b7a7b380c8bca3bf7bc55d44676",
-      "public_bytes": 181,
+      "public_sha256": "bb2a0ce6f1c05daa7e45fe02644fabcb5c49b9c57a9efb53f71d2f6ad94dc1cf",
+      "public_bytes": 177,
       "redactions": 0
     },
     {
       "file": "qa/interface-legacy-walk.txt",
       "source_relative": ".cache/integration-v1/interfaces/legacy-walk.log",
       "source_sha256": "ef9bec5d5f3733e1b7ed778302da7cd0170461e641bf306ccdc146684388bb1f",
-      "public_sha256": "ef9bec5d5f3733e1b7ed778302da7cd0170461e641bf306ccdc146684388bb1f",
-      "public_bytes": 755,
+      "public_sha256": "0a10d5d5b2751ac150f4a165e6ff24b0eafa48f64f0c526423668755ea83eb9d",
+      "public_bytes": 740,
       "redactions": 0
     }
   ],
@@ -445,5 +445,6 @@
     }
   ],
   "legacy_copy_map_rows": 8,
-  "redactions": 0
+  "redactions": 0,
+  "public_text_line_endings": "UTF-8; public_bytes and public_sha256 use canonical Git blob bytes (LF). source_sha256 remains the original local evidence hash; Git may normalize CRLF line endings."
 }

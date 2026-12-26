@@ -1,7 +1,7 @@
 {
   "kind": "Stage1 public evidence package; report.md handled separately by lead",
   "files_verified": 141,
-  "total_bytes": 227422113,
+  "total_bytes": 227420442,
   "relative_links_checked": 259,
   "all_relative_links_resolve": true,
   "no_game_source_or_archive": true,
@@ -459,8 +459,8 @@
     },
     {
       "file": "private-restore.json",
-      "bytes": 339,
-      "sha256": "7deaa1da06c7568bd25a3d8e5573c7b97e3b1516f46257a8f3a2747847d4bbba"
+      "bytes": 330,
+      "sha256": "8cb17632a9442572a0509720240233ccbedbc4eef6b5fb91c939a13395257111"
     },
     {
       "file": "provenance.json",
@@ -469,8 +469,8 @@
     },
     {
       "file": "qa-index.json",
-      "bytes": 19353,
-      "sha256": "73044cbad56b1d4353bfbfa7bb9528bc39b471a9ace353d3ea5340596a9e5bbc"
+      "bytes": 19552,
+      "sha256": "38a859f2996070caf1dd535cd51ddc543796f019ed0260486ab5b29a70d80ce6"
     },
     {
       "file": "qa.md",
@@ -519,98 +519,98 @@
     },
     {
       "file": "qa/interface-bridge-docking-690.txt",
-      "bytes": 179812,
-      "sha256": "aff378d9703b3446eb8a3710de01ca67df34a5b4522eae539b4efb03f3c7c125"
+      "bytes": 179114,
+      "sha256": "807d30ee9dcb9e5a56143bac73a091f14adb68c48cdb0c67db3f37c5778a2c71"
     },
     {
       "file": "qa/interface-bridge-first-flight.txt",
-      "bytes": 393,
-      "sha256": "4fead36d4b109013889c94d4b29a7fe24adff0758c903d26cd38ca6cbc694d2a"
+      "bytes": 386,
+      "sha256": "2c4e20d2e4cf5a78df4bd13927fcfb63435ab0ac19370b0e612a4fe893fde8d1"
     },
     {
       "file": "qa/interface-bridge-helm.txt",
-      "bytes": 236,
-      "sha256": "e36ecc5f538fd278de3b733a40c8428f6bfe0f3339d33c687a3adff67d4ee91a"
+      "bytes": 231,
+      "sha256": "10085c7e1c7015c1c350522717c19fb5e1dfb65de404357ffd74d9a8f671aa80"
     },
     {
       "file": "qa/interface-bridge-panel.txt",
-      "bytes": 4216,
-      "sha256": "f349ef7731e2e3d42375b758e3bd511e808debff57c55cf5cf9d40dcefd848a2"
+      "bytes": 4136,
+      "sha256": "c9472f63a84b8cd2badeda9658a6a4339c8ad5ca7f54d1d30d1caa3f0f91a50a"
     },
     {
       "file": "qa/interface-bridge-walk.txt",
-      "bytes": 817,
-      "sha256": "c336e1034dd2f8fffd7fd0732d34a4112e99a7c7d13be1d39f42b46323cc6531"
+      "bytes": 801,
+      "sha256": "2749ea9b43e0af5ad2cb904ddafd7c6e285807da77d2da02e2fdf103bb629a47"
     },
     {
       "file": "qa/interface-combined-arc.txt",
-      "bytes": 1334,
-      "sha256": "d80b895396f43926119135895b109162cbc674bcffa3dc909d6ee09e0049dc68"
+      "bytes": 1315,
+      "sha256": "0e31ca0bc5dcd7685610a2ffa5ba356a86b13b892bda7d0da1131c7234a70046"
     },
     {
       "file": "qa/interface-combined-corridor-native.txt",
-      "bytes": 3753,
-      "sha256": "3003afcb2dc8d1c05b409b180964bd3a99755c57c0968e2ebf765fbd6e07621d"
+      "bytes": 3703,
+      "sha256": "f1a4d528450ee9e95db81804f36d2a7601a76c5e5c0071cc9664c392cecf4236"
     },
     {
       "file": "qa/interface-combined-corridor.txt",
-      "bytes": 3456,
-      "sha256": "c148df083951ceacc0cec98e06f8b20c07ae41f5334bd4fde6c7e6e39f389a4b"
+      "bytes": 3410,
+      "sha256": "a51f27ed77daf72e04a0503d24a88e939bc87f89af51558300a2dd425c460cea"
     },
     {
       "file": "qa/interface-legacy-arc-stderr.txt",
-      "bytes": 133,
-      "sha256": "23f60e542ff9a09a2b8f942ac0d8006dec22bbf92f6fdcfa1562f5d46b28f1fe"
+      "bytes": 131,
+      "sha256": "9e2ab4e47a34b3ea04e249930eab8e7920772ac79ef434b2354b5f019068a56b"
     },
     {
       "file": "qa/interface-legacy-arc.txt",
-      "bytes": 1147,
-      "sha256": "559593af915749106afd823a26d4376a73808d42221ab5acf0a06eda89b34e1f"
+      "bytes": 1131,
+      "sha256": "4019c235993468ec926cc9d132db4af40c23aae9ac567bf8424fd3b0c17bfa6c"
     },
     {
       "file": "qa/interface-legacy-bridge-walk.txt",
-      "bytes": 5972,
-      "sha256": "73215f227c07f91141d3bbd51fe60cdf85cbfd0d575f8a899c5a27cdeee00389"
+      "bytes": 5895,
+      "sha256": "c89e4af053fada45bea67bd5c5798afb9920e6830c5765b3caf9d7e0e4b0d2e9"
     },
     {
       "file": "qa/interface-legacy-cabin-fix-geometry.txt",
-      "bytes": 1693,
-      "sha256": "098e41b02466387c7ef58db6eee7f31694cfc7e75e4c128da902348b28bd4fee"
+      "bytes": 1666,
+      "sha256": "78eaa1fcce4d50e8b5f3f1fe01adf19693f1ff16215a0d7c164d0a1b54ae1951"
     },
     {
       "file": "qa/interface-legacy-cabin-optics-pressure.txt",
-      "bytes": 2871,
-      "sha256": "a30220cba5c8d361b1fd7b109adfae53c0469facc23df2c353d8c51c666600a6"
+      "bytes": 2836,
+      "sha256": "d2102ad357cea961470209d1839338409388647327280a9c7b3437683e7a1b78"
     },
     {
       "file": "qa/interface-legacy-corridor-native.txt",
-      "bytes": 3559,
-      "sha256": "bd9ff024ce7f07aef042dcbb738881e92a9de0be1ed583fc051c115217e87317"
+      "bytes": 3512,
+      "sha256": "c805d1849fd36479761942e8df100588719dd78766ee2a667c374e8bbc0bde0d"
     },
     {
       "file": "qa/interface-legacy-corridor.txt",
-      "bytes": 3456,
-      "sha256": "c148df083951ceacc0cec98e06f8b20c07ae41f5334bd4fde6c7e6e39f389a4b"
+      "bytes": 3410,
+      "sha256": "a51f27ed77daf72e04a0503d24a88e939bc87f89af51558300a2dd425c460cea"
     },
     {
       "file": "qa/interface-legacy-ergonomics-native.txt",
-      "bytes": 54314,
-      "sha256": "9bbb63a8d5a1f359b9482860583d8c076a4e319233fb3d5686d83141fc29b265"
+      "bytes": 53649,
+      "sha256": "a1f58d69c775bce16a37d07da52993d1170edc5a490ea9a58fd801a6ed9e0108"
     },
     {
       "file": "qa/interface-legacy-first-flight.txt",
-      "bytes": 338,
-      "sha256": "2a76b5d2fd796fbb55dd839502dc226d9f95fe3c586d941d5abf6fb1f8dba319"
+      "bytes": 332,
+      "sha256": "94e18203e2328597ce0e6ee65cbea052aeb3985ba490e483522d8804b8e64d21"
     },
     {
       "file": "qa/interface-legacy-helm.txt",
-      "bytes": 181,
-      "sha256": "47df6cfffe8f14e613d86eebb98c37228e172b7a7b380c8bca3bf7bc55d44676"
+      "bytes": 177,
+      "sha256": "bb2a0ce6f1c05daa7e45fe02644fabcb5c49b9c57a9efb53f71d2f6ad94dc1cf"
     },
     {
       "file": "qa/interface-legacy-walk.txt",
-      "bytes": 755,
-      "sha256": "ef9bec5d5f3733e1b7ed778302da7cd0170461e641bf306ccdc146684388bb1f"
+      "bytes": 740,
+      "sha256": "0a10d5d5b2751ac150f4a165e6ff24b0eafa48f64f0c526423668755ea83eb9d"
     },
     {
       "file": "qa/legacy-ergonomics-full.json",
@@ -712,5 +712,7 @@
       "bytes": 3140,
       "sha256": "b5e4f7cc4589bad122a3781bbffa7e0c15534fb6c3838c96891c7add1ab117c9"
     }
-  ]
+  ],
+  "canonical_git_blob_hashes": true,
+  "line_endings_note_ru": "Размеры и SHA-256 соответствуют каноническим байтам публичного Git (для текста LF, изображения и MP4 без изменений). Локальные CRLF версии исходных журналов сохраняются приватно."
 }
