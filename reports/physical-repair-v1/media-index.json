@@ -1,0 +1,213 @@
+{
+  "type": "Game-only root viewport; cuts from native input, no OS, microphone, added audio or footage.",
+  "video": "physical-repair-gameplay.mp4",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "frames": 1017,
+  "seconds": 33.9,
+  "source_frames": 2189,
+  "cuts": [
+    [
+      3,
+      35
+    ],
+    [
+      37,
+      87
+    ],
+    [
+      91,
+      126
+    ],
+    [
+      152,
+      205
+    ],
+    [
+      209,
+      279
+    ],
+    [
+      488,
+      577
+    ],
+    [
+      774,
+      808
+    ],
+    [
+      1147,
+      1206
+    ],
+    [
+      1246,
+      1298
+    ],
+    [
+      1341,
+      1393
+    ],
+    [
+      1403,
+      1456
+    ],
+    [
+      1480,
+      1534
+    ],
+    [
+      1558,
+      1612
+    ],
+    [
+      1622,
+      1676
+    ],
+    [
+      1685,
+      1739
+    ],
+    [
+      1751,
+      1803
+    ],
+    [
+      1828,
+      1890
+    ],
+    [
+      1910,
+      1957
+    ],
+    [
+      2142,
+      2184
+    ]
+  ],
+  "sha256": "BABD40284F037DBC9D12AF38AD1581D4D3261C5008488171ACD58E8AE25CEDE3",
+  "stills": [
+    {
+      "tag": "05-terminal-available",
+      "file": "05-terminal-available.png",
+      "source_frame": 3,
+      "sha256": "13488ef957d970a4b6e672dd813776c07d25bf28c3f4d5797c0527ccf94277f9"
+    },
+    {
+      "tag": "06a-tray",
+      "file": "06a-tray.png",
+      "source_frame": 55,
+      "sha256": "9018e46e24389001b669ad3504efb28b62a889c6315a9ef7706c69715034a0eb"
+    },
+    {
+      "tag": "06a2-case-in-tray",
+      "file": "06a2-case-in-tray.png",
+      "source_frame": 94,
+      "sha256": "6de982575c66139eb7bde6bbf500c7b30a9774de6a3c76d4fe621eda8a4ebe1b"
+    },
+    {
+      "tag": "06b-carried",
+      "file": "06b-carried.png",
+      "source_frame": 173,
+      "sha256": "b2ca02e8344898773439d69bca5e559409f9d60cf45ec85efcbcb81b4ecb5961"
+    },
+    {
+      "tag": "06c-floor-open-station",
+      "file": "06c-floor-open-station.png",
+      "source_frame": 247,
+      "sha256": "fdfb13d9ac80d35279597c84a4b632e815dab499aae27701ce16c5cae5f9316d"
+    },
+    {
+      "tag": "06d-carry-home",
+      "file": "06d-carry-home.png",
+      "source_frame": 497,
+      "sha256": "791bbae06416707a6c5d6d0e2a5ad06c9c32bf05012a24b9231e612731992a13"
+    },
+    {
+      "tag": "07-return",
+      "file": "07-return.png",
+      "source_frame": 788,
+      "sha256": "641bf98c908b0d7ce3f4628b5c1e11771843ffeb5f0385769462920066af5bbd"
+    },
+    {
+      "tag": "08a-floor-near-kh2",
+      "file": "08a-floor-near-kh2.png",
+      "source_frame": 1174,
+      "sha256": "59b7d114215962e1da6f57e766d42ab9329ba1f90cd326f61e08bd2bfbb8c54c"
+    },
+    {
+      "tag": "08b-diagnosis",
+      "file": "08b-diagnosis.png",
+      "source_frame": 1266,
+      "sha256": "3830659e9fe22432317bdaafc23c4004b33b2e7a8cc69441f335745d7f209ecf"
+    },
+    {
+      "tag": "08c-pump-off",
+      "file": "08c-pump-off.png",
+      "source_frame": 1361,
+      "sha256": "94c94a8d403759a855c4832433c0b4a6a19bdeba68bab4ed5953a949cbf577cf"
+    },
+    {
+      "tag": "08d-cover-open",
+      "file": "08d-cover-open.png",
+      "source_frame": 1424,
+      "sha256": "4a91552adfe9507a95b9c6f6daab0a5b36874bcf73aa8af90cfbe5f365ba13f9"
+    },
+    {
+      "tag": "08e-spent-extracted",
+      "file": "08e-spent-extracted.png",
+      "source_frame": 1502,
+      "sha256": "63f1f28d2422a66aaf7606799f2438cedcf6bee4bb393200ec4e0e1767c7f852"
+    },
+    {
+      "tag": "08f-spent-stowed",
+      "file": "08f-spent-stowed.png",
+      "source_frame": 1580,
+      "sha256": "791c7bc8233f3a0c0453606de989c16cdd5187caf6639b2962da5f289a52120c"
+    },
+    {
+      "tag": "08g-fresh-held",
+      "file": "08g-fresh-held.png",
+      "source_frame": 1644,
+      "sha256": "40fe02e973ef41b47a92ca26bb8dc1e0646df7fdb892dc5cda78bea7f023aea0"
+    },
+    {
+      "tag": "08h-fresh-seated",
+      "file": "08h-fresh-seated.png",
+      "source_frame": 1707,
+      "sha256": "dde6d22d8d7d00aed268b56cdd7d7e1f6c5a70f72e84c917f68df0ee7c9fa400"
+    },
+    {
+      "tag": "08i-cover-closed",
+      "file": "08i-cover-closed.png",
+      "source_frame": 1771,
+      "sha256": "ddc02d46b3ca64053539c3d6c7237ed86e460ab9a0ebbbc4bad15d5f3a5a9b9f"
+    },
+    {
+      "tag": "09-repair-verified",
+      "file": "09-repair-verified.png",
+      "source_frame": 1858,
+      "sha256": "a81efbf334fe334da21532b1e04084e1b0c43a32c2e391fc7bcd41bf30c95ce1"
+    },
+    {
+      "tag": "09b-heat-later",
+      "file": "09b-heat-later.png",
+      "source_frame": 1925,
+      "sha256": "3f4dfba6dca3066b8605bca5f74a429e8eb9c79a066b297e524585d2f0ad9d26"
+    },
+    {
+      "tag": "10-next-route",
+      "file": "10-next-route.png",
+      "source_frame": 2154,
+      "sha256": "7c1aea217ce9f9933b89d947d41f584b1bc50fcbc3a96b3e16f2bfd3224f6436"
+    }
+  ],
+  "uninterrupted": {
+    "video": "physical-repair-uninterrupted.mp4",
+    "starts": "Sector 14 supply terminal before issue",
+    "ends": "F2 completed journal at helm after repair",
+    "frames": 2189,
+    "seconds": 72.966,
+    "sha256": "893275952827A8B03513C7DADC276D8BC94E6F1D66870778F3237CA7AE7F2CE5"
+  }
+}

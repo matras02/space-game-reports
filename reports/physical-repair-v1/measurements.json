@@ -1,0 +1,433 @@
+{
+  "format": 1,
+  "gameplay_commit": "5e2be68a36842422debb0704015185f5f73a9a39",
+  "baseline": "5169c9bcf96c545b1a8d5e34ba76da696f5416bd",
+  "method": "Three alternating paired uncapped Godot Vulkan Forward+ 1920x1080 benchmarks in a separate focused Windows desktop. No video capture during measurement. Static: 2s warm, 5s measured. Movement: actual open hatch / cross threshold / station gallery. Game-frame intervals, not display scanout. Per-run FPS is total intervals / seconds.",
+  "background": "Owner apps left unchanged; surrounding load was not controlled.",
+  "gpu_sample_fields": [
+    "name",
+    "driver",
+    "utilization %",
+    "temperature °C",
+    "VRAM MiB",
+    "graphics clock MHz",
+    "power W"
+  ],
+  "threshold_ms": 16.666666666666668,
+  "runs": [
+    {
+      "run": "bench-1-legacy",
+      "same_runtime": true,
+      "code": 0,
+      "gpu": [
+        "NVIDIA GeForce RTX 3070, 610.88, 33, 51, 2268, 1530, 69.02"
+      ],
+      "gpu_after": [
+        "NVIDIA GeForce RTX 3070, 610.88, 28, 62, 2285, 1920, 209.73"
+      ],
+      "failures": [],
+      "environment": {
+        "cap": 0,
+        "display": "Windows",
+        "engine": "4.7.2-stable (official)",
+        "game_focused": true,
+        "gpu": "NVIDIA GeForce RTX 3070",
+        "method": "forward_plus",
+        "physics_hz": 60,
+        "scenario": "close",
+        "time_scale": 1,
+        "viewport": "(1920.0, 1080.0)",
+        "vsync": 0
+      },
+      "samples": [
+        {
+          "sample": "cold-KH2",
+          "n": 1242,
+          "seconds": 5.00996,
+          "avg_fps": 247.906170907552,
+          "p95_ms": 5.804,
+          "p99_ms": 6.545,
+          "max_ms": 8.846,
+          "over_60hz": 0,
+          "private_desktop_window_focused": true
+        },
+        {
+          "sample": "E-open-sill-gallery",
+          "n": 1945,
+          "seconds": 11.815921,
+          "avg_fps": 164.608412666266,
+          "p95_ms": 10.804,
+          "p99_ms": 12.631,
+          "max_ms": 44.528,
+          "over_60hz": 7,
+          "private_desktop_window_focused": true
+        },
+        {
+          "sample": "sector14",
+          "n": 475,
+          "seconds": 5.015856,
+          "avg_fps": 94.6996883483098,
+          "p95_ms": 12.173,
+          "p99_ms": 16.532,
+          "max_ms": 19.186,
+          "over_60hz": 4,
+          "private_desktop_window_focused": true
+        }
+      ]
+    },
+    {
+      "run": "bench-2-physical",
+      "same_runtime": true,
+      "code": 0,
+      "gpu": [
+        "NVIDIA GeForce RTX 3070, 610.88, 28, 62, 2285, 1920, 209.73"
+      ],
+      "gpu_after": [
+        "NVIDIA GeForce RTX 3070, 610.88, 37, 61, 2282, 1920, 149.02"
+      ],
+      "failures": [],
+      "environment": {
+        "cap": 0,
+        "display": "Windows",
+        "engine": "4.7.2-stable (official)",
+        "game_focused": true,
+        "gpu": "NVIDIA GeForce RTX 3070",
+        "method": "forward_plus",
+        "physics_hz": 60,
+        "scenario": "close",
+        "time_scale": 1,
+        "viewport": "(1920.0, 1080.0)",
+        "vsync": 0
+      },
+      "samples": [
+        {
+          "sample": "cold-KH2",
+          "n": 1188,
+          "seconds": 5.005409,
+          "avg_fps": 237.343242080717,
+          "p95_ms": 6.247,
+          "p99_ms": 7.79,
+          "max_ms": 8.931,
+          "over_60hz": 0,
+          "private_desktop_window_focused": true
+        },
+        {
+          "sample": "E-open-sill-gallery",
+          "n": 1955,
+          "seconds": 11.80901,
+          "avg_fps": 165.551557666561,
+          "p95_ms": 10.618,
+          "p99_ms": 13.016,
+          "max_ms": 45.181,
+          "over_60hz": 3,
+          "private_desktop_window_focused": true
+        },
+        {
+          "sample": "sector14",
+          "n": 524,
+          "seconds": 5.014738,
+          "avg_fps": 104.49199938262,
+          "p95_ms": 10.57,
+          "p99_ms": 15.38,
+          "max_ms": 16.454,
+          "over_60hz": 0,
+          "private_desktop_window_focused": true
+        }
+      ]
+    },
+    {
+      "run": "bench-3-physical",
+      "same_runtime": true,
+      "code": 0,
+      "gpu": [
+        "NVIDIA GeForce RTX 3070, 610.88, 37, 61, 2282, 1920, 149.02"
+      ],
+      "gpu_after": [
+        "NVIDIA GeForce RTX 3070, 610.88, 27, 62, 2286, 1920, 173.39"
+      ],
+      "failures": [],
+      "environment": {
+        "cap": 0,
+        "display": "Windows",
+        "engine": "4.7.2-stable (official)",
+        "game_focused": true,
+        "gpu": "NVIDIA GeForce RTX 3070",
+        "method": "forward_plus",
+        "physics_hz": 60,
+        "scenario": "close",
+        "time_scale": 1,
+        "viewport": "(1920.0, 1080.0)",
+        "vsync": 0
+      },
+      "samples": [
+        {
+          "sample": "cold-KH2",
+          "n": 1259,
+          "seconds": 5.005002,
+          "avg_fps": 251.54835102963,
+          "p95_ms": 5.858,
+          "p99_ms": 6.534,
+          "max_ms": 8.58,
+          "over_60hz": 0,
+          "private_desktop_window_focused": true
+        },
+        {
+          "sample": "E-open-sill-gallery",
+          "n": 1897,
+          "seconds": 11.808612,
+          "avg_fps": 160.645467900885,
+          "p95_ms": 10.74,
+          "p99_ms": 12.218,
+          "max_ms": 42.839,
+          "over_60hz": 5,
+          "private_desktop_window_focused": true
+        },
+        {
+          "sample": "sector14",
+          "n": 495,
+          "seconds": 5.018496,
+          "avg_fps": 98.6351289310582,
+          "p95_ms": 11.453,
+          "p99_ms": 15.54,
+          "max_ms": 16.055,
+          "over_60hz": 0,
+          "private_desktop_window_focused": true
+        }
+      ]
+    },
+    {
+      "run": "bench-4-legacy",
+      "same_runtime": true,
+      "code": 0,
+      "gpu": [
+        "NVIDIA GeForce RTX 3070, 610.88, 27, 62, 2286, 1920, 173.39"
+      ],
+      "gpu_after": [
+        "NVIDIA GeForce RTX 3070, 610.88, 25, 63, 2298, 1920, 189.04"
+      ],
+      "failures": [],
+      "environment": {
+        "cap": 0,
+        "display": "Windows",
+        "engine": "4.7.2-stable (official)",
+        "game_focused": true,
+        "gpu": "NVIDIA GeForce RTX 3070",
+        "method": "forward_plus",
+        "physics_hz": 60,
+        "scenario": "close",
+        "time_scale": 1,
+        "viewport": "(1920.0, 1080.0)",
+        "vsync": 0
+      },
+      "samples": [
+        {
+          "sample": "cold-KH2",
+          "n": 1251,
+          "seconds": 5.005611,
+          "avg_fps": 249.919540291884,
+          "p95_ms": 5.987,
+          "p99_ms": 7.625,
+          "max_ms": 8.567,
+          "over_60hz": 0,
+          "private_desktop_window_focused": true
+        },
+        {
+          "sample": "E-open-sill-gallery",
+          "n": 1976,
+          "seconds": 11.81594,
+          "avg_fps": 167.231722571374,
+          "p95_ms": 10.562,
+          "p99_ms": 13.408,
+          "max_ms": 38.076,
+          "over_60hz": 3,
+          "private_desktop_window_focused": true
+        },
+        {
+          "sample": "sector14",
+          "n": 498,
+          "seconds": 5.008306,
+          "avg_fps": 99.4348188788784,
+          "p95_ms": 13.101,
+          "p99_ms": 15.458,
+          "max_ms": 16.444,
+          "over_60hz": 0,
+          "private_desktop_window_focused": true
+        }
+      ]
+    },
+    {
+      "run": "bench-5-legacy",
+      "same_runtime": true,
+      "code": 0,
+      "gpu": [
+        "NVIDIA GeForce RTX 3070, 610.88, 25, 63, 2298, 1920, 189.04"
+      ],
+      "gpu_after": [
+        "NVIDIA GeForce RTX 3070, 610.88, 28, 64, 2294, 1920, 211.08"
+      ],
+      "failures": [],
+      "environment": {
+        "cap": 0,
+        "display": "Windows",
+        "engine": "4.7.2-stable (official)",
+        "game_focused": true,
+        "gpu": "NVIDIA GeForce RTX 3070",
+        "method": "forward_plus",
+        "physics_hz": 60,
+        "scenario": "close",
+        "time_scale": 1,
+        "viewport": "(1920.0, 1080.0)",
+        "vsync": 0
+      },
+      "samples": [
+        {
+          "sample": "cold-KH2",
+          "n": 1250,
+          "seconds": 5.004783,
+          "avg_fps": 249.761078552257,
+          "p95_ms": 5.834,
+          "p99_ms": 7.731,
+          "max_ms": 8.022,
+          "over_60hz": 0,
+          "private_desktop_window_focused": true
+        },
+        {
+          "sample": "E-open-sill-gallery",
+          "n": 1891,
+          "seconds": 11.812481,
+          "avg_fps": 160.084913575734,
+          "p95_ms": 10.462,
+          "p99_ms": 11.535,
+          "max_ms": 38.271,
+          "over_60hz": 4,
+          "private_desktop_window_focused": true
+        },
+        {
+          "sample": "sector14",
+          "n": 502,
+          "seconds": 5.012932,
+          "avg_fps": 100.140995329679,
+          "p95_ms": 11.335,
+          "p99_ms": 14.87,
+          "max_ms": 17.649,
+          "over_60hz": 2,
+          "private_desktop_window_focused": true
+        }
+      ]
+    },
+    {
+      "run": "bench-6-physical",
+      "same_runtime": true,
+      "code": 0,
+      "gpu": [
+        "NVIDIA GeForce RTX 3070, 610.88, 28, 64, 2294, 1920, 211.08"
+      ],
+      "gpu_after": [
+        "NVIDIA GeForce RTX 3070, 610.88, 24, 63, 2103, 1920, 180.72"
+      ],
+      "failures": [],
+      "environment": {
+        "cap": 0,
+        "display": "Windows",
+        "engine": "4.7.2-stable (official)",
+        "game_focused": true,
+        "gpu": "NVIDIA GeForce RTX 3070",
+        "method": "forward_plus",
+        "physics_hz": 60,
+        "scenario": "close",
+        "time_scale": 1,
+        "viewport": "(1920.0, 1080.0)",
+        "vsync": 0
+      },
+      "samples": [
+        {
+          "sample": "cold-KH2",
+          "n": 1352,
+          "seconds": 5.004889,
+          "avg_fps": 270.135861154963,
+          "p95_ms": 5.098,
+          "p99_ms": 6.123,
+          "max_ms": 7.646,
+          "over_60hz": 0,
+          "private_desktop_window_focused": true
+        },
+        {
+          "sample": "E-open-sill-gallery",
+          "n": 2196,
+          "seconds": 11.799099,
+          "avg_fps": 186.115905968752,
+          "p95_ms": 9.863,
+          "p99_ms": 12.904,
+          "max_ms": 37.571,
+          "over_60hz": 7,
+          "private_desktop_window_focused": true
+        },
+        {
+          "sample": "sector14",
+          "n": 401,
+          "seconds": 5.02039,
+          "avg_fps": 79.8742727158647,
+          "p95_ms": 18.251,
+          "p99_ms": 21.96,
+          "max_ms": 22.632,
+          "over_60hz": 29,
+          "private_desktop_window_focused": true
+        }
+      ]
+    }
+  ],
+  "exploratory_after_issuance": [
+    {
+      "variant": "legacy",
+      "failures": [],
+      "extra": [
+        {
+          "sample": "sector14-after-issue",
+          "n": 507,
+          "seconds": 5.013986,
+          "avg_fps": 101.117155093772,
+          "p95_ms": 12.582,
+          "p99_ms": 15.254,
+          "max_ms": 16.274,
+          "over_60hz": 0
+        },
+        {
+          "sample": "walk-sector14-gallery-after-issue",
+          "n": 919,
+          "seconds": 9.67167,
+          "avg_fps": 95.0197845873567,
+          "p95_ms": 14.911,
+          "p99_ms": 17.287,
+          "max_ms": 20.069,
+          "over_60hz": 17
+        }
+      ]
+    },
+    {
+      "variant": "physical",
+      "failures": [],
+      "extra": [
+        {
+          "sample": "sector14-after-issue",
+          "n": 463,
+          "seconds": 5.016048,
+          "avg_fps": 92.3037419099658,
+          "p95_ms": 15.755,
+          "p99_ms": 16.701,
+          "max_ms": 19.918,
+          "over_60hz": 5
+        },
+        {
+          "sample": "walk-sector14-gallery-after-issue",
+          "n": 830,
+          "seconds": 9.66051,
+          "avg_fps": 85.9167890722125,
+          "p95_ms": 15.045,
+          "p99_ms": 17.152,
+          "max_ms": 23.648,
+          "over_60hz": 13
+        }
+      ]
+    }
+  ]
+}
