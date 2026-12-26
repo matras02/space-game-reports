@@ -1,0 +1,173 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+[godot_ai game_helper] registered mcp capture (debugger active=false, logger=true)
+DOCKING_V12_READY scenario=long
+FIRST_STATION_MISSION_READY scenario=long
+[OK] loaded physical ship, passage and station from mission entry <null>
+[OK] starts without spare or access to next flight { "phase": "approach", "issue_count": 0, "repair_count": 0, "route_unlocked": false, "fault": true, "spare_held": false }
+[OK] real ship has cooling failure without module <null>
+[OK] default mission starts in flight away from station 230.252029418945
+MISSION_STAGE 01-start approach kit=false at=(0.0, 0.0, 0.0)
+[OK] starting ship service point physically reached (-7.601783, -0.260233, -0.000098)
+[OK] starting ship service point stands on floor (-7.601783, -0.260233, -0.000098)
+[OK] near faulty socket before station refuses repair { "fault": true, "issue_count": 0, "repair_count": 0, "route_unlocked": false }
+[OK] back to helm for approach physically reached (-20.40014, 0.340835, -0.000056)
+[OK] back to helm for approach stands on floor (-20.40014, 0.340835, -0.000056)
+[OK] normal pilot chair reused <null>
+[OK] real 3D ray to monitor physical control POWER [{ "action": "POWER", "dist": 1.55771231651306 }, (1.474424, -0.317933), (31.99998, 32.0), (32.0, 32.0), true]
+[OK] one monitor LMB, same active pilot view POWER ["POWER", 1]
+[OK] real 3D ray to monitor physical control SCAN [{ "action": "SCAN", "dist": 1.55739855766296 }, (1.463192, -0.26011), (31.99998, 32.0), (32.0, 32.0), true]
+[OK] one monitor LMB, same active pilot view SCAN ["SCAN", 1]
+[OK] mission approach from start monitor detects actual target <null>
+[OK] real 3D ray to monitor physical control SELECT [{ "action": "SELECT", "dist": 1.53782832622528 }, (1.347499, -0.263499), (32.0, 32.0), (32.0, 32.0), true]
+[OK] one monitor LMB, same active pilot view SELECT ["SELECT", 1]
+[OK] mission approach from start monitor selects active docking port <null>
+[OK] real 3D ray to monitor physical control AUTO [{ "action": "AUTO", "dist": 1.53782820701599 }, (1.230216, -0.263499), (31.99999, 32.0), (32.0, 32.0), true]
+[OK] one monitor LMB, same active pilot view AUTO ["AUTO", 1]
+[OK] real monitor activated autopilot <null>
+[OK] passed 18m toward P-04 in flight 17.9974994659424
+MISSION_STAGE 02-approach approach kit=false at=(-20.40014, 0.340835, -0.000056)
+[OK] mechanical lock mission entry P04 ["locked", "", { "state": "locked", "phase": "locked", "phase_text": "ЗАМОК ЗАКРЫТ", "mode": "manual", "mode_text": "РУЧНОЙ", "auto_step": "", "auto_step_text": "", "detected": true, "selected": true, "target_id": "training-01", "target_name": "Перигей П‑04", "locked": true, "reason": "", "reason_text": "", "reason_active": false, "ready": false, "safe_stop": false, "clearance_blocker": "", "clearance_m": -1.0, "range_m": 0.0, "axial_m": 0.0, "closing_mps": 0.0, "axial_closing_mps": 0.0, "radial_closing_mps": 0.0, "speed_mps": 0.0, "lateral_m": 0.0, "lateral_xy_m": (0.0, 0.0), "angle_deg": 0.0, "roll_deg": 0.0, "angular_deg_s": 0.0, "angular_xy_deg": (0.0, 0.0), "roll_correction_deg": 0.0, "bearing_deg": (-47.90744, 0.49602), "target_behind": false, "airlock_state": "closed", "airlock_state_text": "ШЛЮЗ ЗАКРЫТ", "pressure_ratio": 0.0, "event_serial": 6, "event_code": "locked", "events": [{ "serial": 1, "code": "reset" }, { "serial": 2, "code": "detected" }, { "serial": 3, "code": "selected" }, { "serial": 4, "code": "auto_started" }, { "serial": 5, "code": "capture" }, { "serial": 6, "code": "locked" }] }]
+[OK] actual port-to-port seam matches mission entry P04 [0.0, 1.0]
+[OK] bounded mechanical capture, no active-flight teleport mission entry P04 [0.45081949234009, 0.0]
+[OK] locks prevent thrust and drift mission entry P04 <null>
+[OK] docking solver reached mechanical lock <null>
+[OK] lock exposes station objective but grants no kit { "phase": "terminal", "issue_count": 0, "spare_held": false }
+MISSION_STAGE 03-docked terminal kit=false at=(-20.40014, 0.340835, -0.000056)
+[OK] real emergency cutoff before going on foot [false, (0.0, 0.0)]
+[OK] native walk capture active <null>
+[OK] original bridge corridor to ship lock physically reached (-10.91429, -0.260172, 0.0)
+[OK] original bridge corridor to ship lock stands on floor (-10.91429, -0.260172, 0.0)
+[OK] ship-side inner hatch opens physically <null>
+[OK] inside pressure chamber physically reached (-10.84093, 0.097304, 3.482752)
+[OK] inside pressure chamber stands on floor (-10.84093, 0.097304, 3.482752)
+[OK] sealed inner door, automatic pressure cycle interlock <null>
+[OK] outer hatch opened; undock blocked <null>
+MISSION_STAGE 04-airlock terminal kit=false at=(-10.84093, 0.097304, 3.482752)
+[OK] walk fixture was measured at the active V1.2 port [12.0, 12.0]
+[OK] V1.2 custom route has measured path points <null>
+[OK] outbound first chamber [(-10.84091, 0.097841, 7.457758), 7.44]
+[OK] outbound connects to offset path [(-11.50341, 0.097836, 7.457758), -11.47]
+[OK] outbound first shoulder [(-11.5034, 0.09784, 8.473572), 8.48]
+[OK] outbound lateral sleeve [(-11.72423, 0.09784, 8.473572), -11.73]
+[OK] outbound passes cowl in pressure sleeve [(-11.72423, 0.09784, 10.81439), 10.8]
+[OK] outbound second shoulder [(-11.5034, 0.097837, 10.81439), -11.51]
+[OK] outbound approaches new port [(-11.50339, 0.097821, 11.69773), 11.68]
+[OK] outbound aligns station axis [(-10.84089, 0.09784, 11.69761), -10.85]
+[OK] outbound passes V1.2 mating plane [(-10.84089, 0.097829, 12.58092), 12.55]
+[OK] native module corridor physically reached (-10.84008, 0.097829, 18.76395)
+[OK] native module corridor stands on floor (-10.84008, 0.097829, 18.76395)
+[OK] out-of-reach terminal cannot issue { "issue_count": 0, "spare_held": false }
+[OK] actual technical module terminal approach physically reached (-10.19881, 0.097825, 22.59736)
+[OK] actual technical module terminal approach stands on floor (-10.19881, 0.097825, 22.59736)
+[OK] physical walk with true boundary crossing { "is_traversable": true, "airlock_state": "transfer", "airlock_state_text": "ПРОХОД ОТКРЫТ", "pressure_ratio": 1.0, "phase": "OPEN", "pressure": 1.0, "pressure_progress": 1.0, "sealed": false, "doors_open": true, "passage_open": true, "can_undock": false, "can_equalize": false, "ship_hatch_deg": -105.0, "door_fraction": 1.0, "valid_geometry": true, "visits": 1, "zone": "MODULE_ROOM", "reason": "", "changes": 3 }
+[OK] normal read and claim reach 1.11509907245636
+[OK] looking at the floor gives no kit { "issue_count": 0 }
+[OK] P04 terminal QA wall really blocks ray @StaticBody3D@127:<StaticBody3D#1556824984533>
+[OK] P04 terminal click cannot pass through wall { "issue_count": 0, "repair_count": 0 }
+MISSION_STAGE 05-terminal-available terminal kit=false at=(-10.19881, 0.097825, 22.59736)
+[OK] back-face API refuses a reverse-side ray <null>
+[OK] Esc actually releases walking mouse <null>
+[OK] first click after Esc recaptures mouse <null>
+[OK] recapturing click does not claim from terminal { "issue_count": 0, "spare_held": false }
+[OK] current mission journal expands on foot Откройте внутреннюю дверь левого шлюза. В камере выравнивания нажмите E. Пройдите по переходу до техотсека П-04 и посмотрите на экран выдачи.
+КХ-2: 36 °C · отвод тепла отсутствует
+[OK] physical supply drawer contains kit before issue <null>
+[OK] successful single kit enters live ship inventory { "kit_issued": true, "spare_held": true, "fault": true, "issue_count": 1, "repair_count": 0, "route_unlocked": false }
+[OK] issuing part did not repair the pump <null>
+MISSION_STAGE 06-terminal-issued return kit=true at=(-10.19881, 0.097825, 22.59736)
+[OK] physical supply drawer visibly empty after issue <null>
+[OK] duplicate terminal LMB denied { "issue_count": 1, "spare_held": true, "repair_count": 0 }
+[OK] walk back through P04 hall physically reached (-10.8312, 0.097828, 18.85205)
+[OK] walk back through P04 hall stands on floor (-10.8312, 0.097828, 18.85205)
+[OK] walk fixture was measured at the active V1.2 port [12.0, 12.0]
+[OK] V1.2 custom route has measured path points <null>
+[OK] return crosses V1.2 mating plane [(-11.00363, 0.097915, 11.31111), 11.31]
+[OK] return first shoulder [(-11.48946, 0.09784, 11.31111), -11.46]
+[OK] return enters cowl bypass [(-11.48946, 0.097837, 10.78112), 10.81]
+[OK] return maintains pressure sleeve axis [(-11.75446, 0.097841, 10.78112), -11.73]
+[OK] return traverses cowl bypass [(-11.75445, 0.097841, 8.484464), 8.5]
+[OK] return second shoulder [(-11.44528, 0.09784, 8.484464), -11.44]
+[OK] return reaches ship vestibule [(-11.44528, 0.09784, 7.424483), 7.44]
+[OK] return aligns native hatch [(-10.82694, 0.097824, 7.424555), -10.86]
+[OK] return enters original chamber [(-10.82692, 0.09782, 3.802894), 3.8]
+[OK] return to ship airlock physically reached (-10.83789, 0.097806, 3.582334)
+[OK] return to ship airlock stands on floor (-10.83789, 0.097806, 3.582334)
+[OK] real crossing back to ship <null>
+[OK] properly resealed <null>
+[OK] inner hatch console again physically reached (-10.83996, -0.262672, 1.590062)
+[OK] inner hatch console again stands on floor (-10.83996, -0.262672, 1.590062)
+[OK] inner gate accessible on return <null>
+[OK] normal reachable corridor physically reached (-10.83996, -0.26016, 0.044774)
+[OK] normal reachable corridor stands on floor (-10.83996, -0.26016, 0.044774)
+[OK] physical KH2 servicing socket physically reached (-7.571936, -0.262882, 0.00032)
+[OK] physical KH2 servicing socket stands on floor (-7.571936, -0.262882, 0.00032)
+[OK] KH2 socket QA wall really blocks ray @StaticBody3D@129:<StaticBody3D#1811083692952>
+[OK] KH2 socket click cannot pass through wall { "issue_count": 1, "repair_count": 0 }
+MISSION_STAGE 08-module-spent repair kit=true at=(-7.571936, -0.262882, 0.00032)
+[OK] installed single module and unlocked next goal { "fault": false, "spare_held": false, "issue_count": 1, "repair_count": 1, "route_unlocked": true, "phase": "complete" }
+[OK] actual repair service completed <null>
+[OK] operative pump follows actual requested power true
+[OK] repair preserves heat, throttle and engine state [33.5621557564808, 33.4953961658984, false, (0.0, 0.0)]
+MISSION_STAGE 09-module-installed complete kit=false at=(-7.571936, -0.262882, 0.00032)
+[OK] revisit ship lock for the second trip physically reached (-10.79612, -0.260168, -0.000063)
+[OK] revisit ship lock for the second trip stands on floor (-10.79612, -0.260168, -0.000063)
+[OK] revisit pressure chamber physically reached (-10.83946, 0.097298, 3.483155)
+[OK] revisit pressure chamber stands on floor (-10.83946, 0.097298, 3.483155)
+[OK] revisit equalizes without new scenario <null>
+[OK] walk fixture was measured at the active V1.2 port [12.0, 12.0]
+[OK] V1.2 custom route has measured path points <null>
+[OK] outbound first chamber [(-10.83944, 0.09784, 7.458166), 7.44]
+[OK] outbound connects to offset path [(-11.50194, 0.097821, 7.458166), -11.47]
+[OK] outbound first shoulder [(-11.50194, 0.097841, 8.473982), 8.48]
+[OK] outbound lateral sleeve [(-11.72277, 0.097837, 8.473982), -11.73]
+[OK] outbound passes cowl in pressure sleeve [(-11.72276, 0.09784, 10.8148), 10.8]
+[OK] outbound second shoulder [(-11.50193, 0.097837, 10.8148), -11.51]
+[OK] outbound approaches new port [(-11.50192, 0.097842, 11.69814), 11.68]
+[OK] outbound aligns station axis [(-10.83942, 0.09784, 11.69802), -10.85]
+[OK] outbound passes V1.2 mating plane [(-10.83942, 0.097834, 12.58133), 12.55]
+[OK] second real outbound corridor physically reached (-10.84009, 0.097828, 18.76424)
+[OK] second real outbound corridor stands on floor (-10.84009, 0.097828, 18.76424)
+[OK] actual return to issued terminal physically reached (-10.19876, 0.097824, 22.59766)
+[OK] actual return to issued terminal stands on floor (-10.19876, 0.097824, 22.59766)
+[OK] entered P04 for the second time { "is_traversable": true, "airlock_state": "transfer", "airlock_state_text": "ПРОХОД ОТКРЫТ", "pressure_ratio": 1.0, "phase": "OPEN", "pressure": 1.0, "pressure_progress": 1.0, "sealed": false, "doors_open": true, "passage_open": true, "can_undock": false, "can_equalize": false, "ship_hatch_deg": -105.0, "door_fraction": 1.0, "valid_geometry": true, "visits": 2, "zone": "MODULE_ROOM", "reason": "", "changes": 9 }
+[OK] repeat visitor really aims at terminal in range <null>
+[OK] revisit after installation cannot obtain more parts { "phase": "complete", "issue_count": 1, "repair_count": 1, "spare_held": false, "route_unlocked": true }
+[OK] empty machine does not respawn cartridge on second crossing <null>
+[OK] revisit outbound via same corridor physically reached (-10.83116, 0.097829, 18.85234)
+[OK] revisit outbound via same corridor stands on floor (-10.83116, 0.097829, 18.85234)
+[OK] walk fixture was measured at the active V1.2 port [12.0, 12.0]
+[OK] V1.2 custom route has measured path points <null>
+[OK] return crosses V1.2 mating plane [(-11.00358, 0.097908, 11.31147), 11.31]
+[OK] return first shoulder [(-11.48942, 0.09784, 11.31147), -11.46]
+[OK] return enters cowl bypass [(-11.48942, 0.097837, 10.78147), 10.81]
+[OK] return maintains pressure sleeve axis [(-11.75442, 0.097828, 10.78147), -11.73]
+[OK] return traverses cowl bypass [(-11.75441, 0.09784, 8.484811), 8.5]
+[OK] return second shoulder [(-11.44524, 0.09784, 8.484811), -11.44]
+[OK] return reaches ship vestibule [(-11.44524, 0.09784, 7.424824), 7.44]
+[OK] return aligns native hatch [(-10.8269, 0.097837, 7.424899), -10.86]
+[OK] return enters original chamber [(-10.82688, 0.097819, 3.803238), 3.8]
+[OK] revisit return to same chamber physically reached (-10.83787, 0.097831, 3.582678)
+[OK] revisit return to same chamber stands on floor (-10.83787, 0.097831, 3.582678)
+[OK] revisit inner hatch console physically reached (-10.83995, -0.262668, 1.590249)
+[OK] revisit inner hatch console stands on floor (-10.83995, -0.262668, 1.590249)
+[OK] revisit re-enter Nerpa physically reached (-10.83998, -0.261199, 0.044732)
+[OK] revisit re-enter Nerpa stands on floor (-10.83998, -0.261199, 0.044732)
+[OK] return to physical KH2 to continue original route physically reached (-7.571963, -0.260163, 0.000347)
+[OK] return to physical KH2 to continue original route stands on floor (-7.571963, -0.260163, 0.000347)
+[OK] second installation is a no-op { "repair_count": 1, "issue_count": 1, "spare_held": false }
+[OK] actual next navigation marker (not just log text) ["МАЯК 07", 1708.79956054688, true]
+[OK] reach pilot chair after repair physically reached (-20.41394, 0.340825, -0.000119)
+[OK] reach pilot chair after repair stands on floor (-20.41394, 0.340825, -0.000119)
+[OK] ready to undock without restarting engines <null>
+MISSION_STAGE 10-next-route complete kit=false at=(-20.41394, 0.340825, -0.000119)
+[OK] actual detailed journal reveals real next route Открыт следующий пункт назначения: МАЯК 07. Если двигатель отсекло из-за перегрева, дождитесь охлаждения и запустите его вручную. Расцепление доступно из кресла при закрытом шлюзе.
+КХ-2: 24 °C · отвод тепла есть
+[OK] route has a practical bearing, distance and pitch МАЯК 07   ·   1.71 км   ·   курс 012° / тангаж +4°
+[OK] real 3D ray to monitor physical control UNDOCK [{ "action": "UNDOCK", "dist": 1.56061255931854 }, (1.113914, -0.27999), (32.0, 32.0), (32.0, 32.0), true]
+[OK] one monitor LMB, same active pilot view UNDOCK ["UNDOCK", 1]
+[OK] repaired ship physically disconnects <null>
+[OK] undock does not double-issue or retract repair { "repair_count": 1, "issue_count": 1, "route_unlocked": true }
+[OK] single R does not discard mission { "repair_count": 1, "issue_count": 1, "route_unlocked": true }
+[OK] explicit new run resets module, ticket and marker { "phase": "approach", "issue_count": 0, "repair_count": 0, "route_unlocked": false, "fault": true }
+INDEPENDENT_REVISIT 156/156 failures=[]

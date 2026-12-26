@@ -1,0 +1,16 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+[godot_ai game_helper] registered mcp capture (debugger active=false, logger=true)
+DOCKING_V12_READY scenario=long
+FIRST_STATION_MISSION_READY scenario=long
+INTEGRATED_STATION_MISSION_READY scenario=long shapes=272 dock_gate=1 kiosk=Bay14_stores
+SEAL_GUARD actual mission ready true
+SEAL_GUARD approach: seal is at rest true
+SEAL_GUARD flight controller SCAN true
+SEAL_GUARD flight controller SELECT true
+SEAL_GUARD flight controller AUTO true
+SEAL_GUARD mechanical lock alone is insufficient true
+SEAL_GUARD observed multiple real simulation ticks of closing seal true
+SEAL_GUARD physically tight after lock true
+SEAL_GUARD seal alone cannot bypass operator-in-chamber check true
+INTEGRATED_PRESSURE_GUARD 9/9 intermediate_lock_ticks=19

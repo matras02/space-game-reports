@@ -1,0 +1,56 @@
+Фрагмент исходного журнала Godot: заголовок, реальные этапы, итог QA и финал записи.
+Ниже — неизменённые строки (кроме скрытых локальных путей); полный журнал сохранён приватно.
+
+[Строка с локальным путём скрыта; полный исходный журнал хранится приватно.]
+Vulkan 1.4.341 - Forward+ - Using Device #0: NVIDIA - NVIDIA GeForce RTX 3070
+INTEGRATION_STAGE 01-seat dock=disconnected case=none at=(0.0, 0.0, 0.0) phase=approach
+INTEGRATION_STAGE 02-auto-approach dock=alignment case=none at=(0.0, 0.0, 0.0) phase=approach
+INTEGRATION_STAGE 03-docked dock=locked case=none at=(0.0, 0.0, 0.0) phase=terminal
+INTEGRATION_STAGE 04-corridor dock=locked case=none at=(-10.91463, -0.261229, 0.000005) phase=terminal
+INTEGRATION_STAGE 05-airlock dock=transfer case=none at=(-10.84091, 0.097304, 3.482717) phase=terminal
+INTEGRATION_STAGE 06-passage dock=transfer case=none at=(-10.84002, -0.45916, 14.75492) phase=terminal
+INTEGRATION_STAGE 07-gallery dock=transfer case=none at=(-10.84002, -0.459178, 18.46494) phase=terminal
+INTEGRATION_STAGE 08-sector14-terminal dock=transfer case=none at=(2.816847, -0.459169, 32.09945) phase=terminal
+INTEGRATION_STAGE 09-real-issued-case dock=transfer case=tray at=(2.816847, -0.459169, 32.09945) phase=return
+INTEGRATION_STAGE 10-carry dock=transfer case=hand at=(2.816847, -0.459169, 32.09945) phase=return
+INTEGRATION_STAGE 11-open-case dock=transfer case=floor at=(2.816847, -0.459169, 32.09945) phase=return
+INTEGRATION_STAGE 12-return-passage dock=transfer case=hand at=(-10.84, -0.002657, 12.36306) phase=return
+INTEGRATION_STAGE 13a-inner-door-actual-carry-pose dock=locked case=hand at=(-11.00998, -0.260165, 0.087304) phase=repair
+INTEGRATION_STAGE 13-return-aboard-engineering-next dock=locked case=hand at=(-11.00998, -0.261256, -0.266029) phase=repair
+INTEGRATION_STAGE f2-repair-in-actual-engineering-bay dock=locked case=hand at=(-11.00998, -0.261256, -0.266029) phase=repair
+INTEGRATION_STAGE 14-cargo-carrying-case dock=locked case=hand at=(-1.340855, -0.259172, -0.08) phase=repair
+INTEGRATION_STAGE 15-engineering-arrival dock=locked case=hand at=(9.676356, -0.259189, -1.165692) phase=repair
+INTEGRATION_STAGE 16-engineering-case-parked dock=locked case=floor at=(9.676356, -0.259189, -1.165692) phase=repair
+INTEGRATION_STAGE 17-case-open-in-engineering dock=locked case=floor at=(10.36504, -0.259178, -1.464813) phase=repair
+INTEGRATION_STAGE 18-diagnosed dock=locked case=floor at=(10.36504, -0.259178, -1.464813) phase=repair
+INTEGRATION_STAGE 19-pump-off dock=locked case=floor at=(10.36504, -0.259178, -1.464813) phase=repair
+INTEGRATION_STAGE 20-cover-open dock=locked case=floor at=(10.36504, -0.259178, -1.464813) phase=repair
+INTEGRATION_STAGE 21-spent-removed dock=locked case=floor at=(10.36504, -0.259178, -1.464813) phase=repair
+INTEGRATION_STAGE 22-spent-stowed dock=locked case=floor at=(10.36504, -0.259178, -1.464813) phase=repair
+INTEGRATION_STAGE 23-fresh-held dock=locked case=floor at=(10.36504, -0.259178, -1.464813) phase=repair
+INTEGRATION_STAGE 24-fresh-installed dock=locked case=floor at=(10.36504, -0.259178, -1.464813) phase=repair
+INTEGRATION_STAGE 25-cover-closed dock=locked case=floor at=(10.36504, -0.259178, -1.464813) phase=repair
+INTEGRATION_STAGE 26-pump-restarted dock=locked case=floor at=(10.36504, -0.259178, -1.464813) phase=complete
+INTEGRATION_STAGE f2-next-beacon-unlocked dock=locked case=floor at=(10.36504, -0.259178, -1.464813) phase=complete
+INTEGRATION_STAGE 27-repair-verified-case-closed dock=locked case=floor at=(10.36504, -0.259178, -1.464813) phase=complete
+INTEGRATION_STAGE 28-undocked-repaired dock=alignment case=floor at=(-20.78885, 0.340834, -0.000051) phase=complete
+FIRST_MISSION_MEDIA_END frames=3916 png=31 errors=[]
+INTEGRATION_STAGE2 525/525 failures=[]
+
+Диагностические строки ERROR/WARNING/BUG (все найденные):
+ERROR: BUG, indexing did not unpair geometries from light.
+ERROR: BUG, indexing did not unpair geometries from light.
+ERROR: BUG, indexing did not unpair geometries from light.
+ERROR: BUG, indexing did not unpair geometries from light.
+ERROR: BUG, indexing did not unpair geometries from light.
+ERROR: BUG, indexing did not unpair geometries from light.
+ERROR: BUG, indexing did not unpair geometries from light.
+ERROR: BUG, indexing did not unpair geometries from light.
+ERROR: BUG, indexing did not unpair geometries from light.
+ERROR: BUG, indexing did not unpair geometries from light.
+ERROR: BUG, indexing did not unpair geometries from light.
+ERROR: BUG, indexing did not unpair geometries from light.
+ERROR: BUG, indexing did not unpair geometries from light.
+ERROR: BUG, indexing did not unpair geometries from light.
+ERROR: BUG, indexing did not unpair geometries from light.
+ERROR: BUG, indexing did not unpair geometries from light.

@@ -1,0 +1,626 @@
+{
+  "kind": "matched actual viewport images, not rendered concepts",
+  "corridor_legacy_checks": "49/49",
+  "corridor_combined_checks": "49/49",
+  "matched_pairs": [
+    {
+      "name": "01-forward.png",
+      "before": {
+        "file": "compare/corridor-before/01-forward.png",
+        "bytes": 1947791,
+        "sha256": "9b9c7f91a9f0208a2c7af685bc6463c78d6c93079452a04d5ed3b634f3e81a1a",
+        "width": 1920,
+        "height": 1080,
+        "native": true
+      },
+      "after": {
+        "file": "compare/corridor-after/01-forward.png",
+        "bytes": 1943074,
+        "sha256": "0703bbef6278326d0d0563f1dfe1850ac9cea6c6e7d36de0622f0fb1b0d35111",
+        "width": 1920,
+        "height": 1080,
+        "native": true
+      }
+    },
+    {
+      "name": "02-lock.png",
+      "before": {
+        "file": "compare/corridor-before/02-lock.png",
+        "bytes": 1642899,
+        "sha256": "2260dd3b712484a04c2c7cc4ddd24f79a3fbf5b68d797f64e04438313494b6aa",
+        "width": 1920,
+        "height": 1080,
+        "native": true
+      },
+      "after": {
+        "file": "compare/corridor-after/02-lock.png",
+        "bytes": 1647723,
+        "sha256": "d898a2c0aabf87f58f24cbcf0653f285835ea2e9dd6729d1457c3482970747c4",
+        "width": 1920,
+        "height": 1080,
+        "native": true
+      }
+    },
+    {
+      "name": "03-open.png",
+      "before": {
+        "file": "compare/corridor-before/03-open.png",
+        "bytes": 1517728,
+        "sha256": "41b016236d3b33d2c7c424df34ea8214eda54af5d8e2f9602d797e6eb11b5dea",
+        "width": 1920,
+        "height": 1080,
+        "native": true
+      },
+      "after": {
+        "file": "compare/corridor-after/03-open.png",
+        "bytes": 1520242,
+        "sha256": "0544779250121c3132f12a951ec08250c727c45f3345f7a5191ae4cdac743a71",
+        "width": 1920,
+        "height": 1080,
+        "native": true
+      }
+    },
+    {
+      "name": "04-cross.png",
+      "before": {
+        "file": "compare/corridor-before/04-cross.png",
+        "bytes": 1762355,
+        "sha256": "767d8f1d7baa7f1e57acead3f60679860aeb20c1b2cd009b6e2b105a10274035",
+        "width": 1920,
+        "height": 1080,
+        "native": true
+      },
+      "after": {
+        "file": "compare/corridor-after/04-cross.png",
+        "bytes": 1754214,
+        "sha256": "e5ca17db69cd611a67d0cdb0c220730762a12e57b2c7732f475a84ebb4736f8e",
+        "width": 1920,
+        "height": 1080,
+        "native": true
+      }
+    },
+    {
+      "name": "04-port.png",
+      "before": {
+        "file": "compare/corridor-before/04-port.png",
+        "bytes": 2317614,
+        "sha256": "5c282318d30904034ccc9ad3c92c2a128f37a21dfb8e370b3984a84c6d3e52f1",
+        "width": 1920,
+        "height": 1080,
+        "native": true
+      },
+      "after": {
+        "file": "compare/corridor-after/04-port.png",
+        "bytes": 2311291,
+        "sha256": "6aa2a754a4516ab03ae84901f4e7aea9fee58d5bf54b162387347cc2b9275553",
+        "width": 1920,
+        "height": 1080,
+        "native": true
+      }
+    },
+    {
+      "name": "04-starboard.png",
+      "before": {
+        "file": "compare/corridor-before/04-starboard.png",
+        "bytes": 2124165,
+        "sha256": "ecca3284edf40848d824f65da538b5dd06bc0d1fad21fe34f4cabdba050e4c07",
+        "width": 1920,
+        "height": 1080,
+        "native": true
+      },
+      "after": {
+        "file": "compare/corridor-after/04-starboard.png",
+        "bytes": 2116466,
+        "sha256": "494f43107528e314147abb25974a9762c08e8d5acff4ca591e391b7cd3ad02a4",
+        "width": 1920,
+        "height": 1080,
+        "native": true
+      }
+    },
+    {
+      "name": "05-reserve.png",
+      "before": {
+        "file": "compare/corridor-before/05-reserve.png",
+        "bytes": 1582332,
+        "sha256": "b5d80bcb33100bd5092515e097b1b1cb58f6ac0b1308ce16fefacf29ca656662",
+        "width": 1920,
+        "height": 1080,
+        "native": true
+      },
+      "after": {
+        "file": "compare/corridor-after/05-reserve.png",
+        "bytes": 1584286,
+        "sha256": "e9229cd1e84623b98e53ac780ae5196dbf82b09bcd574ca939662d1924dd0dc6",
+        "width": 1920,
+        "height": 1080,
+        "native": true
+      }
+    },
+    {
+      "name": "06-mid.png",
+      "before": {
+        "file": "compare/corridor-before/06-mid.png",
+        "bytes": 1873671,
+        "sha256": "b3fecd7623a84d6a94965a6f79901ee6eaba37c2c77a3301dbe72d35b11735ab",
+        "width": 1920,
+        "height": 1080,
+        "native": true
+      },
+      "after": {
+        "file": "compare/corridor-after/06-mid.png",
+        "bytes": 1870725,
+        "sha256": "c0a4c7f5635c9d7f24d2e939909ac0a065d1f99d55f51a319b3a7b3185d0372f",
+        "width": 1920,
+        "height": 1080,
+        "native": true
+      }
+    },
+    {
+      "name": "07-service.png",
+      "before": {
+        "file": "compare/corridor-before/07-service.png",
+        "bytes": 1506050,
+        "sha256": "a93f54e8d771e8d578cb1689a1479e34362295c8e5d8e69e00a63839843265d7",
+        "width": 1920,
+        "height": 1080,
+        "native": true
+      },
+      "after": {
+        "file": "compare/corridor-after/07-service.png",
+        "bytes": 1505534,
+        "sha256": "e3194f29aaae9a325f804d9115b4f64d8845e246c0f2537552c992fedb8687b1",
+        "width": 1920,
+        "height": 1080,
+        "native": true
+      }
+    },
+    {
+      "name": "08-vestibule.png",
+      "before": {
+        "file": "compare/corridor-before/08-vestibule.png",
+        "bytes": 1543936,
+        "sha256": "2bdf7320149e5c1f7db6ee2605f94b159da51dbebfb19868e32000b5306f5da8",
+        "width": 1920,
+        "height": 1080,
+        "native": true
+      },
+      "after": {
+        "file": "compare/corridor-after/08-vestibule.png",
+        "bytes": 1548875,
+        "sha256": "9d354146456dd1471d2d1fb3ad8a3e01b586163a6d3575f2490238f7e10fd1b4",
+        "width": 1920,
+        "height": 1080,
+        "native": true
+      }
+    },
+    {
+      "name": "09-cabin.png",
+      "before": {
+        "file": "compare/corridor-before/09-cabin.png",
+        "bytes": 1641013,
+        "sha256": "4bae355a69dbceec7f2e9a43b13ef96b36b5993a072437cc1a27e7571f2f1edc",
+        "width": 1920,
+        "height": 1080,
+        "native": true
+      },
+      "after": {
+        "file": "compare/corridor-after/09-cabin.png",
+        "bytes": 1640842,
+        "sha256": "5f377241356fffdbb07c058bcedc52a85f3bd2964510b4ef13e92839c8ff4e0a",
+        "width": 1920,
+        "height": 1080,
+        "native": true
+      }
+    },
+    {
+      "name": "10-hold.png",
+      "before": {
+        "file": "compare/corridor-before/10-hold.png",
+        "bytes": 1546323,
+        "sha256": "3ee531ef9ef628e7aad9a307b5b8c5807504c28e2f811d0aa9a75cbb116b3f1c",
+        "width": 1920,
+        "height": 1080,
+        "native": true
+      },
+      "after": {
+        "file": "compare/corridor-after/10-hold.png",
+        "bytes": 1543211,
+        "sha256": "067f7a2d11bbf809d6ee9b80c79d5abfaa335776417621de5f68c1eb589b0418",
+        "width": 1920,
+        "height": 1080,
+        "native": true
+      }
+    },
+    {
+      "name": "11-aft.png",
+      "before": {
+        "file": "compare/corridor-before/11-aft.png",
+        "bytes": 2035443,
+        "sha256": "aa7f7346d27ef83d62ea252b9f3190f3b0ac3c7b0bf836a71bfc6a4536b0f3ea",
+        "width": 1920,
+        "height": 1080,
+        "native": true
+      },
+      "after": {
+        "file": "compare/corridor-after/11-aft.png",
+        "bytes": 2028897,
+        "sha256": "41a3b73fb7413d3c3ceb590e3316111139f9cffe90b24c22fe1ffd034fea96e5",
+        "width": 1920,
+        "height": 1080,
+        "native": true
+      }
+    },
+    {
+      "name": "12-manifold.png",
+      "before": {
+        "file": "compare/corridor-before/12-manifold.png",
+        "bytes": 1397474,
+        "sha256": "079ca91f2e21b1ee30615c8e804cb97ab8e37abd78d220b2461f4dd63010327d",
+        "width": 1920,
+        "height": 1080,
+        "native": true
+      },
+      "after": {
+        "file": "compare/corridor-after/12-manifold.png",
+        "bytes": 1401811,
+        "sha256": "58c9da5751db16dafa383c03ae568039a218b6783dfc30ecaeedbd54c42f6aa5",
+        "width": 1920,
+        "height": 1080,
+        "native": true
+      }
+    },
+    {
+      "name": "13-return.png",
+      "before": {
+        "file": "compare/corridor-before/13-return.png",
+        "bytes": 1843311,
+        "sha256": "39520be88b0c06c88e60c86e093304e3bb7a39a737e290efccbf5add3d82b50e",
+        "width": 1920,
+        "height": 1080,
+        "native": true
+      },
+      "after": {
+        "file": "compare/corridor-after/13-return.png",
+        "bytes": 1835720,
+        "sha256": "b589d97edb0f753753946bba51d8c470ac3946237bc2cede5217363b0938793e",
+        "width": 1920,
+        "height": 1080,
+        "native": true
+      }
+    },
+    {
+      "name": "14-bridge.png",
+      "before": {
+        "file": "compare/corridor-before/14-bridge.png",
+        "bytes": 1760393,
+        "sha256": "9b43d5fc2a32c3f0da22aca62bc4ad80b8f649759ad44100b67a1b5f3e0f8d4c",
+        "width": 1920,
+        "height": 1080,
+        "native": true
+      },
+      "after": {
+        "file": "compare/corridor-after/14-bridge.png",
+        "bytes": 1758363,
+        "sha256": "9835d3170650d0a19bf42a5bab9f672ff966661466c9c4b0c1a0b044ccb8606c",
+        "width": 1920,
+        "height": 1080,
+        "native": true
+      }
+    }
+  ],
+  "comparison_note_ru": "Сопоставление двух свежих реальных маршрутов Stage2, не пиксельно идентичной камеры. Наложение журнала первой миссии, ракурс и освещение отличаются. Побайтовое равенство изображений не утверждается.",
+  "legacy_ergonomics_checks": "656/656",
+  "legacy_ergonomics_screenshots": [
+    {
+      "file": "compare/legacy-ergonomics/after-chart-focus.png",
+      "bytes": 1003828,
+      "sha256": "4977553abcd22a24c8d6aea0f959fabcd5cb1ccbadb8b6a2533ecb39da410e66",
+      "width": 1920,
+      "height": 1080,
+      "native": true
+    },
+    {
+      "file": "compare/legacy-ergonomics/after-chart-normal.png",
+      "bytes": 1345007,
+      "sha256": "e840b97414cd393b68176d5f6dbdfa2e6ea605e2d592f05b59204fd32f162673",
+      "width": 1920,
+      "height": 1080,
+      "native": true
+    },
+    {
+      "file": "compare/legacy-ergonomics/after-dock-focus.png",
+      "bytes": 1658708,
+      "sha256": "87b17f5392df4b719c2350e2786ea21995e374285ca7584deeee30d5e4211345",
+      "width": 1920,
+      "height": 1080,
+      "native": true
+    },
+    {
+      "file": "compare/legacy-ergonomics/after-dock-normal.png",
+      "bytes": 2087232,
+      "sha256": "b669e3736f375d0dbee397702149405ca9f82d3954ecf6c9bbaaddca710373c1",
+      "width": 1920,
+      "height": 1080,
+      "native": true
+    },
+    {
+      "file": "compare/legacy-ergonomics/after-engine-focus.png",
+      "bytes": 1518559,
+      "sha256": "d6c8dceed485bd39ce4f4e4b6b269a8890e52c14881370504cf2c984e1d260d7",
+      "width": 1920,
+      "height": 1080,
+      "native": true
+    },
+    {
+      "file": "compare/legacy-ergonomics/after-engine-normal.png",
+      "bytes": 2339224,
+      "sha256": "f3e5c2ca1a81b989d91c03ee219324ae1251ac3afe167669b3365658fa409801",
+      "width": 1920,
+      "height": 1080,
+      "native": true
+    },
+    {
+      "file": "compare/legacy-ergonomics/after-flight-keys-focus-high-throttle.png",
+      "bytes": 1608002,
+      "sha256": "bd9c5b30001f302129cf928cf9c1502ac7fee113eb18b5760d304538ea52c9a4",
+      "width": 1920,
+      "height": 1080,
+      "native": true
+    },
+    {
+      "file": "compare/legacy-ergonomics/after-flight_keys-focus.png",
+      "bytes": 1344626,
+      "sha256": "bfe31553a113122e565e0393ab1712547696155a0087591d40505cb69a746fae",
+      "width": 1920,
+      "height": 1080,
+      "native": true
+    },
+    {
+      "file": "compare/legacy-ergonomics/after-flight_keys-normal.png",
+      "bytes": 2191164,
+      "sha256": "36a7c884575d453ab8cdf4f22aca397e304745d3d58b8b4b480522380abc4ce5",
+      "width": 1920,
+      "height": 1080,
+      "native": true
+    },
+    {
+      "file": "compare/legacy-ergonomics/after-lights-focus.png",
+      "bytes": 1527295,
+      "sha256": "2a4e2e320865dc9c26f7cd89302dfa928e1f17b03bda18241e8d8431cf53f9e6",
+      "width": 1920,
+      "height": 1080,
+      "native": true
+    },
+    {
+      "file": "compare/legacy-ergonomics/after-lights-normal.png",
+      "bytes": 2270768,
+      "sha256": "0770c98c4c6553ddb922c9712a3c237b55f4825e9dc25ea8324a3b64e5b5173f",
+      "width": 1920,
+      "height": 1080,
+      "native": true
+    },
+    {
+      "file": "compare/legacy-ergonomics/after-nav-focus.png",
+      "bytes": 1103551,
+      "sha256": "d731cc968d181c227e612a86416f0455731d207a3b60daaccdd968cc4cd97b26",
+      "width": 1920,
+      "height": 1080,
+      "native": true
+    },
+    {
+      "file": "compare/legacy-ergonomics/after-nav-normal.png",
+      "bytes": 2194973,
+      "sha256": "d87aa4a30604e5b44a68debf8637a5c55670513e98f9f47fb81633dcb111f6d6",
+      "width": 1920,
+      "height": 1080,
+      "native": true
+    },
+    {
+      "file": "compare/legacy-ergonomics/after-nav-rear-live.png",
+      "bytes": 2312273,
+      "sha256": "4f4f45194d70f4c5d5a1a8fb1e1244dc5e622e0c37b617e58def356518eecb2b",
+      "width": 1920,
+      "height": 1080,
+      "native": true
+    },
+    {
+      "file": "compare/legacy-ergonomics/after-nav_keys-focus.png",
+      "bytes": 1496755,
+      "sha256": "62e8faab09525e4ac823f382689819428175f684cb0d662449620d516c360a7c",
+      "width": 1920,
+      "height": 1080,
+      "native": true
+    },
+    {
+      "file": "compare/legacy-ergonomics/after-nav_keys-normal.png",
+      "bytes": 2249416,
+      "sha256": "7901db1c26f3bbe4cc43a57c09b9278eacaecd26b6f363ba104590a3c90373a8",
+      "width": 1920,
+      "height": 1080,
+      "native": true
+    },
+    {
+      "file": "compare/legacy-ergonomics/after-neutral.png",
+      "bytes": 2052919,
+      "sha256": "e31a75dfb84c92ff6720187b44414755b56d5762e7d2dc2d651fb4267bc72215",
+      "width": 1920,
+      "height": 1080,
+      "native": true
+    },
+    {
+      "file": "compare/legacy-ergonomics/after-owner-left-locked-c.png",
+      "bytes": 2046195,
+      "sha256": "4e83d40d7f9f24726d51dbc8338291d01eac4e92e8721ac9f5a676380365ec0d",
+      "width": 1920,
+      "height": 1080,
+      "native": true
+    },
+    {
+      "file": "compare/legacy-ergonomics/after-owner-right.png",
+      "bytes": 2048260,
+      "sha256": "3ee64b72da171cffad0b557f1d24002e294acc7b4fcf276791a73008ec367409",
+      "width": 1920,
+      "height": 1080,
+      "native": true
+    },
+    {
+      "file": "compare/legacy-ergonomics/after-pfd-focus.png",
+      "bytes": 1150807,
+      "sha256": "070e247f7df382837bd911969cffcd75c377166b2c9c548e03ca2ae2d589ab55",
+      "width": 1920,
+      "height": 1080,
+      "native": true
+    },
+    {
+      "file": "compare/legacy-ergonomics/after-pfd-normal.png",
+      "bytes": 2064400,
+      "sha256": "40174cc153b4c561d55810fdc92a94f9cb0c32649a75eed423b5eb8fa63d8b72",
+      "width": 1920,
+      "height": 1080,
+      "native": true
+    },
+    {
+      "file": "compare/legacy-ergonomics/after-sys-focus.png",
+      "bytes": 1058008,
+      "sha256": "08819e062e644c7cb7ab8704e5a9d88b6572c632282556319f414da5b597192f",
+      "width": 1920,
+      "height": 1080,
+      "native": true
+    },
+    {
+      "file": "compare/legacy-ergonomics/after-sys-normal.png",
+      "bytes": 1993346,
+      "sha256": "00c05e756fc72743092a1f5f31a45a1daad761bf3ab6986ed2a888ef20a371d4",
+      "width": 1920,
+      "height": 1080,
+      "native": true
+    },
+    {
+      "file": "compare/legacy-ergonomics/after-system_keys-focus.png",
+      "bytes": 1182087,
+      "sha256": "90dd8ea373070a8e116a864f1c6ede03fb462c48071b56672f9b925f21611b7c",
+      "width": 1920,
+      "height": 1080,
+      "native": true
+    },
+    {
+      "file": "compare/legacy-ergonomics/after-system_keys-normal.png",
+      "bytes": 2138409,
+      "sha256": "8183e8c1b832b00192498dd0928032ea3c456c77bdbddfc28aed50f732036df7",
+      "width": 1920,
+      "height": 1080,
+      "native": true
+    },
+    {
+      "file": "compare/legacy-ergonomics/after-throttle-focus.png",
+      "bytes": 1658627,
+      "sha256": "44f386b823938252c307658dfb6eeea8b8ea04d75efa5b57991133fa44c46125",
+      "width": 1920,
+      "height": 1080,
+      "native": true
+    },
+    {
+      "file": "compare/legacy-ergonomics/after-throttle-normal.png",
+      "bytes": 2392518,
+      "sha256": "bb21d4b9d9a3ae45567e7f60d339fc466719b1182aeb718134dc0925fea9b919",
+      "width": 1920,
+      "height": 1080,
+      "native": true
+    }
+  ],
+  "legacy_ergonomics_result_file": "qa/legacy-ergonomics-full.json",
+  "legacy_ergonomics_private_source_sha256": "5642fbc2479438a61f34504020aef24403d8d7da283a29d5181aaea6984e993f",
+  "legacy_ergonomics_result_sha256": "f953ccdda205451335dfcb32bc9e88930e5f773a2af3062c34a44ecb03e07a55",
+  "legacy_room_checks": "80/80",
+  "legacy_room_screenshots": [
+    {
+      "file": "compare/legacy-rooms/cargo-01.png",
+      "bytes": 1839509,
+      "sha256": "1dc2e69a0ac90188f2d0900e0b2055d213441ab4bf440084d7319cd9941824e2",
+      "width": 1920,
+      "height": 1080,
+      "native": true
+    },
+    {
+      "file": "compare/legacy-rooms/cargo-02.png",
+      "bytes": 1457522,
+      "sha256": "9fb89bcfd07fc2f545fa3e8d927ee95e1199c8ba525d21ffc4e84aa84fc55e76",
+      "width": 1920,
+      "height": 1080,
+      "native": true
+    },
+    {
+      "file": "compare/legacy-rooms/cargo-03.png",
+      "bytes": 1390236,
+      "sha256": "62c91b8f6ba0d0749324a1e865c791f5f280a50e8b448b790ec604d2f2d856c5",
+      "width": 1920,
+      "height": 1080,
+      "native": true
+    },
+    {
+      "file": "compare/legacy-rooms/cargo-04.png",
+      "bytes": 1887387,
+      "sha256": "a80e9446031de2eaec57e9da428bbc108d0ce9f2f77b3a05fcd9ad26d6e8b797",
+      "width": 1920,
+      "height": 1080,
+      "native": true
+    },
+    {
+      "file": "compare/legacy-rooms/engine-01.png",
+      "bytes": 1381980,
+      "sha256": "a5264ec1d9fd2a19a02ce5a75c9ea9b284e9f690ed9edb260719759526b5122a",
+      "width": 1920,
+      "height": 1080,
+      "native": true
+    },
+    {
+      "file": "compare/legacy-rooms/engine-02.png",
+      "bytes": 1953541,
+      "sha256": "eea9240c97d8d24654fed5e5c7df603597c20d1301469a857510474175a407a4",
+      "width": 1920,
+      "height": 1080,
+      "native": true
+    },
+    {
+      "file": "compare/legacy-rooms/engine-03.png",
+      "bytes": 1546668,
+      "sha256": "75edd785a7216d1d51ba79e9cc22b5805848b29d77e850c7fa61af38e606a715",
+      "width": 1920,
+      "height": 1080,
+      "native": true
+    },
+    {
+      "file": "compare/legacy-rooms/engine-04.png",
+      "bytes": 1734691,
+      "sha256": "73bd84fc82d18c7b753a1ec71d790be4bcf8d6e0850f90fa7fbcdf9f13de32a2",
+      "width": 1920,
+      "height": 1080,
+      "native": true
+    },
+    {
+      "file": "compare/legacy-rooms/engine-05.png",
+      "bytes": 874804,
+      "sha256": "d712fc9902b8203c5884e5083223b9bc07a1e70305b4d8ba4178bc9f7f256275",
+      "width": 1920,
+      "height": 1080,
+      "native": true
+    },
+    {
+      "file": "compare/legacy-rooms/engine-06.png",
+      "bytes": 2009156,
+      "sha256": "0b7cb2ffa8ce4f946fa8d93bbf0b8bea8134bc7dfc2193a56ecde6a831e3a7a5",
+      "width": 1920,
+      "height": 1080,
+      "native": true
+    },
+    {
+      "file": "compare/legacy-rooms/engine-07.png",
+      "bytes": 1970056,
+      "sha256": "79e3eb2897214e17bbd0114e3b3a5abb968527a5d270b9e614159b2e3fcf2d96",
+      "width": 1920,
+      "height": 1080,
+      "native": true
+    }
+  ],
+  "legacy_room_note_ru": "Отдельная нативная проверка исходных готовых комнат Codex (синтетический контроль габаритов); не полная объединённая миссия. Реальный перенос и ремонт видны в непрерывной записи Stage2."
+}

@@ -1,0 +1,789 @@
+{
+  "kind": "Stage2 public evidence package; measures canonical UTF-8 LF text and original media bytes",
+  "files_verified": 155,
+  "total_bytes": 271563754,
+  "relative_links_checked": 295,
+  "all_relative_links_resolve": true,
+  "no_game_source_or_archive": true,
+  "private_text_scan_passed": true,
+  "canonical_git_blob_hashes": true,
+  "line_endings_note_ru": "Публичный текст нормализован UTF-8 LF перед подсчётом SHA-256, исходные изображения и MP4 не менялись.",
+  "qa_media_index_checks_passed": true,
+  "files": [
+    {
+      "file": "compare/corridor-after/01-forward.png",
+      "bytes": 1943074,
+      "sha256": "0703bbef6278326d0d0563f1dfe1850ac9cea6c6e7d36de0622f0fb1b0d35111"
+    },
+    {
+      "file": "compare/corridor-after/02-lock.png",
+      "bytes": 1647723,
+      "sha256": "d898a2c0aabf87f58f24cbcf0653f285835ea2e9dd6729d1457c3482970747c4"
+    },
+    {
+      "file": "compare/corridor-after/03-open.png",
+      "bytes": 1520242,
+      "sha256": "0544779250121c3132f12a951ec08250c727c45f3345f7a5191ae4cdac743a71"
+    },
+    {
+      "file": "compare/corridor-after/04-cross.png",
+      "bytes": 1754214,
+      "sha256": "e5ca17db69cd611a67d0cdb0c220730762a12e57b2c7732f475a84ebb4736f8e"
+    },
+    {
+      "file": "compare/corridor-after/04-port.png",
+      "bytes": 2311291,
+      "sha256": "6aa2a754a4516ab03ae84901f4e7aea9fee58d5bf54b162387347cc2b9275553"
+    },
+    {
+      "file": "compare/corridor-after/04-starboard.png",
+      "bytes": 2116466,
+      "sha256": "494f43107528e314147abb25974a9762c08e8d5acff4ca591e391b7cd3ad02a4"
+    },
+    {
+      "file": "compare/corridor-after/05-reserve.png",
+      "bytes": 1584286,
+      "sha256": "e9229cd1e84623b98e53ac780ae5196dbf82b09bcd574ca939662d1924dd0dc6"
+    },
+    {
+      "file": "compare/corridor-after/06-mid.png",
+      "bytes": 1870725,
+      "sha256": "c0a4c7f5635c9d7f24d2e939909ac0a065d1f99d55f51a319b3a7b3185d0372f"
+    },
+    {
+      "file": "compare/corridor-after/07-service.png",
+      "bytes": 1505534,
+      "sha256": "e3194f29aaae9a325f804d9115b4f64d8845e246c0f2537552c992fedb8687b1"
+    },
+    {
+      "file": "compare/corridor-after/08-vestibule.png",
+      "bytes": 1548875,
+      "sha256": "9d354146456dd1471d2d1fb3ad8a3e01b586163a6d3575f2490238f7e10fd1b4"
+    },
+    {
+      "file": "compare/corridor-after/09-cabin.png",
+      "bytes": 1640842,
+      "sha256": "5f377241356fffdbb07c058bcedc52a85f3bd2964510b4ef13e92839c8ff4e0a"
+    },
+    {
+      "file": "compare/corridor-after/10-hold.png",
+      "bytes": 1543211,
+      "sha256": "067f7a2d11bbf809d6ee9b80c79d5abfaa335776417621de5f68c1eb589b0418"
+    },
+    {
+      "file": "compare/corridor-after/11-aft.png",
+      "bytes": 2028897,
+      "sha256": "41a3b73fb7413d3c3ceb590e3316111139f9cffe90b24c22fe1ffd034fea96e5"
+    },
+    {
+      "file": "compare/corridor-after/12-manifold.png",
+      "bytes": 1401811,
+      "sha256": "58c9da5751db16dafa383c03ae568039a218b6783dfc30ecaeedbd54c42f6aa5"
+    },
+    {
+      "file": "compare/corridor-after/13-return.png",
+      "bytes": 1835720,
+      "sha256": "b589d97edb0f753753946bba51d8c470ac3946237bc2cede5217363b0938793e"
+    },
+    {
+      "file": "compare/corridor-after/14-bridge.png",
+      "bytes": 1758363,
+      "sha256": "9835d3170650d0a19bf42a5bab9f672ff966661466c9c4b0c1a0b044ccb8606c"
+    },
+    {
+      "file": "compare/corridor-before/01-forward.png",
+      "bytes": 1947791,
+      "sha256": "9b9c7f91a9f0208a2c7af685bc6463c78d6c93079452a04d5ed3b634f3e81a1a"
+    },
+    {
+      "file": "compare/corridor-before/02-lock.png",
+      "bytes": 1642899,
+      "sha256": "2260dd3b712484a04c2c7cc4ddd24f79a3fbf5b68d797f64e04438313494b6aa"
+    },
+    {
+      "file": "compare/corridor-before/03-open.png",
+      "bytes": 1517728,
+      "sha256": "41b016236d3b33d2c7c424df34ea8214eda54af5d8e2f9602d797e6eb11b5dea"
+    },
+    {
+      "file": "compare/corridor-before/04-cross.png",
+      "bytes": 1762355,
+      "sha256": "767d8f1d7baa7f1e57acead3f60679860aeb20c1b2cd009b6e2b105a10274035"
+    },
+    {
+      "file": "compare/corridor-before/04-port.png",
+      "bytes": 2317614,
+      "sha256": "5c282318d30904034ccc9ad3c92c2a128f37a21dfb8e370b3984a84c6d3e52f1"
+    },
+    {
+      "file": "compare/corridor-before/04-starboard.png",
+      "bytes": 2124165,
+      "sha256": "ecca3284edf40848d824f65da538b5dd06bc0d1fad21fe34f4cabdba050e4c07"
+    },
+    {
+      "file": "compare/corridor-before/05-reserve.png",
+      "bytes": 1582332,
+      "sha256": "b5d80bcb33100bd5092515e097b1b1cb58f6ac0b1308ce16fefacf29ca656662"
+    },
+    {
+      "file": "compare/corridor-before/06-mid.png",
+      "bytes": 1873671,
+      "sha256": "b3fecd7623a84d6a94965a6f79901ee6eaba37c2c77a3301dbe72d35b11735ab"
+    },
+    {
+      "file": "compare/corridor-before/07-service.png",
+      "bytes": 1506050,
+      "sha256": "a93f54e8d771e8d578cb1689a1479e34362295c8e5d8e69e00a63839843265d7"
+    },
+    {
+      "file": "compare/corridor-before/08-vestibule.png",
+      "bytes": 1543936,
+      "sha256": "2bdf7320149e5c1f7db6ee2605f94b159da51dbebfb19868e32000b5306f5da8"
+    },
+    {
+      "file": "compare/corridor-before/09-cabin.png",
+      "bytes": 1641013,
+      "sha256": "4bae355a69dbceec7f2e9a43b13ef96b36b5993a072437cc1a27e7571f2f1edc"
+    },
+    {
+      "file": "compare/corridor-before/10-hold.png",
+      "bytes": 1546323,
+      "sha256": "3ee531ef9ef628e7aad9a307b5b8c5807504c28e2f811d0aa9a75cbb116b3f1c"
+    },
+    {
+      "file": "compare/corridor-before/11-aft.png",
+      "bytes": 2035443,
+      "sha256": "aa7f7346d27ef83d62ea252b9f3190f3b0ac3c7b0bf836a71bfc6a4536b0f3ea"
+    },
+    {
+      "file": "compare/corridor-before/12-manifold.png",
+      "bytes": 1397474,
+      "sha256": "079ca91f2e21b1ee30615c8e804cb97ab8e37abd78d220b2461f4dd63010327d"
+    },
+    {
+      "file": "compare/corridor-before/13-return.png",
+      "bytes": 1843311,
+      "sha256": "39520be88b0c06c88e60c86e093304e3bb7a39a737e290efccbf5add3d82b50e"
+    },
+    {
+      "file": "compare/corridor-before/14-bridge.png",
+      "bytes": 1760393,
+      "sha256": "9b43d5fc2a32c3f0da22aca62bc4ad80b8f649759ad44100b67a1b5f3e0f8d4c"
+    },
+    {
+      "file": "compare/legacy-ergonomics/after-chart-focus.png",
+      "bytes": 1003828,
+      "sha256": "4977553abcd22a24c8d6aea0f959fabcd5cb1ccbadb8b6a2533ecb39da410e66"
+    },
+    {
+      "file": "compare/legacy-ergonomics/after-chart-normal.png",
+      "bytes": 1345007,
+      "sha256": "e840b97414cd393b68176d5f6dbdfa2e6ea605e2d592f05b59204fd32f162673"
+    },
+    {
+      "file": "compare/legacy-ergonomics/after-dock-focus.png",
+      "bytes": 1658708,
+      "sha256": "87b17f5392df4b719c2350e2786ea21995e374285ca7584deeee30d5e4211345"
+    },
+    {
+      "file": "compare/legacy-ergonomics/after-dock-normal.png",
+      "bytes": 2087232,
+      "sha256": "b669e3736f375d0dbee397702149405ca9f82d3954ecf6c9bbaaddca710373c1"
+    },
+    {
+      "file": "compare/legacy-ergonomics/after-engine-focus.png",
+      "bytes": 1518559,
+      "sha256": "d6c8dceed485bd39ce4f4e4b6b269a8890e52c14881370504cf2c984e1d260d7"
+    },
+    {
+      "file": "compare/legacy-ergonomics/after-engine-normal.png",
+      "bytes": 2339224,
+      "sha256": "f3e5c2ca1a81b989d91c03ee219324ae1251ac3afe167669b3365658fa409801"
+    },
+    {
+      "file": "compare/legacy-ergonomics/after-flight-keys-focus-high-throttle.png",
+      "bytes": 1608002,
+      "sha256": "bd9c5b30001f302129cf928cf9c1502ac7fee113eb18b5760d304538ea52c9a4"
+    },
+    {
+      "file": "compare/legacy-ergonomics/after-flight_keys-focus.png",
+      "bytes": 1344626,
+      "sha256": "bfe31553a113122e565e0393ab1712547696155a0087591d40505cb69a746fae"
+    },
+    {
+      "file": "compare/legacy-ergonomics/after-flight_keys-normal.png",
+      "bytes": 2191164,
+      "sha256": "36a7c884575d453ab8cdf4f22aca397e304745d3d58b8b4b480522380abc4ce5"
+    },
+    {
+      "file": "compare/legacy-ergonomics/after-lights-focus.png",
+      "bytes": 1527295,
+      "sha256": "2a4e2e320865dc9c26f7cd89302dfa928e1f17b03bda18241e8d8431cf53f9e6"
+    },
+    {
+      "file": "compare/legacy-ergonomics/after-lights-normal.png",
+      "bytes": 2270768,
+      "sha256": "0770c98c4c6553ddb922c9712a3c237b55f4825e9dc25ea8324a3b64e5b5173f"
+    },
+    {
+      "file": "compare/legacy-ergonomics/after-nav-focus.png",
+      "bytes": 1103551,
+      "sha256": "d731cc968d181c227e612a86416f0455731d207a3b60daaccdd968cc4cd97b26"
+    },
+    {
+      "file": "compare/legacy-ergonomics/after-nav-normal.png",
+      "bytes": 2194973,
+      "sha256": "d87aa4a30604e5b44a68debf8637a5c55670513e98f9f47fb81633dcb111f6d6"
+    },
+    {
+      "file": "compare/legacy-ergonomics/after-nav-rear-live.png",
+      "bytes": 2312273,
+      "sha256": "4f4f45194d70f4c5d5a1a8fb1e1244dc5e622e0c37b617e58def356518eecb2b"
+    },
+    {
+      "file": "compare/legacy-ergonomics/after-nav_keys-focus.png",
+      "bytes": 1496755,
+      "sha256": "62e8faab09525e4ac823f382689819428175f684cb0d662449620d516c360a7c"
+    },
+    {
+      "file": "compare/legacy-ergonomics/after-nav_keys-normal.png",
+      "bytes": 2249416,
+      "sha256": "7901db1c26f3bbe4cc43a57c09b9278eacaecd26b6f363ba104590a3c90373a8"
+    },
+    {
+      "file": "compare/legacy-ergonomics/after-neutral.png",
+      "bytes": 2052919,
+      "sha256": "e31a75dfb84c92ff6720187b44414755b56d5762e7d2dc2d651fb4267bc72215"
+    },
+    {
+      "file": "compare/legacy-ergonomics/after-owner-left-locked-c.png",
+      "bytes": 2046195,
+      "sha256": "4e83d40d7f9f24726d51dbc8338291d01eac4e92e8721ac9f5a676380365ec0d"
+    },
+    {
+      "file": "compare/legacy-ergonomics/after-owner-right.png",
+      "bytes": 2048260,
+      "sha256": "3ee64b72da171cffad0b557f1d24002e294acc7b4fcf276791a73008ec367409"
+    },
+    {
+      "file": "compare/legacy-ergonomics/after-pfd-focus.png",
+      "bytes": 1150807,
+      "sha256": "070e247f7df382837bd911969cffcd75c377166b2c9c548e03ca2ae2d589ab55"
+    },
+    {
+      "file": "compare/legacy-ergonomics/after-pfd-normal.png",
+      "bytes": 2064400,
+      "sha256": "40174cc153b4c561d55810fdc92a94f9cb0c32649a75eed423b5eb8fa63d8b72"
+    },
+    {
+      "file": "compare/legacy-ergonomics/after-sys-focus.png",
+      "bytes": 1058008,
+      "sha256": "08819e062e644c7cb7ab8704e5a9d88b6572c632282556319f414da5b597192f"
+    },
+    {
+      "file": "compare/legacy-ergonomics/after-sys-normal.png",
+      "bytes": 1993346,
+      "sha256": "00c05e756fc72743092a1f5f31a45a1daad761bf3ab6986ed2a888ef20a371d4"
+    },
+    {
+      "file": "compare/legacy-ergonomics/after-system_keys-focus.png",
+      "bytes": 1182087,
+      "sha256": "90dd8ea373070a8e116a864f1c6ede03fb462c48071b56672f9b925f21611b7c"
+    },
+    {
+      "file": "compare/legacy-ergonomics/after-system_keys-normal.png",
+      "bytes": 2138409,
+      "sha256": "8183e8c1b832b00192498dd0928032ea3c456c77bdbddfc28aed50f732036df7"
+    },
+    {
+      "file": "compare/legacy-ergonomics/after-throttle-focus.png",
+      "bytes": 1658627,
+      "sha256": "44f386b823938252c307658dfb6eeea8b8ea04d75efa5b57991133fa44c46125"
+    },
+    {
+      "file": "compare/legacy-ergonomics/after-throttle-normal.png",
+      "bytes": 2392518,
+      "sha256": "bb21d4b9d9a3ae45567e7f60d339fc466719b1182aeb718134dc0925fea9b919"
+    },
+    {
+      "file": "compare/legacy-rooms/cargo-01.png",
+      "bytes": 1839509,
+      "sha256": "1dc2e69a0ac90188f2d0900e0b2055d213441ab4bf440084d7319cd9941824e2"
+    },
+    {
+      "file": "compare/legacy-rooms/cargo-02.png",
+      "bytes": 1457522,
+      "sha256": "9fb89bcfd07fc2f545fa3e8d927ee95e1199c8ba525d21ffc4e84aa84fc55e76"
+    },
+    {
+      "file": "compare/legacy-rooms/cargo-03.png",
+      "bytes": 1390236,
+      "sha256": "62c91b8f6ba0d0749324a1e865c791f5f280a50e8b448b790ec604d2f2d856c5"
+    },
+    {
+      "file": "compare/legacy-rooms/cargo-04.png",
+      "bytes": 1887387,
+      "sha256": "a80e9446031de2eaec57e9da428bbc108d0ce9f2f77b3a05fcd9ad26d6e8b797"
+    },
+    {
+      "file": "compare/legacy-rooms/engine-01.png",
+      "bytes": 1381980,
+      "sha256": "a5264ec1d9fd2a19a02ce5a75c9ea9b284e9f690ed9edb260719759526b5122a"
+    },
+    {
+      "file": "compare/legacy-rooms/engine-02.png",
+      "bytes": 1953541,
+      "sha256": "eea9240c97d8d24654fed5e5c7df603597c20d1301469a857510474175a407a4"
+    },
+    {
+      "file": "compare/legacy-rooms/engine-03.png",
+      "bytes": 1546668,
+      "sha256": "75edd785a7216d1d51ba79e9cc22b5805848b29d77e850c7fa61af38e606a715"
+    },
+    {
+      "file": "compare/legacy-rooms/engine-04.png",
+      "bytes": 1734691,
+      "sha256": "73bd84fc82d18c7b753a1ec71d790be4bcf8d6e0850f90fa7fbcdf9f13de32a2"
+    },
+    {
+      "file": "compare/legacy-rooms/engine-05.png",
+      "bytes": 874804,
+      "sha256": "d712fc9902b8203c5884e5083223b9bc07a1e70305b4d8ba4178bc9f7f256275"
+    },
+    {
+      "file": "compare/legacy-rooms/engine-06.png",
+      "bytes": 2009156,
+      "sha256": "0b7cb2ffa8ce4f946fa8d93bbf0b8bea8134bc7dfc2193a56ecde6a831e3a7a5"
+    },
+    {
+      "file": "compare/legacy-rooms/engine-07.png",
+      "bytes": 1970056,
+      "sha256": "79e3eb2897214e17bbd0114e3b3a5abb968527a5d270b9e614159b2e3fcf2d96"
+    },
+    {
+      "file": "comparison-index.json",
+      "bytes": 19928,
+      "sha256": "2efb37e88f42be4debe4738edcaeefcb03cad53d7067af4459a5e196e4e82733"
+    },
+    {
+      "file": "comparison.md",
+      "bytes": 12753,
+      "sha256": "e4ce456eec6252a1c2c7c2138cd3e01d8c55ad15f8cca2d5981faaa63393b675"
+    },
+    {
+      "file": "controls.md",
+      "bytes": 6218,
+      "sha256": "7cfebc42ec1bdb8e5fe24892443f21c3cdd9fc0e1783306eb14cca8c15359c80"
+    },
+    {
+      "file": "independent-review.json",
+      "bytes": 9059,
+      "sha256": "a809bd1cd15fa86c421a19f6584a21e65b67368c872917d9a76ddd7d1de9d6f2"
+    },
+    {
+      "file": "independent-review.md",
+      "bytes": 21484,
+      "sha256": "4116b3bd580444547e6389742127a2309ddb6bc746bd3889a3df389451f770b6"
+    },
+    {
+      "file": "media-index.json",
+      "bytes": 23944,
+      "sha256": "73b5990864166c80d9e8917c6d17349f58c45354e9293de7c40ddb97225cb27f"
+    },
+    {
+      "file": "media.md",
+      "bytes": 9231,
+      "sha256": "e2192bb68fdc8afdf45429a602b082ee6f5c7603b74df4e643796de667ca08b0"
+    },
+    {
+      "file": "media/01-seat.png",
+      "bytes": 2076140,
+      "sha256": "3a4292215faffaead10a04513bcc7efed8ad673b1b636bc0078ed7c06b89fab6"
+    },
+    {
+      "file": "media/02-auto-approach.png",
+      "bytes": 2209199,
+      "sha256": "e823a129c8c89b340a7007eedb2c552fdc5f5e41cc5f0db956e95895b9303261"
+    },
+    {
+      "file": "media/03-docked.png",
+      "bytes": 2155987,
+      "sha256": "52a95b661acaa8dcfed44515a393ff368a38dbeda8cb1b34cd613c0887de48f4"
+    },
+    {
+      "file": "media/04-corridor.png",
+      "bytes": 1831195,
+      "sha256": "d0685c51be0589ec1ce0eabc931f6b04c61a97de5d92a11c6a6f7bbcae306ab9"
+    },
+    {
+      "file": "media/05-airlock.png",
+      "bytes": 1476436,
+      "sha256": "f717cb8f0c5b9a5b164c82d8dc9b661f8bac584cd00d105534fdb498f0d81a06"
+    },
+    {
+      "file": "media/06-passage.png",
+      "bytes": 2165602,
+      "sha256": "099b0f7aac64f15886e87531a91dac30b972f5fd5dfc5f15a56da845dd97a9c1"
+    },
+    {
+      "file": "media/07-gallery.png",
+      "bytes": 2613580,
+      "sha256": "297f94eb079063c5ad7ad4933a71bd9720da69fe8237e3942e0ef13e115f5aa6"
+    },
+    {
+      "file": "media/08-sector14-terminal.png",
+      "bytes": 1579541,
+      "sha256": "6e52846af335c2a0bae4874a70e9ecf9e1aeba41b0c0c7fccbe79fa65ed8fe81"
+    },
+    {
+      "file": "media/09-real-issued-case.png",
+      "bytes": 1651305,
+      "sha256": "aec75a0ee78ba207ab3d26ab21c4faa0a47edb785b8159ddfbba49b53f489528"
+    },
+    {
+      "file": "media/10-carry.png",
+      "bytes": 1660717,
+      "sha256": "3d5b851c753b1e2df5693be4d39be9c427154b7371516b81ab268ec583c97d54"
+    },
+    {
+      "file": "media/11-open-case.png",
+      "bytes": 2017686,
+      "sha256": "e90c44359cd3cc32c400451df5ac48efb3d1d75189f6a67ba273953947d0182b"
+    },
+    {
+      "file": "media/12-return-passage.png",
+      "bytes": 1781601,
+      "sha256": "fddc21d361fb47ce4a8e2fdc0c19ab214b53897a6c44fe53d9eff67e7f01d41f"
+    },
+    {
+      "file": "media/13-return-aboard-engineering-next.png",
+      "bytes": 1815396,
+      "sha256": "6169cbaaa443e027d70b99ec7dc217ce95061fb81a7f3ff7f40aad68ec2732c0"
+    },
+    {
+      "file": "media/13a-inner-door-actual-carry-pose.png",
+      "bytes": 1707174,
+      "sha256": "ea1e3003bf82854caad923f93b4a458070f0a25de09ea91289987bbecaa378af"
+    },
+    {
+      "file": "media/14-cargo-carrying-case.png",
+      "bytes": 1956414,
+      "sha256": "256c89f051db44c35c6d940f774f52d1ad1899182a0ac8b093cbab8489e04949"
+    },
+    {
+      "file": "media/15-engineering-arrival.png",
+      "bytes": 1623660,
+      "sha256": "559c94b63a6376f63fab7fa70de34079e10a5394c8bc3f0ef8fd1b75796d22e5"
+    },
+    {
+      "file": "media/16-engineering-case-parked.png",
+      "bytes": 1829964,
+      "sha256": "e0d720c3c5ff685b00a2f8b4488429ede96ad1815e023bffda3b04c505cdabda"
+    },
+    {
+      "file": "media/17-case-open-in-engineering.png",
+      "bytes": 1908591,
+      "sha256": "732b72b024cad6b8d4d012335ce4a86c3f5dfaca8c1061661cbdd474c324ece8"
+    },
+    {
+      "file": "media/18-diagnosed.png",
+      "bytes": 1349082,
+      "sha256": "a26c20d69bc3ca0ce6a54741934aa1cec7480b313eb9fcea0ea678cd0b0829a1"
+    },
+    {
+      "file": "media/19-pump-off.png",
+      "bytes": 1380765,
+      "sha256": "2af1eb3d5cdb14b323a28896089c4928d3137d2b1de8838b53a1551b855bc83e"
+    },
+    {
+      "file": "media/20-cover-open.png",
+      "bytes": 1435351,
+      "sha256": "7f29cac0b0784995019ca49fec472fb0b7bc69d7edfefb3e5c961f2e4bf5bafc"
+    },
+    {
+      "file": "media/21-spent-removed.png",
+      "bytes": 1491001,
+      "sha256": "1d05d7f95ae8a8f79e14a14cf903c78f16a43210d0f3080b740059a90dce7835"
+    },
+    {
+      "file": "media/22-spent-stowed.png",
+      "bytes": 1884526,
+      "sha256": "9694dad57bf582796b524f512ca6f43ee522b9546305456d8cc84ca4cb395178"
+    },
+    {
+      "file": "media/23-fresh-held.png",
+      "bytes": 1918030,
+      "sha256": "5ed66e1dd7c03a99d7e5d28e2309bf1274b0757ab12ab4f3a146cb857be83a2b"
+    },
+    {
+      "file": "media/24-fresh-installed.png",
+      "bytes": 1422709,
+      "sha256": "9bbab132a725e84d4c429c2f82d77b7412524ac170374a0cbbc70f5358792ea5"
+    },
+    {
+      "file": "media/25-cover-closed.png",
+      "bytes": 1460229,
+      "sha256": "a7dbe562fc73340039a9b72f602efa10b2deb240bec30e45f6e35e26fe700f4f"
+    },
+    {
+      "file": "media/26-pump-restarted.png",
+      "bytes": 1380234,
+      "sha256": "4463a96cad72163170a422209b71cb7b4828a5a4da8ad0a51f8e2c531fb213c9"
+    },
+    {
+      "file": "media/27-repair-verified-case-closed.png",
+      "bytes": 1767104,
+      "sha256": "c628c82dd5104916761518f3831e5bfd182b0b3e1f4efe3488debf8e4fcffd82"
+    },
+    {
+      "file": "media/28-undocked-repaired.png",
+      "bytes": 2256924,
+      "sha256": "6ec725f6b76aaa690370ae69c7646050b9968d32e559bc9a15ddd8266e102d12"
+    },
+    {
+      "file": "media/f2-next-beacon-unlocked.png",
+      "bytes": 1382474,
+      "sha256": "3fb544d0adfb88fe13ad1978b7f83e1f6438e0d6cf4c82b99639b906779312fe"
+    },
+    {
+      "file": "media/f2-repair-in-actual-engineering-bay.png",
+      "bytes": 1835443,
+      "sha256": "b61c0267aa0a55e2f05f7394c346eb90b385416e26067b27528bcaf6fda2dac0"
+    },
+    {
+      "file": "media/full-route-1080p.mp4",
+      "bytes": 90607026,
+      "sha256": "0659adc3ecdb14505662596c135ef148ce5ecfc355bbb1741319fe0a95ea6fba"
+    },
+    {
+      "file": "merge-audit.md",
+      "bytes": 5058,
+      "sha256": "4d62342689aaec479452b58cc9abc6d0f3ad119b0019ede2bca02cc8dd3bd996"
+    },
+    {
+      "file": "ordinary-launch.json",
+      "bytes": 625,
+      "sha256": "1aef36efdc3ff126dc42a1051a5820ea9f340a737c2e7bf0b06997dd71467e11"
+    },
+    {
+      "file": "performance.json",
+      "bytes": 20336,
+      "sha256": "199bdcd2bb0d08ea8d227a444970163cb2a6deda738483c366a3aec4c5bcd6e7"
+    },
+    {
+      "file": "performance.md",
+      "bytes": 4533,
+      "sha256": "02ffc348796012df9f3048fc8430623852880b5f8274864907fa25bd65256abf"
+    },
+    {
+      "file": "private-restore.json",
+      "bytes": 1493,
+      "sha256": "6a857a5fad1145156fbf9d0170026a718b57b81c8e38ebc5c63a66dede7e15c7"
+    },
+    {
+      "file": "provenance.json",
+      "bytes": 1115,
+      "sha256": "cd83b47eb534c286b0615d38df18dec1a88fffa8e60dd6024edddad80c70f139"
+    },
+    {
+      "file": "qa-index.json",
+      "bytes": 22454,
+      "sha256": "f776de3273bfa931c8113dc829fe8f61c90954f531b0ec95d40f5653d70c6688"
+    },
+    {
+      "file": "qa.md",
+      "bytes": 6024,
+      "sha256": "e8cfb96ee2aa3fa0c5644b25d1ab2175b2ec60fcdb00b2a1f506681c6100c2c9"
+    },
+    {
+      "file": "qa/interface-combined-corridor-native.txt",
+      "bytes": 3702,
+      "sha256": "9f83c6bf8147829b5ef7eb21834171be38b79255db7a38112ae7342ace1af9ff"
+    },
+    {
+      "file": "qa/interface-legacy-corridor-native.txt",
+      "bytes": 3515,
+      "sha256": "5ced0cfb343bdd7b9d1e8d6eaaf540d105422f848c04eeaf73bb9d10482110c7"
+    },
+    {
+      "file": "qa/interface-legacy-ergonomics-native-stderr.txt",
+      "bytes": 131,
+      "sha256": "9e2ab4e47a34b3ea04e249930eab8e7920772ac79ef434b2354b5f019068a56b"
+    },
+    {
+      "file": "qa/interface-legacy-ergonomics-native.txt",
+      "bytes": 53649,
+      "sha256": "0560aa3f76cb8f641d6f882fead30568464f9ff18de518cc28c4b8aac40d846d"
+    },
+    {
+      "file": "qa/legacy-ergonomics-full.json",
+      "bytes": 356212,
+      "sha256": "f953ccdda205451335dfcb32bc9e88930e5f773a2af3062c34a44ecb03e07a55"
+    },
+    {
+      "file": "qa/legacy-mission-docking.txt",
+      "bytes": 153144,
+      "sha256": "533a0b56794e672a80a5e1ac76a920c8fe8d983d9b59fc4ca09a2f96a275f279"
+    },
+    {
+      "file": "qa/legacy-mission-integrated-manual.txt",
+      "bytes": 8846,
+      "sha256": "214ee4f8cf9e49632f9e7f2ba5a3846692f630825c860d0d08de794703c15765"
+    },
+    {
+      "file": "qa/legacy-mission-integrated-route.txt",
+      "bytes": 30946,
+      "sha256": "1d2b1fdd1cd03aec34632fb74c341cf6489062a41fa3bc26ff1e62035f7c4461"
+    },
+    {
+      "file": "qa/legacy-mission-liner-camera-joins.txt",
+      "bytes": 908,
+      "sha256": "97a54d6c2960fd64e883523911327fb9b5e6cd1f65bde5e8bbc80e98c44c97cb"
+    },
+    {
+      "file": "qa/legacy-mission-p04-revisit.txt",
+      "bytes": 16131,
+      "sha256": "b854e2235954e77b6739e7d6091bddb13525a1b2a6e4db97adefea2e4344cff2"
+    },
+    {
+      "file": "qa/legacy-mission-p04-route.txt",
+      "bytes": 10873,
+      "sha256": "6c4d9d6c68e392e012f23138616d065a1a7b5bcec5f8c64ace7d922992eceed3"
+    },
+    {
+      "file": "qa/legacy-mission-physical-manual.txt",
+      "bytes": 8882,
+      "sha256": "2ae66234b42a5f49c6f705310f87d84f394a117556df86010f450588d3b798c6"
+    },
+    {
+      "file": "qa/legacy-mission-physical-revisit.txt",
+      "bytes": 46463,
+      "sha256": "e4def926851eb440af5718f7629d56081e38d0e5e553de3bdfff81ba3245794f"
+    },
+    {
+      "file": "qa/legacy-mission-physical-route.txt",
+      "bytes": 39476,
+      "sha256": "53deec946dfc3ca459e1b82ab1801baca6b26df9962971a8478aaad10186a27c"
+    },
+    {
+      "file": "qa/legacy-mission-physical-tray-recovery.txt",
+      "bytes": 24044,
+      "sha256": "683196387db2b7042a0b0d93737a9244f1ea0da8c1ba28d963d5af5cb079ed11"
+    },
+    {
+      "file": "qa/legacy-mission-pressure-guard.txt",
+      "bytes": 811,
+      "sha256": "2a37e56743bf6d77178bf1c151eec2d5a83320c7d5c58891ee4a62f47bcc757e"
+    },
+    {
+      "file": "qa/legacy-mission-ship-cassette.txt",
+      "bytes": 448,
+      "sha256": "29f4c9759b2bed4b899cb2fa71e5c5a1788ee5fe6db04354f8eae383ef150298"
+    },
+    {
+      "file": "qa/legacy-mission-station-round-motion.txt",
+      "bytes": 1833,
+      "sha256": "22a996b6e53d3f7556ca636d6a1609b41802cab84ce92bf1ea93fb77e4a0031b"
+    },
+    {
+      "file": "qa/legacy-rooms-native.txt",
+      "bytes": 3189,
+      "sha256": "7d534ba7963d9d2780d11058382069e9ccd54c8a5b1627d7a789653b780b894b"
+    },
+    {
+      "file": "qa/legacy-run-ledger.json",
+      "bytes": 3725,
+      "sha256": "2b5564619b25b7045e354468b3e2013b1bbb37d11d703fd5b428c31aa485c8c4"
+    },
+    {
+      "file": "qa/legacy-test-copy-map.json",
+      "bytes": 5396,
+      "sha256": "1c7a6703d72e3b067c926b4c10f6c1e5820e7010a8c4a3728b379fc09e2fed63"
+    },
+    {
+      "file": "qa/native-auto-full.json",
+      "bytes": 383527,
+      "sha256": "12766f2a1b5c74238a5e751cffceaa76d6092813b94fa2f54fae7437343b75e5"
+    },
+    {
+      "file": "qa/stage2-headless-auto-01.json",
+      "bytes": 221336,
+      "sha256": "d045a2a5359d8939afdc33e65405dec43e93d1f23e1a3892961f705c28ca0307"
+    },
+    {
+      "file": "qa/stage2-headless-auto-01.txt",
+      "bytes": 39901,
+      "sha256": "22ce4b3429cd5b688ad5909e66bd4050ac0aded78ee8f568da049a8ebb17218c"
+    },
+    {
+      "file": "qa/stage2-headless-auto-02.json",
+      "bytes": 211726,
+      "sha256": "0dd5fbdb815d0c0caf0a26505e99286e76705307f8ddf34ebd91b642c1fd6d86"
+    },
+    {
+      "file": "qa/stage2-headless-auto-02.txt",
+      "bytes": 36299,
+      "sha256": "dbd0dfe59cdac80f4de9d2de2ec8a7ca1f702219d0f62fde2c0cebed76ea88b7"
+    },
+    {
+      "file": "qa/stage2-headless-auto-03-parse-only.txt",
+      "bytes": 422,
+      "sha256": "7ebaf3d0ba3681f8cbc912b84c07b0569b590599eb5a325c9f820253089d7201"
+    },
+    {
+      "file": "qa/stage2-headless-auto-03b.json",
+      "bytes": 366703,
+      "sha256": "dc947c4bce7720d79a2cb7248175d43ecdda8dc125a3ebfbba600562e0f259a7"
+    },
+    {
+      "file": "qa/stage2-headless-auto-03b.txt",
+      "bytes": 59432,
+      "sha256": "75d46a3840d9d9d93ab76fc8c839a55c5cef22d989677d23e5b1c22d17efd764"
+    },
+    {
+      "file": "qa/stage2-headless-auto-correction1.json",
+      "bytes": 383386,
+      "sha256": "a1ee5410c244cf072b14d910275b0cb259a50e7be281ed6923dc63bdab345a25"
+    },
+    {
+      "file": "qa/stage2-headless-auto-correction1.txt",
+      "bytes": 59523,
+      "sha256": "7b597b4f8ad8378f201329a7f4359465c2a92c1dcfc05c9ac083e261357ef732"
+    },
+    {
+      "file": "qa/stage2-headless-crowd-correction1.json",
+      "bytes": 380429,
+      "sha256": "740a8e7117ade246e264516ba65ac69e7587675dcc58f9e29d94131697c656c8"
+    },
+    {
+      "file": "qa/stage2-headless-crowd-correction1.txt",
+      "bytes": 60374,
+      "sha256": "a7bb6c533bd9e0c10b1434c296531150a90633c2be78b795c585f0d7bea58f01"
+    },
+    {
+      "file": "qa/stage2-headless-manual-correction1.json",
+      "bytes": 391350,
+      "sha256": "7518b4b1184cbbc823bae40be357835f5302113a94f1e540b3b4cfd3632371ed"
+    },
+    {
+      "file": "qa/stage2-headless-manual-correction1.txt",
+      "bytes": 62187,
+      "sha256": "73c60260dc8b8d827b9e673eef3e830209e3875dbd10e5d950b4b894f9f03689"
+    },
+    {
+      "file": "report.md",
+      "bytes": 28149,
+      "sha256": "5e80f59a830d4a4f6c566fce00129a89d0fbc7687d81711c78707986849d74ac"
+    },
+    {
+      "file": "route-qa-summary.json",
+      "bytes": 170056,
+      "sha256": "ffe89094258ad3b3d7db06172bf5d44a76b2f549cbfade6e9425ec6a55d35754"
+    },
+    {
+      "file": "route-witness.txt",
+      "bytes": 5010,
+      "sha256": "a8fae15add481cb23e0111f7ca05b50b594b7df9860d495c6d889b5646a3e415"
+    }
+  ]
+}

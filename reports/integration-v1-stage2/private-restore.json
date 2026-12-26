@@ -1,0 +1,43 @@
+{
+  "commit": "cb36e2c9f1c1a29496ab97d307437a28b7dcab5d",
+  "initial_fresh_clone_stage1": "939f872733f87a89bc10e460a0d81055195c4c51",
+  "stage1_restored": "8333eb02aeab95c55341a25a3aecf03a760f24a7",
+  "reused_independent_remote_recovery_to_avoid_extra_disk": true,
+  "new_files_before_pull": 6,
+  "all_paths_verified": 194,
+  "all_bytes": 709569560,
+  "new_assets_verified": [
+    {
+      "path": "assets/nerpa_interior/rooms/cargo.glb",
+      "sha256": "05aaa517de7fdb3b92a0ca0c10b58feb5d9428a91357a2eb1101539b6f76ff12",
+      "bytes": 8502212
+    },
+    {
+      "path": "assets/nerpa_interior/rooms/cargo_N07_Alloy.png",
+      "sha256": "ebfd113ec4d4aa0873a97668adb36a39fec7063b5d183ea78ffb52415f5ac079",
+      "bytes": 1763052
+    },
+    {
+      "path": "assets/nerpa_interior/rooms/engine.glb",
+      "sha256": "6e215a2fbf98525a104ad9c85d8f57026e0fd283d413a1adb02f85f34d88ba29",
+      "bytes": 9986768
+    },
+    {
+      "path": "assets/nerpa_interior/rooms/engine_N07_Alloy.png",
+      "sha256": "ebfd113ec4d4aa0873a97668adb36a39fec7063b5d183ea78ffb52415f5ac079",
+      "bytes": 1763052
+    },
+    {
+      "path": "blender_src/rooms_stage3/cargo.blend",
+      "sha256": "e4d594228043bb0d4f508b2c7ba913eaf8ad1406fb749518a2bdf1c4061ba7cd",
+      "bytes": 3139099
+    },
+    {
+      "path": "blender_src/rooms_stage3/engine.blend",
+      "sha256": "6731000d7f75c396fa6e65525d7bebbcb7e13255263fe78c61380fa1dded5518",
+      "bytes": 3513762
+    }
+  ],
+  "new_unique_oids": 5,
+  "fsck": "OK"
+}

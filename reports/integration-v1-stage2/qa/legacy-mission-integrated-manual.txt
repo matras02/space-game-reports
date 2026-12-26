@@ -1,0 +1,45 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+[godot_ai game_helper] registered mcp capture (debugger active=false, logger=true)
+DOCKING_V12_READY scenario=close
+FIRST_STATION_MISSION_READY scenario=close
+INTEGRATED_STATION_MISSION_READY scenario=close shapes=272 dock_gate=1 kiosk=Bay14_stores
+[OK] loaded physical ship, passage and station from mission entry <null>
+[OK] real station ring junction, trunks and warehouse exist <null>
+[OK] close manual run starts unlatched in regular paired mission scenario { "state": "disconnected", "phase": "disconnected", "phase_text": "НЕТ СОЕДИНЕНИЯ", "mode": "manual", "mode_text": "РУЧНОЙ", "auto_step": "", "auto_step_text": "", "detected": false, "selected": false, "target_id": "", "target_name": "", "locked": false, "reason": "select_target", "reason_text": "Обнаружьте и выберите порт", "reason_active": false, "ready": false, "safe_stop": false, "clearance_blocker": "", "clearance_m": -1.0, "range_m": 6.99999904632568, "axial_m": 6.99999904632568, "closing_mps": 0.0, "axial_closing_mps": 0.0, "radial_closing_mps": 0.0, "speed_mps": 0.0, "lateral_m": 0.0, "lateral_xy_m": (0.0, 0.0), "angle_deg": 0.0, "roll_deg": 0.0, "angular_deg_s": 0.0, "angular_xy_deg": (0.0, 0.0), "roll_correction_deg": 0.0, "bearing_deg": (-60.2941, 0.366692), "target_behind": false, "airlock_state": "closed", "airlock_state_text": "ШЛЮЗ ЗАКРЫТ", "pressure_ratio": 0.0, "event_serial": 1, "event_code": "reset", "events": [{ "serial": 1, "code": "reset" }] }
+[OK] real 3D ray to monitor physical control POWER [{ "action": "POWER", "dist": 1.55771207809448 }, (1.474424, -0.317932), (32.0, 32.0), (32.0, 32.0), true]
+[OK] one monitor LMB, same active pilot view POWER ["POWER", 1]
+[OK] real 3D ray to monitor physical control CAPTURE [{ "action": "CAPTURE", "dist": 1.56061267852783 }, (1.4638, -0.27999), (32.0, 32.0), (32.0, 32.0), true]
+[OK] one monitor LMB, same active pilot view CAPTURE ["CAPTURE", 1]
+[OK] capture before target selection refused <null>
+[OK] real 3D ray to monitor physical control SCAN [{ "action": "SCAN", "dist": 1.55739939212799 }, (1.463193, -0.26011), (32.0, 32.0), (32.0, 32.0), true]
+[OK] one monitor LMB, same active pilot view SCAN ["SCAN", 1]
+[OK] manual actual station monitor detects actual target <null>
+[OK] real 3D ray to monitor physical control SELECT [{ "action": "SELECT", "dist": 1.53782880306244 }, (1.347498, -0.263499), (32.0, 32.0), (32.0, 32.0), true]
+[OK] one monitor LMB, same active pilot view SELECT ["SELECT", 1]
+[OK] manual actual station monitor selects active docking port <null>
+[OK] real 3D ray to monitor physical control FOLLOW [{ "action": "FOLLOW", "dist": 1.5577118396759 }, (1.10329, -0.317933), (32.0, 32.0), (32.0, 32.0), true]
+[OK] one monitor LMB, same active pilot view FOLLOW ["FOLLOW", 1]
+[OK] real 3D ray to monitor physical control CAPTURE [{ "action": "CAPTURE", "dist": 1.56061267852783 }, (1.4638, -0.27999), (32.0, 32.0), (32.0, 32.0), true]
+[OK] one monitor LMB, same active pilot view CAPTURE ["CAPTURE", 1]
+[OK] far capture refused after scan/select <null>
+[OK] real station main port native Q/E A/D ↑↓ align actual port orientation 0.0
+[OK] real station main port player axes correct horizontal and vertical offsets (0.0, 0.0)
+[OK] real station main port manual trim near throat { "state": "alignment", "phase": "alignment", "phase_text": "ВЫРАВНИВАНИЕ", "mode": "manual", "mode_text": "РУЧНОЙ", "auto_step": "", "auto_step_text": "", "detected": true, "selected": true, "target_id": "orbital-station-main-01", "target_name": "Орбитальная станция • порт 01", "locked": false, "reason": "distance", "reason_text": "За пределами дистанции захвата", "reason_active": false, "ready": false, "safe_stop": false, "clearance_blocker": "", "clearance_m": -1.0, "range_m": 1.36054134368896, "axial_m": 1.36054134368896, "closing_mps": 0.0, "axial_closing_mps": 0.0, "radial_closing_mps": 0.0, "speed_mps": 0.0, "lateral_m": 0.0, "lateral_xy_m": (0.0, 0.0), "angle_deg": 0.0, "roll_deg": 0.0, "angular_deg_s": 0.0, "angular_xy_deg": (0.0, 0.0), "roll_correction_deg": 0.0, "bearing_deg": (-50.94604, 0.466217), "target_behind": false, "airlock_state": "closed", "airlock_state_text": "ШЛЮЗ ЗАКРЫТ", "pressure_ratio": 0.0, "event_serial": 5, "event_code": "rejected", "events": [{ "serial": 1, "code": "reset" }, { "serial": 2, "code": "rejected" }, { "serial": 3, "code": "detected" }, { "serial": 4, "code": "selected" }, { "serial": 5, "code": "rejected" }] }
+[OK] manual requirements pass from real station main port [0.48956203460693, 0.14701092243195, 0.0, 0.0, 0.0]
+MISSION_STAGE manual-relative-ready approach kit=false at=(0.0, 0.0, 0.0)
+[OK] real 3D ray to monitor physical control CAPTURE [{ "action": "CAPTURE", "dist": 1.56061267852783 }, (1.4638, -0.27999), (32.0, 32.0), (32.0, 32.0), true]
+[OK] one monitor LMB, same active pilot view CAPTURE ["CAPTURE", 1]
+[OK] mechanical lock strictly manual actual full station ["locked", "", { "state": "locked", "phase": "locked", "phase_text": "ЗАМОК ЗАКРЫТ", "mode": "manual", "mode_text": "РУЧНОЙ", "auto_step": "", "auto_step_text": "", "detected": true, "selected": true, "target_id": "orbital-station-main-01", "target_name": "Орбитальная станция • порт 01", "locked": true, "reason": "", "reason_text": "", "reason_active": false, "ready": false, "safe_stop": false, "clearance_blocker": "", "clearance_m": -1.0, "range_m": 0.0, "axial_m": 0.0, "closing_mps": 0.0, "axial_closing_mps": 0.0, "radial_closing_mps": 0.0, "speed_mps": 0.0, "lateral_m": 0.0, "lateral_xy_m": (0.0, 0.0), "angle_deg": 0.0, "roll_deg": 0.0, "angular_deg_s": 0.0, "angular_xy_deg": (0.0, 0.0), "roll_correction_deg": 0.0, "bearing_deg": (-47.90744, 0.49602), "target_behind": false, "airlock_state": "closed", "airlock_state_text": "ШЛЮЗ ЗАКРЫТ", "pressure_ratio": 0.0, "event_serial": 7, "event_code": "locked", "events": [{ "serial": 1, "code": "reset" }, { "serial": 2, "code": "rejected" }, { "serial": 3, "code": "detected" }, { "serial": 4, "code": "selected" }, { "serial": 5, "code": "rejected" }, { "serial": 6, "code": "capture" }, { "serial": 7, "code": "locked" }] }]
+[OK] actual port-to-port seam matches strictly manual actual full station [0.0, 1.0]
+[OK] bounded mechanical capture, no active-flight teleport strictly manual actual full station [0.48221206665039, 0.0]
+[OK] locks prevent thrust and drift strictly manual actual full station <null>
+[OK] manual capture complete with no auto or item issuance { "state": "locked", "phase": "locked", "phase_text": "ЗАМОК ЗАКРЫТ", "mode": "manual", "mode_text": "РУЧНОЙ", "auto_step": "", "auto_step_text": "", "detected": true, "selected": true, "target_id": "orbital-station-main-01", "target_name": "Орбитальная станция • порт 01", "locked": true, "reason": "", "reason_text": "", "reason_active": false, "ready": false, "safe_stop": false, "clearance_blocker": "", "clearance_m": -1.0, "range_m": 0.0, "axial_m": 0.0, "closing_mps": 0.0, "axial_closing_mps": 0.0, "radial_closing_mps": 0.0, "speed_mps": 0.0, "lateral_m": 0.0, "lateral_xy_m": (0.0, 0.0), "angle_deg": 0.0, "roll_deg": 0.0, "angular_deg_s": 0.0, "angular_xy_deg": (0.0, 0.0), "roll_correction_deg": 0.0, "bearing_deg": (-47.90744, 0.49602), "target_behind": false, "airlock_state": "closed", "airlock_state_text": "ШЛЮЗ ЗАКРЫТ", "pressure_ratio": 0.0, "event_serial": 7, "event_code": "locked", "events": [{ "serial": 1, "code": "reset" }, { "serial": 2, "code": "rejected" }, { "serial": 3, "code": "detected" }, { "serial": 4, "code": "selected" }, { "serial": 5, "code": "rejected" }, { "serial": 6, "code": "capture" }, { "serial": 7, "code": "locked" }] }
+MISSION_STAGE manual-locked terminal kit=false at=(0.0, 0.0, 0.0)
+[OK] real 3D ray to monitor physical control UNDOCK [{ "action": "UNDOCK", "dist": 1.56061255931854 }, (1.113914, -0.27999), (32.0, 32.0), (32.0, 32.0), true]
+[OK] one monitor LMB, same active pilot view UNDOCK ["UNDOCK", 1]
+[OK] real manual release returns to flight <null>
+MISSION_STAGE manual-undocked approach kit=false at=(0.0, 0.0, 0.0)
+[OK] early direct equalize request explicitly rejected by seal interlock; no phase advance { &"first_lock_tick": 824, &"first_lock_ratio": 0.05112474437628, &"early_equalize_refused": true, &"early_reason": "Дождитесь обжатия стыка", &"early_phase": "SEALED", &"engaged_tick": 843, &"undocking_tick": 844, &"fully_stowed_tick": 860, &"release_tick": 887, &"release_ratio": 0.0 }
+[OK] actual seal compressed after mechanical lock and fully retracted before release [19, 27]
+INDEPENDENT_INTEGRATED_STATION 35/35 failures=[]

@@ -1,0 +1,7273 @@
+{
+  "entry": "res://scenes/integration_v1/integration.tscn",
+  "scenario": "long",
+  "manual_requested": false,
+  "any_auto_observed": true,
+  "engine": "4.7.2-stable (official)",
+  "headless": false,
+  "checks": 525,
+  "passed": 525,
+  "failures": [],
+  "motion": {
+    "camera_error_m": 0,
+    "capture_shift_m": 0.450819492340088,
+    "jump_residual_m": 0,
+    "max_floor_loss_ticks": 0,
+    "max_m_per_s": 2.76967383921146,
+    "max_m_per_tick": 0.0461612306535244,
+    "meters": 154.66219115071,
+    "same_body": true,
+    "ticks": 5584
+  },
+  "thermal": [
+    {
+      "active": false,
+      "dt": 0.5833333333333,
+      "end": 29.8538231507916,
+      "label": "fresh fitted pump stopped",
+      "pump": false,
+      "rate": -0.0882037015506733,
+      "start": 29.9052753100295,
+      "thrust": "(0.0, 0.0)"
+    },
+    {
+      "active": true,
+      "dt": 0.5833333333333,
+      "end": 29.2095715432878,
+      "label": "repaired running under normal integration",
+      "pump": true,
+      "rate": -0.564613833101544,
+      "start": 29.538929612597,
+      "thrust": "(0.0, 0.0)"
+    }
+  ],
+  "carried_case_envelope": {
+    "actual_model_pose_samples": [
+      {
+        "body": [
+          -10.9841775894165,
+          0.097794234752655,
+          3.58042645454407
+        ],
+        "case_pose": [
+          -11.3041772842407,
+          0.347794204950333,
+          4.20042657852173
+        ],
+        "local_pose": [
+          0.319999694824219,
+          -0.46000000834465,
+          -0.620000123977661
+        ],
+        "local_scale": [
+          1,
+          0.999999940395355,
+          1
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/WalkingView",
+        "room": "corridor",
+        "tick": 5203,
+        "visible": true
+      },
+      {
+        "body": [
+          -10.9841775894165,
+          0.097794234752655,
+          3.58042645454407
+        ],
+        "case_pose": [
+          -11.3041772842407,
+          0.347794204950333,
+          4.20042657852173
+        ],
+        "local_pose": [
+          0.319999694824219,
+          -0.46000000834465,
+          -0.620000123977661
+        ],
+        "local_scale": [
+          1,
+          0.999999940395355,
+          1
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/WalkingView",
+        "room": "corridor",
+        "tick": 5233,
+        "visible": true
+      },
+      {
+        "body": [
+          -10.9841775894165,
+          0.097794234752655,
+          3.58042645454407
+        ],
+        "case_pose": [
+          -11.3041772842407,
+          0.347794204950333,
+          4.20042657852173
+        ],
+        "local_pose": [
+          0.319999694824219,
+          -0.46000000834465,
+          -0.620000123977661
+        ],
+        "local_scale": [
+          1,
+          0.999999940395355,
+          1
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/WalkingView",
+        "room": "corridor",
+        "tick": 5263,
+        "visible": true
+      },
+      {
+        "body": [
+          -10.9841775894165,
+          0.097794234752655,
+          3.58042645454407
+        ],
+        "case_pose": [
+          -11.3041772842407,
+          0.347794204950333,
+          4.20042657852173
+        ],
+        "local_pose": [
+          0.319999694824219,
+          -0.46000000834465,
+          -0.620000123977661
+        ],
+        "local_scale": [
+          1,
+          0.999999940395355,
+          1
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/WalkingView",
+        "room": "corridor",
+        "tick": 5293,
+        "visible": true
+      },
+      {
+        "body": [
+          -10.9841775894165,
+          0.097794234752655,
+          3.58042645454407
+        ],
+        "case_pose": [
+          -11.3041772842407,
+          0.347794204950333,
+          4.20042657852173
+        ],
+        "local_pose": [
+          0.319999694824219,
+          -0.46000000834465,
+          -0.620000123977661
+        ],
+        "local_scale": [
+          1,
+          0.999999940395355,
+          1
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/WalkingView",
+        "room": "corridor",
+        "tick": 5323,
+        "visible": true
+      },
+      {
+        "body": [
+          -10.9841775894165,
+          0.097794234752655,
+          3.58042645454407
+        ],
+        "case_pose": [
+          -11.3041772842407,
+          0.347794204950333,
+          4.20042657852173
+        ],
+        "local_pose": [
+          0.319999694824219,
+          -0.46000000834465,
+          -0.620000123977661
+        ],
+        "local_scale": [
+          1,
+          0.999999940395355,
+          1
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/WalkingView",
+        "room": "corridor",
+        "tick": 5353,
+        "visible": true
+      },
+      {
+        "body": [
+          -10.9857187271118,
+          0.0978403091430664,
+          3.49210643768311
+        ],
+        "case_pose": [
+          -10.676079750061,
+          0.311490327119827,
+          2.89531469345093
+        ],
+        "local_pose": [
+          0.319999694824219,
+          -0.46000000834465,
+          -0.619999885559082
+        ],
+        "local_scale": [
+          1,
+          1,
+          1
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/WalkingView",
+        "room": "corridor",
+        "tick": 5383,
+        "visible": true
+      },
+      {
+        "body": [
+          -11.0083160400391,
+          -0.172641828656197,
+          2.19607591629028
+        ],
+        "case_pose": [
+          -10.6986770629883,
+          0.0410082042217255,
+          1.59928417205811
+        ],
+        "local_pose": [
+          0.319999694824219,
+          -0.460000097751617,
+          -0.620000004768372
+        ],
+        "local_scale": [
+          1,
+          1,
+          1
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/WalkingView",
+        "room": "corridor",
+        "tick": 5413,
+        "visible": true
+      },
+      {
+        "body": [
+          -11.0094728469849,
+          -0.262665599584579,
+          1.23529732227325
+        ],
+        "case_pose": [
+          -10.689733505249,
+          -0.0490155518054962,
+          0.643855154514313
+        ],
+        "local_pose": [
+          0.320000648498535,
+          -0.459999948740005,
+          -0.620000004768372
+        ],
+        "local_scale": [
+          0.999999940395355,
+          0.999999821186066,
+          0.999999940395355
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/WalkingView",
+        "room": "corridor",
+        "tick": 5443,
+        "visible": true
+      },
+      {
+        "body": [
+          -11.0099754333496,
+          -0.260164588689804,
+          0.0873042866587639
+        ],
+        "case_pose": [
+          -10.6902360916138,
+          -0.0465145409107208,
+          -0.504137873649597
+        ],
+        "local_pose": [
+          0.319999694824219,
+          -0.459999948740005,
+          -0.620000064373016
+        ],
+        "local_scale": [
+          0.999999940395355,
+          0.999999821186066,
+          0.999999940395355
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/WalkingView",
+        "room": "corridor",
+        "tick": 5473,
+        "visible": true
+      },
+      {
+        "body": [
+          -11.0099754333496,
+          -0.261256277561188,
+          -0.266029089689255
+        ],
+        "case_pose": [
+          -11.3299751281738,
+          -0.0112563073635101,
+          0.353970944881439
+        ],
+        "local_pose": [
+          0.319999694824219,
+          -0.46000000834465,
+          -0.620000004768372
+        ],
+        "local_scale": [
+          1,
+          0.999999940395355,
+          1
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/WalkingView",
+        "room": "corridor",
+        "tick": 5503,
+        "visible": true
+      },
+      {
+        "body": [
+          -9.77407836914063,
+          -0.260185867547989,
+          -0.222500964999199
+        ],
+        "case_pose": [
+          -9.19440746307373,
+          -0.0465358197689056,
+          0.118113368749619
+        ],
+        "local_pose": [
+          0.320000022649765,
+          -0.460000038146973,
+          -0.619998931884766
+        ],
+        "local_scale": [
+          1,
+          1,
+          1
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/WalkingView",
+        "room": "corridor",
+        "tick": 5533,
+        "visible": true
+      },
+      {
+        "body": [
+          -8.44989967346191,
+          -0.260200321674347,
+          -0.175863593816757
+        ],
+        "case_pose": [
+          -7.87022876739502,
+          -0.0465502738952637,
+          0.164750754833221
+        ],
+        "local_pose": [
+          0.319999992847443,
+          -0.46000000834465,
+          -0.619999408721924
+        ],
+        "local_scale": [
+          1,
+          1,
+          1
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/WalkingView",
+        "room": "corridor",
+        "tick": 5563,
+        "visible": true
+      },
+      {
+        "body": [
+          -7.12573480606079,
+          -0.26017352938652,
+          -0.129336997866631
+        ],
+        "case_pose": [
+          -6.54606342315674,
+          -0.0465234816074371,
+          0.211277350783348
+        ],
+        "local_pose": [
+          0.319999992847443,
+          -0.46000000834465,
+          -0.619999885559082
+        ],
+        "local_scale": [
+          1,
+          1,
+          1
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/WalkingView",
+        "room": "corridor",
+        "tick": 5593,
+        "visible": true
+      },
+      {
+        "body": [
+          -5.93397188186646,
+          -0.260204941034317,
+          -0.0873633399605751
+        ],
+        "case_pose": [
+          -5.3543004989624,
+          -0.0465548932552338,
+          0.253250986337662
+        ],
+        "local_pose": [
+          0.31999996304512,
+          -0.46000000834465,
+          -0.619999408721924
+        ],
+        "local_scale": [
+          1,
+          1,
+          1
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/WalkingView",
+        "room": "corridor",
+        "tick": 5623,
+        "visible": true
+      },
+      {
+        "body": [
+          -4.65314149856567,
+          -0.260226666927338,
+          -0.083913765847683
+        ],
+        "case_pose": [
+          -4.06270456314087,
+          -0.0465766489505768,
+          0.237677544355392
+        ],
+        "local_pose": [
+          0.31999996304512,
+          -0.460000038146973,
+          -0.619999885559082
+        ],
+        "local_scale": [
+          1,
+          0.99999988079071,
+          1
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/WalkingView",
+        "room": "corridor",
+        "tick": 5653,
+        "visible": true
+      },
+      {
+        "body": [
+          -3.32814621925354,
+          -0.260234117507935,
+          -0.0803452357649803
+        ],
+        "case_pose": [
+          -2.73770928382874,
+          -0.0465840995311737,
+          0.241246074438095
+        ],
+        "local_pose": [
+          0.31999996304512,
+          -0.459999978542328,
+          -0.619999885559082
+        ],
+        "local_scale": [
+          1,
+          0.99999988079071,
+          1
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/WalkingView",
+        "room": "corridor",
+        "tick": 5683,
+        "visible": true
+      },
+      {
+        "body": [
+          -2.75397968292236,
+          -0.260171443223953,
+          -0.0800615549087524
+        ],
+        "case_pose": [
+          -2.16270899772644,
+          -0.04652139544487,
+          0.239994153380394
+        ],
+        "local_pose": [
+          0.319999992847443,
+          -0.459999978542328,
+          -0.619999885559082
+        ],
+        "local_scale": [
+          1,
+          0.99999988079071,
+          1
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/WalkingView",
+        "room": "corridor",
+        "tick": 5713,
+        "visible": true
+      },
+      {
+        "body": [
+          -1.87085521221161,
+          -0.259177535772324,
+          -0.0800024718046188
+        ],
+        "case_pose": [
+          -1.27955555915833,
+          -0.0455274879932404,
+          0.239999800920486
+        ],
+        "local_pose": [
+          0.319999992847443,
+          -0.459999978542328,
+          -0.620000004768372
+        ],
+        "local_scale": [
+          1,
+          0.99999988079071,
+          1
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/WalkingView",
+        "room": "cargo",
+        "tick": 5743,
+        "visible": true
+      },
+      {
+        "body": [
+          -0.722521960735321,
+          -0.259171962738037,
+          -0.0800004377961159
+        ],
+        "case_pose": [
+          -0.131221070885658,
+          -0.0455219149589539,
+          0.239999577403069
+        ],
+        "local_pose": [
+          0.319999992847443,
+          -0.46000000834465,
+          -0.620000004768372
+        ],
+        "local_scale": [
+          1,
+          0.99999988079071,
+          1
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/WalkingView",
+        "room": "cargo",
+        "tick": 5773,
+        "visible": true
+      },
+      {
+        "body": [
+          0.602478086948395,
+          -0.259168773889542,
+          -0.0800004377961159
+        ],
+        "case_pose": [
+          1.19377899169922,
+          -0.0455187261104584,
+          0.239999577403069
+        ],
+        "local_pose": [
+          0.319999992847443,
+          -0.46000000834465,
+          -0.620000064373016
+        ],
+        "local_scale": [
+          1,
+          0.99999988079071,
+          1
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/WalkingView",
+        "room": "cargo",
+        "tick": 5803,
+        "visible": true
+      },
+      {
+        "body": [
+          1.92747783660889,
+          -0.259165793657303,
+          -0.0800004377961159
+        ],
+        "case_pose": [
+          2.51877880096436,
+          -0.0455157458782196,
+          0.239999577403069
+        ],
+        "local_pose": [
+          0.319999992847443,
+          -0.46000000834465,
+          -0.620000243186951
+        ],
+        "local_scale": [
+          1,
+          0.99999988079071,
+          1
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/WalkingView",
+        "room": "cargo",
+        "tick": 5833,
+        "visible": true
+      },
+      {
+        "body": [
+          3.07581090927124,
+          -0.259175628423691,
+          -0.0800004377961159
+        ],
+        "case_pose": [
+          3.66711187362671,
+          -0.0455255806446075,
+          0.23999959230423
+        ],
+        "local_pose": [
+          0.319999992847443,
+          -0.459999978542328,
+          -0.620000123977661
+        ],
+        "local_scale": [
+          1,
+          0.99999988079071,
+          1
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/WalkingView",
+        "room": "cargo",
+        "tick": 5863,
+        "visible": true
+      },
+      {
+        "body": [
+          4.40080833435059,
+          -0.259168773889542,
+          -0.080000214278698
+        ],
+        "case_pose": [
+          4.99210929870605,
+          -0.0455187261104584,
+          0.239999875426292
+        ],
+        "local_pose": [
+          0.319999992847443,
+          -0.46000000834465,
+          -0.62000036239624
+        ],
+        "local_scale": [
+          1,
+          0.99999988079071,
+          1
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/WalkingView",
+        "room": "cargo",
+        "tick": 5893,
+        "visible": true
+      },
+      {
+        "body": [
+          5.72580671310425,
+          -0.259171575307846,
+          -0.0799999907612801
+        ],
+        "case_pose": [
+          6.31710767745972,
+          -0.0455215275287628,
+          0.240000113844872
+        ],
+        "local_pose": [
+          0.319999992847443,
+          -0.459999978542328,
+          -0.619999885559082
+        ],
+        "local_scale": [
+          1,
+          0.99999988079071,
+          1
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/WalkingView",
+        "room": "cargo",
+        "tick": 5923,
+        "visible": true
+      },
+      {
+        "body": [
+          7.05080795288086,
+          -0.259174823760986,
+          -0.0799997672438622
+        ],
+        "case_pose": [
+          7.64210891723633,
+          -0.0455247759819031,
+          0.240000337362289
+        ],
+        "local_pose": [
+          0.319999992847443,
+          -0.459999978542328,
+          -0.62000036239624
+        ],
+        "local_scale": [
+          1,
+          0.99999988079071,
+          1
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/WalkingView",
+        "room": "cargo",
+        "tick": 5953,
+        "visible": true
+      },
+      {
+        "body": [
+          7.44830703735352,
+          -0.259168416261673,
+          -0.0799998417496681
+        ],
+        "case_pose": [
+          8.03960800170898,
+          -0.0455183684825897,
+          0.240000113844872
+        ],
+        "local_pose": [
+          0.319999992847443,
+          -0.460000038146973,
+          -0.619999885559082
+        ],
+        "local_scale": [
+          1,
+          0.99999988079071,
+          1
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/WalkingView",
+        "room": "cargo",
+        "tick": 5983,
+        "visible": true
+      },
+      {
+        "body": [
+          8.33164405822754,
+          -0.259179025888443,
+          -0.0799998864531517
+        ],
+        "case_pose": [
+          8.9128999710083,
+          -0.0572549998760223,
+          0.240000128746033
+        ],
+        "local_pose": [
+          0.319999992847443,
+          -0.459999978542328,
+          -0.619998931884766
+        ],
+        "local_scale": [
+          0.999999940395355,
+          0.999999821186066,
+          0.99999988079071
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/WalkingView",
+        "room": "cargo",
+        "tick": 6013,
+        "visible": true
+      },
+      {
+        "body": [
+          9.47999286651611,
+          -0.259177416563034,
+          -0.0799993202090263
+        ],
+        "case_pose": [
+          10.0712938308716,
+          -0.0455273687839508,
+          0.239999771118164
+        ],
+        "local_pose": [
+          0.319999992847443,
+          -0.459999918937683,
+          -0.620000839233398
+        ],
+        "local_scale": [
+          1,
+          0.99999988079071,
+          1
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/WalkingView",
+        "room": "engineering",
+        "tick": 6043,
+        "visible": true
+      },
+      {
+        "body": [
+          9.74072074890137,
+          -0.259183913469315,
+          -0.818270802497864
+        ],
+        "case_pose": [
+          9.94765377044678,
+          -0.0455338656902313,
+          -1.45797026157379
+        ],
+        "local_pose": [
+          0.319998741149902,
+          -0.459999978542328,
+          -0.620000183582306
+        ],
+        "local_scale": [
+          1,
+          0.99999988079071,
+          1
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/WalkingView",
+        "room": "engineering",
+        "tick": 6073,
+        "visible": true
+      }
+    ],
+    "adjusted_ticks": 5,
+    "checked": true,
+    "contact_samples": [],
+    "contacts": 0,
+    "gameplay_reported_unresolved_carry_updates": 0,
+    "hidden_ticks": 0,
+    "parent_errors": 0,
+    "physics_samples": 912,
+    "scaled_ticks": 0
+  },
+  "repair_models": [
+    {
+      "carry_no_clear_updates": 0,
+      "carry_pose_adjusted": false,
+      "carry_pose_clear": true,
+      "case": {
+        "id": 180287968906,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@842",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": false,
+        "visible_meshes": 0,
+        "world": [
+          0,
+          0,
+          0
+        ]
+      },
+      "cover": {
+        "id": 182099908138,
+        "local": [
+          -0.0689999982714653,
+          -0.00600000005215406,
+          0.0320000015199184
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/N07_engine/KH2_Mount/N07_CoolingStation",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 1,
+        "world": [
+          -8.85503768920898,
+          1.13391292095184,
+          5.35953807830811
+        ]
+      },
+      "effective_cooling": false,
+      "engine": true,
+      "fresh_piece": {
+        "id": 181110053026,
+        "local": [
+          -0.104999996721745,
+          0.096000000834465,
+          -0.00700000021606684
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@842/IssuedRK042",
+        "rotation": [
+          -1.57079637050629,
+          0,
+          0
+        ],
+        "visible": false,
+        "visible_meshes": 0,
+        "world": [
+          -0.104999996721745,
+          0.096000000834465,
+          -0.00700000021606684
+        ]
+      },
+      "heat": 54.9148564826181,
+      "lid": {
+        "id": 180539627659,
+        "local": [
+          0,
+          0.138000011444092,
+          -0.151000007987022
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@842/IssuedRK042/N07_RepairCase",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": false,
+        "visible_meshes": 0,
+        "world": [
+          0,
+          0.138000011444092,
+          -0.151000007987022
+        ]
+      },
+      "new_socket": {
+        "id": 169231783509,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/N07_engine/KH2_Mount/N07_CoolingStation/N07_CoolingStation/Insert_Cartridge",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": false,
+        "visible_meshes": 0,
+        "world": [
+          -8.91615676879883,
+          1.13974630832672,
+          5.39925098419189
+        ]
+      },
+      "old_socket": {
+        "id": 168241927817,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/N07_engine/KH2_Mount/N07_CoolingStation/N07_CoolingStation/Insert_Cartridge",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 1,
+        "world": [
+          -8.91615676879883,
+          1.13974630832672,
+          5.39925098419189
+        ]
+      },
+      "panel": {
+        "id": 166950082104,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/N07_engine/KH2_Mount",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 8,
+        "world": [
+          -8.91355895996094,
+          1.14485359191895,
+          5.40725135803223
+        ]
+      },
+      "pump": true,
+      "spent_piece": {
+        "id": 181143607460,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@842/IssuedRK042",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": false,
+        "visible_meshes": 0,
+        "world": [
+          0,
+          0,
+          0
+        ]
+      },
+      "tag": "01-seat",
+      "thrust": "(0.0, 0.0)"
+    },
+    {
+      "carry_no_clear_updates": 0,
+      "carry_pose_adjusted": false,
+      "carry_pose_clear": true,
+      "case": {
+        "id": 180287968906,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@842",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": false,
+        "visible_meshes": 0,
+        "world": [
+          0,
+          0,
+          0
+        ]
+      },
+      "cover": {
+        "id": 182099908138,
+        "local": [
+          -0.0689999982714653,
+          -0.00600000005215406,
+          0.0320000015199184
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/N07_engine/KH2_Mount/N07_CoolingStation",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 1,
+        "world": [
+          -9.95279121398926,
+          0.236723482608795,
+          3.05090594291687
+        ]
+      },
+      "effective_cooling": false,
+      "engine": true,
+      "fresh_piece": {
+        "id": 181110053026,
+        "local": [
+          -0.104999996721745,
+          0.096000000834465,
+          -0.00700000021606684
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@842/IssuedRK042",
+        "rotation": [
+          -1.57079637050629,
+          0,
+          0
+        ],
+        "visible": false,
+        "visible_meshes": 0,
+        "world": [
+          -0.104999996721745,
+          0.096000000834465,
+          -0.00700000021606684
+        ]
+      },
+      "heat": 46.8985328876416,
+      "lid": {
+        "id": 180539627659,
+        "local": [
+          0,
+          0.138000011444092,
+          -0.151000007987022
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@842/IssuedRK042/N07_RepairCase",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": false,
+        "visible_meshes": 0,
+        "world": [
+          0,
+          0.138000011444092,
+          -0.151000007987022
+        ]
+      },
+      "new_socket": {
+        "id": 169231783509,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/N07_engine/KH2_Mount/N07_CoolingStation/N07_CoolingStation/Insert_Cartridge",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": false,
+        "visible_meshes": 0,
+        "world": [
+          -10.0218935012817,
+          0.236594215035439,
+          3.07480978965759
+        ]
+      },
+      "old_socket": {
+        "id": 168241927817,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/N07_engine/KH2_Mount/N07_CoolingStation/N07_CoolingStation/Insert_Cartridge",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 1,
+        "world": [
+          -10.0218935012817,
+          0.236594215035439,
+          3.07480978965759
+        ]
+      },
+      "panel": {
+        "id": 166950082104,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/N07_engine/KH2_Mount",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 8,
+        "world": [
+          -10.0219421386719,
+          0.242607235908508,
+          3.08259963989258
+        ]
+      },
+      "pump": true,
+      "spent_piece": {
+        "id": 181143607460,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@842/IssuedRK042",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": false,
+        "visible_meshes": 0,
+        "world": [
+          0,
+          0,
+          0
+        ]
+      },
+      "tag": "02-auto-approach",
+      "thrust": "(0.007625, 0.007625)"
+    },
+    {
+      "carry_no_clear_updates": 0,
+      "carry_pose_adjusted": false,
+      "carry_pose_clear": true,
+      "case": {
+        "id": 180287968906,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@842",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": false,
+        "visible_meshes": 0,
+        "world": [
+          0,
+          0,
+          0
+        ]
+      },
+      "cover": {
+        "id": 182099908138,
+        "local": [
+          -0.0689999982714653,
+          -0.00600000005215406,
+          0.0320000015199184
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/N07_engine/KH2_Mount/N07_CoolingStation",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 1,
+        "world": [
+          -9.93900012969971,
+          0.255999982357025,
+          3.09400081634521
+        ]
+      },
+      "effective_cooling": false,
+      "engine": true,
+      "fresh_piece": {
+        "id": 181110053026,
+        "local": [
+          -0.104999996721745,
+          0.096000000834465,
+          -0.00700000021606684
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@842/IssuedRK042",
+        "rotation": [
+          -1.57079637050629,
+          0,
+          0
+        ],
+        "visible": false,
+        "visible_meshes": 0,
+        "world": [
+          -0.104999996721745,
+          0.096000000834465,
+          -0.00700000021606684
+        ]
+      },
+      "heat": 42.9015041254677,
+      "lid": {
+        "id": 180539627659,
+        "local": [
+          0,
+          0.138000011444092,
+          -0.151000007987022
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@842/IssuedRK042/N07_RepairCase",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": false,
+        "visible_meshes": 0,
+        "world": [
+          0,
+          0.138000011444092,
+          -0.151000007987022
+        ]
+      },
+      "new_socket": {
+        "id": 169231783509,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/N07_engine/KH2_Mount/N07_CoolingStation/N07_CoolingStation/Insert_Cartridge",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": false,
+        "visible_meshes": 0,
+        "world": [
+          -10.0080003738403,
+          0.255999982357025,
+          3.11820077896118
+        ]
+      },
+      "old_socket": {
+        "id": 168241927817,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/N07_engine/KH2_Mount/N07_CoolingStation/N07_CoolingStation/Insert_Cartridge",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 1,
+        "world": [
+          -10.0080003738403,
+          0.255999982357025,
+          3.11820077896118
+        ]
+      },
+      "panel": {
+        "id": 166950082104,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/N07_engine/KH2_Mount",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 8,
+        "world": [
+          -10.0080003738403,
+          0.261999994516373,
+          3.12600088119507
+        ]
+      },
+      "pump": true,
+      "spent_piece": {
+        "id": 181143607460,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@842/IssuedRK042",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": false,
+        "visible_meshes": 0,
+        "world": [
+          0,
+          0,
+          0
+        ]
+      },
+      "tag": "03-docked",
+      "thrust": "(0.0, 0.0)"
+    },
+    {
+      "carry_no_clear_updates": 0,
+      "carry_pose_adjusted": false,
+      "carry_pose_clear": true,
+      "case": {
+        "id": 180287968906,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@842",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": false,
+        "visible_meshes": 0,
+        "world": [
+          0,
+          0,
+          0
+        ]
+      },
+      "cover": {
+        "id": 182099908138,
+        "local": [
+          -0.0689999982714653,
+          -0.00600000005215406,
+          0.0320000015199184
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/N07_engine/KH2_Mount/N07_CoolingStation",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 1,
+        "world": [
+          -9.93900012969971,
+          0.255999982357025,
+          3.09400081634521
+        ]
+      },
+      "effective_cooling": false,
+      "engine": false,
+      "fresh_piece": {
+        "id": 181110053026,
+        "local": [
+          -0.104999996721745,
+          0.096000000834465,
+          -0.00700000021606684
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@842/IssuedRK042",
+        "rotation": [
+          -1.57079637050629,
+          0,
+          0
+        ],
+        "visible": false,
+        "visible_meshes": 0,
+        "world": [
+          -0.104999996721745,
+          0.096000000834465,
+          -0.00700000021606684
+        ]
+      },
+      "heat": 41.4481129184261,
+      "lid": {
+        "id": 180539627659,
+        "local": [
+          0,
+          0.138000011444092,
+          -0.151000007987022
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@842/IssuedRK042/N07_RepairCase",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": false,
+        "visible_meshes": 0,
+        "world": [
+          0,
+          0.138000011444092,
+          -0.151000007987022
+        ]
+      },
+      "new_socket": {
+        "id": 169231783509,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/N07_engine/KH2_Mount/N07_CoolingStation/N07_CoolingStation/Insert_Cartridge",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": false,
+        "visible_meshes": 0,
+        "world": [
+          -10.0080003738403,
+          0.255999982357025,
+          3.11820077896118
+        ]
+      },
+      "old_socket": {
+        "id": 168241927817,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/N07_engine/KH2_Mount/N07_CoolingStation/N07_CoolingStation/Insert_Cartridge",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 1,
+        "world": [
+          -10.0080003738403,
+          0.255999982357025,
+          3.11820077896118
+        ]
+      },
+      "panel": {
+        "id": 166950082104,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/N07_engine/KH2_Mount",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 8,
+        "world": [
+          -10.0080003738403,
+          0.261999994516373,
+          3.12600088119507
+        ]
+      },
+      "pump": true,
+      "spent_piece": {
+        "id": 181143607460,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@842/IssuedRK042",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": false,
+        "visible_meshes": 0,
+        "world": [
+          0,
+          0,
+          0
+        ]
+      },
+      "tag": "04-corridor",
+      "thrust": "(0.0, 0.0)"
+    },
+    {
+      "carry_no_clear_updates": 0,
+      "carry_pose_adjusted": false,
+      "carry_pose_clear": true,
+      "case": {
+        "id": 180287968906,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@842",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": false,
+        "visible_meshes": 0,
+        "world": [
+          0,
+          0,
+          0
+        ]
+      },
+      "cover": {
+        "id": 182099908138,
+        "local": [
+          -0.0689999982714653,
+          -0.00600000005215406,
+          0.0320000015199184
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/N07_engine/KH2_Mount/N07_CoolingStation",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 1,
+        "world": [
+          -9.93900012969971,
+          0.255999982357025,
+          3.09400081634521
+        ]
+      },
+      "effective_cooling": false,
+      "engine": false,
+      "fresh_piece": {
+        "id": 181110053026,
+        "local": [
+          -0.104999996721745,
+          0.096000000834465,
+          -0.00700000021606684
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@842/IssuedRK042",
+        "rotation": [
+          -1.57079637050629,
+          0,
+          0
+        ],
+        "visible": false,
+        "visible_meshes": 0,
+        "world": [
+          -0.104999996721745,
+          0.096000000834465,
+          -0.00700000021606684
+        ]
+      },
+      "heat": 39.8507924923345,
+      "lid": {
+        "id": 180539627659,
+        "local": [
+          0,
+          0.138000011444092,
+          -0.151000007987022
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@842/IssuedRK042/N07_RepairCase",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": false,
+        "visible_meshes": 0,
+        "world": [
+          0,
+          0.138000011444092,
+          -0.151000007987022
+        ]
+      },
+      "new_socket": {
+        "id": 169231783509,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/N07_engine/KH2_Mount/N07_CoolingStation/N07_CoolingStation/Insert_Cartridge",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": false,
+        "visible_meshes": 0,
+        "world": [
+          -10.0080003738403,
+          0.255999982357025,
+          3.11820077896118
+        ]
+      },
+      "old_socket": {
+        "id": 168241927817,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/N07_engine/KH2_Mount/N07_CoolingStation/N07_CoolingStation/Insert_Cartridge",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 1,
+        "world": [
+          -10.0080003738403,
+          0.255999982357025,
+          3.11820077896118
+        ]
+      },
+      "panel": {
+        "id": 166950082104,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/N07_engine/KH2_Mount",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 8,
+        "world": [
+          -10.0080003738403,
+          0.261999994516373,
+          3.12600088119507
+        ]
+      },
+      "pump": true,
+      "spent_piece": {
+        "id": 181143607460,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@842/IssuedRK042",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": false,
+        "visible_meshes": 0,
+        "world": [
+          0,
+          0,
+          0
+        ]
+      },
+      "tag": "05-airlock",
+      "thrust": "(0.0, 0.0)"
+    },
+    {
+      "carry_no_clear_updates": 0,
+      "carry_pose_adjusted": false,
+      "carry_pose_clear": true,
+      "case": {
+        "id": 180287968906,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@842",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": false,
+        "visible_meshes": 0,
+        "world": [
+          0,
+          0,
+          0
+        ]
+      },
+      "cover": {
+        "id": 182099908138,
+        "local": [
+          -0.0689999982714653,
+          -0.00600000005215406,
+          0.0320000015199184
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/N07_engine/KH2_Mount/N07_CoolingStation",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 1,
+        "world": [
+          -9.93900012969971,
+          0.255999982357025,
+          3.09400081634521
+        ]
+      },
+      "effective_cooling": false,
+      "engine": false,
+      "fresh_piece": {
+        "id": 181110053026,
+        "local": [
+          -0.104999996721745,
+          0.096000000834465,
+          -0.00700000021606684
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@842/IssuedRK042",
+        "rotation": [
+          -1.57079637050629,
+          0,
+          0
+        ],
+        "visible": false,
+        "visible_meshes": 0,
+        "world": [
+          -0.104999996721745,
+          0.096000000834465,
+          -0.00700000021606684
+        ]
+      },
+      "heat": 38.6027409424893,
+      "lid": {
+        "id": 180539627659,
+        "local": [
+          0,
+          0.138000011444092,
+          -0.151000007987022
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@842/IssuedRK042/N07_RepairCase",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": false,
+        "visible_meshes": 0,
+        "world": [
+          0,
+          0.138000011444092,
+          -0.151000007987022
+        ]
+      },
+      "new_socket": {
+        "id": 169231783509,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/N07_engine/KH2_Mount/N07_CoolingStation/N07_CoolingStation/Insert_Cartridge",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": false,
+        "visible_meshes": 0,
+        "world": [
+          -10.0080003738403,
+          0.255999982357025,
+          3.11820077896118
+        ]
+      },
+      "old_socket": {
+        "id": 168241927817,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/N07_engine/KH2_Mount/N07_CoolingStation/N07_CoolingStation/Insert_Cartridge",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 1,
+        "world": [
+          -10.0080003738403,
+          0.255999982357025,
+          3.11820077896118
+        ]
+      },
+      "panel": {
+        "id": 166950082104,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/N07_engine/KH2_Mount",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 8,
+        "world": [
+          -10.0080003738403,
+          0.261999994516373,
+          3.12600088119507
+        ]
+      },
+      "pump": true,
+      "spent_piece": {
+        "id": 181143607460,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@842/IssuedRK042",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": false,
+        "visible_meshes": 0,
+        "world": [
+          0,
+          0,
+          0
+        ]
+      },
+      "tag": "06-passage",
+      "thrust": "(0.0, 0.0)"
+    },
+    {
+      "carry_no_clear_updates": 0,
+      "carry_pose_adjusted": false,
+      "carry_pose_clear": true,
+      "case": {
+        "id": 180287968906,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@842",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": false,
+        "visible_meshes": 0,
+        "world": [
+          0,
+          0,
+          0
+        ]
+      },
+      "cover": {
+        "id": 182099908138,
+        "local": [
+          -0.0689999982714653,
+          -0.00600000005215406,
+          0.0320000015199184
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/N07_engine/KH2_Mount/N07_CoolingStation",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 1,
+        "world": [
+          -9.93900012969971,
+          0.255999982357025,
+          3.09400081634521
+        ]
+      },
+      "effective_cooling": false,
+      "engine": false,
+      "fresh_piece": {
+        "id": 181110053026,
+        "local": [
+          -0.104999996721745,
+          0.096000000834465,
+          -0.00700000021606684
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@842/IssuedRK042",
+        "rotation": [
+          -1.57079637050629,
+          0,
+          0
+        ],
+        "visible": false,
+        "visible_meshes": 0,
+        "world": [
+          -0.104999996721745,
+          0.096000000834465,
+          -0.00700000021606684
+        ]
+      },
+      "heat": 38.2849494417592,
+      "lid": {
+        "id": 180539627659,
+        "local": [
+          0,
+          0.138000011444092,
+          -0.151000007987022
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@842/IssuedRK042/N07_RepairCase",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": false,
+        "visible_meshes": 0,
+        "world": [
+          0,
+          0.138000011444092,
+          -0.151000007987022
+        ]
+      },
+      "new_socket": {
+        "id": 169231783509,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/N07_engine/KH2_Mount/N07_CoolingStation/N07_CoolingStation/Insert_Cartridge",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": false,
+        "visible_meshes": 0,
+        "world": [
+          -10.0080003738403,
+          0.255999982357025,
+          3.11820077896118
+        ]
+      },
+      "old_socket": {
+        "id": 168241927817,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/N07_engine/KH2_Mount/N07_CoolingStation/N07_CoolingStation/Insert_Cartridge",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 1,
+        "world": [
+          -10.0080003738403,
+          0.255999982357025,
+          3.11820077896118
+        ]
+      },
+      "panel": {
+        "id": 166950082104,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/N07_engine/KH2_Mount",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 8,
+        "world": [
+          -10.0080003738403,
+          0.261999994516373,
+          3.12600088119507
+        ]
+      },
+      "pump": true,
+      "spent_piece": {
+        "id": 181143607460,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@842/IssuedRK042",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": false,
+        "visible_meshes": 0,
+        "world": [
+          0,
+          0,
+          0
+        ]
+      },
+      "tag": "07-gallery",
+      "thrust": "(0.0, 0.0)"
+    },
+    {
+      "carry_no_clear_updates": 0,
+      "carry_pose_adjusted": false,
+      "carry_pose_clear": true,
+      "case": {
+        "id": 180287968906,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@842",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": false,
+        "visible_meshes": 0,
+        "world": [
+          0,
+          0,
+          0
+        ]
+      },
+      "cover": {
+        "id": 182099908138,
+        "local": [
+          -0.0689999982714653,
+          -0.00600000005215406,
+          0.0320000015199184
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/N07_engine/KH2_Mount/N07_CoolingStation",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 1,
+        "world": [
+          -9.93900012969971,
+          0.255999982357025,
+          3.09400081634521
+        ]
+      },
+      "effective_cooling": false,
+      "engine": false,
+      "fresh_piece": {
+        "id": 181110053026,
+        "local": [
+          -0.104999996721745,
+          0.096000000834465,
+          -0.00700000021606684
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@842/IssuedRK042",
+        "rotation": [
+          -1.57079637050629,
+          0,
+          0
+        ],
+        "visible": false,
+        "visible_meshes": 0,
+        "world": [
+          -0.104999996721745,
+          0.096000000834465,
+          -0.00700000021606684
+        ]
+      },
+      "heat": 36.2918656218079,
+      "lid": {
+        "id": 180539627659,
+        "local": [
+          0,
+          0.138000011444092,
+          -0.151000007987022
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@842/IssuedRK042/N07_RepairCase",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": false,
+        "visible_meshes": 0,
+        "world": [
+          0,
+          0.138000011444092,
+          -0.151000007987022
+        ]
+      },
+      "new_socket": {
+        "id": 169231783509,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/N07_engine/KH2_Mount/N07_CoolingStation/N07_CoolingStation/Insert_Cartridge",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": false,
+        "visible_meshes": 0,
+        "world": [
+          -10.0080003738403,
+          0.255999982357025,
+          3.11820077896118
+        ]
+      },
+      "old_socket": {
+        "id": 168241927817,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/N07_engine/KH2_Mount/N07_CoolingStation/N07_CoolingStation/Insert_Cartridge",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 1,
+        "world": [
+          -10.0080003738403,
+          0.255999982357025,
+          3.11820077896118
+        ]
+      },
+      "panel": {
+        "id": 166950082104,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/N07_engine/KH2_Mount",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 8,
+        "world": [
+          -10.0080003738403,
+          0.261999994516373,
+          3.12600088119507
+        ]
+      },
+      "pump": true,
+      "spent_piece": {
+        "id": 181143607460,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@842/IssuedRK042",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": false,
+        "visible_meshes": 0,
+        "world": [
+          0,
+          0,
+          0
+        ]
+      },
+      "tag": "08-sector14-terminal",
+      "thrust": "(0.0, 0.0)"
+    },
+    {
+      "carry_no_clear_updates": 0,
+      "carry_pose_adjusted": false,
+      "carry_pose_clear": true,
+      "case": {
+        "id": 180287968906,
+        "local": [
+          0,
+          0.727999985218048,
+          0.377000004053116
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@51/OrbitalStation/SupplyTerminalPX04",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 13,
+        "world": [
+          -3.30425786972046,
+          -0.632000029087067,
+          -32.6619071960449
+        ]
+      },
+      "cover": {
+        "id": 182099908138,
+        "local": [
+          -0.0689999982714653,
+          -0.00600000005215406,
+          0.0320000015199184
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/N07_engine/KH2_Mount/N07_CoolingStation",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 1,
+        "world": [
+          -9.93900012969971,
+          0.255999982357025,
+          3.09400081634521
+        ]
+      },
+      "effective_cooling": false,
+      "engine": false,
+      "fresh_piece": {
+        "id": 181110053026,
+        "local": [
+          -0.104999996721745,
+          0.096000000834465,
+          -0.00700000021606684
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@51/OrbitalStation/SupplyTerminalPX04/IssuedRK042",
+        "rotation": [
+          -1.57079637050629,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 1,
+        "world": [
+          -3.38345384597778,
+          -0.53600001335144,
+          -32.5926094055176
+        ]
+      },
+      "heat": 36.2550406866586,
+      "lid": {
+        "id": 180539627659,
+        "local": [
+          0,
+          0.138000011444092,
+          -0.151000007987022
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@51/OrbitalStation/SupplyTerminalPX04/IssuedRK042/N07_RepairCase",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 5,
+        "world": [
+          -3.41103100776672,
+          -0.494000017642975,
+          -32.7686805725098
+        ]
+      },
+      "new_socket": {
+        "id": 169231783509,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/N07_engine/KH2_Mount/N07_CoolingStation/N07_CoolingStation/Insert_Cartridge",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": false,
+        "visible_meshes": 0,
+        "world": [
+          -10.0080003738403,
+          0.255999982357025,
+          3.11820077896118
+        ]
+      },
+      "old_socket": {
+        "id": 168241927817,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/N07_engine/KH2_Mount/N07_CoolingStation/N07_CoolingStation/Insert_Cartridge",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 1,
+        "world": [
+          -10.0080003738403,
+          0.255999982357025,
+          3.11820077896118
+        ]
+      },
+      "panel": {
+        "id": 166950082104,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/N07_engine/KH2_Mount",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 8,
+        "world": [
+          -10.0080003738403,
+          0.261999994516373,
+          3.12600088119507
+        ]
+      },
+      "pump": true,
+      "spent_piece": {
+        "id": 181143607460,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@51/OrbitalStation/SupplyTerminalPX04/IssuedRK042",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": false,
+        "visible_meshes": 0,
+        "world": [
+          -3.30425786972046,
+          -0.632000029087067,
+          -32.6619071960449
+        ]
+      },
+      "tag": "09-real-issued-case",
+      "thrust": "(0.0, 0.0)"
+    },
+    {
+      "carry_no_clear_updates": 0,
+      "carry_pose_adjusted": false,
+      "carry_pose_clear": true,
+      "case": {
+        "id": 180287968906,
+        "local": [
+          0.319999992847443,
+          -0.46000000834465,
+          -0.620000004768372
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/WalkingView",
+        "rotation": [
+          -0.0549999997019768,
+          0.430000007152557,
+          -0.11999998986721
+        ],
+        "visible": true,
+        "visible_meshes": 14,
+        "world": [
+          -2.70387196540833,
+          -0.496600598096848,
+          -32.4557952880859
+        ]
+      },
+      "cover": {
+        "id": 182099908138,
+        "local": [
+          -0.0689999982714653,
+          -0.00600000005215406,
+          0.0320000015199184
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/N07_engine/KH2_Mount/N07_CoolingStation",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 1,
+        "world": [
+          -9.93900012969971,
+          0.255999982357025,
+          3.09400081634521
+        ]
+      },
+      "effective_cooling": false,
+      "engine": false,
+      "fresh_piece": {
+        "id": 181110053026,
+        "local": [
+          -0.104999996721745,
+          0.096000000834465,
+          -0.00700000021606684
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/WalkingView/IssuedRK042",
+        "rotation": [
+          -1.57079637050629,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 1,
+        "world": [
+          -2.80195546150208,
+          -0.39618906378746,
+          -32.4315643310547
+        ]
+      },
+      "heat": 36.0725642608961,
+      "lid": {
+        "id": 180539627659,
+        "local": [
+          0,
+          0.138000011444092,
+          -0.151000007987022
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/WalkingView/IssuedRK042/N07_RepairCase",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 5,
+        "world": [
+          -2.87283515930176,
+          -0.491385102272034,
+          -32.570987701416
+        ]
+      },
+      "new_socket": {
+        "id": 169231783509,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/N07_engine/KH2_Mount/N07_CoolingStation/N07_CoolingStation/Insert_Cartridge",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": false,
+        "visible_meshes": 0,
+        "world": [
+          -10.0080003738403,
+          0.255999982357025,
+          3.11820077896118
+        ]
+      },
+      "old_socket": {
+        "id": 168241927817,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/N07_engine/KH2_Mount/N07_CoolingStation/N07_CoolingStation/Insert_Cartridge",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 1,
+        "world": [
+          -10.0080003738403,
+          0.255999982357025,
+          3.11820077896118
+        ]
+      },
+      "panel": {
+        "id": 166950082104,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/N07_engine/KH2_Mount",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 8,
+        "world": [
+          -10.0080003738403,
+          0.261999994516373,
+          3.12600088119507
+        ]
+      },
+      "pump": true,
+      "spent_piece": {
+        "id": 181143607460,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/WalkingView/IssuedRK042",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": false,
+        "visible_meshes": 0,
+        "world": [
+          -2.70387196540833,
+          -0.496600598096848,
+          -32.4557952880859
+        ]
+      },
+      "tag": "10-carry",
+      "thrust": "(0.0, 0.0)"
+    },
+    {
+      "carry_no_clear_updates": 0,
+      "carry_pose_adjusted": false,
+      "carry_pose_clear": true,
+      "case": {
+        "id": 180287968906,
+        "local": [
+          -13.9121675491333,
+          -1.49600005149841,
+          -19.2150955200195
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@51/OrbitalStation",
+        "rotation": [
+          0,
+          2.86052846908569,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 13,
+        "world": [
+          -3.07216835021973,
+          -1.35600006580353,
+          -31.2150955200195
+        ]
+      },
+      "cover": {
+        "id": 182099908138,
+        "local": [
+          -0.0689999982714653,
+          -0.00600000005215406,
+          0.0320000015199184
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/N07_engine/KH2_Mount/N07_CoolingStation",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 1,
+        "world": [
+          -9.93900012969971,
+          0.255999982357025,
+          3.09400081634521
+        ]
+      },
+      "effective_cooling": false,
+      "engine": false,
+      "fresh_piece": {
+        "id": 181110053026,
+        "local": [
+          -0.104999996721745,
+          0.096000000834465,
+          -0.00700000021606684
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@51/OrbitalStation/IssuedRK042",
+        "rotation": [
+          -1.57079637050629,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 1,
+        "world": [
+          -2.9732301235199,
+          -1.26000010967255,
+          -31.1792449951172
+        ]
+      },
+      "heat": 35.8928048922867,
+      "lid": {
+        "id": 180539627659,
+        "local": [
+          0,
+          0.138000011444092,
+          -0.151000007987022
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@51/OrbitalStation/IssuedRK042/N07_RepairCase",
+        "rotation": [
+          -1.83259570598602,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 5,
+        "world": [
+          -3.11405253410339,
+          -1.21800005435944,
+          -31.0700206756592
+        ]
+      },
+      "new_socket": {
+        "id": 169231783509,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/N07_engine/KH2_Mount/N07_CoolingStation/N07_CoolingStation/Insert_Cartridge",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": false,
+        "visible_meshes": 0,
+        "world": [
+          -10.0080003738403,
+          0.255999982357025,
+          3.11820077896118
+        ]
+      },
+      "old_socket": {
+        "id": 168241927817,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/N07_engine/KH2_Mount/N07_CoolingStation/N07_CoolingStation/Insert_Cartridge",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 1,
+        "world": [
+          -10.0080003738403,
+          0.255999982357025,
+          3.11820077896118
+        ]
+      },
+      "panel": {
+        "id": 166950082104,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/N07_engine/KH2_Mount",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 8,
+        "world": [
+          -10.0080003738403,
+          0.261999994516373,
+          3.12600088119507
+        ]
+      },
+      "pump": true,
+      "spent_piece": {
+        "id": 181143607460,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@51/OrbitalStation/IssuedRK042",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": false,
+        "visible_meshes": 0,
+        "world": [
+          -3.07216835021973,
+          -1.35600006580353,
+          -31.2150955200195
+        ]
+      },
+      "tag": "11-open-case",
+      "thrust": "(0.0, 0.0)"
+    },
+    {
+      "carry_no_clear_updates": 0,
+      "carry_pose_adjusted": false,
+      "carry_pose_clear": true,
+      "case": {
+        "id": 180287968906,
+        "local": [
+          0.319999992847443,
+          -0.46000000834465,
+          -0.620000004768372
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/WalkingView",
+        "rotation": [
+          -0.0549999997019768,
+          0.430000007152557,
+          -0.11999998986721
+        ],
+        "visible": true,
+        "visible_meshes": 14,
+        "world": [
+          10.5200004577637,
+          -0.0525841116905212,
+          -12.4991188049316
+        ]
+      },
+      "cover": {
+        "id": 182099908138,
+        "local": [
+          -0.0689999982714653,
+          -0.00600000005215406,
+          0.0320000015199184
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/N07_engine/KH2_Mount/N07_CoolingStation",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 1,
+        "world": [
+          -9.93900012969971,
+          0.255999982357025,
+          3.09400081634521
+        ]
+      },
+      "effective_cooling": false,
+      "engine": false,
+      "fresh_piece": {
+        "id": 181110053026,
+        "local": [
+          -0.104999996721745,
+          0.096000000834465,
+          -0.00700000021606684
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/WalkingView/IssuedRK042",
+        "rotation": [
+          -1.57079637050629,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 1,
+        "world": [
+          10.6096954345703,
+          0.0192868411540985,
+          -12.4149799346924
+        ]
+      },
+      "heat": 33.3619506833706,
+      "lid": {
+        "id": 180539627659,
+        "local": [
+          0,
+          0.138000011444092,
+          -0.151000007987022
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/WalkingView/IssuedRK042/N07_RepairCase",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 5,
+        "world": [
+          10.5709762573242,
+          -0.130431652069092,
+          -12.3169479370117
+        ]
+      },
+      "new_socket": {
+        "id": 169231783509,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/N07_engine/KH2_Mount/N07_CoolingStation/N07_CoolingStation/Insert_Cartridge",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": false,
+        "visible_meshes": 0,
+        "world": [
+          -10.0080003738403,
+          0.255999982357025,
+          3.11820077896118
+        ]
+      },
+      "old_socket": {
+        "id": 168241927817,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/N07_engine/KH2_Mount/N07_CoolingStation/N07_CoolingStation/Insert_Cartridge",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 1,
+        "world": [
+          -10.0080003738403,
+          0.255999982357025,
+          3.11820077896118
+        ]
+      },
+      "panel": {
+        "id": 166950082104,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/N07_engine/KH2_Mount",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 8,
+        "world": [
+          -10.0080003738403,
+          0.261999994516373,
+          3.12600088119507
+        ]
+      },
+      "pump": true,
+      "spent_piece": {
+        "id": 181143607460,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/WalkingView/IssuedRK042",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": false,
+        "visible_meshes": 0,
+        "world": [
+          10.5200004577637,
+          -0.0525841116905212,
+          -12.4991188049316
+        ]
+      },
+      "tag": "12-return-passage",
+      "thrust": "(0.0, 0.0)"
+    },
+    {
+      "carry_no_clear_updates": 0,
+      "carry_pose_adjusted": true,
+      "carry_pose_clear": true,
+      "case": {
+        "id": 180287968906,
+        "local": [
+          0.259999990463257,
+          -0.427857160568237,
+          -0.560000002384186
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/WalkingView",
+        "rotation": [
+          -0.0549999997019768,
+          0.430000007152557,
+          -0.11999998986721
+        ],
+        "visible": true,
+        "visible_meshes": 14,
+        "world": [
+          11.2699756622314,
+          0.0219782292842865,
+          -0.647305309772491
+        ]
+      },
+      "cover": {
+        "id": 182099908138,
+        "local": [
+          -0.0689999982714653,
+          -0.00600000005215406,
+          0.0320000015199184
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/N07_engine/KH2_Mount/N07_CoolingStation",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 1,
+        "world": [
+          -9.93900012969971,
+          0.255999982357025,
+          3.09400081634521
+        ]
+      },
+      "effective_cooling": false,
+      "engine": false,
+      "fresh_piece": {
+        "id": 181110053026,
+        "local": [
+          -0.104999996721745,
+          0.096000000834465,
+          -0.00700000021606684
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/WalkingView/IssuedRK042",
+        "rotation": [
+          -1.57079637050629,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 1,
+        "world": [
+          11.1802806854248,
+          0.129309698939323,
+          -0.620383083820343
+        ]
+      },
+      "heat": 32.1062524564839,
+      "lid": {
+        "id": 180539627659,
+        "local": [
+          0,
+          0.138000011444092,
+          -0.151000007987022
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/WalkingView/IssuedRK042/N07_RepairCase",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 5,
+        "world": [
+          11.2189998626709,
+          0.150477841496468,
+          -0.798084378242493
+        ]
+      },
+      "new_socket": {
+        "id": 169231783509,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/N07_engine/KH2_Mount/N07_CoolingStation/N07_CoolingStation/Insert_Cartridge",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": false,
+        "visible_meshes": 0,
+        "world": [
+          -10.0080003738403,
+          0.255999982357025,
+          3.11820077896118
+        ]
+      },
+      "old_socket": {
+        "id": 168241927817,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/N07_engine/KH2_Mount/N07_CoolingStation/N07_CoolingStation/Insert_Cartridge",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 1,
+        "world": [
+          -10.0080003738403,
+          0.255999982357025,
+          3.11820077896118
+        ]
+      },
+      "panel": {
+        "id": 166950082104,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/N07_engine/KH2_Mount",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 8,
+        "world": [
+          -10.0080003738403,
+          0.261999994516373,
+          3.12600088119507
+        ]
+      },
+      "pump": true,
+      "spent_piece": {
+        "id": 181143607460,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/WalkingView/IssuedRK042",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": false,
+        "visible_meshes": 0,
+        "world": [
+          11.2699756622314,
+          0.0219782292842865,
+          -0.647305309772491
+        ]
+      },
+      "tag": "13a-inner-door-actual-carry-pose",
+      "thrust": "(0.0, 0.0)"
+    },
+    {
+      "carry_no_clear_updates": 0,
+      "carry_pose_adjusted": false,
+      "carry_pose_clear": true,
+      "case": {
+        "id": 180287968906,
+        "local": [
+          0.319999992847443,
+          -0.46000000834465,
+          -0.620000004768372
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/WalkingView",
+        "rotation": [
+          -0.0549999997019768,
+          0.430000007152557,
+          -0.11999998986721
+        ],
+        "visible": true,
+        "visible_meshes": 14,
+        "world": [
+          11.3299751281738,
+          -0.0112563073635101,
+          -0.353971928358078
+        ]
+      },
+      "cover": {
+        "id": 182099908138,
+        "local": [
+          -0.0689999982714653,
+          -0.00600000005215406,
+          0.0320000015199184
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/N07_engine/KH2_Mount/N07_CoolingStation",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 1,
+        "world": [
+          -9.93900012969971,
+          0.255999982357025,
+          3.09400081634521
+        ]
+      },
+      "effective_cooling": false,
+      "engine": false,
+      "fresh_piece": {
+        "id": 181110053026,
+        "local": [
+          -0.104999996721745,
+          0.096000000834465,
+          -0.00700000021606684
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/WalkingView/IssuedRK042",
+        "rotation": [
+          -1.57079637050629,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 1,
+        "world": [
+          11.2402801513672,
+          0.0960751622915268,
+          -0.327049732208252
+        ]
+      },
+      "heat": 32.0738881726793,
+      "lid": {
+        "id": 180539627659,
+        "local": [
+          0,
+          0.138000011444092,
+          -0.151000007987022
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/WalkingView/IssuedRK042/N07_RepairCase",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 5,
+        "world": [
+          11.2789993286133,
+          0.117243304848671,
+          -0.504751026630402
+        ]
+      },
+      "new_socket": {
+        "id": 169231783509,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/N07_engine/KH2_Mount/N07_CoolingStation/N07_CoolingStation/Insert_Cartridge",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": false,
+        "visible_meshes": 0,
+        "world": [
+          -10.0080003738403,
+          0.255999982357025,
+          3.11820077896118
+        ]
+      },
+      "old_socket": {
+        "id": 168241927817,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/N07_engine/KH2_Mount/N07_CoolingStation/N07_CoolingStation/Insert_Cartridge",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 1,
+        "world": [
+          -10.0080003738403,
+          0.255999982357025,
+          3.11820077896118
+        ]
+      },
+      "panel": {
+        "id": 166950082104,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/N07_engine/KH2_Mount",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 8,
+        "world": [
+          -10.0080003738403,
+          0.261999994516373,
+          3.12600088119507
+        ]
+      },
+      "pump": true,
+      "spent_piece": {
+        "id": 181143607460,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/WalkingView/IssuedRK042",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": false,
+        "visible_meshes": 0,
+        "world": [
+          11.3299751281738,
+          -0.0112563073635101,
+          -0.353971928358078
+        ]
+      },
+      "tag": "13-return-aboard-engineering-next",
+      "thrust": "(0.0, 0.0)"
+    },
+    {
+      "carry_no_clear_updates": 0,
+      "carry_pose_adjusted": false,
+      "carry_pose_clear": true,
+      "case": {
+        "id": 180287968906,
+        "local": [
+          0.319999992847443,
+          -0.46000000834465,
+          -0.620000004768372
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/WalkingView",
+        "rotation": [
+          -0.0549999997019768,
+          0.430000007152557,
+          -0.11999998986721
+        ],
+        "visible": true,
+        "visible_meshes": 14,
+        "world": [
+          11.3299751281738,
+          -0.0112563073635101,
+          -0.353971928358078
+        ]
+      },
+      "cover": {
+        "id": 182099908138,
+        "local": [
+          -0.0689999982714653,
+          -0.00600000005215406,
+          0.0320000015199184
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/N07_engine/KH2_Mount/N07_CoolingStation",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 1,
+        "world": [
+          -9.93900012969971,
+          0.255999982357025,
+          3.09400081634521
+        ]
+      },
+      "effective_cooling": false,
+      "engine": false,
+      "fresh_piece": {
+        "id": 181110053026,
+        "local": [
+          -0.104999996721745,
+          0.096000000834465,
+          -0.00700000021606684
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/WalkingView/IssuedRK042",
+        "rotation": [
+          -1.57079637050629,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 1,
+        "world": [
+          11.2402801513672,
+          0.0960751622915268,
+          -0.327049732208252
+        ]
+      },
+      "heat": 32.0617849071678,
+      "lid": {
+        "id": 180539627659,
+        "local": [
+          0,
+          0.138000011444092,
+          -0.151000007987022
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/WalkingView/IssuedRK042/N07_RepairCase",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 5,
+        "world": [
+          11.2789993286133,
+          0.117243304848671,
+          -0.504751026630402
+        ]
+      },
+      "new_socket": {
+        "id": 169231783509,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/N07_engine/KH2_Mount/N07_CoolingStation/N07_CoolingStation/Insert_Cartridge",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": false,
+        "visible_meshes": 0,
+        "world": [
+          -10.0080003738403,
+          0.255999982357025,
+          3.11820077896118
+        ]
+      },
+      "old_socket": {
+        "id": 168241927817,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/N07_engine/KH2_Mount/N07_CoolingStation/N07_CoolingStation/Insert_Cartridge",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 1,
+        "world": [
+          -10.0080003738403,
+          0.255999982357025,
+          3.11820077896118
+        ]
+      },
+      "panel": {
+        "id": 166950082104,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/N07_engine/KH2_Mount",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 8,
+        "world": [
+          -10.0080003738403,
+          0.261999994516373,
+          3.12600088119507
+        ]
+      },
+      "pump": true,
+      "spent_piece": {
+        "id": 181143607460,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/WalkingView/IssuedRK042",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": false,
+        "visible_meshes": 0,
+        "world": [
+          11.3299751281738,
+          -0.0112563073635101,
+          -0.353971928358078
+        ]
+      },
+      "tag": "f2-repair-in-actual-engineering-bay",
+      "thrust": "(0.0, 0.0)"
+    },
+    {
+      "carry_no_clear_updates": 0,
+      "carry_pose_adjusted": false,
+      "carry_pose_clear": true,
+      "case": {
+        "id": 180287968906,
+        "local": [
+          0.319999992847443,
+          -0.46000000834465,
+          -0.620000004768372
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/WalkingView",
+        "rotation": [
+          -0.0549999997019768,
+          0.430000007152557,
+          -0.11999998986721
+        ],
+        "visible": true,
+        "visible_meshes": 14,
+        "world": [
+          0.749555706977844,
+          -0.0455219149589539,
+          -0.240001916885376
+        ]
+      },
+      "cover": {
+        "id": 182099908138,
+        "local": [
+          -0.0689999982714653,
+          -0.00600000005215406,
+          0.0320000015199184
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/N07_engine/KH2_Mount/N07_CoolingStation",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 1,
+        "world": [
+          -9.93900012969971,
+          0.255999982357025,
+          3.09400081634521
+        ]
+      },
+      "effective_cooling": false,
+      "engine": false,
+      "fresh_piece": {
+        "id": 181110053026,
+        "local": [
+          -0.104999996721745,
+          0.096000000834465,
+          -0.00700000021606684
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/WalkingView/IssuedRK042",
+        "rotation": [
+          -1.57079637050629,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 1,
+        "world": [
+          0.76999306678772,
+          0.0632307827472687,
+          -0.150307074189186
+        ]
+      },
+      "heat": 31.5543749434763,
+      "lid": {
+        "id": 180539627659,
+        "local": [
+          0,
+          0.138000011444092,
+          -0.151000007987022
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/WalkingView/IssuedRK042/N07_RepairCase",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 5,
+        "world": [
+          0.591342389583588,
+          0.0737051516771317,
+          -0.189026862382889
+        ]
+      },
+      "new_socket": {
+        "id": 169231783509,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/N07_engine/KH2_Mount/N07_CoolingStation/N07_CoolingStation/Insert_Cartridge",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": false,
+        "visible_meshes": 0,
+        "world": [
+          -10.0080003738403,
+          0.255999982357025,
+          3.11820077896118
+        ]
+      },
+      "old_socket": {
+        "id": 168241927817,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/N07_engine/KH2_Mount/N07_CoolingStation/N07_CoolingStation/Insert_Cartridge",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 1,
+        "world": [
+          -10.0080003738403,
+          0.255999982357025,
+          3.11820077896118
+        ]
+      },
+      "panel": {
+        "id": 166950082104,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/N07_engine/KH2_Mount",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 8,
+        "world": [
+          -10.0080003738403,
+          0.261999994516373,
+          3.12600088119507
+        ]
+      },
+      "pump": true,
+      "spent_piece": {
+        "id": 181143607460,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/WalkingView/IssuedRK042",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": false,
+        "visible_meshes": 0,
+        "world": [
+          0.749555706977844,
+          -0.0455219149589539,
+          -0.240001916885376
+        ]
+      },
+      "tag": "14-cargo-carrying-case",
+      "thrust": "(0.0, 0.0)"
+    },
+    {
+      "carry_no_clear_updates": 0,
+      "carry_pose_adjusted": false,
+      "carry_pose_clear": true,
+      "case": {
+        "id": 180287968906,
+        "local": [
+          0.319999992847443,
+          -0.46000000834465,
+          -0.620000004768372
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/WalkingView",
+        "rotation": [
+          -0.0549999997019768,
+          0.430000007152557,
+          -0.11999998986721
+        ],
+        "visible": true,
+        "visible_meshes": 14,
+        "world": [
+          -9.8832893371582,
+          -0.0455389022827148,
+          1.8053925037384
+        ]
+      },
+      "cover": {
+        "id": 182099908138,
+        "local": [
+          -0.0689999982714653,
+          -0.00600000005215406,
+          0.0320000015199184
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/N07_engine/KH2_Mount/N07_CoolingStation",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 1,
+        "world": [
+          -9.93900012969971,
+          0.255999982357025,
+          3.09400081634521
+        ]
+      },
+      "effective_cooling": false,
+      "engine": false,
+      "fresh_piece": {
+        "id": 181110053026,
+        "local": [
+          -0.104999996721745,
+          0.096000000834465,
+          -0.00700000021606684
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/WalkingView/IssuedRK042",
+        "rotation": [
+          -1.57079637050629,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 1,
+        "world": [
+          -9.79881858825684,
+          0.0632137954235077,
+          1.76895773410797
+        ]
+      },
+      "heat": 30.9630435397103,
+      "lid": {
+        "id": 180539627659,
+        "local": [
+          0,
+          0.138000011444092,
+          -0.151000007987022
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/WalkingView/IssuedRK042/N07_RepairCase",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 5,
+        "world": [
+          -9.80434608459473,
+          0.0736881643533707,
+          1.9516726732254
+        ]
+      },
+      "new_socket": {
+        "id": 169231783509,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/N07_engine/KH2_Mount/N07_CoolingStation/N07_CoolingStation/Insert_Cartridge",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": false,
+        "visible_meshes": 0,
+        "world": [
+          -10.0080003738403,
+          0.255999982357025,
+          3.11820077896118
+        ]
+      },
+      "old_socket": {
+        "id": 168241927817,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/N07_engine/KH2_Mount/N07_CoolingStation/N07_CoolingStation/Insert_Cartridge",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 1,
+        "world": [
+          -10.0080003738403,
+          0.255999982357025,
+          3.11820077896118
+        ]
+      },
+      "panel": {
+        "id": 166950082104,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/N07_engine/KH2_Mount",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 8,
+        "world": [
+          -10.0080003738403,
+          0.261999994516373,
+          3.12600088119507
+        ]
+      },
+      "pump": true,
+      "spent_piece": {
+        "id": 181143607460,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/WalkingView/IssuedRK042",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": false,
+        "visible_meshes": 0,
+        "world": [
+          -9.8832893371582,
+          -0.0455389022827148,
+          1.8053925037384
+        ]
+      },
+      "tag": "15-engineering-arrival",
+      "thrust": "(0.0, 0.0)"
+    },
+    {
+      "carry_no_clear_updates": 0,
+      "carry_pose_adjusted": false,
+      "carry_pose_clear": true,
+      "case": {
+        "id": 180287968906,
+        "local": [
+          9.66997623443604,
+          -1.1560001373291,
+          -2.15669178962708
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2",
+        "rotation": [
+          0,
+          0.00643793772906065,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 13,
+        "world": [
+          -9.66997623443604,
+          -1.1560001373291,
+          2.15669274330139
+        ]
+      },
+      "cover": {
+        "id": 182099908138,
+        "local": [
+          -0.0689999982714653,
+          -0.00600000005215406,
+          0.0320000015199184
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/N07_engine/KH2_Mount/N07_CoolingStation",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 1,
+        "world": [
+          -9.93900012969971,
+          0.255999982357025,
+          3.09400081634521
+        ]
+      },
+      "effective_cooling": false,
+      "engine": false,
+      "fresh_piece": {
+        "id": 181110053026,
+        "local": [
+          -0.104999996721745,
+          0.096000000834465,
+          -0.00700000021606684
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/IssuedRK042",
+        "rotation": [
+          -1.57079637050629,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 1,
+        "world": [
+          -9.56493377685547,
+          -1.06000018119812,
+          2.16301655769348
+        ]
+      },
+      "heat": 30.9404475619469,
+      "lid": {
+        "id": 180539627659,
+        "local": [
+          0,
+          0.138000011444092,
+          -0.151000007987022
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/IssuedRK042/N07_RepairCase",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 5,
+        "world": [
+          -9.66900444030762,
+          -1.01800012588501,
+          2.30768966674805
+        ]
+      },
+      "new_socket": {
+        "id": 169231783509,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/N07_engine/KH2_Mount/N07_CoolingStation/N07_CoolingStation/Insert_Cartridge",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": false,
+        "visible_meshes": 0,
+        "world": [
+          -10.0080003738403,
+          0.255999982357025,
+          3.11820077896118
+        ]
+      },
+      "old_socket": {
+        "id": 168241927817,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/N07_engine/KH2_Mount/N07_CoolingStation/N07_CoolingStation/Insert_Cartridge",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 1,
+        "world": [
+          -10.0080003738403,
+          0.255999982357025,
+          3.11820077896118
+        ]
+      },
+      "panel": {
+        "id": 166950082104,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/N07_engine/KH2_Mount",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 8,
+        "world": [
+          -10.0080003738403,
+          0.261999994516373,
+          3.12600088119507
+        ]
+      },
+      "pump": true,
+      "spent_piece": {
+        "id": 181143607460,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/IssuedRK042",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": false,
+        "visible_meshes": 0,
+        "world": [
+          -9.66997623443604,
+          -1.1560001373291,
+          2.15669274330139
+        ]
+      },
+      "tag": "16-engineering-case-parked",
+      "thrust": "(0.0, 0.0)"
+    },
+    {
+      "carry_no_clear_updates": 0,
+      "carry_pose_adjusted": false,
+      "carry_pose_clear": true,
+      "case": {
+        "id": 180287968906,
+        "local": [
+          9.66997623443604,
+          -1.1560001373291,
+          -2.15669178962708
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2",
+        "rotation": [
+          0,
+          0.00643793772906065,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 13,
+        "world": [
+          -9.66997623443604,
+          -1.1560001373291,
+          2.15669274330139
+        ]
+      },
+      "cover": {
+        "id": 182099908138,
+        "local": [
+          -0.0689999982714653,
+          -0.00600000005215406,
+          0.0320000015199184
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/N07_engine/KH2_Mount/N07_CoolingStation",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 1,
+        "world": [
+          -9.93900012969971,
+          0.255999982357025,
+          3.09400081634521
+        ]
+      },
+      "effective_cooling": false,
+      "engine": false,
+      "fresh_piece": {
+        "id": 181110053026,
+        "local": [
+          -0.104999996721745,
+          0.096000000834465,
+          -0.00700000021606684
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/IssuedRK042",
+        "rotation": [
+          -1.57079637050629,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 1,
+        "world": [
+          -9.56493377685547,
+          -1.06000018119812,
+          2.16301655769348
+        ]
+      },
+      "heat": 30.8149176470467,
+      "lid": {
+        "id": 180539627659,
+        "local": [
+          0,
+          0.138000011444092,
+          -0.151000007987022
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/IssuedRK042/N07_RepairCase",
+        "rotation": [
+          -1.83259570598602,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 5,
+        "world": [
+          -9.66900444030762,
+          -1.01800012588501,
+          2.30768966674805
+        ]
+      },
+      "new_socket": {
+        "id": 169231783509,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/N07_engine/KH2_Mount/N07_CoolingStation/N07_CoolingStation/Insert_Cartridge",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": false,
+        "visible_meshes": 0,
+        "world": [
+          -10.0080003738403,
+          0.255999982357025,
+          3.11820077896118
+        ]
+      },
+      "old_socket": {
+        "id": 168241927817,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/N07_engine/KH2_Mount/N07_CoolingStation/N07_CoolingStation/Insert_Cartridge",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 1,
+        "world": [
+          -10.0080003738403,
+          0.255999982357025,
+          3.11820077896118
+        ]
+      },
+      "panel": {
+        "id": 166950082104,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/N07_engine/KH2_Mount",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 8,
+        "world": [
+          -10.0080003738403,
+          0.261999994516373,
+          3.12600088119507
+        ]
+      },
+      "pump": true,
+      "spent_piece": {
+        "id": 181143607460,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/IssuedRK042",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": false,
+        "visible_meshes": 0,
+        "world": [
+          -9.66997623443604,
+          -1.1560001373291,
+          2.15669274330139
+        ]
+      },
+      "tag": "17-case-open-in-engineering",
+      "thrust": "(0.0, 0.0)"
+    },
+    {
+      "carry_no_clear_updates": 0,
+      "carry_pose_adjusted": false,
+      "carry_pose_clear": true,
+      "case": {
+        "id": 180287968906,
+        "local": [
+          9.66997623443604,
+          -1.1560001373291,
+          -2.15669178962708
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2",
+        "rotation": [
+          0,
+          0.00643793772906065,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 13,
+        "world": [
+          -9.66997623443604,
+          -1.1560001373291,
+          2.15669274330139
+        ]
+      },
+      "cover": {
+        "id": 182099908138,
+        "local": [
+          -0.0689999982714653,
+          -0.00600000005215406,
+          0.0320000015199184
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/N07_engine/KH2_Mount/N07_CoolingStation",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 1,
+        "world": [
+          -9.93900012969971,
+          0.255999982357025,
+          3.09400081634521
+        ]
+      },
+      "effective_cooling": false,
+      "engine": false,
+      "fresh_piece": {
+        "id": 181110053026,
+        "local": [
+          -0.104999996721745,
+          0.096000000834465,
+          -0.00700000021606684
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/IssuedRK042",
+        "rotation": [
+          -1.57079637050629,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 1,
+        "world": [
+          -9.56493377685547,
+          -1.06000018119812,
+          2.16301655769348
+        ]
+      },
+      "heat": 30.7268861578485,
+      "lid": {
+        "id": 180539627659,
+        "local": [
+          0,
+          0.138000011444092,
+          -0.151000007987022
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/IssuedRK042/N07_RepairCase",
+        "rotation": [
+          -1.83259570598602,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 5,
+        "world": [
+          -9.66900444030762,
+          -1.01800012588501,
+          2.30768966674805
+        ]
+      },
+      "new_socket": {
+        "id": 169231783509,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/N07_engine/KH2_Mount/N07_CoolingStation/N07_CoolingStation/Insert_Cartridge",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": false,
+        "visible_meshes": 0,
+        "world": [
+          -10.0080003738403,
+          0.255999982357025,
+          3.11820077896118
+        ]
+      },
+      "old_socket": {
+        "id": 168241927817,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/N07_engine/KH2_Mount/N07_CoolingStation/N07_CoolingStation/Insert_Cartridge",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 1,
+        "world": [
+          -10.0080003738403,
+          0.255999982357025,
+          3.11820077896118
+        ]
+      },
+      "panel": {
+        "id": 166950082104,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/N07_engine/KH2_Mount",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 8,
+        "world": [
+          -10.0080003738403,
+          0.261999994516373,
+          3.12600088119507
+        ]
+      },
+      "pump": true,
+      "spent_piece": {
+        "id": 181143607460,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/IssuedRK042",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": false,
+        "visible_meshes": 0,
+        "world": [
+          -9.66997623443604,
+          -1.1560001373291,
+          2.15669274330139
+        ]
+      },
+      "tag": "18-diagnosed",
+      "thrust": "(0.0, 0.0)"
+    },
+    {
+      "carry_no_clear_updates": 0,
+      "carry_pose_adjusted": false,
+      "carry_pose_clear": true,
+      "case": {
+        "id": 180287968906,
+        "local": [
+          9.66997623443604,
+          -1.1560001373291,
+          -2.15669178962708
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2",
+        "rotation": [
+          0,
+          0.00643793772906065,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 13,
+        "world": [
+          -9.66997623443604,
+          -1.1560001373291,
+          2.15669274330139
+        ]
+      },
+      "cover": {
+        "id": 182099908138,
+        "local": [
+          -0.0689999982714653,
+          -0.00600000005215406,
+          0.0320000015199184
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/N07_engine/KH2_Mount/N07_CoolingStation",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 1,
+        "world": [
+          -9.93900012969971,
+          0.255999982357025,
+          3.09400081634521
+        ]
+      },
+      "effective_cooling": false,
+      "engine": false,
+      "fresh_piece": {
+        "id": 181110053026,
+        "local": [
+          -0.104999996721745,
+          0.096000000834465,
+          -0.00700000021606684
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/IssuedRK042",
+        "rotation": [
+          -1.57079637050629,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 1,
+        "world": [
+          -9.56493377685547,
+          -1.06000018119812,
+          2.16301655769348
+        ]
+      },
+      "heat": 30.5542199225949,
+      "lid": {
+        "id": 180539627659,
+        "local": [
+          0,
+          0.138000011444092,
+          -0.151000007987022
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/IssuedRK042/N07_RepairCase",
+        "rotation": [
+          -1.83259570598602,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 5,
+        "world": [
+          -9.66900444030762,
+          -1.01800012588501,
+          2.30768966674805
+        ]
+      },
+      "new_socket": {
+        "id": 169231783509,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/N07_engine/KH2_Mount/N07_CoolingStation/N07_CoolingStation/Insert_Cartridge",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": false,
+        "visible_meshes": 0,
+        "world": [
+          -10.0080003738403,
+          0.255999982357025,
+          3.11820077896118
+        ]
+      },
+      "old_socket": {
+        "id": 168241927817,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/N07_engine/KH2_Mount/N07_CoolingStation/N07_CoolingStation/Insert_Cartridge",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 1,
+        "world": [
+          -10.0080003738403,
+          0.255999982357025,
+          3.11820077896118
+        ]
+      },
+      "panel": {
+        "id": 166950082104,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/N07_engine/KH2_Mount",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 8,
+        "world": [
+          -10.0080003738403,
+          0.261999994516373,
+          3.12600088119507
+        ]
+      },
+      "pump": false,
+      "spent_piece": {
+        "id": 181143607460,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/IssuedRK042",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": false,
+        "visible_meshes": 0,
+        "world": [
+          -9.66997623443604,
+          -1.1560001373291,
+          2.15669274330139
+        ]
+      },
+      "tag": "19-pump-off",
+      "thrust": "(0.0, 0.0)"
+    },
+    {
+      "carry_no_clear_updates": 0,
+      "carry_pose_adjusted": false,
+      "carry_pose_clear": true,
+      "case": {
+        "id": 180287968906,
+        "local": [
+          9.66997623443604,
+          -1.1560001373291,
+          -2.15669178962708
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2",
+        "rotation": [
+          0,
+          0.00643793772906065,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 13,
+        "world": [
+          -9.66997623443604,
+          -1.1560001373291,
+          2.15669274330139
+        ]
+      },
+      "cover": {
+        "id": 182099908138,
+        "local": [
+          -0.0689999982714653,
+          -0.00600000005215406,
+          0.0320000015199184
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/N07_engine/KH2_Mount/N07_CoolingStation",
+        "rotation": [
+          0,
+          -1.88495564460754,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 1,
+        "world": [
+          -9.93900012969971,
+          0.255999982357025,
+          3.09400081634521
+        ]
+      },
+      "effective_cooling": false,
+      "engine": false,
+      "fresh_piece": {
+        "id": 181110053026,
+        "local": [
+          -0.104999996721745,
+          0.096000000834465,
+          -0.00700000021606684
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/IssuedRK042",
+        "rotation": [
+          -1.57079637050629,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 1,
+        "world": [
+          -9.56493377685547,
+          -1.06000018119812,
+          2.16301655769348
+        ]
+      },
+      "heat": 30.4695559882378,
+      "lid": {
+        "id": 180539627659,
+        "local": [
+          0,
+          0.138000011444092,
+          -0.151000007987022
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/IssuedRK042/N07_RepairCase",
+        "rotation": [
+          -1.83259570598602,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 5,
+        "world": [
+          -9.66900444030762,
+          -1.01800012588501,
+          2.30768966674805
+        ]
+      },
+      "new_socket": {
+        "id": 169231783509,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/N07_engine/KH2_Mount/N07_CoolingStation/N07_CoolingStation/Insert_Cartridge",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": false,
+        "visible_meshes": 0,
+        "world": [
+          -10.0080003738403,
+          0.255999982357025,
+          3.11820077896118
+        ]
+      },
+      "old_socket": {
+        "id": 168241927817,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/N07_engine/KH2_Mount/N07_CoolingStation/N07_CoolingStation/Insert_Cartridge",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 1,
+        "world": [
+          -10.0080003738403,
+          0.255999982357025,
+          3.11820077896118
+        ]
+      },
+      "panel": {
+        "id": 166950082104,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/N07_engine/KH2_Mount",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 8,
+        "world": [
+          -10.0080003738403,
+          0.261999994516373,
+          3.12600088119507
+        ]
+      },
+      "pump": false,
+      "spent_piece": {
+        "id": 181143607460,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/IssuedRK042",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": false,
+        "visible_meshes": 0,
+        "world": [
+          -9.66997623443604,
+          -1.1560001373291,
+          2.15669274330139
+        ]
+      },
+      "tag": "20-cover-open",
+      "thrust": "(0.0, 0.0)"
+    },
+    {
+      "carry_no_clear_updates": 0,
+      "carry_pose_adjusted": false,
+      "carry_pose_clear": true,
+      "case": {
+        "id": 180287968906,
+        "local": [
+          9.66997623443604,
+          -1.1560001373291,
+          -2.15669178962708
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2",
+        "rotation": [
+          0,
+          0.00643793772906065,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 13,
+        "world": [
+          -9.66997623443604,
+          -1.1560001373291,
+          2.15669274330139
+        ]
+      },
+      "cover": {
+        "id": 182099908138,
+        "local": [
+          -0.0689999982714653,
+          -0.00600000005215406,
+          0.0320000015199184
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/N07_engine/KH2_Mount/N07_CoolingStation",
+        "rotation": [
+          0,
+          -1.88495564460754,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 1,
+        "world": [
+          -9.93900012969971,
+          0.255999982357025,
+          3.09400081634521
+        ]
+      },
+      "effective_cooling": false,
+      "engine": false,
+      "fresh_piece": {
+        "id": 181110053026,
+        "local": [
+          -0.104999996721745,
+          0.096000000834465,
+          -0.00700000021606684
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/IssuedRK042",
+        "rotation": [
+          -1.57079637050629,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 1,
+        "world": [
+          -9.56493377685547,
+          -1.06000018119812,
+          2.16301655769348
+        ]
+      },
+      "heat": 30.3034949237217,
+      "lid": {
+        "id": 180539627659,
+        "local": [
+          0,
+          0.138000011444092,
+          -0.151000007987022
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/IssuedRK042/N07_RepairCase",
+        "rotation": [
+          -1.83259570598602,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 5,
+        "world": [
+          -9.66900444030762,
+          -1.01800012588501,
+          2.30768966674805
+        ]
+      },
+      "new_socket": {
+        "id": 169231783509,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/N07_engine/KH2_Mount/N07_CoolingStation/N07_CoolingStation/Insert_Cartridge",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": false,
+        "visible_meshes": 0,
+        "world": [
+          -10.0080003738403,
+          0.255999982357025,
+          3.11820077896118
+        ]
+      },
+      "old_socket": {
+        "id": 168241927817,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/N07_engine/KH2_Mount/N07_CoolingStation/N07_CoolingStation/Insert_Cartridge",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": false,
+        "visible_meshes": 0,
+        "world": [
+          -10.0080003738403,
+          0.255999982357025,
+          3.11820077896118
+        ]
+      },
+      "panel": {
+        "id": 166950082104,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/N07_engine/KH2_Mount",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 7,
+        "world": [
+          -10.0080003738403,
+          0.261999994516373,
+          3.12600088119507
+        ]
+      },
+      "pump": false,
+      "spent_piece": {
+        "id": 181143607460,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/WalkingView/CartridgeGrip",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 1,
+        "world": [
+          -10.4739561080933,
+          0.257655441761017,
+          1.90353167057037
+        ]
+      },
+      "tag": "21-spent-removed",
+      "thrust": "(0.0, 0.0)"
+    },
+    {
+      "carry_no_clear_updates": 0,
+      "carry_pose_adjusted": false,
+      "carry_pose_clear": true,
+      "case": {
+        "id": 180287968906,
+        "local": [
+          9.66997623443604,
+          -1.1560001373291,
+          -2.15669178962708
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2",
+        "rotation": [
+          0,
+          0.00643793772906065,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 14,
+        "world": [
+          -9.66997623443604,
+          -1.1560001373291,
+          2.15669274330139
+        ]
+      },
+      "cover": {
+        "id": 182099908138,
+        "local": [
+          -0.0689999982714653,
+          -0.00600000005215406,
+          0.0320000015199184
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/N07_engine/KH2_Mount/N07_CoolingStation",
+        "rotation": [
+          0,
+          -1.88495564460754,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 1,
+        "world": [
+          -9.93900012969971,
+          0.255999982357025,
+          3.09400081634521
+        ]
+      },
+      "effective_cooling": false,
+      "engine": false,
+      "fresh_piece": {
+        "id": 181110053026,
+        "local": [
+          -0.104999996721745,
+          0.096000000834465,
+          -0.00700000021606684
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/IssuedRK042",
+        "rotation": [
+          -1.57079637050629,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 1,
+        "world": [
+          -9.56493377685547,
+          -1.06000018119812,
+          2.16301655769348
+        ]
+      },
+      "heat": 30.1416963274798,
+      "lid": {
+        "id": 180539627659,
+        "local": [
+          0,
+          0.138000011444092,
+          -0.151000007987022
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/IssuedRK042/N07_RepairCase",
+        "rotation": [
+          -1.83259570598602,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 5,
+        "world": [
+          -9.66900444030762,
+          -1.01800012588501,
+          2.30768966674805
+        ]
+      },
+      "new_socket": {
+        "id": 169231783509,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/N07_engine/KH2_Mount/N07_CoolingStation/N07_CoolingStation/Insert_Cartridge",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": false,
+        "visible_meshes": 0,
+        "world": [
+          -10.0080003738403,
+          0.255999982357025,
+          3.11820077896118
+        ]
+      },
+      "old_socket": {
+        "id": 168241927817,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/N07_engine/KH2_Mount/N07_CoolingStation/N07_CoolingStation/Insert_Cartridge",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": false,
+        "visible_meshes": 0,
+        "world": [
+          -10.0080003738403,
+          0.255999982357025,
+          3.11820077896118
+        ]
+      },
+      "panel": {
+        "id": 166950082104,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/N07_engine/KH2_Mount",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 7,
+        "world": [
+          -10.0080003738403,
+          0.261999994516373,
+          3.12600088119507
+        ]
+      },
+      "pump": false,
+      "spent_piece": {
+        "id": 181143607460,
+        "local": [
+          0.104999996721745,
+          0.096000000834465,
+          -0.00700000021606684
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/IssuedRK042",
+        "rotation": [
+          -1.57079637050629,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 1,
+        "world": [
+          -9.77492904663086,
+          -1.06000018119812,
+          2.16436862945557
+        ]
+      },
+      "tag": "22-spent-stowed",
+      "thrust": "(0.0, 0.0)"
+    },
+    {
+      "carry_no_clear_updates": 0,
+      "carry_pose_adjusted": false,
+      "carry_pose_clear": true,
+      "case": {
+        "id": 180287968906,
+        "local": [
+          9.66997623443604,
+          -1.1560001373291,
+          -2.15669178962708
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2",
+        "rotation": [
+          0,
+          0.00643793772906065,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 13,
+        "world": [
+          -9.66997623443604,
+          -1.1560001373291,
+          2.15669274330139
+        ]
+      },
+      "cover": {
+        "id": 182099908138,
+        "local": [
+          -0.0689999982714653,
+          -0.00600000005215406,
+          0.0320000015199184
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/N07_engine/KH2_Mount/N07_CoolingStation",
+        "rotation": [
+          0,
+          -1.88495564460754,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 1,
+        "world": [
+          -9.93900012969971,
+          0.255999982357025,
+          3.09400081634521
+        ]
+      },
+      "effective_cooling": false,
+      "engine": false,
+      "fresh_piece": {
+        "id": 181110053026,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/WalkingView/CartridgeGrip",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 1,
+        "world": [
+          -10.39963722229,
+          0.0205764472484589,
+          1.70006227493286
+        ]
+      },
+      "heat": 30.0623611539806,
+      "lid": {
+        "id": 180539627659,
+        "local": [
+          0,
+          0.138000011444092,
+          -0.151000007987022
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/IssuedRK042/N07_RepairCase",
+        "rotation": [
+          -1.83259570598602,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 5,
+        "world": [
+          -9.66900444030762,
+          -1.01800012588501,
+          2.30768966674805
+        ]
+      },
+      "new_socket": {
+        "id": 169231783509,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/N07_engine/KH2_Mount/N07_CoolingStation/N07_CoolingStation/Insert_Cartridge",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": false,
+        "visible_meshes": 0,
+        "world": [
+          -10.0080003738403,
+          0.255999982357025,
+          3.11820077896118
+        ]
+      },
+      "old_socket": {
+        "id": 168241927817,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/N07_engine/KH2_Mount/N07_CoolingStation/N07_CoolingStation/Insert_Cartridge",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": false,
+        "visible_meshes": 0,
+        "world": [
+          -10.0080003738403,
+          0.255999982357025,
+          3.11820077896118
+        ]
+      },
+      "panel": {
+        "id": 166950082104,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/N07_engine/KH2_Mount",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 7,
+        "world": [
+          -10.0080003738403,
+          0.261999994516373,
+          3.12600088119507
+        ]
+      },
+      "pump": false,
+      "spent_piece": {
+        "id": 181143607460,
+        "local": [
+          0.104999996721745,
+          0.096000000834465,
+          -0.00700000021606684
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/IssuedRK042",
+        "rotation": [
+          -1.57079637050629,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 1,
+        "world": [
+          -9.77492904663086,
+          -1.06000018119812,
+          2.16436862945557
+        ]
+      },
+      "tag": "23-fresh-held",
+      "thrust": "(0.0, 0.0)"
+    },
+    {
+      "carry_no_clear_updates": 0,
+      "carry_pose_adjusted": false,
+      "carry_pose_clear": true,
+      "case": {
+        "id": 180287968906,
+        "local": [
+          9.66997623443604,
+          -1.1560001373291,
+          -2.15669178962708
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2",
+        "rotation": [
+          0,
+          0.00643793772906065,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 13,
+        "world": [
+          -9.66997623443604,
+          -1.1560001373291,
+          2.15669274330139
+        ]
+      },
+      "cover": {
+        "id": 182099908138,
+        "local": [
+          -0.0689999982714653,
+          -0.00600000005215406,
+          0.0320000015199184
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/N07_engine/KH2_Mount/N07_CoolingStation",
+        "rotation": [
+          0,
+          -1.88495564460754,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 1,
+        "world": [
+          -9.93900012969971,
+          0.255999982357025,
+          3.09400081634521
+        ]
+      },
+      "effective_cooling": false,
+      "engine": false,
+      "fresh_piece": {
+        "id": 181110053026,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/WalkingView/CartridgeGrip",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": false,
+        "visible_meshes": 0,
+        "world": [
+          -10.4739561080933,
+          0.257655441761017,
+          1.90353167057037
+        ]
+      },
+      "heat": 29.9840507901461,
+      "lid": {
+        "id": 180539627659,
+        "local": [
+          0,
+          0.138000011444092,
+          -0.151000007987022
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/IssuedRK042/N07_RepairCase",
+        "rotation": [
+          -1.83259570598602,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 5,
+        "world": [
+          -9.66900444030762,
+          -1.01800012588501,
+          2.30768966674805
+        ]
+      },
+      "new_socket": {
+        "id": 169231783509,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/N07_engine/KH2_Mount/N07_CoolingStation/N07_CoolingStation/Insert_Cartridge",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 1,
+        "world": [
+          -10.0080003738403,
+          0.255999982357025,
+          3.11820077896118
+        ]
+      },
+      "old_socket": {
+        "id": 168241927817,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/N07_engine/KH2_Mount/N07_CoolingStation/N07_CoolingStation/Insert_Cartridge",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": false,
+        "visible_meshes": 0,
+        "world": [
+          -10.0080003738403,
+          0.255999982357025,
+          3.11820077896118
+        ]
+      },
+      "panel": {
+        "id": 166950082104,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/N07_engine/KH2_Mount",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 8,
+        "world": [
+          -10.0080003738403,
+          0.261999994516373,
+          3.12600088119507
+        ]
+      },
+      "pump": false,
+      "spent_piece": {
+        "id": 181143607460,
+        "local": [
+          0.104999996721745,
+          0.096000000834465,
+          -0.00700000021606684
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/IssuedRK042",
+        "rotation": [
+          -1.57079637050629,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 1,
+        "world": [
+          -9.77492904663086,
+          -1.06000018119812,
+          2.16436862945557
+        ]
+      },
+      "tag": "24-fresh-installed",
+      "thrust": "(0.0, 0.0)"
+    },
+    {
+      "carry_no_clear_updates": 0,
+      "carry_pose_adjusted": false,
+      "carry_pose_clear": true,
+      "case": {
+        "id": 180287968906,
+        "local": [
+          9.66997623443604,
+          -1.1560001373291,
+          -2.15669178962708
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2",
+        "rotation": [
+          0,
+          0.00643793772906065,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 13,
+        "world": [
+          -9.66997623443604,
+          -1.1560001373291,
+          2.15669274330139
+        ]
+      },
+      "cover": {
+        "id": 182099908138,
+        "local": [
+          -0.0689999982714653,
+          -0.00600000005215406,
+          0.0320000015199184
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/N07_engine/KH2_Mount/N07_CoolingStation",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 1,
+        "world": [
+          -9.93900012969971,
+          0.255999982357025,
+          3.09400081634521
+        ]
+      },
+      "effective_cooling": false,
+      "engine": false,
+      "fresh_piece": {
+        "id": 181110053026,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/WalkingView/CartridgeGrip",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": false,
+        "visible_meshes": 0,
+        "world": [
+          -10.4367980957031,
+          0.245393842458725,
+          1.90560817718506
+        ]
+      },
+      "heat": 29.906751998029,
+      "lid": {
+        "id": 180539627659,
+        "local": [
+          0,
+          0.138000011444092,
+          -0.151000007987022
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/IssuedRK042/N07_RepairCase",
+        "rotation": [
+          -1.83259570598602,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 5,
+        "world": [
+          -9.66900444030762,
+          -1.01800012588501,
+          2.30768966674805
+        ]
+      },
+      "new_socket": {
+        "id": 169231783509,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/N07_engine/KH2_Mount/N07_CoolingStation/N07_CoolingStation/Insert_Cartridge",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 1,
+        "world": [
+          -10.0080003738403,
+          0.255999982357025,
+          3.11820077896118
+        ]
+      },
+      "old_socket": {
+        "id": 168241927817,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/N07_engine/KH2_Mount/N07_CoolingStation/N07_CoolingStation/Insert_Cartridge",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": false,
+        "visible_meshes": 0,
+        "world": [
+          -10.0080003738403,
+          0.255999982357025,
+          3.11820077896118
+        ]
+      },
+      "panel": {
+        "id": 166950082104,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/N07_engine/KH2_Mount",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 8,
+        "world": [
+          -10.0080003738403,
+          0.261999994516373,
+          3.12600088119507
+        ]
+      },
+      "pump": false,
+      "spent_piece": {
+        "id": 181143607460,
+        "local": [
+          0.104999996721745,
+          0.096000000834465,
+          -0.00700000021606684
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/IssuedRK042",
+        "rotation": [
+          -1.57079637050629,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 1,
+        "world": [
+          -9.77492904663086,
+          -1.06000018119812,
+          2.16436862945557
+        ]
+      },
+      "tag": "25-cover-closed",
+      "thrust": "(0.0, 0.0)"
+    },
+    {
+      "carry_no_clear_updates": 0,
+      "carry_pose_adjusted": false,
+      "carry_pose_clear": true,
+      "case": {
+        "id": 180287968906,
+        "local": [
+          9.66997623443604,
+          -1.1560001373291,
+          -2.15669178962708
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2",
+        "rotation": [
+          0,
+          0.00643793772906065,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 13,
+        "world": [
+          -9.66997623443604,
+          -1.1560001373291,
+          2.15669274330139
+        ]
+      },
+      "cover": {
+        "id": 182099908138,
+        "local": [
+          -0.0689999982714653,
+          -0.00600000005215406,
+          0.0320000015199184
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/N07_engine/KH2_Mount/N07_CoolingStation",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 1,
+        "world": [
+          -9.93900012969971,
+          0.255999982357025,
+          3.09400081634521
+        ]
+      },
+      "effective_cooling": true,
+      "engine": false,
+      "fresh_piece": {
+        "id": 181110053026,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/WalkingView/CartridgeGrip",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": false,
+        "visible_meshes": 0,
+        "world": [
+          -10.54527759552,
+          0.239958912134171,
+          1.87064623832703
+        ]
+      },
+      "heat": 29.5486397321282,
+      "lid": {
+        "id": 180539627659,
+        "local": [
+          0,
+          0.138000011444092,
+          -0.151000007987022
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/IssuedRK042/N07_RepairCase",
+        "rotation": [
+          -1.83259570598602,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 5,
+        "world": [
+          -9.66900444030762,
+          -1.01800012588501,
+          2.30768966674805
+        ]
+      },
+      "new_socket": {
+        "id": 169231783509,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/N07_engine/KH2_Mount/N07_CoolingStation/N07_CoolingStation/Insert_Cartridge",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 1,
+        "world": [
+          -10.0080003738403,
+          0.255999982357025,
+          3.11820077896118
+        ]
+      },
+      "old_socket": {
+        "id": 168241927817,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/N07_engine/KH2_Mount/N07_CoolingStation/N07_CoolingStation/Insert_Cartridge",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": false,
+        "visible_meshes": 0,
+        "world": [
+          -10.0080003738403,
+          0.255999982357025,
+          3.11820077896118
+        ]
+      },
+      "panel": {
+        "id": 166950082104,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/N07_engine/KH2_Mount",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 8,
+        "world": [
+          -10.0080003738403,
+          0.261999994516373,
+          3.12600088119507
+        ]
+      },
+      "pump": true,
+      "spent_piece": {
+        "id": 181143607460,
+        "local": [
+          0.104999996721745,
+          0.096000000834465,
+          -0.00700000021606684
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/IssuedRK042",
+        "rotation": [
+          -1.57079637050629,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 1,
+        "world": [
+          -9.77492904663086,
+          -1.06000018119812,
+          2.16436862945557
+        ]
+      },
+      "tag": "26-pump-restarted",
+      "thrust": "(0.0, 0.0)"
+    },
+    {
+      "carry_no_clear_updates": 0,
+      "carry_pose_adjusted": false,
+      "carry_pose_clear": true,
+      "case": {
+        "id": 180287968906,
+        "local": [
+          9.66997623443604,
+          -1.1560001373291,
+          -2.15669178962708
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2",
+        "rotation": [
+          0,
+          0.00643793772906065,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 13,
+        "world": [
+          -9.66997623443604,
+          -1.1560001373291,
+          2.15669274330139
+        ]
+      },
+      "cover": {
+        "id": 182099908138,
+        "local": [
+          -0.0689999982714653,
+          -0.00600000005215406,
+          0.0320000015199184
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/N07_engine/KH2_Mount/N07_CoolingStation",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 1,
+        "world": [
+          -9.93900012969971,
+          0.255999982357025,
+          3.09400081634521
+        ]
+      },
+      "effective_cooling": true,
+      "engine": false,
+      "fresh_piece": {
+        "id": 181110053026,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/WalkingView/CartridgeGrip",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": false,
+        "visible_meshes": 0,
+        "world": [
+          -10.54527759552,
+          0.239958912134171,
+          1.87064623832703
+        ]
+      },
+      "heat": 29.1551097991075,
+      "lid": {
+        "id": 180539627659,
+        "local": [
+          0,
+          0.138000011444092,
+          -0.151000007987022
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/IssuedRK042/N07_RepairCase",
+        "rotation": [
+          -1.83259570598602,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 5,
+        "world": [
+          -9.66900444030762,
+          -1.01800012588501,
+          2.30768966674805
+        ]
+      },
+      "new_socket": {
+        "id": 169231783509,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/N07_engine/KH2_Mount/N07_CoolingStation/N07_CoolingStation/Insert_Cartridge",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 1,
+        "world": [
+          -10.0080003738403,
+          0.255999982357025,
+          3.11820077896118
+        ]
+      },
+      "old_socket": {
+        "id": 168241927817,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/N07_engine/KH2_Mount/N07_CoolingStation/N07_CoolingStation/Insert_Cartridge",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": false,
+        "visible_meshes": 0,
+        "world": [
+          -10.0080003738403,
+          0.255999982357025,
+          3.11820077896118
+        ]
+      },
+      "panel": {
+        "id": 166950082104,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/N07_engine/KH2_Mount",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 8,
+        "world": [
+          -10.0080003738403,
+          0.261999994516373,
+          3.12600088119507
+        ]
+      },
+      "pump": true,
+      "spent_piece": {
+        "id": 181143607460,
+        "local": [
+          0.104999996721745,
+          0.096000000834465,
+          -0.00700000021606684
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/IssuedRK042",
+        "rotation": [
+          -1.57079637050629,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 1,
+        "world": [
+          -9.77492904663086,
+          -1.06000018119812,
+          2.16436862945557
+        ]
+      },
+      "tag": "f2-next-beacon-unlocked",
+      "thrust": "(0.0, 0.0)"
+    },
+    {
+      "carry_no_clear_updates": 0,
+      "carry_pose_adjusted": false,
+      "carry_pose_clear": true,
+      "case": {
+        "id": 180287968906,
+        "local": [
+          9.66997623443604,
+          -1.1560001373291,
+          -2.15669178962708
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2",
+        "rotation": [
+          0,
+          0.00643793772906065,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 13,
+        "world": [
+          -9.66997623443604,
+          -1.1560001373291,
+          2.15669274330139
+        ]
+      },
+      "cover": {
+        "id": 182099908138,
+        "local": [
+          -0.0689999982714653,
+          -0.00600000005215406,
+          0.0320000015199184
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/N07_engine/KH2_Mount/N07_CoolingStation",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 1,
+        "world": [
+          -9.93900012969971,
+          0.255999982357025,
+          3.09400081634521
+        ]
+      },
+      "effective_cooling": true,
+      "engine": false,
+      "fresh_piece": {
+        "id": 181110053026,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/WalkingView/CartridgeGrip",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": false,
+        "visible_meshes": 0,
+        "world": [
+          -10.4113092422485,
+          0.0457060635089874,
+          1.73938655853271
+        ]
+      },
+      "heat": 28.2517037395913,
+      "lid": {
+        "id": 180539627659,
+        "local": [
+          0,
+          0.138000011444092,
+          -0.151000007987022
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/IssuedRK042/N07_RepairCase",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 5,
+        "world": [
+          -9.66900444030762,
+          -1.01800012588501,
+          2.30768966674805
+        ]
+      },
+      "new_socket": {
+        "id": 169231783509,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/N07_engine/KH2_Mount/N07_CoolingStation/N07_CoolingStation/Insert_Cartridge",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 1,
+        "world": [
+          -10.0080003738403,
+          0.255999982357025,
+          3.11820077896118
+        ]
+      },
+      "old_socket": {
+        "id": 168241927817,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/N07_engine/KH2_Mount/N07_CoolingStation/N07_CoolingStation/Insert_Cartridge",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": false,
+        "visible_meshes": 0,
+        "world": [
+          -10.0080003738403,
+          0.255999982357025,
+          3.11820077896118
+        ]
+      },
+      "panel": {
+        "id": 166950082104,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/N07_engine/KH2_Mount",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 8,
+        "world": [
+          -10.0080003738403,
+          0.261999994516373,
+          3.12600088119507
+        ]
+      },
+      "pump": true,
+      "spent_piece": {
+        "id": 181143607460,
+        "local": [
+          0.104999996721745,
+          0.096000000834465,
+          -0.00700000021606684
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/IssuedRK042",
+        "rotation": [
+          -1.57079637050629,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 1,
+        "world": [
+          -9.77492904663086,
+          -1.06000018119812,
+          2.16436862945557
+        ]
+      },
+      "tag": "27-repair-verified-case-closed",
+      "thrust": "(0.0, 0.0)"
+    },
+    {
+      "carry_no_clear_updates": 0,
+      "carry_pose_adjusted": false,
+      "carry_pose_clear": true,
+      "case": {
+        "id": 180287968906,
+        "local": [
+          9.66997623443604,
+          -1.1560001373291,
+          -2.15669178962708
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2",
+        "rotation": [
+          0,
+          0.00643793772906065,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 13,
+        "world": [
+          -9.66997623443604,
+          -1.1560001373291,
+          2.15669274330139
+        ]
+      },
+      "cover": {
+        "id": 182099908138,
+        "local": [
+          -0.0689999982714653,
+          -0.00600000005215406,
+          0.0320000015199184
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/N07_engine/KH2_Mount/N07_CoolingStation",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 1,
+        "world": [
+          -9.93900012969971,
+          0.255999982357025,
+          3.09400081634521
+        ]
+      },
+      "effective_cooling": true,
+      "engine": false,
+      "fresh_piece": {
+        "id": 181110053026,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/WalkingView/CartridgeGrip",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": false,
+        "visible_meshes": 0,
+        "world": [
+          21.2043933868408,
+          0.880610287189484,
+          0.200049221515656
+        ]
+      },
+      "heat": 24.9427080598516,
+      "lid": {
+        "id": 180539627659,
+        "local": [
+          0,
+          0.138000011444092,
+          -0.151000007987022
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/IssuedRK042/N07_RepairCase",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 5,
+        "world": [
+          -9.66900444030762,
+          -1.01800012588501,
+          2.30768966674805
+        ]
+      },
+      "new_socket": {
+        "id": 169231783509,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/N07_engine/KH2_Mount/N07_CoolingStation/N07_CoolingStation/Insert_Cartridge",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 1,
+        "world": [
+          -10.0080003738403,
+          0.255999982357025,
+          3.11820077896118
+        ]
+      },
+      "old_socket": {
+        "id": 168241927817,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/N07_engine/KH2_Mount/N07_CoolingStation/N07_CoolingStation/Insert_Cartridge",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": false,
+        "visible_meshes": 0,
+        "world": [
+          -10.0080003738403,
+          0.255999982357025,
+          3.11820077896118
+        ]
+      },
+      "panel": {
+        "id": 166950082104,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/N07_engine/KH2_Mount",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 8,
+        "world": [
+          -10.0080003738403,
+          0.261999994516373,
+          3.12600088119507
+        ]
+      },
+      "pump": true,
+      "spent_piece": {
+        "id": 181143607460,
+        "local": [
+          0.104999996721745,
+          0.096000000834465,
+          -0.00700000021606684
+        ],
+        "parent": "/root/GameSpaceIntegrated/@Node3D@2/IssuedRK042",
+        "rotation": [
+          -1.57079637050629,
+          0,
+          0
+        ],
+        "visible": true,
+        "visible_meshes": 1,
+        "world": [
+          -9.77492904663086,
+          -1.06000018119812,
+          2.16436862945557
+        ]
+      },
+      "tag": "28-undocked-repaired",
+      "thrust": "(0.0, 0.0)"
+    }
+  ],
+  "seal_timeline": {
+    "engaged_tick": 2094,
+    "first_lock_ratio": 0.0511247443762781,
+    "first_lock_tick": 2075,
+    "fully_stowed_tick": 7791,
+    "release_ratio": 0,
+    "release_tick": 7818,
+    "undocking_tick": 7775
+  },
+  "input_events": 339,
+  "engine_input_events": true,
+  "direct_gameplay_state_mutation": false,
+  "teleports": false,
+  "owner_manual_playthrough": false,
+  "repair_scope": "AUTHORED_ENGINEERING_POST_CONNECTED",
+  "phases": [
+    {
+      "tag": "01-seat",
+      "elapsed_s": 0.183333333333333,
+      "zone": "HELM",
+      "walk_active": false,
+      "floor": false,
+      "view": 1,
+      "body_id": 53989082675,
+      "case_id": 0,
+      "physical": {
+        "case_at": "none",
+        "case_open": false,
+        "case_frame": "ship",
+        "fresh_at": "case",
+        "spent_at": "slot",
+        "cover_open": false,
+        "repair_post_available": true,
+        "complete": false
+      },
+      "mission": {
+        "phase": "approach",
+        "issue_count": 0,
+        "repair_count": 0,
+        "fault": true,
+        "route_unlocked": false,
+        "repair_post_available": true
+      }
+    },
+    {
+      "tag": "02-auto-approach",
+      "elapsed_s": 21.9833333333334,
+      "zone": "HELM",
+      "walk_active": false,
+      "floor": false,
+      "view": 1,
+      "body_id": 53989082675,
+      "case_id": 0,
+      "physical": {
+        "case_at": "none",
+        "case_open": false,
+        "case_frame": "ship",
+        "fresh_at": "case",
+        "spent_at": "slot",
+        "cover_open": false,
+        "repair_post_available": true,
+        "complete": false
+      },
+      "mission": {
+        "phase": "approach",
+        "issue_count": 0,
+        "repair_count": 0,
+        "fault": true,
+        "route_unlocked": false,
+        "repair_post_available": true
+      }
+    },
+    {
+      "tag": "03-docked",
+      "elapsed_s": 34.816666666666,
+      "zone": "HELM",
+      "walk_active": false,
+      "floor": false,
+      "view": 1,
+      "body_id": 53989082675,
+      "case_id": 0,
+      "physical": {
+        "case_at": "none",
+        "case_open": false,
+        "case_frame": "ship",
+        "fresh_at": "case",
+        "spent_at": "slot",
+        "cover_open": false,
+        "repair_post_available": true,
+        "complete": false
+      },
+      "mission": {
+        "phase": "terminal",
+        "issue_count": 0,
+        "repair_count": 0,
+        "fault": true,
+        "route_unlocked": false,
+        "repair_post_available": true
+      }
+    },
+    {
+      "tag": "04-corridor",
+      "elapsed_s": 40.149999999999,
+      "zone": "SHIP",
+      "walk_active": true,
+      "floor": true,
+      "view": 5,
+      "body_id": 53989082675,
+      "case_id": 0,
+      "physical": {
+        "case_at": "none",
+        "case_open": false,
+        "case_frame": "ship",
+        "fresh_at": "case",
+        "spent_at": "slot",
+        "cover_open": false,
+        "repair_post_available": true,
+        "complete": false
+      },
+      "mission": {
+        "phase": "terminal",
+        "issue_count": 0,
+        "repair_count": 0,
+        "fault": true,
+        "route_unlocked": false,
+        "repair_post_available": true
+      }
+    },
+    {
+      "tag": "05-airlock",
+      "elapsed_s": 46.5499999999986,
+      "zone": "SHIP_AIRLOCK",
+      "walk_active": true,
+      "floor": true,
+      "view": 5,
+      "body_id": 53989082675,
+      "case_id": 0,
+      "physical": {
+        "case_at": "none",
+        "case_open": false,
+        "case_frame": "ship",
+        "fresh_at": "case",
+        "spent_at": "slot",
+        "cover_open": false,
+        "repair_post_available": true,
+        "complete": false
+      },
+      "mission": {
+        "phase": "terminal",
+        "issue_count": 0,
+        "repair_count": 0,
+        "fault": true,
+        "route_unlocked": false,
+        "repair_post_available": true
+      }
+    },
+    {
+      "tag": "06-passage",
+      "elapsed_s": 52.016666666665,
+      "zone": "MODULE_CORRIDOR",
+      "walk_active": true,
+      "floor": true,
+      "view": 5,
+      "body_id": 53989082675,
+      "case_id": 0,
+      "physical": {
+        "case_at": "none",
+        "case_open": false,
+        "case_frame": "ship",
+        "fresh_at": "case",
+        "spent_at": "slot",
+        "cover_open": false,
+        "repair_post_available": true,
+        "complete": false
+      },
+      "mission": {
+        "phase": "terminal",
+        "issue_count": 0,
+        "repair_count": 0,
+        "fault": true,
+        "route_unlocked": false,
+        "repair_post_available": true
+      }
+    },
+    {
+      "tag": "07-gallery",
+      "elapsed_s": 53.4833333333316,
+      "zone": "MODULE_CORRIDOR",
+      "walk_active": true,
+      "floor": true,
+      "view": 5,
+      "body_id": 53989082675,
+      "case_id": 0,
+      "physical": {
+        "case_at": "none",
+        "case_open": false,
+        "case_frame": "ship",
+        "fresh_at": "case",
+        "spent_at": "slot",
+        "cover_open": false,
+        "repair_post_available": true,
+        "complete": false
+      },
+      "mission": {
+        "phase": "terminal",
+        "issue_count": 0,
+        "repair_count": 0,
+        "fault": true,
+        "route_unlocked": false,
+        "repair_post_available": true
+      }
+    },
+    {
+      "tag": "08-sector14-terminal",
+      "elapsed_s": 63.4999999999977,
+      "zone": "MODULE_ROOM",
+      "walk_active": true,
+      "floor": true,
+      "view": 5,
+      "body_id": 53989082675,
+      "case_id": 0,
+      "physical": {
+        "case_at": "none",
+        "case_open": false,
+        "case_frame": "ship",
+        "fresh_at": "case",
+        "spent_at": "slot",
+        "cover_open": false,
+        "repair_post_available": true,
+        "complete": false
+      },
+      "mission": {
+        "phase": "terminal",
+        "issue_count": 0,
+        "repair_count": 0,
+        "fault": true,
+        "route_unlocked": false,
+        "repair_post_available": true
+      }
+    },
+    {
+      "tag": "09-real-issued-case",
+      "elapsed_s": 63.6999999999977,
+      "zone": "MODULE_ROOM",
+      "walk_active": true,
+      "floor": true,
+      "view": 5,
+      "body_id": 53989082675,
+      "case_id": 180287968906,
+      "physical": {
+        "case_at": "tray",
+        "case_open": false,
+        "case_frame": "station",
+        "fresh_at": "case",
+        "spent_at": "slot",
+        "cover_open": false,
+        "repair_post_available": true,
+        "complete": false
+      },
+      "mission": {
+        "phase": "return",
+        "issue_count": 1,
+        "repair_count": 0,
+        "fault": true,
+        "route_unlocked": false,
+        "repair_post_available": true
+      }
+    },
+    {
+      "tag": "10-carry",
+      "elapsed_s": 64.6999999999976,
+      "zone": "MODULE_ROOM",
+      "walk_active": true,
+      "floor": true,
+      "view": 5,
+      "body_id": 53989082675,
+      "case_id": 180287968906,
+      "physical": {
+        "case_at": "hand",
+        "case_open": false,
+        "case_frame": "station",
+        "fresh_at": "case",
+        "spent_at": "slot",
+        "cover_open": false,
+        "repair_post_available": true,
+        "complete": false
+      },
+      "mission": {
+        "phase": "return",
+        "issue_count": 1,
+        "repair_count": 0,
+        "fault": true,
+        "route_unlocked": false,
+        "repair_post_available": true
+      }
+    },
+    {
+      "tag": "11-open-case",
+      "elapsed_s": 65.6999999999976,
+      "zone": "MODULE_ROOM",
+      "walk_active": true,
+      "floor": true,
+      "view": 5,
+      "body_id": 53989082675,
+      "case_id": 180287968906,
+      "physical": {
+        "case_at": "floor",
+        "case_open": true,
+        "case_frame": "station",
+        "fresh_at": "case",
+        "spent_at": "slot",
+        "cover_open": false,
+        "repair_post_available": true,
+        "complete": false
+      },
+      "mission": {
+        "phase": "return",
+        "issue_count": 1,
+        "repair_count": 0,
+        "fault": true,
+        "route_unlocked": false,
+        "repair_post_available": true
+      }
+    },
+    {
+      "tag": "12-return-passage",
+      "elapsed_s": 81.6499999999967,
+      "zone": "MODULE_VESTIBULE",
+      "walk_active": true,
+      "floor": true,
+      "view": 5,
+      "body_id": 53989082675,
+      "case_id": 180287968906,
+      "physical": {
+        "case_at": "hand",
+        "case_open": false,
+        "case_frame": "station",
+        "fresh_at": "case",
+        "spent_at": "slot",
+        "cover_open": false,
+        "repair_post_available": true,
+        "complete": false
+      },
+      "mission": {
+        "phase": "return",
+        "issue_count": 1,
+        "repair_count": 0,
+        "fault": true,
+        "route_unlocked": false,
+        "repair_post_available": true
+      }
+    },
+    {
+      "tag": "13a-inner-door-actual-carry-pose",
+      "elapsed_s": 91.2499999999961,
+      "zone": "SHIP",
+      "walk_active": true,
+      "floor": true,
+      "view": 5,
+      "body_id": 53989082675,
+      "case_id": 180287968906,
+      "physical": {
+        "case_at": "hand",
+        "case_open": false,
+        "case_frame": "station",
+        "fresh_at": "case",
+        "spent_at": "slot",
+        "cover_open": false,
+        "repair_post_available": true,
+        "complete": false
+      },
+      "mission": {
+        "phase": "repair",
+        "issue_count": 1,
+        "repair_count": 0,
+        "fault": true,
+        "route_unlocked": false,
+        "repair_post_available": true
+      }
+    },
+    {
+      "tag": "13-return-aboard-engineering-next",
+      "elapsed_s": 91.5166666666628,
+      "zone": "SHIP",
+      "walk_active": true,
+      "floor": true,
+      "view": 5,
+      "body_id": 53989082675,
+      "case_id": 180287968906,
+      "physical": {
+        "case_at": "hand",
+        "case_open": false,
+        "case_frame": "station",
+        "fresh_at": "case",
+        "spent_at": "slot",
+        "cover_open": false,
+        "repair_post_available": true,
+        "complete": false
+      },
+      "mission": {
+        "phase": "repair",
+        "issue_count": 1,
+        "repair_count": 0,
+        "fault": true,
+        "route_unlocked": false,
+        "repair_post_available": true
+      }
+    },
+    {
+      "tag": "f2-repair-in-actual-engineering-bay",
+      "elapsed_s": 91.6166666666628,
+      "zone": "SHIP",
+      "walk_active": true,
+      "floor": true,
+      "view": 5,
+      "body_id": 53989082675,
+      "case_id": 180287968906,
+      "physical": {
+        "case_at": "hand",
+        "case_open": false,
+        "case_frame": "station",
+        "fresh_at": "case",
+        "spent_at": "slot",
+        "cover_open": false,
+        "repair_post_available": true,
+        "complete": false
+      },
+      "mission": {
+        "phase": "repair",
+        "issue_count": 1,
+        "repair_count": 0,
+        "fault": true,
+        "route_unlocked": false,
+        "repair_post_available": true
+      }
+    },
+    {
+      "tag": "14-cargo-carrying-case",
+      "elapsed_s": 95.9499999999958,
+      "zone": "SHIP",
+      "walk_active": true,
+      "floor": true,
+      "view": 5,
+      "body_id": 53989082675,
+      "case_id": 180287968906,
+      "physical": {
+        "case_at": "hand",
+        "case_open": false,
+        "case_frame": "station",
+        "fresh_at": "case",
+        "spent_at": "slot",
+        "cover_open": false,
+        "repair_post_available": true,
+        "complete": false
+      },
+      "mission": {
+        "phase": "repair",
+        "issue_count": 1,
+        "repair_count": 0,
+        "fault": true,
+        "route_unlocked": false,
+        "repair_post_available": true
+      }
+    },
+    {
+      "tag": "15-engineering-arrival",
+      "elapsed_s": 101.383333333329,
+      "zone": "SHIP",
+      "walk_active": true,
+      "floor": true,
+      "view": 5,
+      "body_id": 53989082675,
+      "case_id": 180287968906,
+      "physical": {
+        "case_at": "hand",
+        "case_open": false,
+        "case_frame": "station",
+        "fresh_at": "case",
+        "spent_at": "slot",
+        "cover_open": false,
+        "repair_post_available": true,
+        "complete": false
+      },
+      "mission": {
+        "phase": "repair",
+        "issue_count": 1,
+        "repair_count": 0,
+        "fault": true,
+        "route_unlocked": false,
+        "repair_post_available": true
+      }
+    },
+    {
+      "tag": "16-engineering-case-parked",
+      "elapsed_s": 101.599999999996,
+      "zone": "SHIP",
+      "walk_active": true,
+      "floor": true,
+      "view": 5,
+      "body_id": 53989082675,
+      "case_id": 180287968906,
+      "physical": {
+        "case_at": "floor",
+        "case_open": false,
+        "case_frame": "ship",
+        "fresh_at": "case",
+        "spent_at": "slot",
+        "cover_open": false,
+        "repair_post_available": true,
+        "complete": false
+      },
+      "mission": {
+        "phase": "repair",
+        "issue_count": 1,
+        "repair_count": 0,
+        "fault": true,
+        "route_unlocked": false,
+        "repair_post_available": true
+      }
+    },
+    {
+      "tag": "17-case-open-in-engineering",
+      "elapsed_s": 102.816666666662,
+      "zone": "SHIP",
+      "walk_active": true,
+      "floor": true,
+      "view": 5,
+      "body_id": 53989082675,
+      "case_id": 180287968906,
+      "physical": {
+        "case_at": "floor",
+        "case_open": true,
+        "case_frame": "ship",
+        "fresh_at": "case",
+        "spent_at": "slot",
+        "cover_open": false,
+        "repair_post_available": true,
+        "complete": false
+      },
+      "mission": {
+        "phase": "repair",
+        "issue_count": 1,
+        "repair_count": 0,
+        "fault": true,
+        "route_unlocked": false,
+        "repair_post_available": true
+      }
+    },
+    {
+      "tag": "18-diagnosed",
+      "elapsed_s": 103.683333333329,
+      "zone": "SHIP",
+      "walk_active": true,
+      "floor": true,
+      "view": 5,
+      "body_id": 53989082675,
+      "case_id": 180287968906,
+      "physical": {
+        "case_at": "floor",
+        "case_open": true,
+        "case_frame": "ship",
+        "fresh_at": "case",
+        "spent_at": "slot",
+        "cover_open": false,
+        "repair_post_available": true,
+        "complete": false
+      },
+      "mission": {
+        "phase": "repair",
+        "issue_count": 1,
+        "repair_count": 0,
+        "fault": true,
+        "route_unlocked": false,
+        "repair_post_available": true
+      }
+    },
+    {
+      "tag": "19-pump-off",
+      "elapsed_s": 105.416666666662,
+      "zone": "SHIP",
+      "walk_active": true,
+      "floor": true,
+      "view": 5,
+      "body_id": 53989082675,
+      "case_id": 180287968906,
+      "physical": {
+        "case_at": "floor",
+        "case_open": true,
+        "case_frame": "ship",
+        "fresh_at": "case",
+        "spent_at": "slot",
+        "cover_open": false,
+        "repair_post_available": true,
+        "complete": false
+      },
+      "mission": {
+        "phase": "repair",
+        "issue_count": 1,
+        "repair_count": 0,
+        "fault": true,
+        "route_unlocked": false,
+        "repair_post_available": true
+      }
+    },
+    {
+      "tag": "20-cover-open",
+      "elapsed_s": 106.283333333329,
+      "zone": "SHIP",
+      "walk_active": true,
+      "floor": true,
+      "view": 5,
+      "body_id": 53989082675,
+      "case_id": 180287968906,
+      "physical": {
+        "case_at": "floor",
+        "case_open": true,
+        "case_frame": "ship",
+        "fresh_at": "case",
+        "spent_at": "slot",
+        "cover_open": true,
+        "repair_post_available": true,
+        "complete": false
+      },
+      "mission": {
+        "phase": "repair",
+        "issue_count": 1,
+        "repair_count": 0,
+        "fault": true,
+        "route_unlocked": false,
+        "repair_post_available": true
+      }
+    },
+    {
+      "tag": "21-spent-removed",
+      "elapsed_s": 108.016666666662,
+      "zone": "SHIP",
+      "walk_active": true,
+      "floor": true,
+      "view": 5,
+      "body_id": 53989082675,
+      "case_id": 180287968906,
+      "physical": {
+        "case_at": "floor",
+        "case_open": true,
+        "case_frame": "ship",
+        "fresh_at": "case",
+        "spent_at": "hand",
+        "cover_open": true,
+        "repair_post_available": true,
+        "complete": false
+      },
+      "mission": {
+        "phase": "repair",
+        "issue_count": 1,
+        "repair_count": 0,
+        "fault": true,
+        "route_unlocked": false,
+        "repair_post_available": true
+      }
+    },
+    {
+      "tag": "22-spent-stowed",
+      "elapsed_s": 109.749999999995,
+      "zone": "SHIP",
+      "walk_active": true,
+      "floor": true,
+      "view": 5,
+      "body_id": 53989082675,
+      "case_id": 180287968906,
+      "physical": {
+        "case_at": "floor",
+        "case_open": true,
+        "case_frame": "ship",
+        "fresh_at": "case",
+        "spent_at": "case",
+        "cover_open": true,
+        "repair_post_available": true,
+        "complete": false
+      },
+      "mission": {
+        "phase": "repair",
+        "issue_count": 1,
+        "repair_count": 0,
+        "fault": true,
+        "route_unlocked": false,
+        "repair_post_available": true
+      }
+    },
+    {
+      "tag": "23-fresh-held",
+      "elapsed_s": 110.616666666662,
+      "zone": "SHIP",
+      "walk_active": true,
+      "floor": true,
+      "view": 5,
+      "body_id": 53989082675,
+      "case_id": 180287968906,
+      "physical": {
+        "case_at": "floor",
+        "case_open": true,
+        "case_frame": "ship",
+        "fresh_at": "hand",
+        "spent_at": "case",
+        "cover_open": true,
+        "repair_post_available": true,
+        "complete": false
+      },
+      "mission": {
+        "phase": "repair",
+        "issue_count": 1,
+        "repair_count": 0,
+        "fault": true,
+        "route_unlocked": false,
+        "repair_post_available": true
+      }
+    },
+    {
+      "tag": "24-fresh-installed",
+      "elapsed_s": 111.483333333328,
+      "zone": "SHIP",
+      "walk_active": true,
+      "floor": true,
+      "view": 5,
+      "body_id": 53989082675,
+      "case_id": 180287968906,
+      "physical": {
+        "case_at": "floor",
+        "case_open": true,
+        "case_frame": "ship",
+        "fresh_at": "slot",
+        "spent_at": "case",
+        "cover_open": true,
+        "repair_post_available": true,
+        "complete": false
+      },
+      "mission": {
+        "phase": "repair",
+        "issue_count": 1,
+        "repair_count": 0,
+        "fault": true,
+        "route_unlocked": false,
+        "repair_post_available": true
+      }
+    },
+    {
+      "tag": "25-cover-closed",
+      "elapsed_s": 112.349999999995,
+      "zone": "SHIP",
+      "walk_active": true,
+      "floor": true,
+      "view": 5,
+      "body_id": 53989082675,
+      "case_id": 180287968906,
+      "physical": {
+        "case_at": "floor",
+        "case_open": true,
+        "case_frame": "ship",
+        "fresh_at": "slot",
+        "spent_at": "case",
+        "cover_open": false,
+        "repair_post_available": true,
+        "complete": false
+      },
+      "mission": {
+        "phase": "repair",
+        "issue_count": 1,
+        "repair_count": 0,
+        "fault": true,
+        "route_unlocked": false,
+        "repair_post_available": true
+      }
+    },
+    {
+      "tag": "26-pump-restarted",
+      "elapsed_s": 113.816666666661,
+      "zone": "SHIP",
+      "walk_active": true,
+      "floor": true,
+      "view": 5,
+      "body_id": 53989082675,
+      "case_id": 180287968906,
+      "physical": {
+        "case_at": "floor",
+        "case_open": true,
+        "case_frame": "ship",
+        "fresh_at": "slot",
+        "spent_at": "case",
+        "cover_open": false,
+        "repair_post_available": true,
+        "complete": true
+      },
+      "mission": {
+        "phase": "complete",
+        "issue_count": 1,
+        "repair_count": 1,
+        "fault": false,
+        "route_unlocked": true,
+        "repair_post_available": true
+      }
+    },
+    {
+      "tag": "f2-next-beacon-unlocked",
+      "elapsed_s": 114.516666666661,
+      "zone": "SHIP",
+      "walk_active": true,
+      "floor": true,
+      "view": 5,
+      "body_id": 53989082675,
+      "case_id": 180287968906,
+      "physical": {
+        "case_at": "floor",
+        "case_open": true,
+        "case_frame": "ship",
+        "fresh_at": "slot",
+        "spent_at": "case",
+        "cover_open": false,
+        "repair_post_available": true,
+        "complete": true
+      },
+      "mission": {
+        "phase": "complete",
+        "issue_count": 1,
+        "repair_count": 1,
+        "fault": false,
+        "route_unlocked": true,
+        "repair_post_available": true
+      }
+    },
+    {
+      "tag": "27-repair-verified-case-closed",
+      "elapsed_s": 116.349999999995,
+      "zone": "SHIP",
+      "walk_active": true,
+      "floor": true,
+      "view": 5,
+      "body_id": 53989082675,
+      "case_id": 180287968906,
+      "physical": {
+        "case_at": "floor",
+        "case_open": false,
+        "case_frame": "ship",
+        "fresh_at": "slot",
+        "spent_at": "case",
+        "cover_open": false,
+        "repair_post_available": true,
+        "complete": true
+      },
+      "mission": {
+        "phase": "complete",
+        "issue_count": 1,
+        "repair_count": 1,
+        "fault": false,
+        "route_unlocked": true,
+        "repair_post_available": true
+      }
+    },
+    {
+      "tag": "28-undocked-repaired",
+      "elapsed_s": 130.683333333329,
+      "zone": "HELM",
+      "walk_active": false,
+      "floor": true,
+      "view": 1,
+      "body_id": 53989082675,
+      "case_id": 180287968906,
+      "physical": {
+        "case_at": "floor",
+        "case_open": false,
+        "case_frame": "ship",
+        "fresh_at": "slot",
+        "spent_at": "case",
+        "cover_open": false,
+        "repair_post_available": true,
+        "complete": true
+      },
+      "mission": {
+        "phase": "complete",
+        "issue_count": 1,
+        "repair_count": 1,
+        "fault": false,
+        "route_unlocked": true,
+        "repair_post_available": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+[godot_ai game_helper] registered mcp capture (debugger active=false, logger=true)
+ROUND_PORT|actual native station built|true|
+ROUND_PORT|wheel is single mesh carrying full hub, spokes, rim|true|[&"PortLatchCarriage", [P: (-0.438, 0.982, -0.544), S: (0.876, 0.876, 0.3025)]]
+ROUND_PORT|original half is really cut at the centreline: Moving_airlock_Left|true|[P: (-1.37, 0.253, -0.616), S: (1.37, 2.617, 0.77)]
+ROUND_PORT|original half is really cut at the centreline: Moving_hull_Left|true|[P: (-1.37, 0.1599, -0.547), S: (1.37, 2.7101, 1.369)]
+ROUND_PORT|original half is really cut at the centreline: Moving_airlock_Right|true|[P: (0.0, 0.253, -0.616), S: (1.37, 2.617, 0.77)]
+ROUND_PORT|original half is really cut at the centreline: Moving_hull_Right|true|[P: (0.0, 0.1599, -0.547), S: (1.37, 2.7101, 1.369)]
+ROUND_PORT|original half is really cut at the centreline: PortLeafL|true|[P: (-1.371, 0.2607, -0.2575), S: (1.371, 2.6103, 0.8715)]
+ROUND_PORT|original half is really cut at the centreline: PortLeafR|true|[P: (0.0, 0.2607, -0.219), S: (1.371, 2.6103, 0.833)]
+ROUND_PORT|1002 forward / reverse exact native transforms|true|[1002, 0.00000001490116]
+ROUND_PORT|no pitch or hinge / all native bases invariant|true|0.0
+ROUND_PORT|entire imported leaves / actual backings outside deployed bore|true|1.43499994277954
+ROUND_PORT|handwheel parks completely clear|true|1.47199985384941
+ROUND_PORT|casing clears parked/opening mass in Z|true|[-0.89599993824959, 0.54199996590614]
+ROUND_PORT|sleeves deploy only when leaves parked|true|
+ROUND_PORT|pressure collision still blocks at .965|true|
+ROUND_PORT|open unlocks after seals and doors clear|true|
+ROUND_PORT|closing restores pressure guard + original outer hull|true|
+ROUND_PORT_RESULT|17/17|failures=0

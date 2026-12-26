@@ -1,0 +1,23 @@
+{
+  "godot_exit_code": 0,
+  "strict_wrapper_passed": true,
+  "runtime_sha256_unchanged": true,
+  "head_at_start": "d3ba0fe2cacf0c583ecbb5a7f965ff7d2a79a3d6",
+  "head_at_end": "d3ba0fe2cacf0c583ecbb5a7f965ff7d2a79a3d6",
+  "runtime_files_fingerprinted": 307,
+  "before_manifest_SHA256": "5dba93526ea2bd8f80112e97a088dac3ee89ca481ea80521b4fbd8e84c3c12cb",
+  "after_manifest_SHA256": "5dba93526ea2bd8f80112e97a088dac3ee89ca481ea80521b4fbd8e84c3c12cb",
+  "wall_seconds": 178.49,
+  "gpu_fields": "name, driver, GPU utilization %, VRAM MiB, temperature C",
+  "gpu_before": [
+    "NVIDIA GeForce RTX 3070, 610.88, 39, 3088, 46"
+  ],
+  "gpu_after": [
+    "NVIDIA GeForce RTX 3070, 610.88, 24, 3094, 54"
+  ],
+  "simulation_fps": 60,
+  "recording_fps": 30,
+  "audio": "none",
+  "private_desktop": true,
+  "note_ru": "Полный первичный манифест путей и контрольных сумм хранится в закрытых локальных материалах. Здесь только агрегаты и фактический отпечаток, без внутреннего перечня."
+}

@@ -1,0 +1,22 @@
+{
+  "runtime": "d3ba0fe2cacf0c583ecbb5a7f965ff7d2a79a3d6",
+  "exact_launcher_sha256": "5F2FFFA0DC2F3DCCE9D666BECE9798E6A747E4E67FDD6CC4AE2DF33493A58F30",
+  "launcher_unchanged": true,
+  "smoke_exit": 0,
+  "private_window_result": {
+    "unmodified_launcher": true,
+    "arguments": [],
+    "game_gpu": "RTX 3070",
+    "client_size": [
+      1920,
+      1080
+    ],
+    "ready_marker": true,
+    "private_desktop": true,
+    "owned_game_window": true,
+    "normal_close": true,
+    "exit": 0
+  },
+  "utc": "2026-12-26T13:41:51.8780124Z",
+  "source_sha256": "9a41fcd813f4f4f41882cdada39ec8ce5c05257ceb629e0a8f9f31f8306526e6"
+}

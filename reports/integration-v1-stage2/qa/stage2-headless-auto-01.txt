@@ -1,0 +1,320 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+[godot_ai game_helper] registered mcp capture (debugger active=false, logger=true)
+[OK] owner launcher default route points to isolated combined scene res://scenes/integration_v1/integration.tscn
+DOCKING_V12_READY scenario=long
+COCKPIT_ERGONOMICS_READY panels=["PFD", "NAV", "SYS", "CHART", "DOCK", "THROTTLE", "ENGINE", "LIGHTS", "NAV_KEYS", "FLIGHT_KEYS", "SYSTEM_KEYS"] grip_shapes=4
+N07_BRIDGE_READY res://scenes/integration_v1/integration.tscn dock=(-19.0, 0.907, 2.68) size=(1.94, 1.09125)
+FIRST_STATION_MISSION_READY scenario=long
+INTEGRATED_STATION_MISSION_READY scenario=long shapes=272 dock_gate=1 kiosk=Bay14_stores
+PHYSICAL_REPAIR_READY case=none fault=true
+[OK] live station, passage, case, mission, ship and docking camera configured <null>
+[OK] actual approved bridge, not old cockpit <null>
+[OK] actual stage2 corridor module visible <null>
+[OK] original full real ring station and sector 14 <null>
+[OK] actual stage2 engineering post available, not prior stage1 <null>
+[OK] actual authored engineering room, both authentic markers and model installed <null>
+[OK] authored named mount and original parking marker share engineering room <null>
+[OK] real original KH2 model is attached to authored marker with identity local pose /root/GameSpaceIntegrated/@Node3D@2/N07_engine/KH2_Mount/N07_CoolingStation
+[OK] authored physical positions match committed Stage3 dimensions [[10.0080003738403, 0.26200008392334, -3.12600040435791], [9.66999912261963, -1.15400016307831, -2.15299940109253]]
+[OK] all same-named authored GLTF nodes are within sole KH2 marker subtree; no corridor placeholder [2, []]
+[OK] real original cartridge socket and both actual variants <null>
+[OK] actual committed cargo and engineering gates are installed <null>
+[OK] ordinary fresh start, not QA scenario preset { "phase": "approach", "issue_count": 0, "repair_count": 0, "route_unlocked": false, "fault": true, "repair_post_available": true }
+[OK] real default pilot seat, actual distant target, original cooling fault { "state": "disconnected", "phase": "disconnected", "phase_text": "НЕТ СОЕДИНЕНИЯ", "mode": "manual", "mode_text": "РУЧНОЙ", "auto_step": "", "auto_step_text": "", "detected": false, "selected": false, "target_id": "", "target_name": "", "locked": false, "reason": "select_target", "reason_text": "Обнаружьте и выберите порт", "reason_active": false, "ready": false, "safe_stop": false, "clearance_blocker": "", "clearance_m": -1.0, "range_m": 230.252029418945, "axial_m": 230.0, "closing_mps": 0.0, "axial_closing_mps": 0.0, "radial_closing_mps": 0.0, "speed_mps": 0.0, "lateral_m": 10.7703294754028, "lateral_xy_m": (10.0, 4.0), "angle_deg": 14.2961313343019, "roll_deg": 6.9999769108956, "angular_deg_s": 0.0, "angular_xy_deg": (13.33845, 7.644294), "roll_correction_deg": 5.17400741577148, "bearing_deg": (-76.71429, -5.20963), "target_behind": false, "airlock_state": "closed", "airlock_state_text": "ШЛЮЗ ЗАКРЫТ", "pressure_ratio": 0.0, "event_serial": 1, "event_code": "reset", "events": [{ "serial": 1, "code": "reset" }] }
+[OK] case not yet dispensed { "case_at": "none", "repair_post_available": true, "spent_at": "slot", "complete": false }
+[OK] no visible unissued case at 01-seat <null>
+INTEGRATION_STAGE 01-seat dock=disconnected case=none at=(0.0, 0.0, 0.0) phase=approach
+[OK] KH2 remains installed only at engineering marker: 01-seat <null>
+[OK] actual original cartridge socket has no duplicate visible piece: 01-seat <null>
+[OK] native F2 journal is readable first mission ["Сбой КХ-2. Курс на орбитальную станцию", "Отвод тепла нарушен. Получите физический кейс РК-042 на складе сектора 14. На борту запаса нет.\nКейс выдаёт склад сектора 14. КХ-2: 55 °C. Отвода тепла нет."]
+[OK] F2 collapse leaves normal controls first mission <null>
+[OK] real 3D reticle picks native bridge control: POWER { "depth": 4.42629004258301, "local_uv": (0.500004, 0.500003), "world_hit": (16.92823, -1.67519, -6.708339), "anchor": MonitorPower:<Node3D#141851366615>, &"kind": "action", &"id": "POWER", &"panel": "DOCK", &"source": "dock_monitor" }
+[OK] one native LMB action, camera unchanged: POWER ["POWER", 1]
+[OK] real 3D reticle picks native bridge control: SCAN { "depth": 4.10868282932007, "local_uv": (0.25293, 0.847222), "world_hit": (17.33455, -1.44363, -6.920271), "anchor": MonitorMesh:<Node3D#141834589398>, &"kind": "action", &"id": "SCAN", &"panel": "DOCK", &"source": "dock_monitor" }
+[OK] one native LMB action, camera unchanged: SCAN ["SCAN", 1]
+[OK] real station from ordinary long start monitor detects actual target <null>
+[OK] real 3D reticle picks native bridge control: SELECT { "depth": 3.34870341758593, "local_uv": (0.747072, 0.847222), "world_hit": (18.25891, -1.559819, -7.146209), "anchor": MonitorMesh:<Node3D#141834589398>, &"kind": "action", &"id": "SELECT", &"panel": "DOCK", &"source": "dock_monitor" }
+[OK] one native LMB action, camera unchanged: SELECT ["SELECT", 1]
+[OK] real station from ordinary long start monitor selects active docking port <null>
+[OK] real 3D reticle picks native bridge control: AUTO { "depth": 4.1202783893837, "local_uv": (0.252932, 0.942708), "world_hit": (17.31975, -1.546487, -6.927948), "anchor": MonitorMesh:<Node3D#141834589398>, &"kind": "action", &"id": "AUTO", &"panel": "DOCK", &"source": "dock_monitor" }
+[OK] one native LMB action, camera unchanged: AUTO ["AUTO", 1]
+[OK] real monitor activated AUTO <null>
+[OK] flight gradually approaches 18m without lock yet 17.9974994659424
+[OK] no visible unissued case at 02-auto-approach <null>
+INTEGRATION_STAGE 02-auto-approach dock=alignment case=none at=(0.0, 0.0, 0.0) phase=approach
+[OK] KH2 remains installed only at engineering marker: 02-auto-approach <null>
+[OK] actual original cartridge socket has no duplicate visible piece: 02-auto-approach <null>
+[OK] mechanical lock main station actual collar ["locked", "", { "state": "locked", "phase": "locked", "phase_text": "ЗАМОК ЗАКРЫТ", "mode": "manual", "mode_text": "РУЧНОЙ", "auto_step": "", "auto_step_text": "", "detected": true, "selected": true, "target_id": "orbital-station-main-01", "target_name": "Орбитальная станция • порт 01", "locked": true, "reason": "", "reason_text": "", "reason_active": false, "ready": false, "safe_stop": false, "clearance_blocker": "", "clearance_m": -1.0, "range_m": 0.0, "axial_m": 0.0, "closing_mps": 0.0, "axial_closing_mps": 0.0, "radial_closing_mps": 0.0, "speed_mps": 0.0, "lateral_m": 0.0, "lateral_xy_m": (0.0, 0.0), "angle_deg": 0.0, "roll_deg": 0.0, "angular_deg_s": 0.0, "angular_xy_deg": (0.0, 0.0), "roll_correction_deg": 0.0, "bearing_deg": (-47.90744, 0.49602), "target_behind": false, "airlock_state": "closed", "airlock_state_text": "ШЛЮЗ ЗАКРЫТ", "pressure_ratio": 0.0, "event_serial": 6, "event_code": "locked", "events": [{ "serial": 1, "code": "reset" }, { "serial": 2, "code": "detected" }, { "serial": 3, "code": "selected" }, { "serial": 4, "code": "auto_started" }, { "serial": 5, "code": "capture" }, { "serial": 6, "code": "locked" }] }]
+[OK] actual port-to-port seam matches main station actual collar [0.0, 1.0]
+[OK] bounded mechanical capture, no active-flight teleport main station actual collar [0.45081949234009, 0.0]
+[OK] locks prevent thrust and drift main station actual collar <null>
+[OK] lock uses requested actual mode <null>
+[OK] actual mechanical seam is mated 0.0
+[OK] locked station objective but no case { "phase": "terminal", "issue_count": 0, "repair_count": 0, "route_unlocked": false }
+[OK] locked and sealed actual pressure barriers match door state { "blocked": 9, "hits": ["/root/GameSpaceIntegrated/@Node3D@70/OrbitalWalkableVolume/PortPressureBlocker"] }
+[OK] no visible unissued case at 03-docked <null>
+INTEGRATION_STAGE 03-docked dock=locked case=none at=(0.0, 0.0, 0.0) phase=terminal
+[OK] KH2 remains installed only at engineering marker: 03-docked <null>
+[OK] actual original cartridge socket has no duplicate visible piece: 03-docked <null>
+[OK] real 3D reticle picks native bridge control: VIEW_A { "depth": 3.66665701269734, "local_uv": (0.500007, 0.499999), "world_hit": (19.012, 0.257401, -2.538332), "anchor": DockBtn0:<Node3D#141431936125>, &"kind": "action", &"id": "VIEW_A", &"panel": "DOCK", &"source": "dock_monitor" }
+[OK] one native LMB action, camera unchanged: VIEW_A ["VIEW_A", 1]
+[OK] actual corresponding physical optical camera VIEW_A <null>
+[OK] real 3D reticle picks native bridge control: VIEW_B { "depth": 3.51749526849255, "local_uv": (0.5, 0.500003), "world_hit": (19.2, 0.257401, -2.538332), "anchor": DockBtn1:<Node3D#141465490626>, &"kind": "action", &"id": "VIEW_B", &"panel": "DOCK", &"source": "dock_monitor" }
+[OK] one native LMB action, camera unchanged: VIEW_B ["VIEW_B", 1]
+[OK] actual corresponding physical optical camera VIEW_B <null>
+[OK] real 3D reticle picks native bridge control: VIEW_C { "depth": 3.37221901476358, "local_uv": (0.500001, 0.499999), "world_hit": (19.388, 0.257401, -2.538332), "anchor": DockBtn2:<Node3D#141499044990>, &"kind": "action", &"id": "VIEW_C", &"panel": "DOCK", &"source": "dock_monitor" }
+[OK] one native LMB action, camera unchanged: VIEW_C ["VIEW_C", 1]
+[OK] actual corresponding physical optical camera VIEW_C <null>
+[OK] real emergency cutoff before walking <null>
+[OK] native walk capture active <null>
+[OK] bridge to stage2 corridor and inner lock physically reached (-10.91463, -0.261229, 0.000005)
+[OK] bridge to stage2 corridor and inner lock stands on floor (-10.91463, -0.261229, 0.000005)
+[OK] no visible unissued case at 04-corridor <null>
+INTEGRATION_STAGE 04-corridor dock=locked case=none at=(-10.91463, -0.261229, 0.000005) phase=terminal
+[OK] KH2 remains installed only at engineering marker: 04-corridor <null>
+[OK] actual original cartridge socket has no duplicate visible piece: 04-corridor <null>
+[OK] ship-side inner hatch opens physically <null>
+[OK] inside pressure chamber physically reached (-10.84091, 0.097304, 3.482717)
+[OK] inside pressure chamber stands on floor (-10.84091, 0.097304, 3.482717)
+[OK] E seals inner hatch and begins real pressure equalization <null>
+[OK] outer hatch genuinely open; undock blocked <null>
+[OK] opened for transfer actual pressure barriers match door state { "blocked": 0, "hits": [] }
+[OK] 96 independent floor rays continuously span V1.2 seam and ramp [0, 0.02940893173218, ["/root/GameSpaceIntegrated/@Node3D@70/MeasuredShipExtensionCollisions", "/root/GameSpaceIntegrated/@Node3D@70/OrbitalWalkableVolume/AuthoredStationCollision"]]
+[OK] no visible unissued case at 05-airlock <null>
+INTEGRATION_STAGE 05-airlock dock=transfer case=none at=(-10.84091, 0.097304, 3.482717) phase=terminal
+[OK] KH2 remains installed only at engineering marker: 05-airlock <null>
+[OK] actual original cartridge socket has no duplicate visible piece: 05-airlock <null>
+[OK] walk fixture was measured at the active V1.2 port [12.0, 12.0]
+[OK] V1.2 custom route has measured path points <null>
+[OK] outbound first chamber [(-10.84089, 0.09784, 7.457713), 7.44]
+[OK] outbound connects to offset path [(-11.50339, 0.097817, 7.457713), -11.47]
+[OK] outbound first shoulder [(-11.50339, 0.09784, 8.473529), 8.48]
+[OK] outbound lateral sleeve [(-11.72422, 0.09784, 8.473529), -11.73]
+[OK] outbound passes cowl in pressure sleeve [(-11.72421, 0.09784, 10.81435), 10.8]
+[OK] outbound second shoulder [(-11.50338, 0.097837, 10.81435), -11.51]
+[OK] outbound approaches new port [(-11.50337, 0.097842, 11.69769), 11.68]
+[OK] outbound aligns station axis [(-10.84087, 0.09784, 11.69758), -10.85]
+[OK] outbound passes V1.2 mating plane [(-10.84087, -0.060423, 12.55983), 12.55]
+[OK] out pressure sill and ramp physically reached (-10.84002, -0.45916, 14.75492)
+[OK] out pressure sill and ramp stands on floor (-10.84002, -0.45916, 14.75492)
+[OK] old pressure vestibule open actual pressure barriers match door state { "blocked": 0, "hits": [] }
+[OK] no visible unissued case at 06-passage <null>
+INTEGRATION_STAGE 06-passage dock=transfer case=none at=(-10.84002, -0.45916, 14.75492) phase=terminal
+[OK] KH2 remains installed only at engineering marker: 06-passage <null>
+[OK] actual original cartridge socket has no duplicate visible piece: 06-passage <null>
+[OK] out gallery physically reached (-10.84002, -0.459178, 18.46494)
+[OK] out gallery stands on floor (-10.84002, -0.459178, 18.46494)
+[OK] no visible unissued case at 07-gallery <null>
+INTEGRATION_STAGE 07-gallery dock=transfer case=none at=(-10.84002, -0.459178, 18.46494) phase=terminal
+[OK] KH2 remains installed only at engineering marker: 07-gallery <null>
+[OK] actual original cartridge socket has no duplicate visible piece: 07-gallery <null>
+[OK] out original junction physically reached (-10.84002, -0.459163, 23.76493)
+[OK] out original junction stands on floor (-10.84002, -0.459163, 23.76493)
+[OK] out-of-reach terminal cannot issue { "issue_count": 0 }
+[OK] out bay 00 outer turn physically reached (-7.042111, -0.459172, 23.82129)
+[OK] out bay 00 outer turn stands on floor (-7.042111, -0.459172, 23.82129)
+[OK] out bay 15 centre physically reached (-2.868479, -0.45916, 25.39606)
+[OK] out bay 15 centre stands on floor (-2.868479, -0.45916, 25.39606)
+[OK] out bay 15 toward stores physically reached (0.723168, -0.459165, 26.8814)
+[OK] out bay 15 toward stores stands on floor (0.723168, -0.459165, 26.8814)
+[OK] out bay 14 stores physically reached (3.972247, -0.459064, 29.93799)
+[OK] out bay 14 stores stands on floor (3.972247, -0.459064, 29.93799)
+[OK] out inside warehouse physically reached (3.195331, -0.459065, 30.78362)
+[OK] out inside warehouse stands on floor (3.195331, -0.459065, 30.78362)
+[OK] out working supply kiosk physically reached (2.816847, -0.459169, 32.09945)
+[OK] out working supply kiosk stands on floor (2.816847, -0.459169, 32.09945)
+[OK] physical walk into warehouse, one real crossing <null>
+[OK] normal readable interaction distance <null>
+[OK] looking at floor cannot issue { "issue_count": 0 }
+[OK] no visible unissued case at 08-sector14-terminal <null>
+INTEGRATION_STAGE 08-sector14-terminal dock=transfer case=none at=(2.816847, -0.459169, 32.09945) phase=terminal
+[OK] KH2 remains installed only at engineering marker: 08-sector14-terminal <null>
+[OK] actual original cartridge socket has no duplicate visible piece: 08-sector14-terminal <null>
+[OK] real terminal creates one case, not repaired { "issue_count": 1, "repair_count": 0, "fault": true, "route_unlocked": false }
+[OK] issued real item in tray, not invisible inventory { "case_at": "tray", "fresh_at": "case", "complete": false }
+[OK] same modeled RK042 and physical parent at 09-real-issued-case [167872829101, 167872829101, "/root/GameSpaceIntegrated/@Node3D@51/OrbitalStation/SupplyTerminalPX04", "/root/GameSpaceIntegrated/@Node3D@51/OrbitalStation/SupplyTerminalPX04"]
+[OK] modeled hand agrees with current case state at 09-real-issued-case <null>
+INTEGRATION_STAGE 09-real-issued-case dock=transfer case=tray at=(2.816847, -0.459169, 32.09945) phase=return
+[OK] KH2 remains installed only at engineering marker: 09-real-issued-case <null>
+[OK] actual original cartridge socket has no duplicate visible piece: 09-real-issued-case <null>
+[OK] physical lid hinge reaches its end stop: 09-real-issued-case 0.0
+[OK] physical KH2 cover hinge agrees with lock: 09-real-issued-case 0.0
+[OK] same fresh piece survives: 09-real-issued-case <null>
+[OK] real fresh piece exists only in logical location: 09-real-issued-case ["case", "/root/GameSpaceIntegrated/@Node3D@51/OrbitalStation/SupplyTerminalPX04/IssuedRK042", true]
+[OK] same spent piece survives: 09-real-issued-case <null>
+[OK] real spent piece exists only in logical location: 09-real-issued-case ["slot", "/root/GameSpaceIntegrated/@Node3D@51/OrbitalStation/SupplyTerminalPX04/IssuedRK042", false]
+[OK] actual cartridge hand agrees with held item: 09-real-issued-case <null>
+[OK] repeat terminal LMB cannot duplicate case { "issue_count": 1, "repair_count": 0 }
+[OK] physical closed case picked up into hands { "case_at": "hand", "case_open": false }
+[OK] same modeled RK042 and physical parent at 10-carry [167872829101, 167872829101, "/root/GameSpaceIntegrated/@Node3D@2/WalkingView", "/root/GameSpaceIntegrated/@Node3D@2/WalkingView"]
+[OK] modeled hand agrees with current case state at 10-carry <null>
+INTEGRATION_STAGE 10-carry dock=transfer case=hand at=(2.816847, -0.459169, 32.09945) phase=return
+[OK] KH2 remains installed only at engineering marker: 10-carry <null>
+[OK] actual original cartridge socket has no duplicate visible piece: 10-carry <null>
+[OK] physical lid hinge reaches its end stop: 10-carry 0.0
+[OK] physical KH2 cover hinge agrees with lock: 10-carry 0.0
+[OK] same fresh piece survives: 10-carry <null>
+[OK] real fresh piece exists only in logical location: 10-carry ["case", "/root/GameSpaceIntegrated/@Node3D@2/WalkingView/IssuedRK042", true]
+[OK] same spent piece survives: 10-carry <null>
+[OK] real spent piece exists only in logical location: 10-carry ["slot", "/root/GameSpaceIntegrated/@Node3D@2/WalkingView/IssuedRK042", false]
+[OK] actual cartridge hand agrees with held item: 10-carry <null>
+[OK] real supported station floor placement { "case_at": "floor", "case_frame": "station", "case_open": false }
+[OK] physical case occupies parked footprint ParkedRepairCaseHull
+[OK] the case rests on different physical level floor AuthoredStationCollision:<StaticBody3D#124621165206>
+[OK] real hinge opens case on floor { "case_at": "floor", "case_open": true, "fresh_at": "case" }
+[OK] same modeled RK042 and physical parent at 11-open-case [167872829101, 167872829101, "/root/GameSpaceIntegrated/@Node3D@51/OrbitalStation", "/root/GameSpaceIntegrated/@Node3D@51/OrbitalStation"]
+[OK] modeled hand agrees with current case state at 11-open-case <null>
+INTEGRATION_STAGE 11-open-case dock=transfer case=floor at=(2.816847, -0.459169, 32.09945) phase=return
+[OK] KH2 remains installed only at engineering marker: 11-open-case <null>
+[OK] actual original cartridge socket has no duplicate visible piece: 11-open-case <null>
+[OK] physical lid hinge reaches its end stop: 11-open-case -1.83259570598602
+[OK] physical KH2 cover hinge agrees with lock: 11-open-case 0.0
+[OK] same fresh piece survives: 11-open-case <null>
+[OK] real fresh piece exists only in logical location: 11-open-case ["case", "/root/GameSpaceIntegrated/@Node3D@51/OrbitalStation/IssuedRK042", true]
+[OK] same spent piece survives: 11-open-case <null>
+[OK] real spent piece exists only in logical location: 11-open-case ["slot", "/root/GameSpaceIntegrated/@Node3D@51/OrbitalStation/IssuedRK042", false]
+[OK] actual cartridge hand agrees with held item: 11-open-case <null>
+[OK] fresh cartridge held with no fabricated installed KX2 { "fresh_at": "hand", "spent_at": "slot", "complete": false }
+[OK] no repair or route unlock on holding fresh cartridge { "repair_count": 0, "route_unlocked": false, "fault": true }
+[OK] fresh cartridge returned to only physical case { "fresh_at": "case", "case_open": true }
+[OK] same case closed and recovered from station floor { "case_at": "hand", "case_open": false, "fresh_at": "case" }
+[OK] native F2 journal is readable return to ship ["Заберите кейс и вернитесь к КХ-2", "На станции вернитесь через технический пролёт к первому перекрёстку и поверните направо к шлюзу. В камере корабля нажмите E для закрытия цикла. КХ-2 находится в инженерном отсеке за трюмом; подойдите к створкам и открывайте их клавишей E.\nКейс у вас в руках. КХ-2: 35 °C. Отвода тепла нет."]
+[OK] F2 collapse leaves normal controls return to ship <null>
+[OK] return inside warehouse physically reached (3.149596, -0.459064, 30.86259)
+[OK] return inside warehouse stands on floor (3.149596, -0.459064, 30.86259)
+[OK] return bay 14 stores physically reached (3.978148, -0.459065, 30.00494)
+[OK] return bay 14 stores stands on floor (3.978148, -0.459065, 30.00494)
+[OK] return bay 15 toward stores physically reached (0.799522, -0.459069, 26.93846)
+[OK] return bay 15 toward stores stands on floor (0.799522, -0.459069, 26.93846)
+[OK] return bay 15 centre physically reached (-2.741588, -0.459893, 25.44665)
+[OK] return bay 15 centre stands on floor (-2.741588, -0.459893, 25.44665)
+[OK] return bay 00 outer turn physically reached (-6.949405, -0.459066, 23.83753)
+[OK] return bay 00 outer turn stands on floor (-6.949405, -0.459066, 23.83753)
+[OK] return original junction physically reached (-10.79189, -0.459177, 23.82218)
+[OK] return original junction stands on floor (-10.79189, -0.459177, 23.82218)
+[OK] return gallery physically reached (-10.8396, -0.459172, 18.56655)
+[OK] return gallery stands on floor (-10.8396, -0.459172, 18.56655)
+[OK] return pressure sill and ramp physically reached (-10.84, -0.459171, 14.85651)
+[OK] return pressure sill and ramp stands on floor (-10.84, -0.459171, 14.85651)
+[OK] return station threshold physically reached (-10.84, -0.002657, 12.36306)
+[OK] return station threshold stands on floor (-10.84, -0.002657, 12.36306)
+[OK] unsafe threshold placement refused { "case_at": "hand", "case_open": false }
+[OK] same modeled RK042 and physical parent at 12-return-passage [167872829101, 167872829101, "/root/GameSpaceIntegrated/@Node3D@2/WalkingView", "/root/GameSpaceIntegrated/@Node3D@2/WalkingView"]
+[OK] modeled hand agrees with current case state at 12-return-passage <null>
+INTEGRATION_STAGE 12-return-passage dock=transfer case=hand at=(-10.84, -0.002657, 12.36306) phase=return
+[OK] KH2 remains installed only at engineering marker: 12-return-passage <null>
+[OK] actual original cartridge socket has no duplicate visible piece: 12-return-passage <null>
+[OK] physical lid hinge reaches its end stop: 12-return-passage 0.0
+[OK] physical KH2 cover hinge agrees with lock: 12-return-passage 0.0
+[OK] same fresh piece survives: 12-return-passage <null>
+[OK] real fresh piece exists only in logical location: 12-return-passage ["case", "/root/GameSpaceIntegrated/@Node3D@2/WalkingView/IssuedRK042", true]
+[OK] same spent piece survives: 12-return-passage <null>
+[OK] real spent piece exists only in logical location: 12-return-passage ["slot", "/root/GameSpaceIntegrated/@Node3D@2/WalkingView/IssuedRK042", false]
+[OK] actual cartridge hand agrees with held item: 12-return-passage <null>
+[OK] walk fixture was measured at the active V1.2 port [12.0, 12.0]
+[OK] V1.2 custom route has measured path points <null>
+[OK] return crosses V1.2 mating plane [(-10.9978, 0.09787, 11.31899), 11.31]
+[OK] return first shoulder [(-11.48363, 0.097809, 11.31899), -11.46]
+[OK] return enters cowl bypass [(-11.48363, 0.097837, 10.78899), 10.81]
+[OK] return maintains pressure sleeve axis [(-11.74863, 0.097828, 10.78899), -11.73]
+[OK] return traverses cowl bypass [(-11.74863, 0.097837, 8.492325), 8.5]
+[OK] return second shoulder [(-11.43947, 0.09784, 8.492325), -11.44]
+[OK] return reaches ship vestibule [(-11.43947, 0.09784, 7.432299), 7.44]
+[OK] return aligns native hatch [(-10.8653, 0.09784, 7.432373), -10.86]
+[OK] return enters original chamber [(-10.8653, 0.097828, 3.766531), 3.8]
+[OK] return to physical ship airlock physically reached (-10.84569, 0.097828, 3.590956)
+[OK] return to physical ship airlock stands on floor (-10.84569, 0.097828, 3.590956)
+[OK] real crossing back aboard <null>
+[OK] physical passage safely resealed <null>
+[OK] closed again on return actual pressure barriers match door state { "blocked": 9, "hits": ["/root/GameSpaceIntegrated/@Node3D@70/OrbitalWalkableVolume/PortPressureBlocker"] }
+[OK] inner hatch console again physically reached (-10.84016, -0.26266, 1.604365)
+[OK] inner hatch console again stands on floor (-10.84016, -0.26266, 1.604365)
+[OK] inner gate accessible only after outer shut <null>
+[OK] return to same corridor physically reached (-10.83999, -0.26016, 0.058804)
+[OK] return to same corridor stands on floor (-10.83999, -0.26016, 0.058804)
+[OK] inner hatch physically returned closed <null>
+[OK] same closed case remains carried back aboard { "case_at": "hand", "case_open": false, "fresh_at": "case", "repair_post_available": true }
+[OK] returned aboard, repair objective but no premature route unlock { "phase": "repair", "issue_count": 1, "repair_count": 0, "fault": true, "route_unlocked": false }
+[OK] same modeled RK042 and physical parent at 13-return-aboard-engineering-next [167872829101, 167872829101, "/root/GameSpaceIntegrated/@Node3D@2/WalkingView", "/root/GameSpaceIntegrated/@Node3D@2/WalkingView"]
+[OK] modeled hand agrees with current case state at 13-return-aboard-engineering-next <null>
+INTEGRATION_STAGE 13-return-aboard-engineering-next dock=locked case=hand at=(-10.83999, -0.26016, 0.058804) phase=repair
+[OK] KH2 remains installed only at engineering marker: 13-return-aboard-engineering-next <null>
+[OK] actual original cartridge socket has no duplicate visible piece: 13-return-aboard-engineering-next <null>
+[OK] physical lid hinge reaches its end stop: 13-return-aboard-engineering-next 0.0
+[OK] physical KH2 cover hinge agrees with lock: 13-return-aboard-engineering-next 0.0
+[OK] same fresh piece survives: 13-return-aboard-engineering-next <null>
+[OK] real fresh piece exists only in logical location: 13-return-aboard-engineering-next ["case", "/root/GameSpaceIntegrated/@Node3D@2/WalkingView/IssuedRK042", true]
+[OK] same spent piece survives: 13-return-aboard-engineering-next <null>
+[OK] real spent piece exists only in logical location: 13-return-aboard-engineering-next ["slot", "/root/GameSpaceIntegrated/@Node3D@2/WalkingView/IssuedRK042", false]
+[OK] actual cartridge hand agrees with held item: 13-return-aboard-engineering-next <null>
+[OK] actual F2 engineering mission text: repair in actual engineering bay ["Доставьте кейс к КХ-2 через трюм в инженерный отсек", "Пройдите через трюм и дверь инженерного отсека (E). У поста КХ-2 поставьте кейс на размеченную площадку РК-042 или свободный ровный пол. У КХ-2 поставьте кейс на ровный свободный пол, откройте защёлку. На панели прочитайте диагностику, остановите насос, откройте крышку. Уложите старый картридж в кейс, поставьте новый и проверьте теплоотвод.\nКейс у вас в руках. КХ-2: 32 °C. Отвода тепла нет."]
+[OK] same modeled RK042 and physical parent at f2-repair-in-actual-engineering-bay [167872829101, 167872829101, "/root/GameSpaceIntegrated/@Node3D@2/WalkingView", "/root/GameSpaceIntegrated/@Node3D@2/WalkingView"]
+[OK] modeled hand agrees with current case state at f2-repair-in-actual-engineering-bay <null>
+INTEGRATION_STAGE f2-repair-in-actual-engineering-bay dock=locked case=hand at=(-10.83999, -0.26016, 0.058804) phase=repair
+[OK] KH2 remains installed only at engineering marker: f2-repair-in-actual-engineering-bay <null>
+[OK] actual original cartridge socket has no duplicate visible piece: f2-repair-in-actual-engineering-bay <null>
+[OK] physical lid hinge reaches its end stop: f2-repair-in-actual-engineering-bay 0.0
+[OK] physical KH2 cover hinge agrees with lock: f2-repair-in-actual-engineering-bay 0.0
+[OK] same fresh piece survives: f2-repair-in-actual-engineering-bay <null>
+[OK] real fresh piece exists only in logical location: f2-repair-in-actual-engineering-bay ["case", "/root/GameSpaceIntegrated/@Node3D@2/WalkingView/IssuedRK042", true]
+[OK] same spent piece survives: f2-repair-in-actual-engineering-bay <null>
+[OK] real spent piece exists only in logical location: f2-repair-in-actual-engineering-bay ["slot", "/root/GameSpaceIntegrated/@Node3D@2/WalkingView/IssuedRK042", false]
+[OK] actual cartridge hand agrees with held item: f2-repair-in-actual-engineering-bay <null>
+[OK] F2 collapse leaves normal controls repair in actual engineering bay <null>
+[OK] carry true case along C02 toward cargo physically reached (-5.939559, -0.260184, -0.083085)
+[OK] carry true case along C02 toward cargo stands on floor (-5.939559, -0.260184, -0.083085)
+[OK] actual CARGO door approach physically reached (-3.245393, -0.260162, -0.080051)
+[OK] actual CARGO door approach stands on floor (-3.245393, -0.260162, -0.080051)
+[OK] gaze identifies correct closed authored door CARGO <null>
+[OK] native E physically opens CARGO <null>
+[OK] actual CARGO threshold physically reached (-2.141227, -0.260162, -0.080002)
+[OK] actual CARGO threshold stands on floor (-2.141227, -0.260162, -0.080002)
+[OK] threshold operator cannot close actual door CARGO <null>
+[OK] cross actual CARGO doorway physically reached (-1.346454, -0.259172, -0.08)
+[OK] cross actual CARGO doorway stands on floor (-1.346454, -0.259172, -0.08)
+[OK] same case still physically held in cargo <null>
+[OK] same modeled RK042 and physical parent at 14-cargo-carrying-case [167872829101, 167872829101, "/root/GameSpaceIntegrated/@Node3D@2/WalkingView", "/root/GameSpaceIntegrated/@Node3D@2/WalkingView"]
+[OK] modeled hand agrees with current case state at 14-cargo-carrying-case <null>
+INTEGRATION_STAGE 14-cargo-carrying-case dock=locked case=hand at=(-1.346454, -0.259172, -0.08) phase=repair
+[OK] KH2 remains installed only at engineering marker: 14-cargo-carrying-case <null>
+[OK] actual original cartridge socket has no duplicate visible piece: 14-cargo-carrying-case <null>
+[OK] physical lid hinge reaches its end stop: 14-cargo-carrying-case 0.0
+[OK] physical KH2 cover hinge agrees with lock: 14-cargo-carrying-case 0.0
+[OK] same fresh piece survives: 14-cargo-carrying-case <null>
+[OK] real fresh piece exists only in logical location: 14-cargo-carrying-case ["case", "/root/GameSpaceIntegrated/@Node3D@2/WalkingView/IssuedRK042", true]
+[OK] same spent piece survives: 14-cargo-carrying-case <null>
+[OK] real spent piece exists only in logical location: 14-cargo-carrying-case ["slot", "/root/GameSpaceIntegrated/@Node3D@2/WalkingView/IssuedRK042", false]
+[OK] actual cartridge hand agrees with held item: 14-cargo-carrying-case <null>
+[OK] carry real case along original cargo deck physically reached (3.070212, -0.259175, -0.08)
+[OK] carry real case along original cargo deck stands on floor (3.070212, -0.259175, -0.08)
+[OK] approach committed engineering gate physically reached (7.177711, -0.259175, -0.080008)
+[OK] approach committed engineering gate stands on floor (7.177711, -0.259175, -0.080008)
+[OK] actual ENGINE door approach physically reached (7.266045, -0.259176, -0.080002)
+[OK] actual ENGINE door approach stands on floor (7.266045, -0.259176, -0.080002)
+[OK] gaze identifies correct closed authored door ENGINE <null>
+[OK] native E physically opens ENGINE <null>
+[OK] actual ENGINE threshold physically reached (8.326043, -0.259163, -0.08)
+[OK] actual ENGINE threshold stands on floor (8.326043, -0.259163, -0.08)
+[OK] threshold operator cannot close actual door ENGINE <null>
+[OK] cross actual ENGINE doorway physically reached (9.165224, -0.259159, -0.079999)
+[OK] cross actual ENGINE doorway stands on floor (9.165224, -0.259159, -0.079999)
+[OK] actual engineering entrance to repair bay physically reached (9.871892, -0.259178, -0.08)
+[OK] actual engineering entrance to repair bay stands on floor (9.871892, -0.259178, -0.08)
+[OK] stand one step from authored RK042 parking marker physically reached (9.676014, -0.259189, -1.166653)
+[OK] stand one step from authored RK042 parking marker stands on floor (9.676014, -0.259189, -1.166653)
+[NO] actual carried model clearance through inner lock, cargo, engineering; no physical envelope overlap [893, 31, [{ "tick": 5419, "body": [-10.8409976959229, -0.25527250766754, 1.90706324577332], "case_pose": [-10.5193500518799, -0.04162248969078, 1.31665682792664], "yaw": -0.00278813088471, "colliders": ["/root/GameSpaceIntegrated/@Node3D@70/@StaticBody3D@158"] }, { "tick": 5420, "body": [-10.840892791748, -0.2626761496067, 1.86936330795288], "case_pose": [-10.5192451477051, -0.04902613162994, 1.2789568901062], "yaw": -0.00278813088471, "colliders": ["/root/GameSpaceIntegrated/@Node3D@70/@StaticBody3D@158"] }, { "tick": 5421, "body": [-10.8407697677612, -0.26267582178116, 1.82519686222076], "case_pose": [-10.5191221237183, -0.0490258038044, 1.23479044437408], "yaw": -0.00278813088471, "colliders": ["/root/GameSpaceIntegrated/@Node3D@70/@StaticBody3D@158"] }, { "tick": 5422, "body": [-10.8406476974487, -0.26267877221107, 1.78103029727936], "case_pose": [-10.5190000534058, -0.04902875423431, 1.19062387943268], "yaw": -0.00278813088471, "colliders": ["/root/GameSpaceIntegrated/@Node3D@70/@StaticBody3D@157", "/root/GameSpaceIntegrated/@Node3D@70/@StaticBody3D@158"] }, { "tick": 5423, "body": [-10.8405246734619, -0.26267603039742, 1.73686385154724], "case_pose": [-10.5188770294189, -0.04902601242065, 1.14645743370056], "yaw": -0.00278813088471, "colliders": ["/root/GameSpaceIntegrated/@Node3D@70/@StaticBody3D@157", "/root/GameSpaceIntegrated/@Node3D@70/@StaticBody3D@158"] }, { "tick": 5424, "body": [-10.8404016494751, -0.26269215345383, 1.69269740581512], "case_pose": [-10.5187540054321, -0.04904213547707, 1.10229098796844], "yaw": -0.00278813088471, "colliders": ["/root/GameSpaceIntegrated/@Node3D@70/@StaticBody3D@157", "/root/GameSpaceIntegrated/@Node3D@70/@StaticBody3D@158"] }, { "tick": 5425, "body": [-10.8402786254883, -0.26269620656967, 1.64853096008301], "case_pose": [-10.5186309814453, -0.04904618859291, 1.05812454223633], "yaw": -0.00278813088471, "colliders": ["/root/GameSpaceIntegrated/@Node3D@70/@StaticBody3D@157"] }, { "tick": 5426, "body": [-10.8401556015015, -0.26266002655029, 1.60436451435089], "case_pose": [-10.5185079574585, -0.04901000857353, 1.01395809650421], "yaw": -0.00278813088471, "colliders": ["/root/GameSpaceIntegrated/@Node3D@70/@StaticBody3D@157"] }, { "tick": 5427, "body": [-10.8401556015015, -0.26266002655029, 1.60436451435089], "case_pose": [-10.5185079574585, -0.04901000857353, 1.01395809650421], "yaw": -0.00278813088471, "colliders": ["/root/GameSpaceIntegrated/@Node3D@70/@StaticBody3D@157"] }, { "tick": 5428, "body": [-10.8401556015015, -0.26266002655029, 1.60436451435089], "case_pose": [-10.5185079574585, -0.04901000857353, 1.01395809650421], "yaw": -0.00278813088471, "colliders": ["/root/GameSpaceIntegrated/@Node3D@70/@StaticBody3D@157"] }, { "tick": 5429, "body": [-10.8401556015015, -0.26266002655029, 1.60436451435089], "case_pose": [-10.5185079574585, -0.04901000857353, 1.01395809650421], "yaw": -0.00278813088471, "colliders": ["/root/GameSpaceIntegrated/@Node3D@70/@StaticBody3D@157"] }, { "tick": 5430, "body": [-10.8401556015015, -0.26266002655029, 1.60436451435089], "case_pose": [-10.5185079574585, -0.04901000857353, 1.01395809650421], "yaw": -0.00278813088471, "colliders": ["/root/GameSpaceIntegrated/@Node3D@70/@StaticBody3D@157"] }, { "tick": 5435, "body": [-10.8401508331299, -0.26267245411873, 1.5601978302002], "case_pose": [-10.5200939178467, -0.04902240633965, 0.96892791986465], "yaw": -0.00009676125581, "colliders": ["/root/GameSpaceIntegrated/@Node3D@70/@StaticBody3D@157"] }, { "tick": 5436, "body": [-10.8401460647583, -0.26267421245575, 1.5160311460495], "case_pose": [-10.5200891494751, -0.04902416467667, 0.92476123571396], "yaw": -0.00009676125581, "colliders": ["/root/GameSpaceIntegrated/@Node3D@70/@StaticBody3D@157"] }, { "tick": 5437, "body": [-10.8401412963867, -0.26267462968826, 1.4718644618988], "case_pose": [-10.5200843811035, -0.04902458190918, 0.88059455156326], "yaw": -0.00009676125581, "colliders": ["/root/GameSpaceIntegrated/@Node3D@70/@StaticBody3D@157"] }, { "tick": 5474, "body": [-10.839991569519, -0.2601597905159, 0.05880381539464], "case_pose": [-11.1599912643433, -0.01015982031822, 0.67880380153656], "yaw": -3.14159265358979, "colliders": ["/root/GameSpaceIntegrated/@Node3D@70/@StaticBody3D@158"] }, { "tick": 5475, "body": [-10.839991569519, -0.2601597905159, 0.05880381539464], "case_pose": [-11.1599912643433, -0.01015982031822, 0.67880380153656], "yaw": -3.14159265358979, "colliders": ["/root/GameSpaceIntegrated/@Node3D@70/@StaticBody3D@158"] }, { "tick": 5476, "body": [-10.839991569519, -0.2601597905159, 0.05880381539464], "case_pose": [-11.1599912643433, -0.01015982031822, 0.67880380153656], "yaw": -3.14159265358979, "colliders": ["/root/GameSpaceIntegrated/@Node3D@70/@StaticBody3D@158"] }, { "tick": 5477, "body": [-10.839991569519, -0.2601597905159, 0.05880381539464], "case_pose": [-11.1599912643433, -0.01015982031822, 0.67880380153656], "yaw": -3.14159265358979, "colliders": ["/root/GameSpaceIntegrated/@Node3D@70/@StaticBody3D@158"] }, { "tick": 5478, "body": [-10.839991569519, -0.2601597905159, 0.05880381539464], "case_pose": [-11.1599912643433, -0.01015982031822, 0.67880380153656], "yaw": -3.14159265358979, "colliders": ["/root/GameSpaceIntegrated/@Node3D@70/@StaticBody3D@158"] }, { "tick": 5479, "body": [-10.839991569519, -0.2601597905159, 0.05880381539464], "case_pose": [-11.1599912643433, -0.01015982031822, 0.67880380153656], "yaw": -3.14159265358979, "colliders": ["/root/GameSpaceIntegrated/@Node3D@70/@StaticBody3D@158"] }, { "tick": 5480, "body": [-10.839991569519, -0.2601597905159, 0.05880381539464], "case_pose": [-11.1599912643433, -0.01015982031822, 0.67880380153656], "yaw": -3.14159265358979, "colliders": ["/root/GameSpaceIntegrated/@Node3D@70/@StaticBody3D@158"] }, { "tick": 5481, "body": [-10.839991569519, -0.2601597905159, 0.05880381539464], "case_pose": [-11.1599912643433, -0.01015982031822, 0.67880380153656], "yaw": -3.14159265358979, "colliders": ["/root/GameSpaceIntegrated/@Node3D@70/@StaticBody3D@158"] }, { "tick": 5482, "body": [-10.839991569519, -0.2601597905159, 0.05880381539464], "case_pose": [-11.1599912643433, -0.01015982031822, 0.67880380153656], "yaw": -3.14159265358979, "colliders": ["/root/GameSpaceIntegrated/@Node3D@70/@StaticBody3D@158"] }]]
+[OK] engine bay reached with same closed actual case { "case_at": "hand", "fresh_at": "case", "spent_at": "slot", "hand_ship_room": "engineering", "repair_post_available": true }
+[OK] same modeled RK042 and physical parent at 15-engineering-arrival [167872829101, 167872829101, "/root/GameSpaceIntegrated/@Node3D@2/WalkingView", "/root/GameSpaceIntegrated/@Node3D@2/WalkingView"]
+[OK] modeled hand agrees with current case state at 15-engineering-arrival <null>
+INTEGRATION_STAGE 15-engineering-arrival dock=locked case=hand at=(9.676014, -0.259189, -1.166653) phase=repair
+[OK] KH2 remains installed only at engineering marker: 15-engineering-arrival <null>
+[OK] actual original cartridge socket has no duplicate visible piece: 15-engineering-arrival <null>
+[OK] physical lid hinge reaches its end stop: 15-engineering-arrival 0.0
+[OK] physical KH2 cover hinge agrees with lock: 15-engineering-arrival 0.0
+[OK] same fresh piece survives: 15-engineering-arrival <null>
+[OK] real fresh piece exists only in logical location: 15-engineering-arrival ["case", "/root/GameSpaceIntegrated/@Node3D@2/WalkingView/IssuedRK042", true]
+[OK] same spent piece survives: 15-engineering-arrival <null>
+[OK] real spent piece exists only in logical location: 15-engineering-arrival ["slot", "/root/GameSpaceIntegrated/@Node3D@2/WalkingView/IssuedRK042", false]
+[OK] actual cartridge hand agrees with held item: 15-engineering-arrival <null>
+INTEGRATION_STAGE2 293/294 failures=["actual carried model clearance through inner lock, cargo, engineering; no physical envelope overlap"]

@@ -1,0 +1,574 @@
+{
+  "sources": [
+    {
+      "file": "qa/stage2-headless-auto-01.json",
+      "source_relative": "tools/integration_v1/evidence/stage2-headless-auto-01/stage2-route.json",
+      "source_sha256": "7a0575811de090a568048d3198c4abe7f81600677dc2230b7b6c6cadde47e2f4",
+      "public_sha256": "d045a2a5359d8939afdc33e65405dec43e93d1f23e1a3892961f705c28ca0307",
+      "public_bytes": 221336,
+      "redactions": 0
+    },
+    {
+      "file": "qa/stage2-headless-auto-01.txt",
+      "source_relative": "tools/integration_v1/evidence/stage2-headless-auto-01/godot.log",
+      "source_sha256": "22ce4b3429cd5b688ad5909e66bd4050ac0aded78ee8f568da049a8ebb17218c",
+      "public_sha256": "22ce4b3429cd5b688ad5909e66bd4050ac0aded78ee8f568da049a8ebb17218c",
+      "public_bytes": 39901,
+      "redactions": 0
+    },
+    {
+      "file": "qa/stage2-headless-auto-02.json",
+      "source_relative": "tools/integration_v1/evidence/stage2-headless-auto-02/stage2-route.json",
+      "source_sha256": "efe6ed5f4f5581dfed5ee5d7b23e8b5c23ebd82c4e6b45084d125301011c3b72",
+      "public_sha256": "0dd5fbdb815d0c0caf0a26505e99286e76705307f8ddf34ebd91b642c1fd6d86",
+      "public_bytes": 211726,
+      "redactions": 0
+    },
+    {
+      "file": "qa/stage2-headless-auto-02.txt",
+      "source_relative": "tools/integration_v1/evidence/stage2-headless-auto-02/godot.log",
+      "source_sha256": "dbd0dfe59cdac80f4de9d2de2ec8a7ca1f702219d0f62fde2c0cebed76ea88b7",
+      "public_sha256": "dbd0dfe59cdac80f4de9d2de2ec8a7ca1f702219d0f62fde2c0cebed76ea88b7",
+      "public_bytes": 36299,
+      "redactions": 0
+    },
+    {
+      "file": "qa/stage2-headless-auto-03b.json",
+      "source_relative": "tools/integration_v1/evidence/stage2-headless-auto-03b/stage2-route.json",
+      "source_sha256": "8c32612edfbd326f59f18ae2a8976f4b294f0ba118b860c7455a0e96579dd10b",
+      "public_sha256": "dc947c4bce7720d79a2cb7248175d43ecdda8dc125a3ebfbba600562e0f259a7",
+      "public_bytes": 366703,
+      "redactions": 0
+    },
+    {
+      "file": "qa/stage2-headless-auto-03b.txt",
+      "source_relative": "tools/integration_v1/evidence/stage2-headless-auto-03b/godot.log",
+      "source_sha256": "75d46a3840d9d9d93ab76fc8c839a55c5cef22d989677d23e5b1c22d17efd764",
+      "public_sha256": "75d46a3840d9d9d93ab76fc8c839a55c5cef22d989677d23e5b1c22d17efd764",
+      "public_bytes": 59432,
+      "redactions": 0
+    },
+    {
+      "file": "qa/stage2-headless-auto-correction1.json",
+      "source_relative": "tools/integration_v1/evidence/stage2-headless-auto-correction1/stage2-route.json",
+      "source_sha256": "e163e89eda56c24f17e10f9f020abe675c69afceff6faf809653d976fe565ee6",
+      "public_sha256": "a1ee5410c244cf072b14d910275b0cb259a50e7be281ed6923dc63bdab345a25",
+      "public_bytes": 383386,
+      "redactions": 0
+    },
+    {
+      "file": "qa/stage2-headless-auto-correction1.txt",
+      "source_relative": "tools/integration_v1/evidence/stage2-headless-auto-correction1/godot.log",
+      "source_sha256": "7b597b4f8ad8378f201329a7f4359465c2a92c1dcfc05c9ac083e261357ef732",
+      "public_sha256": "7b597b4f8ad8378f201329a7f4359465c2a92c1dcfc05c9ac083e261357ef732",
+      "public_bytes": 59523,
+      "redactions": 0
+    },
+    {
+      "file": "qa/stage2-headless-crowd-correction1.json",
+      "source_relative": "tools/integration_v1/evidence/stage2-headless-crowd-correction1/stage2-route.json",
+      "source_sha256": "f22451b0081bdbd6d2cb93b10c472c5956b67b1187f43f2665d206e3d52904cb",
+      "public_sha256": "740a8e7117ade246e264516ba65ac69e7587675dcc58f9e29d94131697c656c8",
+      "public_bytes": 380429,
+      "redactions": 0
+    },
+    {
+      "file": "qa/stage2-headless-crowd-correction1.txt",
+      "source_relative": "tools/integration_v1/evidence/stage2-headless-crowd-correction1/godot.log",
+      "source_sha256": "a7bb6c533bd9e0c10b1434c296531150a90633c2be78b795c585f0d7bea58f01",
+      "public_sha256": "a7bb6c533bd9e0c10b1434c296531150a90633c2be78b795c585f0d7bea58f01",
+      "public_bytes": 60374,
+      "redactions": 0
+    },
+    {
+      "file": "qa/stage2-headless-manual-correction1.json",
+      "source_relative": "tools/integration_v1/evidence/stage2-headless-manual-correction1/stage2-route.json",
+      "source_sha256": "93c8ad43808df5d17a39a86f83308408ef743ee09af952cec03a4c13c9698657",
+      "public_sha256": "7518b4b1184cbbc823bae40be357835f5302113a94f1e540b3b4cfd3632371ed",
+      "public_bytes": 391350,
+      "redactions": 0
+    },
+    {
+      "file": "qa/stage2-headless-manual-correction1.txt",
+      "source_relative": "tools/integration_v1/evidence/stage2-headless-manual-correction1/godot.log",
+      "source_sha256": "73c60260dc8b8d827b9e673eef3e830209e3875dbd10e5d950b4b894f9f03689",
+      "public_sha256": "73c60260dc8b8d827b9e673eef3e830209e3875dbd10e5d950b4b894f9f03689",
+      "public_bytes": 62187,
+      "redactions": 0
+    },
+    {
+      "file": "qa/stage2-headless-auto-03-parse-only.txt",
+      "source_relative": "tools/integration_v1/evidence/stage2-headless-auto-03/parse.log",
+      "source_sha256": "7ebaf3d0ba3681f8cbc912b84c07b0569b590599eb5a325c9f820253089d7201",
+      "public_sha256": "7ebaf3d0ba3681f8cbc912b84c07b0569b590599eb5a325c9f820253089d7201",
+      "public_bytes": 422,
+      "redactions": 0
+    },
+    {
+      "file": "qa/native-auto-full.json",
+      "source_relative": ".cache/integration-v2-evidence/stage2-auto-evidence-20261226-182625/stage2-route.json",
+      "source_sha256": "631794399770103b2844b044234268f5d4d40247e546d04055f52ba0b6629571",
+      "public_sha256": "12766f2a1b5c74238a5e751cffceaa76d6092813b94fa2f54fae7437343b75e5",
+      "public_bytes": 383527,
+      "redactions": 0
+    },
+    {
+      "file": "qa/legacy-run-ledger.json",
+      "source_relative": ".cache/integration-v2/legacy-mission-post-tuck/run-ledger.json",
+      "source_sha256": "114e5b9a5bd4d3720822eff3ff7248daf2f38c0616c5e62363ed424fe7a284cf",
+      "public_sha256": "2b5564619b25b7045e354468b3e2013b1bbb37d11d703fd5b428c31aa485c8c4",
+      "public_bytes": 3725,
+      "redactions": 0
+    },
+    {
+      "file": "qa/legacy-test-copy-map.json",
+      "source_relative": ".cache/integration-v2/legacy-mission-post-tuck/test-copy-map.json",
+      "source_sha256": "6cbb96aab342a37f6237fa22fcc436c942c13af117365ad6becc0908590c513b",
+      "public_sha256": "1c7a6703d72e3b067c926b4c10f6c1e5820e7010a8c4a3728b379fc09e2fed63",
+      "public_bytes": 5396,
+      "redactions": 0
+    },
+    {
+      "file": "qa/legacy-mission-physical-route.txt",
+      "source_relative": ".cache/integration-v2/legacy-mission-post-tuck/physical-route.log",
+      "source_sha256": "53deec946dfc3ca459e1b82ab1801baca6b26df9962971a8478aaad10186a27c",
+      "public_sha256": "53deec946dfc3ca459e1b82ab1801baca6b26df9962971a8478aaad10186a27c",
+      "public_bytes": 39476,
+      "redactions": 0
+    },
+    {
+      "file": "qa/legacy-mission-physical-manual.txt",
+      "source_relative": ".cache/integration-v2/legacy-mission-post-tuck/physical-manual.log",
+      "source_sha256": "2ae66234b42a5f49c6f705310f87d84f394a117556df86010f450588d3b798c6",
+      "public_sha256": "2ae66234b42a5f49c6f705310f87d84f394a117556df86010f450588d3b798c6",
+      "public_bytes": 8882,
+      "redactions": 0
+    },
+    {
+      "file": "qa/legacy-mission-physical-revisit.txt",
+      "source_relative": ".cache/integration-v2/legacy-mission-post-tuck/physical-revisit.log",
+      "source_sha256": "e4def926851eb440af5718f7629d56081e38d0e5e553de3bdfff81ba3245794f",
+      "public_sha256": "e4def926851eb440af5718f7629d56081e38d0e5e553de3bdfff81ba3245794f",
+      "public_bytes": 46463,
+      "redactions": 0
+    },
+    {
+      "file": "qa/legacy-mission-physical-tray-recovery.txt",
+      "source_relative": ".cache/integration-v2/legacy-mission-post-tuck/physical-tray-recovery.log",
+      "source_sha256": "683196387db2b7042a0b0d93737a9244f1ea0da8c1ba28d963d5af5cb079ed11",
+      "public_sha256": "683196387db2b7042a0b0d93737a9244f1ea0da8c1ba28d963d5af5cb079ed11",
+      "public_bytes": 24044,
+      "redactions": 0
+    },
+    {
+      "file": "qa/legacy-mission-pressure-guard.txt",
+      "source_relative": ".cache/integration-v2/legacy-mission-post-tuck/pressure-guard.log",
+      "source_sha256": "2a37e56743bf6d77178bf1c151eec2d5a83320c7d5c58891ee4a62f47bcc757e",
+      "public_sha256": "2a37e56743bf6d77178bf1c151eec2d5a83320c7d5c58891ee4a62f47bcc757e",
+      "public_bytes": 811,
+      "redactions": 0
+    },
+    {
+      "file": "qa/legacy-mission-station-round-motion.txt",
+      "source_relative": ".cache/integration-v2/legacy-mission-post-tuck/station-round-motion.log",
+      "source_sha256": "22a996b6e53d3f7556ca636d6a1609b41802cab84ce92bf1ea93fb77e4a0031b",
+      "public_sha256": "22a996b6e53d3f7556ca636d6a1609b41802cab84ce92bf1ea93fb77e4a0031b",
+      "public_bytes": 1833,
+      "redactions": 0
+    },
+    {
+      "file": "qa/legacy-mission-liner-camera-joins.txt",
+      "source_relative": ".cache/integration-v2/legacy-mission-post-tuck/liner-camera-joins.log",
+      "source_sha256": "97a54d6c2960fd64e883523911327fb9b5e6cd1f65bde5e8bbc80e98c44c97cb",
+      "public_sha256": "97a54d6c2960fd64e883523911327fb9b5e6cd1f65bde5e8bbc80e98c44c97cb",
+      "public_bytes": 908,
+      "redactions": 0
+    },
+    {
+      "file": "qa/legacy-mission-ship-cassette.txt",
+      "source_relative": ".cache/integration-v2/legacy-mission-post-tuck/ship-cassette.log",
+      "source_sha256": "29f4c9759b2bed4b899cb2fa71e5c5a1788ee5fe6db04354f8eae383ef150298",
+      "public_sha256": "29f4c9759b2bed4b899cb2fa71e5c5a1788ee5fe6db04354f8eae383ef150298",
+      "public_bytes": 448,
+      "redactions": 0
+    },
+    {
+      "file": "qa/legacy-mission-docking.txt",
+      "source_relative": ".cache/integration-v2/legacy-mission-post-tuck/docking.log",
+      "source_sha256": "533a0b56794e672a80a5e1ac76a920c8fe8d983d9b59fc4ca09a2f96a275f279",
+      "public_sha256": "533a0b56794e672a80a5e1ac76a920c8fe8d983d9b59fc4ca09a2f96a275f279",
+      "public_bytes": 153144,
+      "redactions": 0
+    },
+    {
+      "file": "qa/legacy-mission-p04-route.txt",
+      "source_relative": ".cache/integration-v2/legacy-mission-post-tuck/p04-route.log",
+      "source_sha256": "6c4d9d6c68e392e012f23138616d065a1a7b5bcec5f8c64ace7d922992eceed3",
+      "public_sha256": "6c4d9d6c68e392e012f23138616d065a1a7b5bcec5f8c64ace7d922992eceed3",
+      "public_bytes": 10873,
+      "redactions": 0
+    },
+    {
+      "file": "qa/legacy-mission-p04-revisit.txt",
+      "source_relative": ".cache/integration-v2/legacy-mission-post-tuck/p04-revisit.log",
+      "source_sha256": "b854e2235954e77b6739e7d6091bddb13525a1b2a6e4db97adefea2e4344cff2",
+      "public_sha256": "b854e2235954e77b6739e7d6091bddb13525a1b2a6e4db97adefea2e4344cff2",
+      "public_bytes": 16131,
+      "redactions": 0
+    },
+    {
+      "file": "qa/legacy-mission-integrated-route.txt",
+      "source_relative": ".cache/integration-v2/legacy-mission-post-tuck/integrated-route.log",
+      "source_sha256": "1d2b1fdd1cd03aec34632fb74c341cf6489062a41fa3bc26ff1e62035f7c4461",
+      "public_sha256": "1d2b1fdd1cd03aec34632fb74c341cf6489062a41fa3bc26ff1e62035f7c4461",
+      "public_bytes": 30946,
+      "redactions": 0
+    },
+    {
+      "file": "qa/legacy-mission-integrated-manual.txt",
+      "source_relative": ".cache/integration-v2/legacy-mission-post-tuck/integrated-manual.log",
+      "source_sha256": "214ee4f8cf9e49632f9e7f2ba5a3846692f630825c860d0d08de794703c15765",
+      "public_sha256": "214ee4f8cf9e49632f9e7f2ba5a3846692f630825c860d0d08de794703c15765",
+      "public_bytes": 8846,
+      "redactions": 0
+    },
+    {
+      "file": "qa/interface-combined-corridor-native.txt",
+      "source_relative": ".cache/integration-v2/interfaces/combined-corridor-native.log",
+      "source_sha256": "3f9384849c1d74478fde4fb54652532c236ea734265b17bbb1928c5297cd7645",
+      "public_sha256": "9f83c6bf8147829b5ef7eb21834171be38b79255db7a38112ae7342ace1af9ff",
+      "public_bytes": 3702,
+      "redactions": 0
+    },
+    {
+      "file": "qa/interface-legacy-corridor-native.txt",
+      "source_relative": ".cache/integration-v2/interfaces/legacy-corridor-native.log",
+      "source_sha256": "554ff401fcb61d4a71421d78af4e6158265d15acb9a0df14f2be17c57df72ac7",
+      "public_sha256": "5ced0cfb343bdd7b9d1e8d6eaaf540d105422f848c04eeaf73bb9d10482110c7",
+      "public_bytes": 3515,
+      "redactions": 0
+    },
+    {
+      "file": "qa/interface-legacy-ergonomics-native-stderr.txt",
+      "source_relative": ".cache/integration-v2/interfaces/legacy-ergonomics-native.err",
+      "source_sha256": "23f60e542ff9a09a2b8f942ac0d8006dec22bbf92f6fdcfa1562f5d46b28f1fe",
+      "public_sha256": "9e2ab4e47a34b3ea04e249930eab8e7920772ac79ef434b2354b5f019068a56b",
+      "public_bytes": 131,
+      "redactions": 0
+    },
+    {
+      "file": "qa/interface-legacy-ergonomics-native.txt",
+      "source_relative": ".cache/integration-v2/interfaces/legacy-ergonomics-native.log",
+      "source_sha256": "adde3ef4263f49793de5df9032bc03ae2a85b6bb69b54c0afb3d16d21b84df71",
+      "public_sha256": "0560aa3f76cb8f641d6f882fead30568464f9ff18de518cc28c4b8aac40d846d",
+      "public_bytes": 53649,
+      "redactions": 0
+    },
+    {
+      "file": "qa/legacy-rooms-native.txt",
+      "source_relative": ".cache/integration-v2/legacy-rooms-native/godot.log",
+      "source_sha256": "7d534ba7963d9d2780d11058382069e9ccd54c8a5b1627d7a789653b780b894b",
+      "public_sha256": "7d534ba7963d9d2780d11058382069e9ccd54c8a5b1627d7a789653b780b894b",
+      "public_bytes": 3189,
+      "redactions": 0
+    }
+  ],
+  "route_summary": [
+    {
+      "id": "stage2-headless-auto-01",
+      "title": "Первый отрицательный прогон",
+      "checks": 294,
+      "passed": 293,
+      "failures": [
+        "actual carried model clearance through inner lock, cargo, engineering; no physical envelope overlap"
+      ],
+      "headless": true,
+      "motion": {
+        "camera_error_m": 0,
+        "capture_shift_m": 0.450819492340088,
+        "jump_residual_m": 0,
+        "max_floor_loss_ticks": 0,
+        "max_m_per_s": 2.76166409254074,
+        "max_m_per_tick": 0.046027734875679,
+        "meters": 121.26898871921,
+        "same_body": true,
+        "ticks": 3894
+      },
+      "final_tag": "15-engineering-arrival",
+      "carry_summary": {
+        "contacts": 31,
+        "physics_samples": 893
+      },
+      "thermal": [],
+      "crowd_recovery": false
+    },
+    {
+      "id": "stage2-headless-auto-02",
+      "title": "Повторный отрицательный прогон",
+      "checks": 296,
+      "passed": 295,
+      "failures": [
+        "actual carried model clearance through inner lock, cargo, engineering; no physical envelope overlap"
+      ],
+      "headless": true,
+      "motion": {
+        "camera_error_m": 0,
+        "capture_shift_m": 0.450819492340088,
+        "jump_residual_m": 0,
+        "max_floor_loss_ticks": 0,
+        "max_m_per_s": 2.76968188583851,
+        "max_m_per_tick": 0.0461613647639751,
+        "meters": 121.808642076328,
+        "same_body": true,
+        "ticks": 3906
+      },
+      "final_tag": "15-engineering-arrival",
+      "carry_summary": {
+        "contacts": 9,
+        "physics_samples": 904
+      },
+      "thermal": [],
+      "crowd_recovery": false
+    },
+    {
+      "id": "stage2-headless-auto-03b",
+      "title": "Полный ремонт, но ещё есть контакт габарита кейса",
+      "checks": 510,
+      "passed": 509,
+      "failures": [
+        "actual carried model clearance through inner lock, cargo, engineering; no physical envelope overlap"
+      ],
+      "headless": true,
+      "motion": {
+        "camera_error_m": 0,
+        "capture_shift_m": 0.450819492340088,
+        "jump_residual_m": 0,
+        "max_floor_loss_ticks": 0,
+        "max_m_per_s": 2.76967383921146,
+        "max_m_per_tick": 0.0461612306535244,
+        "meters": 154.66219115071,
+        "same_body": true,
+        "ticks": 5584
+      },
+      "final_tag": "28-undocked-repaired",
+      "carry_summary": {
+        "contacts": 5,
+        "physics_samples": 912
+      },
+      "thermal": [
+        {
+          "active": false,
+          "dt": 0.599999999999966,
+          "end": 29.8538231507916,
+          "label": "fresh fitted pump stopped",
+          "pump": false,
+          "rate": -0.0882147453956656,
+          "start": 29.906751998029,
+          "thrust": "(0.0, 0.0)"
+        },
+        {
+          "active": true,
+          "dt": 0.599999999999966,
+          "end": 29.2095715432878,
+          "label": "repaired running under normal integration",
+          "pump": true,
+          "rate": -0.565113648067431,
+          "start": 29.5486397321282,
+          "thrust": "(0.0, 0.0)"
+        }
+      ],
+      "crowd_recovery": false
+    },
+    {
+      "id": "stage2-headless-auto-correction1",
+      "title": "Финальный обычный AUTO после исправления",
+      "checks": 524,
+      "passed": 524,
+      "failures": [],
+      "headless": true,
+      "motion": {
+        "camera_error_m": 0,
+        "capture_shift_m": 0.450819492340088,
+        "jump_residual_m": 0,
+        "max_floor_loss_ticks": 0,
+        "max_m_per_s": 2.76967383921146,
+        "max_m_per_tick": 0.0461612306535244,
+        "meters": 154.66219115071,
+        "same_body": true,
+        "ticks": 5584
+      },
+      "final_tag": "28-undocked-repaired",
+      "carry_summary": {
+        "contacts": 0,
+        "physics_samples": 912
+      },
+      "thermal": [
+        {
+          "active": false,
+          "dt": 0.599999999999966,
+          "end": 29.8538231507916,
+          "label": "fresh fitted pump stopped",
+          "pump": false,
+          "rate": -0.0882147453956656,
+          "start": 29.906751998029,
+          "thrust": "(0.0, 0.0)"
+        },
+        {
+          "active": true,
+          "dt": 0.599999999999966,
+          "end": 29.2095715432878,
+          "label": "repaired running under normal integration",
+          "pump": true,
+          "rate": -0.565113648067431,
+          "start": 29.5486397321282,
+          "thrust": "(0.0, 0.0)"
+        }
+      ],
+      "crowd_recovery": false
+    },
+    {
+      "id": "stage2-headless-crowd-correction1",
+      "title": "Отдельный намеренный тесный подход к закрытому люку с обычным E и отходом",
+      "checks": 530,
+      "passed": 530,
+      "failures": [],
+      "headless": true,
+      "motion": {
+        "camera_error_m": 0,
+        "capture_shift_m": 0.450819492340088,
+        "jump_residual_m": 0,
+        "max_floor_loss_ticks": 0,
+        "max_m_per_s": 2.76633135974407,
+        "max_m_per_tick": 0.0461055226624012,
+        "meters": 155.63331018202,
+        "same_body": true,
+        "ticks": 5610
+      },
+      "final_tag": "28-undocked-repaired",
+      "carry_summary": {
+        "contacts": 0,
+        "physics_samples": 661
+      },
+      "thermal": [
+        {
+          "active": false,
+          "dt": 0.599999999999966,
+          "end": 29.8158919686241,
+          "label": "fresh fitted pump stopped",
+          "pump": false,
+          "rate": -0.0876431378340264,
+          "start": 29.8684778513245,
+          "thrust": "(0.0, 0.0)"
+        },
+        {
+          "active": true,
+          "dt": 0.599999999999966,
+          "end": 29.1758149363434,
+          "label": "repaired running under normal integration",
+          "pump": true,
+          "rate": -0.561451865301198,
+          "start": 29.5126860555241,
+          "thrust": "(0.0, 0.0)"
+        }
+      ],
+      "crowd_recovery": false
+    },
+    {
+      "id": "stage2-headless-manual-correction1",
+      "title": "Финальная полная ручная стыковка и ремонт",
+      "checks": 533,
+      "passed": 533,
+      "failures": [],
+      "headless": true,
+      "motion": {
+        "camera_error_m": 0,
+        "capture_shift_m": 0.457028329372406,
+        "jump_residual_m": 0,
+        "max_floor_loss_ticks": 0,
+        "max_m_per_s": 2.76978805661201,
+        "max_m_per_tick": 0.0461631342768669,
+        "meters": 154.666277421638,
+        "same_body": true,
+        "ticks": 5584
+      },
+      "final_tag": "28-undocked-repaired",
+      "carry_summary": {
+        "contacts": 0,
+        "physics_samples": 912
+      },
+      "thermal": [
+        {
+          "active": false,
+          "dt": 0.600000000000477,
+          "end": 25.9365161368947,
+          "label": "fresh fitted pump stopped",
+          "pump": false,
+          "rate": -0.0291825143278447,
+          "start": 25.9540256454914,
+          "thrust": "(0.0, 0.0)"
+        },
+        {
+          "active": true,
+          "dt": 0.600000000000477,
+          "end": 25.7233898428448,
+          "label": "repaired running under normal integration",
+          "pump": true,
+          "rate": -0.186946491288022,
+          "start": 25.8355577376177,
+          "thrust": "(0.0, 0.0)"
+        }
+      ],
+      "crowd_recovery": false
+    },
+    {
+      "id": "native-auto-full",
+      "title": "Непрерывная запись RTX, дополнительная проверка рекордера",
+      "checks": 525,
+      "passed": 525,
+      "failures": [],
+      "headless": false,
+      "motion": {
+        "camera_error_m": 0,
+        "capture_shift_m": 0.450819492340088,
+        "jump_residual_m": 0,
+        "max_floor_loss_ticks": 0,
+        "max_m_per_s": 2.76967383921146,
+        "max_m_per_tick": 0.0461612306535244,
+        "meters": 154.66219115071,
+        "same_body": true,
+        "ticks": 5584
+      },
+      "final_tag": "28-undocked-repaired",
+      "carry_summary": {
+        "contacts": 0,
+        "physics_samples": 912
+      },
+      "thermal": [
+        {
+          "active": false,
+          "dt": 0.5833333333333,
+          "end": 29.8538231507916,
+          "label": "fresh fitted pump stopped",
+          "pump": false,
+          "rate": -0.0882037015506733,
+          "start": 29.9052753100295,
+          "thrust": "(0.0, 0.0)"
+        },
+        {
+          "active": true,
+          "dt": 0.5833333333333,
+          "end": 29.2095715432878,
+          "label": "repaired running under normal integration",
+          "pump": true,
+          "rate": -0.564613833101544,
+          "start": 29.538929612597,
+          "thrust": "(0.0, 0.0)"
+        }
+      ],
+      "crowd_recovery": false
+    }
+  ],
+  "legacy_copy_map_rows": 8,
+  "redactions": 0,
+  "public_text_line_endings": "UTF-8 LF; public_sha256 refers to canonical blob bytes"
+}
