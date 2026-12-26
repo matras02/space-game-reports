@@ -1,0 +1,235 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+[godot_ai game_helper] registered mcp capture (debugger active=false, logger=true)
+DOCKING_V12_READY scenario=long
+FIRST_STATION_MISSION_READY scenario=long
+INTEGRATED_STATION_MISSION_READY scenario=long shapes=272 dock_gate=1 kiosk=Bay14_stores
+PHYSICAL_REPAIR_READY case=none fault=true
+[OK] loaded physical ship, passage and station from mission entry <null>
+[OK] real station ring junction, trunks and warehouse exist <null>
+[OK] starts without spare or access to next flight { "phase": "approach", "issue_count": 0, "repair_count": 0, "route_unlocked": false, "fault": true, "spare_held": false }
+[OK] real ship has cooling failure without module <null>
+[OK] default mission starts in flight away from station 230.252029418945
+MISSION_STAGE 01-start approach kit=false at=(0.0, 0.0, 0.0)
+[OK] starting ship service point physically reached (-7.601783, -0.260233, -0.000098)
+[OK] starting ship service point stands on floor (-7.601783, -0.260233, -0.000098)
+[OK] near faulty socket before station refuses repair { "fault": true, "issue_count": 0, "repair_count": 0, "route_unlocked": false }
+[OK] back to helm for approach physically reached (-20.40014, 0.340835, -0.000056)
+[OK] back to helm for approach stands on floor (-20.40014, 0.340835, -0.000056)
+[OK] normal pilot chair reused <null>
+[OK] real 3D ray to monitor physical control POWER [{ "action": "POWER", "dist": 1.55771231651306 }, (1.474424, -0.317933), (31.99998, 32.0), (32.0, 32.0), true]
+[OK] one monitor LMB, same active pilot view POWER ["POWER", 1]
+[OK] real 3D ray to monitor physical control SCAN [{ "action": "SCAN", "dist": 1.55739855766296 }, (1.463192, -0.26011), (31.99998, 32.0), (32.0, 32.0), true]
+[OK] one monitor LMB, same active pilot view SCAN ["SCAN", 1]
+[OK] mission approach from start monitor detects actual target <null>
+[OK] real 3D ray to monitor physical control SELECT [{ "action": "SELECT", "dist": 1.53782832622528 }, (1.347499, -0.263499), (32.0, 32.0), (32.0, 32.0), true]
+[OK] one monitor LMB, same active pilot view SELECT ["SELECT", 1]
+[OK] mission approach from start monitor selects active docking port <null>
+[OK] real 3D ray to monitor physical control AUTO [{ "action": "AUTO", "dist": 1.53782820701599 }, (1.230216, -0.263499), (31.99999, 32.0), (32.0, 32.0), true]
+[OK] one monitor LMB, same active pilot view AUTO ["AUTO", 1]
+[OK] real monitor activated autopilot <null>
+[OK] passed 18m toward main station collar in flight 17.9974994659424
+MISSION_STAGE 02-approach approach kit=false at=(-20.40014, 0.340835, -0.000056)
+[OK] mechanical lock main collar actual station ["locked", "", { "state": "locked", "phase": "locked", "phase_text": "ЗАМОК ЗАКРЫТ", "mode": "manual", "mode_text": "РУЧНОЙ", "auto_step": "", "auto_step_text": "", "detected": true, "selected": true, "target_id": "orbital-station-main-01", "target_name": "Орбитальная станция • порт 01", "locked": true, "reason": "", "reason_text": "", "reason_active": false, "ready": false, "safe_stop": false, "clearance_blocker": "", "clearance_m": -1.0, "range_m": 0.0, "axial_m": 0.0, "closing_mps": 0.0, "axial_closing_mps": 0.0, "radial_closing_mps": 0.0, "speed_mps": 0.0, "lateral_m": 0.0, "lateral_xy_m": (0.0, 0.0), "angle_deg": 0.0, "roll_deg": 0.0, "angular_deg_s": 0.0, "angular_xy_deg": (0.0, 0.0), "roll_correction_deg": 0.0, "bearing_deg": (-47.90744, 0.49602), "target_behind": false, "airlock_state": "closed", "airlock_state_text": "ШЛЮЗ ЗАКРЫТ", "pressure_ratio": 0.0, "event_serial": 6, "event_code": "locked", "events": [{ "serial": 1, "code": "reset" }, { "serial": 2, "code": "detected" }, { "serial": 3, "code": "selected" }, { "serial": 4, "code": "auto_started" }, { "serial": 5, "code": "capture" }, { "serial": 6, "code": "locked" }] }]
+[OK] actual port-to-port seam matches main collar actual station [0.0, 1.0]
+[OK] bounded mechanical capture, no active-flight teleport main collar actual station [0.45081949234009, 0.0]
+[OK] locks prevent thrust and drift main collar actual station <null>
+[OK] docking solver reached mechanical lock <null>
+[OK] lock exposes station objective but grants no kit { "phase": "terminal", "issue_count": 0, "spare_held": false }
+[OK] locked and sealed actual pressure barriers match door state { "blocked": 9, "hits": ["/root/PhysicalRepairMission/@Node3D@71/OrbitalWalkableVolume/PortPressureBlocker"] }
+MISSION_STAGE 03-docked terminal kit=false at=(-20.40014, 0.340835, -0.000056)
+[OK] real emergency cutoff before going on foot [false, (0.0, 0.0)]
+[OK] native walk capture active <null>
+[OK] original bridge corridor to ship lock physically reached (-10.91429, -0.260172, 0.0)
+[OK] original bridge corridor to ship lock stands on floor (-10.91429, -0.260172, 0.0)
+[OK] ship-side inner hatch opens physically <null>
+[OK] inside pressure chamber physically reached (-10.84093, 0.097304, 3.482752)
+[OK] inside pressure chamber stands on floor (-10.84093, 0.097304, 3.482752)
+[OK] sealed inner door, automatic pressure cycle interlock <null>
+[OK] outer hatch opened; undock blocked <null>
+[OK] opened for transfer actual pressure barriers match door state { "blocked": 0, "hits": [] }
+[OK] 96 independent floor rays continuously span V1.2 seam and ramp [0, 0.02940893173218, ["/root/PhysicalRepairMission/@Node3D@71/MeasuredShipExtensionCollisions", "/root/PhysicalRepairMission/@Node3D@71/OrbitalWalkableVolume/AuthoredStationCollision"]]
+MISSION_STAGE 04-airlock terminal kit=false at=(-10.84093, 0.097304, 3.482752)
+[OK] walk fixture was measured at the active V1.2 port [12.0, 12.0]
+[OK] V1.2 custom route has measured path points <null>
+[OK] outbound first chamber [(-10.84091, 0.096686, 7.45777), 7.44]
+[OK] outbound connects to offset path [(-11.5034, 0.096683, 7.45777), -11.47]
+[OK] outbound first shoulder [(-11.5034, 0.097824, 8.473587), 8.48]
+[OK] outbound lateral sleeve [(-11.72423, 0.09784, 8.473587), -11.73]
+[OK] outbound passes cowl in pressure sleeve [(-11.72422, 0.09784, 10.81441), 10.8]
+[OK] outbound second shoulder [(-11.50339, 0.097837, 10.81441), -11.51]
+[OK] outbound approaches new port [(-11.50338, 0.097826, 11.69776), 11.68]
+[OK] outbound aligns station axis [(-10.84088, 0.09784, 11.69765), -10.85]
+[OK] outbound passes V1.2 mating plane [(-10.84088, -0.060409, 12.55978), 12.55]
+[OK] out pressure sill and ramp physically reached (-10.84003, -0.459168, 14.75487)
+[OK] out pressure sill and ramp stands on floor (-10.84003, -0.459168, 14.75487)
+[OK] inside original pressure vestibule actual pressure barriers match door state { "blocked": 0, "hits": [] }
+MISSION_STAGE 04b-threshold terminal kit=false at=(-10.84003, -0.459168, 14.75487)
+[OK] out gallery physically reached (-10.84003, -0.459175, 18.46489)
+[OK] out gallery stands on floor (-10.84003, -0.459175, 18.46489)
+MISSION_STAGE 04c-gallery terminal kit=false at=(-10.84003, -0.459175, 18.46489)
+[OK] out original junction physically reached (-10.84003, -0.459179, 23.7649)
+[OK] out original junction stands on floor (-10.84003, -0.459179, 23.7649)
+[OK] out-of-reach terminal cannot issue { "issue_count": 0, "spare_held": false }
+[OK] out bay 00 outer turn physically reached (-7.042118, -0.459172, 23.82128)
+[OK] out bay 00 outer turn stands on floor (-7.042118, -0.459172, 23.82128)
+[OK] out bay 15 centre physically reached (-2.86849, -0.45916, 25.39607)
+[OK] out bay 15 centre stands on floor (-2.86849, -0.45916, 25.39607)
+[OK] out bay 15 toward stores physically reached (0.723165, -0.459197, 26.8814)
+[OK] out bay 15 toward stores stands on floor (0.723165, -0.459197, 26.8814)
+[OK] out bay 14 stores physically reached (3.972247, -0.459064, 29.93797)
+[OK] out bay 14 stores stands on floor (3.972247, -0.459064, 29.93797)
+MISSION_STAGE 04d-store terminal kit=false at=(3.972247, -0.459064, 29.93797)
+[OK] out inside warehouse physically reached (3.195337, -0.459065, 30.78361)
+[OK] out inside warehouse stands on floor (3.195337, -0.459065, 30.78361)
+[OK] out working supply kiosk physically reached (2.816855, -0.459162, 32.09944)
+[OK] out working supply kiosk stands on floor (2.816855, -0.459162, 32.09944)
+[OK] true physical walk across original station into stores { "is_traversable": true, "airlock_state": "transfer", "airlock_state_text": "ПРОХОД ОТКРЫТ", "pressure_ratio": 1.0, "phase": "OPEN", "pressure": 1.0, "pressure_progress": 1.0, "sealed": false, "doors_open": true, "passage_open": true, "can_undock": false, "can_equalize": false, "ship_hatch_deg": 0.0, "door_fraction": 1.0, "valid_geometry": true, "visits": 1, "zone": "MODULE_ROOM", "reason": "", "changes": 3, "ship_hatch_mode": "three_track_cassette", "seal_engaged": true }
+[OK] normal read and claim reach 0.93633061647415
+[OK] looking at the floor gives no kit { "issue_count": 0 }
+[OK] stores terminal QA wall really blocks ray @StaticBody3D@774:<StaticBody3D#1948170326847>
+[OK] stores terminal click cannot pass through wall { "issue_count": 0, "repair_count": 0 }
+MISSION_STAGE 05-terminal-available terminal kit=false at=(2.816855, -0.459162, 32.09944)
+[OK] no undispensed item can be taken from the staging drawer { "case_at": "none" }
+[OK] terminal creates exactly one item; mission not repaired { "issue_count": 1, "repair_count": 0, "fault": true, "route_unlocked": false }
+[OK] issued item lies at the station, not in player inventory { "case_at": "tray" }
+MISSION_STAGE 06a-tray return kit=false at=(2.816855, -0.459162, 32.09944)
+[OK] real modeled hardware exists: 06a-tray <null>
+[OK] case actually reparented to its physical owner: 06a-tray /root/PhysicalRepairMission/@Node3D@52/OrbitalStation/SupplyTerminalPX04
+[OK] modeled hand for case agrees with carrying: 06a-tray <null>
+[OK] physical lid hinge reaches its end stop: 06a-tray 0.0
+[OK] physical KH-2 cover hinge agrees with lock: 06a-tray 0.0
+[OK] no duplicate spent/new cartridge in KH-2: 06a-tray <null>
+[OK] real fresh cartridge is in exactly one location: 06a-tray ["case", "/root/PhysicalRepairMission/@Node3D@52/OrbitalStation/SupplyTerminalPX04/IssuedRK042", true]
+[OK] real spent cartridge is in exactly one location: 06a-tray ["slot", "/root/PhysicalRepairMission/@Node3D@52/OrbitalStation/SupplyTerminalPX04/IssuedRK042", false]
+[OK] renderable case exists at 06a-tray { "id": 148713247518, "parent": "/root/PhysicalRepairMission/@Node3D@52/OrbitalStation/SupplyTerminalPX04", "visible": true, "visible_meshes": 13, "xyz": [-3.30425786972046, -0.63200002908707, -32.6619071960449], "local": [0.0, 0.72799998521805, 0.37700000405312], "rot": [0.0, 0.0, 0.0] }
+[OK] same case object survives 06a-tray 148713247518
+[OK] repeat terminal press does not issue a second case { "issue_count": 1, "repair_count": 0 }
+[OK] physical case pickup QA wall really blocks ray @StaticBody3D@776:<StaticBody3D#1967480902479>
+[OK] physical case pickup click cannot pass through wall { "issue_count": 1, "repair_count": 0 }
+[OK] wall prevents grabbing case { "case_at": "tray" }
+[OK] pickup by hand at Sector14 { "case_at": "hand", "case_open": false }
+MISSION_STAGE 06b-carried return kit=false at=(2.816855, -0.459162, 32.09944)
+[OK] real modeled hardware exists: 06b-carried <null>
+[OK] case actually reparented to its physical owner: 06b-carried /root/PhysicalRepairMission/@Node3D@2/WalkingView
+[OK] modeled hand for case agrees with carrying: 06b-carried <null>
+[OK] physical lid hinge reaches its end stop: 06b-carried 0.0
+[OK] physical KH-2 cover hinge agrees with lock: 06b-carried 0.0
+[OK] no duplicate spent/new cartridge in KH-2: 06b-carried <null>
+[OK] real fresh cartridge is in exactly one location: 06b-carried ["case", "/root/PhysicalRepairMission/@Node3D@2/WalkingView/IssuedRK042", true]
+[OK] real spent cartridge is in exactly one location: 06b-carried ["slot", "/root/PhysicalRepairMission/@Node3D@2/WalkingView/IssuedRK042", false]
+[OK] renderable case exists at 06b-carried { "id": 148713247518, "parent": "/root/PhysicalRepairMission/@Node3D@2/WalkingView", "visible": true, "visible_meshes": 14, "xyz": [-2.70387244224548, -0.49659398198128, -32.4557800292969], "local": [0.31999999284744, -0.46000000834465, -0.62000000476837], "rot": [-0.05499999970198, 0.43000000715256, -0.11999998986721] }
+[OK] same case object survives 06b-carried 148713247518
+[OK] wall or empty gaze does not discard the case { "case_at": "hand" }
+[OK] no placement through own feet { "case_at": "hand" }
+[OK] case rests on warehouse floor { "case_at": "floor", "case_open": false }
+[OK] physical case occupies the parked footprint ParkedRepairCaseHull
+[OK] the case is supported by a different, level physical surface AuthoredStationCollision:<StaticBody3D#111266500669>
+[OK] case opens on warehouse floor { "case_at": "floor", "case_open": true }
+MISSION_STAGE 06c-floor-open-station return kit=false at=(2.816855, -0.459162, 32.09944)
+[OK] real modeled hardware exists: 06c-floor-open-station <null>
+[OK] case actually reparented to its physical owner: 06c-floor-open-station /root/PhysicalRepairMission/@Node3D@52/OrbitalStation
+[OK] modeled hand for case agrees with carrying: 06c-floor-open-station <null>
+[OK] physical lid hinge reaches its end stop: 06c-floor-open-station -1.83259570598602
+[OK] physical KH-2 cover hinge agrees with lock: 06c-floor-open-station 0.0
+[OK] no duplicate spent/new cartridge in KH-2: 06c-floor-open-station <null>
+[OK] real fresh cartridge is in exactly one location: 06c-floor-open-station ["case", "/root/PhysicalRepairMission/@Node3D@52/OrbitalStation/IssuedRK042", true]
+[OK] real spent cartridge is in exactly one location: 06c-floor-open-station ["slot", "/root/PhysicalRepairMission/@Node3D@52/OrbitalStation/IssuedRK042", false]
+[OK] renderable case exists at 06c-floor-open-station { "id": 148713247518, "parent": "/root/PhysicalRepairMission/@Node3D@52/OrbitalStation", "visible": true, "visible_meshes": 13, "xyz": [-3.07217502593994, -1.35600006580353, -31.2150764465332], "local": [-13.9121742248535, -1.49600005149841, -19.2150764465332], "rot": [0.0, 2.86053276062012, 0.0] }
+[OK] same case object survives 06c-floor-open-station 148713247518
+[OK] close and retrieve the original open case before choosing the supply tray { "case_at": "hand", "case_open": false }
+[OK] stage the case back in its dispenser using real gaze { "case_at": "tray", "case_frame": "station", "case_open": false }
+[OK] empty hands: inside warehouse physically reached (3.14959, -0.459064, 30.86258)
+[OK] empty hands: inside warehouse stands on floor (3.14959, -0.459064, 30.86258)
+[OK] empty hands: bay 14 stores physically reached (3.978149, -0.459065, 30.00494)
+[OK] empty hands: bay 14 stores stands on floor (3.978149, -0.459065, 30.00494)
+[OK] empty hands: bay 15 toward stores physically reached (0.79952, -0.459066, 26.93847)
+[OK] empty hands: bay 15 toward stores stands on floor (0.79952, -0.459066, 26.93847)
+[OK] empty hands: bay 15 centre physically reached (-2.741589, -0.45916, 25.44663)
+[OK] empty hands: bay 15 centre stands on floor (-2.741589, -0.45916, 25.44663)
+[OK] empty hands: bay 00 outer turn physically reached (-6.94941, -0.459065, 23.83751)
+[OK] empty hands: bay 00 outer turn stands on floor (-6.94941, -0.459065, 23.83751)
+[OK] empty hands: original junction physically reached (-10.79189, -0.459178, 23.82217)
+[OK] empty hands: original junction stands on floor (-10.79189, -0.459178, 23.82217)
+[OK] empty hands: gallery physically reached (-10.83959, -0.459179, 18.56655)
+[OK] empty hands: gallery stands on floor (-10.83959, -0.459179, 18.56655)
+[OK] empty hands: pressure sill and ramp physically reached (-10.83999, -0.459169, 14.85652)
+[OK] empty hands: pressure sill and ramp stands on floor (-10.83999, -0.459169, 14.85652)
+[OK] return threshold leaving case in sector 14 physically reached (-10.83999, -0.002595, 12.36285)
+[OK] return threshold leaving case in sector 14 stands on floor (-10.83999, -0.002595, 12.36285)
+[OK] walk fixture was measured at the active V1.2 port [12.0, 12.0]
+[OK] V1.2 custom route has measured path points <null>
+[OK] return crosses V1.2 mating plane [(-10.99779, 0.097873, 11.31875), 11.31]
+[OK] return first shoulder [(-11.48362, 0.097828, 11.31875), -11.46]
+[OK] return enters cowl bypass [(-11.48362, 0.097837, 10.78875), 10.81]
+[OK] return maintains pressure sleeve axis [(-11.74862, 0.097838, 10.78875), -11.73]
+[OK] return traverses cowl bypass [(-11.74862, 0.097834, 8.492085), 8.5]
+[OK] return second shoulder [(-11.43946, 0.09784, 8.492085), -11.44]
+[OK] return reaches ship vestibule [(-11.43946, 0.097841, 7.432059), 7.44]
+[OK] return aligns native hatch [(-10.86529, 0.097841, 7.432148), -10.86]
+[OK] return enters original chamber [(-10.86529, 0.097811, 3.766309), 3.8]
+[OK] return from store without kit physically reached (-10.84567, 0.097817, 3.590736)
+[OK] return from store without kit stands on floor (-10.84567, 0.097817, 3.590736)
+[OK] return operator with empty hands physically reached (-10.84014, -0.262688, 1.60418)
+[OK] return operator with empty hands stands on floor (-10.84014, -0.262688, 1.60418)
+[OK] ship hallway empty-handed physically reached (-10.83998, -0.260162, 0.058619)
+[OK] ship hallway empty-handed stands on floor (-10.83998, -0.260162, 0.058619)
+[OK] ship seat while case remains off ship physically reached (-20.41352, 0.340837, 0.00008)
+[OK] ship seat while case remains off ship stands on floor (-20.41352, 0.340837, 0.00008)
+[OK] can return to seat when case stays in the warehouse <null>
+[OK] real 3D ray to monitor physical control UNDOCK [{ "action": "UNDOCK", "dist": 1.56061255931854 }, (1.113914, -0.27999), (32.0, 32.0), (32.0, 32.0), true]
+[OK] one monitor LMB, same active pilot view UNDOCK ["UNDOCK", 1]
+[OK] actually departed, station floor temporarily unreachable <null>
+[OK] undocking neither moves a forgotten case aboard nor clears its entitlement { "case_at": "tray", "case_frame": "station", "case_open": false, "complete": false }
+[OK] cannot receive or consume a spare by undocking { "issue_count": 1, "repair_count": 0, "spare_held": false, "route_unlocked": false }
+[OK] case stays attached to its original station frame and pose <null>
+[OK] real 3D ray to monitor physical control SCAN [{ "action": "SCAN", "dist": 1.55739939212799 }, (1.463193, -0.26011), (32.0, 32.0), (32.0, 32.0), true]
+[OK] one monitor LMB, same active pilot view SCAN ["SCAN", 1]
+[OK] second docking after leaving real case monitor detects actual target <null>
+[OK] real 3D ray to monitor physical control SELECT [{ "action": "SELECT", "dist": 1.53782880306244 }, (1.347498, -0.263499), (32.0, 32.0), (32.0, 32.0), true]
+[OK] one monitor LMB, same active pilot view SELECT ["SELECT", 1]
+[OK] second docking after leaving real case monitor selects active docking port <null>
+[OK] real 3D ray to monitor physical control AUTO [{ "action": "AUTO", "dist": 1.53782880306244 }, (1.230217, -0.263499), (32.0, 32.0), (32.0, 32.0), true]
+[OK] one monitor LMB, same active pilot view AUTO ["AUTO", 1]
+[OK] full real recapture after voluntarily leaving case { "state": "locked", "phase": "locked", "phase_text": "ЗАМОК ЗАКРЫТ", "mode": "manual", "mode_text": "РУЧНОЙ", "auto_step": "", "auto_step_text": "", "detected": true, "selected": true, "target_id": "orbital-station-main-01", "target_name": "Орбитальная станция • порт 01", "locked": true, "reason": "", "reason_text": "", "reason_active": false, "ready": false, "safe_stop": false, "clearance_blocker": "", "clearance_m": -1.0, "range_m": 0.0, "axial_m": 0.0, "closing_mps": 0.0, "axial_closing_mps": 0.0, "radial_closing_mps": 0.0, "speed_mps": 0.0, "lateral_m": 0.0, "lateral_xy_m": (0.0, 0.0), "angle_deg": 0.0, "roll_deg": 0.0, "angular_deg_s": 0.0, "angular_xy_deg": (0.0, 0.0), "roll_correction_deg": 0.0, "bearing_deg": (-47.90744, 0.49602), "target_behind": false, "airlock_state": "closed", "airlock_state_text": "ШЛЮЗ ЗАКРЫТ", "pressure_ratio": 0.0, "event_serial": 13, "event_code": "locked", "events": [{ "serial": 1, "code": "reset" }, { "serial": 2, "code": "detected" }, { "serial": 3, "code": "selected" }, { "serial": 4, "code": "auto_started" }, { "serial": 5, "code": "capture" }, { "serial": 6, "code": "locked" }, { "serial": 7, "code": "undocking" }, { "serial": 8, "code": "released" }, { "serial": 9, "code": "detected" }, { "serial": 10, "code": "selected" }, { "serial": 11, "code": "auto_started" }, { "serial": 12, "code": "capture" }, { "serial": 13, "code": "locked" }] }
+[OK] again ship hallway to lock physically reached (-10.91429, -0.260172, 0.0)
+[OK] again ship hallway to lock stands on floor (-10.91429, -0.260172, 0.0)
+[OK] again chamber physically reached (-10.84093, 0.097304, 3.482752)
+[OK] again chamber stands on floor (-10.84093, 0.097304, 3.482752)
+[OK] normal pressure lock reopens after recapture <null>
+[OK] walk fixture was measured at the active V1.2 port [12.0, 12.0]
+[OK] V1.2 custom route has measured path points <null>
+[OK] outbound first chamber [(-10.84091, 0.097841, 7.457758), 7.44]
+[OK] outbound connects to offset path [(-11.50341, 0.097836, 7.457758), -11.47]
+[OK] outbound first shoulder [(-11.5034, 0.09784, 8.473572), 8.48]
+[OK] outbound lateral sleeve [(-11.72423, 0.09784, 8.473572), -11.73]
+[OK] outbound passes cowl in pressure sleeve [(-11.72423, 0.09784, 10.81439), 10.8]
+[OK] outbound second shoulder [(-11.5034, 0.097837, 10.81439), -11.51]
+[OK] outbound approaches new port [(-11.50339, 0.097821, 11.69773), 11.68]
+[OK] outbound aligns station axis [(-10.84089, 0.09784, 11.69761), -10.85]
+[OK] outbound passes V1.2 mating plane [(-10.84089, -0.060398, 12.55974), 12.55]
+[OK] recover case: pressure sill and ramp physically reached (-10.84004, -0.459177, 14.75484)
+[OK] recover case: pressure sill and ramp stands on floor (-10.84004, -0.459177, 14.75484)
+[OK] recover case: gallery physically reached (-10.84004, -0.459166, 18.46485)
+[OK] recover case: gallery stands on floor (-10.84004, -0.459166, 18.46485)
+[OK] recover case: original junction physically reached (-10.84004, -0.459169, 23.76487)
+[OK] recover case: original junction stands on floor (-10.84004, -0.459169, 23.76487)
+[OK] recover case: bay 00 outer turn physically reached (-7.042121, -0.459172, 23.82128)
+[OK] recover case: bay 00 outer turn stands on floor (-7.042121, -0.459172, 23.82128)
+[OK] recover case: bay 15 centre physically reached (-2.868486, -0.45916, 25.39607)
+[OK] recover case: bay 15 centre stands on floor (-2.868486, -0.45916, 25.39607)
+[OK] recover case: bay 15 toward stores physically reached (0.723164, -0.459199, 26.88139)
+[OK] recover case: bay 15 toward stores stands on floor (0.723164, -0.459199, 26.88139)
+[OK] recover case: bay 14 stores physically reached (3.972236, -0.459064, 29.93797)
+[OK] recover case: bay 14 stores stands on floor (3.972236, -0.459064, 29.93797)
+[OK] recover case: inside warehouse physically reached (3.195335, -0.459065, 30.78361)
+[OK] recover case: inside warehouse stands on floor (3.195335, -0.459065, 30.78361)
+[OK] recover case: working supply kiosk physically reached (2.81685, -0.459952, 32.09943)
+[OK] recover case: working supply kiosk stands on floor (2.81685, -0.459952, 32.09943)
+[OK] repeat visit with case parked does not generate another kit { "issue_count": 1, "repair_count": 0 }
+[OK] case found at its exact previous location after flight <null>
+[OK] same previously parked case is recovered by hand { "case_at": "hand", "case_open": false, "spent_at": "slot", "fresh_at": "case" }
+[OK] recovered rendered case, not a second issue <null>
+[OK] early direct equalize request explicitly rejected by seal interlock; no phase advance { &"first_lock_tick": 2699, &"first_lock_ratio": 0.05112474437628, &"early_equalize_refused": true, &"early_reason": "Дождитесь обжатия стыка", &"early_phase": "SEALED", &"engaged_tick": 2718, &"undocking_tick": 6307, &"fully_stowed_tick": 6323, &"release_tick": 6350, &"release_ratio": 0.0 }
+[OK] actual seal compressed after mechanical lock and fully retracted before release [19, 27]
+INDEPENDENT_PHYSICAL_REPAIR 216/216 fail=[]

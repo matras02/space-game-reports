@@ -1,0 +1,37 @@
+Фрагмент исходного журнала Godot: заголовок, реальные этапы, итог QA и финал записи.
+Ниже — неизменённые строки (кроме скрытых локальных путей); полный журнал сохранён приватно.
+
+[Строка с локальным путём скрыта; полный исходный журнал хранится приватно.]
+Vulkan 1.4.341 - Forward+ - Using Device #0: NVIDIA - NVIDIA GeForce RTX 3070
+INTEGRATION_STAGE 01-seat dock=disconnected case=none at=(0.0, 0.0, 0.0) phase=approach
+INTEGRATION_STAGE 02-auto-approach dock=alignment case=none at=(0.0, 0.0, 0.0) phase=approach
+INTEGRATION_STAGE 03-docked dock=locked case=none at=(0.0, 0.0, 0.0) phase=terminal
+INTEGRATION_STAGE 04-corridor dock=locked case=none at=(-10.91463, -0.261229, 0.000005) phase=terminal
+INTEGRATION_STAGE 05-airlock dock=transfer case=none at=(-10.84091, 0.097231, 3.482727) phase=terminal
+INTEGRATION_STAGE 06-passage dock=transfer case=none at=(-10.84002, -0.459172, 14.7553) phase=terminal
+INTEGRATION_STAGE 07-gallery dock=transfer case=none at=(-10.84002, -0.459179, 18.46533) phase=terminal
+INTEGRATION_STAGE 08-sector14-terminal dock=transfer case=none at=(2.816851, -0.459923, 32.09943) phase=terminal
+INTEGRATION_STAGE 09-real-issued-case dock=transfer case=tray at=(2.816851, -0.459923, 32.09943) phase=return
+INTEGRATION_STAGE 10-carry dock=transfer case=hand at=(2.816851, -0.459923, 32.09943) phase=return
+INTEGRATION_STAGE 11-open-case dock=transfer case=floor at=(2.816851, -0.459923, 32.09943) phase=return
+INTEGRATION_STAGE 12-return-passage dock=transfer case=hand at=(-10.84, -0.003669, 12.36295) phase=return
+INTEGRATION_STAGE 13-return-aboard-no-post dock=locked case=hand at=(-10.83999, -0.260168, 0.058694) phase=repair_unavailable
+INTEGRATION_STAGE 13b-engineering-awaiting-journal dock=locked case=hand at=(-10.83999, -0.260168, 0.058694) phase=repair_unavailable
+INTEGRATION_STAGE 14-case-parked-aboard dock=locked case=floor at=(-8.891529, -0.260164, 0.039372) phase=repair_unavailable
+INTEGRATION_STAGE 15-undocked dock=alignment case=floor at=(-20.80648, 0.340834, 0.000062) phase=repair_unavailable
+FIRST_MISSION_MEDIA_END frames=2925 png=16 errors=[]
+INTEGRATION_STAGE1 193/193 failures=[]
+
+Диагностические строки ERROR/WARNING/BUG (все найденные):
+ERROR: BUG, indexing did not unpair geometries from light.
+ERROR: BUG, indexing did not unpair geometries from light.
+ERROR: BUG, indexing did not unpair geometries from light.
+ERROR: BUG, indexing did not unpair geometries from light.
+ERROR: BUG, indexing did not unpair geometries from light.
+ERROR: BUG, indexing did not unpair geometries from light.
+ERROR: BUG, indexing did not unpair geometries from light.
+ERROR: BUG, indexing did not unpair geometries from light.
+ERROR: BUG, indexing did not unpair geometries from light.
+ERROR: BUG, indexing did not unpair geometries from light.
+ERROR: BUG, indexing did not unpair geometries from light.
+ERROR: BUG, indexing did not unpair geometries from light.

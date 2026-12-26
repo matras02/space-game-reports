@@ -1,0 +1,455 @@
+{
+  "entry": "res://scenes/integration_v1/integration.tscn",
+  "scenario": "long",
+  "manual_requested": false,
+  "any_auto_observed": true,
+  "engine": "4.7.2-stable (official)",
+  "headless": false,
+  "checks": 193,
+  "passed": 193,
+  "failures": [],
+  "motion": {
+    "camera_error_m": 0,
+    "capture_shift_m": 0.450819492340088,
+    "jump_residual_m": 0,
+    "max_floor_loss_ticks": 0,
+    "max_m_per_s": 2.7617834508419,
+    "max_m_per_tick": 0.0460297241806984,
+    "meters": 116.816258606268,
+    "same_body": true,
+    "ticks": 3602
+  },
+  "seal_timeline": {
+    "engaged_tick": 2094,
+    "first_lock_ratio": 0.0511247443762781,
+    "first_lock_tick": 2075,
+    "fully_stowed_tick": 5809,
+    "release_ratio": 0,
+    "release_tick": 5836,
+    "undocking_tick": 5793
+  },
+  "input_events": 230,
+  "engine_input_events": true,
+  "direct_gameplay_state_mutation": false,
+  "teleports": false,
+  "owner_manual_playthrough": false,
+  "repair_scope": "ENGINEERING_POST_NOT_AVAILABLE",
+  "phases": [
+    {
+      "tag": "01-seat",
+      "elapsed_s": 0.183333333333333,
+      "zone": "HELM",
+      "walk_active": false,
+      "floor": false,
+      "view": 1,
+      "body_id": 58904806961,
+      "case_id": 0,
+      "physical": {
+        "case_at": "none",
+        "case_open": false,
+        "case_frame": "ship",
+        "fresh_at": "case",
+        "repair_post_available": false,
+        "complete": false
+      },
+      "mission": {
+        "phase": "approach",
+        "issue_count": 0,
+        "repair_count": 0,
+        "fault": true,
+        "route_unlocked": false,
+        "repair_post_available": false
+      }
+    },
+    {
+      "tag": "02-auto-approach",
+      "elapsed_s": 21.9833333333334,
+      "zone": "HELM",
+      "walk_active": false,
+      "floor": false,
+      "view": 1,
+      "body_id": 58904806961,
+      "case_id": 0,
+      "physical": {
+        "case_at": "none",
+        "case_open": false,
+        "case_frame": "ship",
+        "fresh_at": "case",
+        "repair_post_available": false,
+        "complete": false
+      },
+      "mission": {
+        "phase": "approach",
+        "issue_count": 0,
+        "repair_count": 0,
+        "fault": true,
+        "route_unlocked": false,
+        "repair_post_available": false
+      }
+    },
+    {
+      "tag": "03-docked",
+      "elapsed_s": 34.816666666666,
+      "zone": "HELM",
+      "walk_active": false,
+      "floor": false,
+      "view": 1,
+      "body_id": 58904806961,
+      "case_id": 0,
+      "physical": {
+        "case_at": "none",
+        "case_open": false,
+        "case_frame": "ship",
+        "fresh_at": "case",
+        "repair_post_available": false,
+        "complete": false
+      },
+      "mission": {
+        "phase": "terminal",
+        "issue_count": 0,
+        "repair_count": 0,
+        "fault": true,
+        "route_unlocked": false,
+        "repair_post_available": false
+      }
+    },
+    {
+      "tag": "04-corridor",
+      "elapsed_s": 40.149999999999,
+      "zone": "SHIP",
+      "walk_active": true,
+      "floor": true,
+      "view": 5,
+      "body_id": 58904806961,
+      "case_id": 0,
+      "physical": {
+        "case_at": "none",
+        "case_open": false,
+        "case_frame": "ship",
+        "fresh_at": "case",
+        "repair_post_available": false,
+        "complete": false
+      },
+      "mission": {
+        "phase": "terminal",
+        "issue_count": 0,
+        "repair_count": 0,
+        "fault": true,
+        "route_unlocked": false,
+        "repair_post_available": false
+      }
+    },
+    {
+      "tag": "05-airlock",
+      "elapsed_s": 46.5499999999986,
+      "zone": "SHIP_AIRLOCK",
+      "walk_active": true,
+      "floor": true,
+      "view": 5,
+      "body_id": 58904806961,
+      "case_id": 0,
+      "physical": {
+        "case_at": "none",
+        "case_open": false,
+        "case_frame": "ship",
+        "fresh_at": "case",
+        "repair_post_available": false,
+        "complete": false
+      },
+      "mission": {
+        "phase": "terminal",
+        "issue_count": 0,
+        "repair_count": 0,
+        "fault": true,
+        "route_unlocked": false,
+        "repair_post_available": false
+      }
+    },
+    {
+      "tag": "06-passage",
+      "elapsed_s": 52.016666666665,
+      "zone": "MODULE_CORRIDOR",
+      "walk_active": true,
+      "floor": true,
+      "view": 5,
+      "body_id": 58904806961,
+      "case_id": 0,
+      "physical": {
+        "case_at": "none",
+        "case_open": false,
+        "case_frame": "ship",
+        "fresh_at": "case",
+        "repair_post_available": false,
+        "complete": false
+      },
+      "mission": {
+        "phase": "terminal",
+        "issue_count": 0,
+        "repair_count": 0,
+        "fault": true,
+        "route_unlocked": false,
+        "repair_post_available": false
+      }
+    },
+    {
+      "tag": "07-gallery",
+      "elapsed_s": 53.4833333333316,
+      "zone": "MODULE_CORRIDOR",
+      "walk_active": true,
+      "floor": true,
+      "view": 5,
+      "body_id": 58904806961,
+      "case_id": 0,
+      "physical": {
+        "case_at": "none",
+        "case_open": false,
+        "case_frame": "ship",
+        "fresh_at": "case",
+        "repair_post_available": false,
+        "complete": false
+      },
+      "mission": {
+        "phase": "terminal",
+        "issue_count": 0,
+        "repair_count": 0,
+        "fault": true,
+        "route_unlocked": false,
+        "repair_post_available": false
+      }
+    },
+    {
+      "tag": "08-sector14-terminal",
+      "elapsed_s": 63.4999999999977,
+      "zone": "MODULE_ROOM",
+      "walk_active": true,
+      "floor": true,
+      "view": 5,
+      "body_id": 58904806961,
+      "case_id": 0,
+      "physical": {
+        "case_at": "none",
+        "case_open": false,
+        "case_frame": "ship",
+        "fresh_at": "case",
+        "repair_post_available": false,
+        "complete": false
+      },
+      "mission": {
+        "phase": "terminal",
+        "issue_count": 0,
+        "repair_count": 0,
+        "fault": true,
+        "route_unlocked": false,
+        "repair_post_available": false
+      }
+    },
+    {
+      "tag": "09-real-issued-case",
+      "elapsed_s": 63.6999999999977,
+      "zone": "MODULE_ROOM",
+      "walk_active": true,
+      "floor": true,
+      "view": 5,
+      "body_id": 58904806961,
+      "case_id": 177452619039,
+      "physical": {
+        "case_at": "tray",
+        "case_open": false,
+        "case_frame": "station",
+        "fresh_at": "case",
+        "repair_post_available": false,
+        "complete": false
+      },
+      "mission": {
+        "phase": "return",
+        "issue_count": 1,
+        "repair_count": 0,
+        "fault": true,
+        "route_unlocked": false,
+        "repair_post_available": false
+      }
+    },
+    {
+      "tag": "10-carry",
+      "elapsed_s": 64.333333333331,
+      "zone": "MODULE_ROOM",
+      "walk_active": true,
+      "floor": true,
+      "view": 5,
+      "body_id": 58904806961,
+      "case_id": 177452619039,
+      "physical": {
+        "case_at": "hand",
+        "case_open": false,
+        "case_frame": "station",
+        "fresh_at": "case",
+        "repair_post_available": false,
+        "complete": false
+      },
+      "mission": {
+        "phase": "return",
+        "issue_count": 1,
+        "repair_count": 0,
+        "fault": true,
+        "route_unlocked": false,
+        "repair_post_available": false
+      }
+    },
+    {
+      "tag": "11-open-case",
+      "elapsed_s": 64.9666666666643,
+      "zone": "MODULE_ROOM",
+      "walk_active": true,
+      "floor": true,
+      "view": 5,
+      "body_id": 58904806961,
+      "case_id": 177452619039,
+      "physical": {
+        "case_at": "floor",
+        "case_open": true,
+        "case_frame": "station",
+        "fresh_at": "case",
+        "repair_post_available": false,
+        "complete": false
+      },
+      "mission": {
+        "phase": "return",
+        "issue_count": 1,
+        "repair_count": 0,
+        "fault": true,
+        "route_unlocked": false,
+        "repair_post_available": false
+      }
+    },
+    {
+      "tag": "12-return-passage",
+      "elapsed_s": 79.4499999999968,
+      "zone": "MODULE_VESTIBULE",
+      "walk_active": true,
+      "floor": true,
+      "view": 5,
+      "body_id": 58904806961,
+      "case_id": 177452619039,
+      "physical": {
+        "case_at": "hand",
+        "case_open": false,
+        "case_frame": "station",
+        "fresh_at": "case",
+        "repair_post_available": false,
+        "complete": false
+      },
+      "mission": {
+        "phase": "return",
+        "issue_count": 1,
+        "repair_count": 0,
+        "fault": true,
+        "route_unlocked": false,
+        "repair_post_available": false
+      }
+    },
+    {
+      "tag": "13-return-aboard-no-post",
+      "elapsed_s": 89.0499999999962,
+      "zone": "SHIP",
+      "walk_active": true,
+      "floor": true,
+      "view": 5,
+      "body_id": 58904806961,
+      "case_id": 177452619039,
+      "physical": {
+        "case_at": "hand",
+        "case_open": false,
+        "case_frame": "station",
+        "fresh_at": "case",
+        "repair_post_available": false,
+        "complete": false
+      },
+      "mission": {
+        "phase": "repair_unavailable",
+        "issue_count": 1,
+        "repair_count": 0,
+        "fault": true,
+        "route_unlocked": false,
+        "repair_post_available": false
+      }
+    },
+    {
+      "tag": "13b-engineering-awaiting-journal",
+      "elapsed_s": 89.1499999999962,
+      "zone": "SHIP",
+      "walk_active": true,
+      "floor": true,
+      "view": 5,
+      "body_id": 58904806961,
+      "case_id": 177452619039,
+      "physical": {
+        "case_at": "hand",
+        "case_open": false,
+        "case_frame": "station",
+        "fresh_at": "case",
+        "repair_post_available": false,
+        "complete": false
+      },
+      "mission": {
+        "phase": "repair_unavailable",
+        "issue_count": 1,
+        "repair_count": 0,
+        "fault": true,
+        "route_unlocked": false,
+        "repair_post_available": false
+      }
+    },
+    {
+      "tag": "14-case-parked-aboard",
+      "elapsed_s": 91.6833333333294,
+      "zone": "SHIP",
+      "walk_active": true,
+      "floor": true,
+      "view": 5,
+      "body_id": 58904806961,
+      "case_id": 177452619039,
+      "physical": {
+        "case_at": "floor",
+        "case_open": false,
+        "case_frame": "ship",
+        "fresh_at": "case",
+        "repair_post_available": false,
+        "complete": false
+      },
+      "mission": {
+        "phase": "repair_unavailable",
+        "issue_count": 1,
+        "repair_count": 0,
+        "fault": true,
+        "route_unlocked": false,
+        "repair_post_available": false
+      }
+    },
+    {
+      "tag": "15-undocked",
+      "elapsed_s": 97.6499999999957,
+      "zone": "HELM",
+      "walk_active": false,
+      "floor": true,
+      "view": 1,
+      "body_id": 58904806961,
+      "case_id": 177452619039,
+      "physical": {
+        "case_at": "floor",
+        "case_open": false,
+        "case_frame": "ship",
+        "fresh_at": "case",
+        "repair_post_available": false,
+        "complete": false
+      },
+      "mission": {
+        "phase": "repair_unavailable",
+        "issue_count": 1,
+        "repair_count": 0,
+        "fault": true,
+        "route_unlocked": false,
+        "repair_post_available": false
+      }
+    }
+  ]
+}

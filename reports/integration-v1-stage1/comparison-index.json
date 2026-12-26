@@ -1,0 +1,534 @@
+{
+  "kind": "matched actual viewport images, not rendered concepts",
+  "corridor_legacy_checks": "49/49",
+  "corridor_combined_checks": "49/49",
+  "matched_pairs": [
+    {
+      "name": "01-forward.png",
+      "before": {
+        "file": "compare/corridor-before/01-forward.png",
+        "bytes": 1947795,
+        "sha256": "6f1318c2de1f725849df8aed967efbc830e8b2240c1046d04347109ab2f4f7aa",
+        "width": 1920,
+        "height": 1080,
+        "native": true
+      },
+      "after": {
+        "file": "compare/corridor-after/01-forward.png",
+        "bytes": 1943103,
+        "sha256": "7a47aac8602bead14ed97b38e90dfd74c04a59086b8d6b04a219ff7f79be4328",
+        "width": 1920,
+        "height": 1080,
+        "native": true
+      }
+    },
+    {
+      "name": "02-lock.png",
+      "before": {
+        "file": "compare/corridor-before/02-lock.png",
+        "bytes": 1642899,
+        "sha256": "2260dd3b712484a04c2c7cc4ddd24f79a3fbf5b68d797f64e04438313494b6aa",
+        "width": 1920,
+        "height": 1080,
+        "native": true
+      },
+      "after": {
+        "file": "compare/corridor-after/02-lock.png",
+        "bytes": 1647723,
+        "sha256": "d898a2c0aabf87f58f24cbcf0653f285835ea2e9dd6729d1457c3482970747c4",
+        "width": 1920,
+        "height": 1080,
+        "native": true
+      }
+    },
+    {
+      "name": "03-open.png",
+      "before": {
+        "file": "compare/corridor-before/03-open.png",
+        "bytes": 1517728,
+        "sha256": "41b016236d3b33d2c7c424df34ea8214eda54af5d8e2f9602d797e6eb11b5dea",
+        "width": 1920,
+        "height": 1080,
+        "native": true
+      },
+      "after": {
+        "file": "compare/corridor-after/03-open.png",
+        "bytes": 1520242,
+        "sha256": "0544779250121c3132f12a951ec08250c727c45f3345f7a5191ae4cdac743a71",
+        "width": 1920,
+        "height": 1080,
+        "native": true
+      }
+    },
+    {
+      "name": "04-cross.png",
+      "before": {
+        "file": "compare/corridor-before/04-cross.png",
+        "bytes": 1762355,
+        "sha256": "767d8f1d7baa7f1e57acead3f60679860aeb20c1b2cd009b6e2b105a10274035",
+        "width": 1920,
+        "height": 1080,
+        "native": true
+      },
+      "after": {
+        "file": "compare/corridor-after/04-cross.png",
+        "bytes": 1754214,
+        "sha256": "e5ca17db69cd611a67d0cdb0c220730762a12e57b2c7732f475a84ebb4736f8e",
+        "width": 1920,
+        "height": 1080,
+        "native": true
+      }
+    },
+    {
+      "name": "04-port.png",
+      "before": {
+        "file": "compare/corridor-before/04-port.png",
+        "bytes": 2317614,
+        "sha256": "5c282318d30904034ccc9ad3c92c2a128f37a21dfb8e370b3984a84c6d3e52f1",
+        "width": 1920,
+        "height": 1080,
+        "native": true
+      },
+      "after": {
+        "file": "compare/corridor-after/04-port.png",
+        "bytes": 2311291,
+        "sha256": "6aa2a754a4516ab03ae84901f4e7aea9fee58d5bf54b162387347cc2b9275553",
+        "width": 1920,
+        "height": 1080,
+        "native": true
+      }
+    },
+    {
+      "name": "04-starboard.png",
+      "before": {
+        "file": "compare/corridor-before/04-starboard.png",
+        "bytes": 2124165,
+        "sha256": "ecca3284edf40848d824f65da538b5dd06bc0d1fad21fe34f4cabdba050e4c07",
+        "width": 1920,
+        "height": 1080,
+        "native": true
+      },
+      "after": {
+        "file": "compare/corridor-after/04-starboard.png",
+        "bytes": 2116466,
+        "sha256": "494f43107528e314147abb25974a9762c08e8d5acff4ca591e391b7cd3ad02a4",
+        "width": 1920,
+        "height": 1080,
+        "native": true
+      }
+    },
+    {
+      "name": "05-reserve.png",
+      "before": {
+        "file": "compare/corridor-before/05-reserve.png",
+        "bytes": 1582332,
+        "sha256": "b5d80bcb33100bd5092515e097b1b1cb58f6ac0b1308ce16fefacf29ca656662",
+        "width": 1920,
+        "height": 1080,
+        "native": true
+      },
+      "after": {
+        "file": "compare/corridor-after/05-reserve.png",
+        "bytes": 1584286,
+        "sha256": "e9229cd1e84623b98e53ac780ae5196dbf82b09bcd574ca939662d1924dd0dc6",
+        "width": 1920,
+        "height": 1080,
+        "native": true
+      }
+    },
+    {
+      "name": "06-mid.png",
+      "before": {
+        "file": "compare/corridor-before/06-mid.png",
+        "bytes": 1873667,
+        "sha256": "23b4bd15a7b524d0b70bdc7372aebab3924b1f7cca19bfd7330a1b3091974f4e",
+        "width": 1920,
+        "height": 1080,
+        "native": true
+      },
+      "after": {
+        "file": "compare/corridor-after/06-mid.png",
+        "bytes": 1872657,
+        "sha256": "e3cfd6c62528a2afbf342c110d8dece90156994f25b1d694d04c6ba0d271faaf",
+        "width": 1920,
+        "height": 1080,
+        "native": true
+      }
+    },
+    {
+      "name": "07-service.png",
+      "before": {
+        "file": "compare/corridor-before/07-service.png",
+        "bytes": 1506050,
+        "sha256": "a93f54e8d771e8d578cb1689a1479e34362295c8e5d8e69e00a63839843265d7",
+        "width": 1920,
+        "height": 1080,
+        "native": true
+      },
+      "after": {
+        "file": "compare/corridor-after/07-service.png",
+        "bytes": 1504766,
+        "sha256": "ba2ddc81f30655e47a7736d4064c8391d5633183c175ccd7105082e58309beaa",
+        "width": 1920,
+        "height": 1080,
+        "native": true
+      }
+    },
+    {
+      "name": "08-vestibule.png",
+      "before": {
+        "file": "compare/corridor-before/08-vestibule.png",
+        "bytes": 1543936,
+        "sha256": "2bdf7320149e5c1f7db6ee2605f94b159da51dbebfb19868e32000b5306f5da8",
+        "width": 1920,
+        "height": 1080,
+        "native": true
+      },
+      "after": {
+        "file": "compare/corridor-after/08-vestibule.png",
+        "bytes": 1549000,
+        "sha256": "ac80c618da92b2133c3c8f91dc098f2a1c5a70eb04e417ba4c604280494b6402",
+        "width": 1920,
+        "height": 1080,
+        "native": true
+      }
+    },
+    {
+      "name": "09-cabin.png",
+      "before": {
+        "file": "compare/corridor-before/09-cabin.png",
+        "bytes": 1640997,
+        "sha256": "3e9770423a02fd3bbadbd9b1c3ab188ca1ec6a3155b2fb94ad44f6cda1833f82",
+        "width": 1920,
+        "height": 1080,
+        "native": true
+      },
+      "after": {
+        "file": "compare/corridor-after/09-cabin.png",
+        "bytes": 1641969,
+        "sha256": "54dabe24545b1902db7830da3596c052f5f5cd76196200e92435ba7cf6e4009c",
+        "width": 1920,
+        "height": 1080,
+        "native": true
+      }
+    },
+    {
+      "name": "10-hold.png",
+      "before": {
+        "file": "compare/corridor-before/10-hold.png",
+        "bytes": 1546280,
+        "sha256": "bf10d5ee212e6a239592a316e8d9e27799d95156230eaf96507c89caefa551d7",
+        "width": 1920,
+        "height": 1080,
+        "native": true
+      },
+      "after": {
+        "file": "compare/corridor-after/10-hold.png",
+        "bytes": 1541688,
+        "sha256": "2c6ae57490fcb9c1b9c443e0fcc19b749944ce195dee041ff495ec4de41c1879",
+        "width": 1920,
+        "height": 1080,
+        "native": true
+      }
+    },
+    {
+      "name": "11-aft.png",
+      "before": {
+        "file": "compare/corridor-before/11-aft.png",
+        "bytes": 2033312,
+        "sha256": "5b16468f8f44d5b91d73773ca1577b5bad822f5f7a7b26e4e8f72ebe6b7b07e8",
+        "width": 1920,
+        "height": 1080,
+        "native": true
+      },
+      "after": {
+        "file": "compare/corridor-after/11-aft.png",
+        "bytes": 2028709,
+        "sha256": "6b8392143a1e7d042368e47d151a003a1a99f715170e080f53e4ea7ad348411a",
+        "width": 1920,
+        "height": 1080,
+        "native": true
+      }
+    },
+    {
+      "name": "12-manifold.png",
+      "before": {
+        "file": "compare/corridor-before/12-manifold.png",
+        "bytes": 1398132,
+        "sha256": "b26b78888021dd0d44da10a3cfe8fecfb11593cbd3fb582cc99794eaae4ef0b7",
+        "width": 1920,
+        "height": 1080,
+        "native": true
+      },
+      "after": {
+        "file": "compare/corridor-after/12-manifold.png",
+        "bytes": 1400844,
+        "sha256": "be74e5284ea50e42b31676ff96e4a774b2e3543c58edfed2fce7ac354c8c3001",
+        "width": 1920,
+        "height": 1080,
+        "native": true
+      }
+    },
+    {
+      "name": "13-return.png",
+      "before": {
+        "file": "compare/corridor-before/13-return.png",
+        "bytes": 1841017,
+        "sha256": "02ecdd834d4211913ca3fee50ed74c3a1b30d4af8c9599afc3da8492ad2a3be8",
+        "width": 1920,
+        "height": 1080,
+        "native": true
+      },
+      "after": {
+        "file": "compare/corridor-after/13-return.png",
+        "bytes": 1836119,
+        "sha256": "17e48058fe3e00429804eca22b4d001c73218347f6f4e6319e5a8f66bcc04f37",
+        "width": 1920,
+        "height": 1080,
+        "native": true
+      }
+    },
+    {
+      "name": "14-bridge.png",
+      "before": {
+        "file": "compare/corridor-before/14-bridge.png",
+        "bytes": 1761514,
+        "sha256": "00d890d9566c48a180f154f5b5863e8cdd3e3fcea92c86c35fb3f46799a6c658",
+        "width": 1920,
+        "height": 1080,
+        "native": true
+      },
+      "after": {
+        "file": "compare/corridor-after/14-bridge.png",
+        "bytes": 1756663,
+        "sha256": "91f2049c6ba6e16683e1c75862a826f04e58151fbadb9ea8dd63467927042042",
+        "width": 1920,
+        "height": 1080,
+        "native": true
+      }
+    }
+  ],
+  "comparison_note_ru": "Сопоставление двух реальных маршрутов, не пиксельно идентичной камеры. Наложение журнала первой миссии, ракурс и освещение отличаются. Для 13 ракурсов вне перехода 04, в области ниже y=200: средний SSIM 0.9635596, минимальный 0.876912 на 11-aft. Геометрия и внешний вид сохраняются визуально; побайтовое равенство изображений не утверждается.",
+  "legacy_ergonomics_checks": "656/656",
+  "legacy_ergonomics_screenshots": [
+    {
+      "file": "compare/legacy-ergonomics/after-chart-focus.png",
+      "bytes": 1003828,
+      "sha256": "4977553abcd22a24c8d6aea0f959fabcd5cb1ccbadb8b6a2533ecb39da410e66",
+      "width": 1920,
+      "height": 1080,
+      "native": true
+    },
+    {
+      "file": "compare/legacy-ergonomics/after-chart-normal.png",
+      "bytes": 1345007,
+      "sha256": "e840b97414cd393b68176d5f6dbdfa2e6ea605e2d592f05b59204fd32f162673",
+      "width": 1920,
+      "height": 1080,
+      "native": true
+    },
+    {
+      "file": "compare/legacy-ergonomics/after-dock-focus.png",
+      "bytes": 1658708,
+      "sha256": "87b17f5392df4b719c2350e2786ea21995e374285ca7584deeee30d5e4211345",
+      "width": 1920,
+      "height": 1080,
+      "native": true
+    },
+    {
+      "file": "compare/legacy-ergonomics/after-dock-normal.png",
+      "bytes": 2087232,
+      "sha256": "b669e3736f375d0dbee397702149405ca9f82d3954ecf6c9bbaaddca710373c1",
+      "width": 1920,
+      "height": 1080,
+      "native": true
+    },
+    {
+      "file": "compare/legacy-ergonomics/after-engine-focus.png",
+      "bytes": 1518559,
+      "sha256": "d6c8dceed485bd39ce4f4e4b6b269a8890e52c14881370504cf2c984e1d260d7",
+      "width": 1920,
+      "height": 1080,
+      "native": true
+    },
+    {
+      "file": "compare/legacy-ergonomics/after-engine-normal.png",
+      "bytes": 2339224,
+      "sha256": "f3e5c2ca1a81b989d91c03ee219324ae1251ac3afe167669b3365658fa409801",
+      "width": 1920,
+      "height": 1080,
+      "native": true
+    },
+    {
+      "file": "compare/legacy-ergonomics/after-flight-keys-focus-high-throttle.png",
+      "bytes": 1608002,
+      "sha256": "bd9c5b30001f302129cf928cf9c1502ac7fee113eb18b5760d304538ea52c9a4",
+      "width": 1920,
+      "height": 1080,
+      "native": true
+    },
+    {
+      "file": "compare/legacy-ergonomics/after-flight_keys-focus.png",
+      "bytes": 1344626,
+      "sha256": "bfe31553a113122e565e0393ab1712547696155a0087591d40505cb69a746fae",
+      "width": 1920,
+      "height": 1080,
+      "native": true
+    },
+    {
+      "file": "compare/legacy-ergonomics/after-flight_keys-normal.png",
+      "bytes": 2191743,
+      "sha256": "decc1afdaa10161973719d5d264b5fac92b71f9ac73fa46cde1c2c1d339d04ec",
+      "width": 1920,
+      "height": 1080,
+      "native": true
+    },
+    {
+      "file": "compare/legacy-ergonomics/after-lights-focus.png",
+      "bytes": 1527295,
+      "sha256": "2a4e2e320865dc9c26f7cd89302dfa928e1f17b03bda18241e8d8431cf53f9e6",
+      "width": 1920,
+      "height": 1080,
+      "native": true
+    },
+    {
+      "file": "compare/legacy-ergonomics/after-lights-normal.png",
+      "bytes": 2270768,
+      "sha256": "0770c98c4c6553ddb922c9712a3c237b55f4825e9dc25ea8324a3b64e5b5173f",
+      "width": 1920,
+      "height": 1080,
+      "native": true
+    },
+    {
+      "file": "compare/legacy-ergonomics/after-nav-focus.png",
+      "bytes": 1103551,
+      "sha256": "d731cc968d181c227e612a86416f0455731d207a3b60daaccdd968cc4cd97b26",
+      "width": 1920,
+      "height": 1080,
+      "native": true
+    },
+    {
+      "file": "compare/legacy-ergonomics/after-nav-normal.png",
+      "bytes": 2194973,
+      "sha256": "d87aa4a30604e5b44a68debf8637a5c55670513e98f9f47fb81633dcb111f6d6",
+      "width": 1920,
+      "height": 1080,
+      "native": true
+    },
+    {
+      "file": "compare/legacy-ergonomics/after-nav-rear-live.png",
+      "bytes": 2312273,
+      "sha256": "4f4f45194d70f4c5d5a1a8fb1e1244dc5e622e0c37b617e58def356518eecb2b",
+      "width": 1920,
+      "height": 1080,
+      "native": true
+    },
+    {
+      "file": "compare/legacy-ergonomics/after-nav_keys-focus.png",
+      "bytes": 1496755,
+      "sha256": "62e8faab09525e4ac823f382689819428175f684cb0d662449620d516c360a7c",
+      "width": 1920,
+      "height": 1080,
+      "native": true
+    },
+    {
+      "file": "compare/legacy-ergonomics/after-nav_keys-normal.png",
+      "bytes": 2249416,
+      "sha256": "7901db1c26f3bbe4cc43a57c09b9278eacaecd26b6f363ba104590a3c90373a8",
+      "width": 1920,
+      "height": 1080,
+      "native": true
+    },
+    {
+      "file": "compare/legacy-ergonomics/after-neutral.png",
+      "bytes": 2052919,
+      "sha256": "e31a75dfb84c92ff6720187b44414755b56d5762e7d2dc2d651fb4267bc72215",
+      "width": 1920,
+      "height": 1080,
+      "native": true
+    },
+    {
+      "file": "compare/legacy-ergonomics/after-owner-left-locked-c.png",
+      "bytes": 2046195,
+      "sha256": "4e83d40d7f9f24726d51dbc8338291d01eac4e92e8721ac9f5a676380365ec0d",
+      "width": 1920,
+      "height": 1080,
+      "native": true
+    },
+    {
+      "file": "compare/legacy-ergonomics/after-owner-right.png",
+      "bytes": 2048260,
+      "sha256": "3ee64b72da171cffad0b557f1d24002e294acc7b4fcf276791a73008ec367409",
+      "width": 1920,
+      "height": 1080,
+      "native": true
+    },
+    {
+      "file": "compare/legacy-ergonomics/after-pfd-focus.png",
+      "bytes": 1150807,
+      "sha256": "070e247f7df382837bd911969cffcd75c377166b2c9c548e03ca2ae2d589ab55",
+      "width": 1920,
+      "height": 1080,
+      "native": true
+    },
+    {
+      "file": "compare/legacy-ergonomics/after-pfd-normal.png",
+      "bytes": 2064400,
+      "sha256": "40174cc153b4c561d55810fdc92a94f9cb0c32649a75eed423b5eb8fa63d8b72",
+      "width": 1920,
+      "height": 1080,
+      "native": true
+    },
+    {
+      "file": "compare/legacy-ergonomics/after-sys-focus.png",
+      "bytes": 1057755,
+      "sha256": "597b8c61f074e8c5d4b4e1a66e1eaee63716b1454d4b674967518fad57948749",
+      "width": 1920,
+      "height": 1080,
+      "native": true
+    },
+    {
+      "file": "compare/legacy-ergonomics/after-sys-normal.png",
+      "bytes": 1993346,
+      "sha256": "00c05e756fc72743092a1f5f31a45a1daad761bf3ab6986ed2a888ef20a371d4",
+      "width": 1920,
+      "height": 1080,
+      "native": true
+    },
+    {
+      "file": "compare/legacy-ergonomics/after-system_keys-focus.png",
+      "bytes": 1182087,
+      "sha256": "90dd8ea373070a8e116a864f1c6ede03fb462c48071b56672f9b925f21611b7c",
+      "width": 1920,
+      "height": 1080,
+      "native": true
+    },
+    {
+      "file": "compare/legacy-ergonomics/after-system_keys-normal.png",
+      "bytes": 2138342,
+      "sha256": "08421c1e23a9598114f0d34a355eb0c5b8dbc86bab96dfee4d3aaff26a7e1f7c",
+      "width": 1920,
+      "height": 1080,
+      "native": true
+    },
+    {
+      "file": "compare/legacy-ergonomics/after-throttle-focus.png",
+      "bytes": 1658627,
+      "sha256": "44f386b823938252c307658dfb6eeea8b8ea04d75efa5b57991133fa44c46125",
+      "width": 1920,
+      "height": 1080,
+      "native": true
+    },
+    {
+      "file": "compare/legacy-ergonomics/after-throttle-normal.png",
+      "bytes": 2392518,
+      "sha256": "bb21d4b9d9a3ae45567e7f60d339fc466719b1182aeb718134dc0925fea9b919",
+      "width": 1920,
+      "height": 1080,
+      "native": true
+    }
+  ],
+  "legacy_ergonomics_result_file": "qa/legacy-ergonomics-full.json",
+  "legacy_ergonomics_private_source_sha256": "559bd47bd46d12f3febc63b6593dd54ca13df645648e8357e22586fe4c052acf",
+  "legacy_ergonomics_result_sha256": "a4213cb0c3fdfb6fd805f07d249d6ac510775b3a836e74c82bd297ce322f66c0"
+}

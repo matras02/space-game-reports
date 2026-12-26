@@ -1,0 +1,35 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+[godot_ai game_helper] registered mcp capture (debugger active=false, logger=true)
+DOCKING_V12_READY scenario=long
+COCKPIT_ERGONOMICS_READY panels=["PFD", "NAV", "SYS", "CHART", "DOCK", "THROTTLE", "ENGINE", "LIGHTS", "NAV_KEYS", "FLIGHT_KEYS", "SYSTEM_KEYS"] grip_shapes=4
+N07_BRIDGE_READY res://scenes/nerpa_interior/bridge.tscn dock=(-19.0, 0.907, 2.68) size=(1.94, 1.09125)
+PASS bridge scene and physical optics loaded 
+PASS real station ring mesh present 
+PASS distinct imported ring vertices 4736
+SEVEN { "valid": true, "height": 0.60729716718197, "guide_height": 0.45092585682869, "margin": 0.1227874904871, "lo": (0.375305, 0.122787), "hi": (0.701154, 0.730085), "error_px": 0.00005689818136 } CONTACT { "valid": true, "height": 0.39779445528984, "guide_height": 0.03380542993546, "margin": 0.05346643924713, "lo": (0.297545, 0.398519), "hi": (0.946534, 0.796313), "error_px": 0.0 }
+PASS 7m contact circle and actual assembly meet height target { "valid": true, "height": 0.60729716718197, "guide_height": 0.45092585682869, "margin": 0.1227874904871, "lo": (0.375305, 0.122787), "hi": (0.701154, 0.730085), "error_px": 0.00005689818136 }
+PASS all ring mesh vertices inside feed: 0...7 m, 5 cm steps [0.05346643924713, 0.0, 143, 677248]
+PASS unaligned inspection, ring visible { "valid": true, "height": 0.59557548165321, "guide_height": 0.43921546638012, "margin": 0.12809005379677, "lo": (0.375824, 0.12809), "hi": (0.711101, 0.723666), "error_px": 0.00021370980539 }
+PASS native render matrix vs HUD centre/axis/33-point guide, max px 0.00021370980539
+PASS fixed lens retained 
+PASS camera 2 fixed FOV untouched 
+PASS camera 3 fixed FOV untouched 
+PASS reset clears acquisition via real scenario entry 
+PASS manual camera, no acquisition or target guides 
+PASS manual feed without SCAN/SELECT: ring exceeds a third at 7m { "valid": true, "height": 0.60729716718197, "guide_height": 0.45092585682869, "margin": 0.1227874904871, "lo": (0.375305, 0.122787), "hi": (0.701154, 0.730085), "error_px": 0.0 }
+PASS manual feed without SCAN/SELECT: entire assembly through contact 0.05346643924713
+PASS manual through contact: no invented target markers 
+PASS target BEHIND sensor at same 7m: lens does not track it 
+PASS far approach: normal wide sensor 
+PASS reset to real close scenario for capture 
+PASS real automatic approach engaged 
+PASS real automatic route through capture, samples inside 7m 39
+PASS real-route full assembly remains in frame 0.05346345901489
+PASS initial fuel line pressure 4.8 bar 
+PASS turning off air does not drop fuel pressure 
+PASS full thrust raises feed pressure to 6.4 bar 
+PASS closing fuel line drops pressure to zero 
+PASS empty tank cannot pressurize line 
+PASS unpowered pump cannot pressurize line 
+OPTICS_PRESSURE 27/27

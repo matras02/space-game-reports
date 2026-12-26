@@ -1,0 +1,130 @@
+[
+  {
+    "source": "tools/docking/qa_docking_v11_independent.gd",
+    "source_sha256": "D8D6C0575D12FC769EE743F35F39A4ECAB03ED168765B46997B50372B313202F",
+    "copy": ".cache/integration-v1/legacy-mission/dock_v11.gd",
+    "copy_sha256": "923CD3AD5B6FF96E85154BDFB93973B5975AC00A4DD31199A62D5053680DA6EA",
+    "literal_replacements": [
+      [
+        "res://Docking-Evidence/V11-Independent-QA/",
+        "res://.cache/integration-v1/legacy-mission/v11/"
+      ]
+    ]
+  },
+  {
+    "source": "tools/docking/qa_docking_v12_independent.gd",
+    "source_sha256": "8A3B14CFDCC45CFB4D545DF63809182CC099AEE63CC182EAB21243801A981A80",
+    "copy": ".cache/integration-v1/legacy-mission/dock_v12.gd",
+    "copy_sha256": "F824D851340D709187484370B6BFFFD93E000AB5D408922BBE559A795A37D4D9",
+    "literal_replacements": [
+      [
+        "res://tools/docking/qa_docking_v11_independent.gd",
+        "res://.cache/integration-v1/legacy-mission/dock_v11.gd"
+      ],
+      [
+        "res://Docking-Evidence/V12-Independent-QA/",
+        "res://.cache/integration-v1/legacy-mission/v12/"
+      ]
+    ]
+  },
+  {
+    "source": "tools/first_station_regression/docking_suite.gd",
+    "source_sha256": "39B50E59A5A62170E32D1CBE6B24B7BA06909813DC7FD62C7B7176F4C58FC697",
+    "copy": ".cache/integration-v1/legacy-mission/docking.gd",
+    "copy_sha256": "65CD2B89E2B5F2571974BA4D9678F76A1494E5F2FE0B5808E22D3DED17F3F49F",
+    "literal_replacements": [
+      [
+        "res://tools/docking/qa_docking_v12_independent.gd",
+        "res://.cache/integration-v1/legacy-mission/dock_v12.gd"
+      ],
+      [
+        "res://docs/first-station-mission/qa-regression/docking-%s.json",
+        "res://.cache/integration-v1/legacy-mission/docking-%s.json"
+      ],
+      [
+        "GameSpace-First-Station-Mission-V1",
+        "GameSpace-Integrated-V1"
+      ]
+    ]
+  },
+  {
+    "source": "tools/qa_first_station_independent/mission_route.gd",
+    "source_sha256": "3BE8413291CEDFF0651B8B8AA298A2E5EA12A54E10DD4C474FD63BD2BC3C8A5B",
+    "copy": ".cache/integration-v1/legacy-mission/p04-route.gd",
+    "copy_sha256": "5208CA9ED932F01BD951FB46D57B2B290758E66D8818BAB2FA1F579921A06DB6",
+    "literal_replacements": [
+      [
+        "res://tools/docking/qa_docking_v12_independent.gd",
+        "res://.cache/integration-v1/legacy-mission/dock_v12.gd"
+      ],
+      [
+        "res://docs/first-station-mission/qa/mission-route-independent.json",
+        "res://.cache/integration-v1/legacy-mission/p04-route.json"
+      ]
+    ]
+  },
+  {
+    "source": "tools/qa_first_station_independent/mission_revisit.gd",
+    "source_sha256": "7808DF8315ECCCA0C8BFBEEAEC3FE90D0D8B250E592BFECE8502A7F012E2E17D",
+    "copy": ".cache/integration-v1/legacy-mission/p04-revisit.gd",
+    "copy_sha256": "EC14F99C31590DDED676D96B50E85B864025AA247A3A53F64D75EC52F99F36A8",
+    "literal_replacements": [
+      [
+        "res://tools/qa_first_station_independent/mission_route.gd",
+        "res://.cache/integration-v1/legacy-mission/p04-route.gd"
+      ],
+      [
+        "res://docs/first-station-mission/qa/mission-revisit-independent.json",
+        "res://.cache/integration-v1/legacy-mission/p04-revisit.json"
+      ]
+    ]
+  },
+  {
+    "source": "scripts/integrated_station/qa_independent_route.gd",
+    "source_sha256": "2B1165564F5B9CC7AAB0A678C7FA82663F6C01384111C7850493F0DB192D3A89",
+    "copy": ".cache/integration-v1/legacy-mission/integrated-route.gd",
+    "copy_sha256": "4E3AA60F02BD6CCD4C7DA64309797C9B97B91D081D6F23C472284B9794FF83D2",
+    "literal_replacements": [
+      [
+        "res://tools/qa_first_station_independent/mission_route.gd",
+        "res://.cache/integration-v1/legacy-mission/p04-route.gd"
+      ],
+      [
+        "res://docs/integrated-station-mission/qa/",
+        "res://.cache/integration-v1/legacy-mission/"
+      ],
+      [
+        "res://Integrated-Mission-Local-Logs/qa-runtime-hatch-fixtures.json",
+        "res://.cache/integration-v1/legacy-mission/qa-runtime-hatch-fixtures.json"
+      ]
+    ]
+  },
+  {
+    "source": "tools/qa_physical_repair_independent/physical_route.gd",
+    "source_sha256": "C12D5D2C9B7AC9421097A6EE65A0F9A1A14EFB1630B776FA987C969D1164D31E",
+    "copy": ".cache/integration-v1/legacy-mission/physical-route.gd",
+    "copy_sha256": "3109E91EF1C5CDCC7AEE7E90D38A7C45E33469FC3690B270CB4BCC11135D23E4",
+    "literal_replacements": [
+      [
+        "res://scripts/integrated_station/qa_independent_route.gd",
+        "res://.cache/integration-v1/legacy-mission/integrated-route.gd"
+      ],
+      [
+        "res://tools/qa_physical_repair_independent/",
+        "res://.cache/integration-v1/legacy-mission/"
+      ]
+    ]
+  },
+  {
+    "source": "tools/qa_physical_repair_independent/physical_revisit.gd",
+    "source_sha256": "A414E9E9447F1577ED21CF283B05F91F4B405014A03378D16F06F006280B4326",
+    "copy": ".cache/integration-v1/legacy-mission/physical-revisit.gd",
+    "copy_sha256": "4B0469BADC1967E82EE124740482931F2C4844396BFA80E224D16239C14A47C2",
+    "literal_replacements": [
+      [
+        "res://tools/qa_physical_repair_independent/physical_route.gd",
+        "res://.cache/integration-v1/legacy-mission/physical-route.gd"
+      ]
+    ]
+  }
+]

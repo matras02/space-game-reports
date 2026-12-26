@@ -1,0 +1,4073 @@
+{
+  "any_auto_observed": false,
+  "bench": [],
+  "checks": 201,
+  "direct_gameplay_state_mutation": false,
+  "docking_trace": [
+    [
+      "long",
+      1.05,
+      "approach",
+      230.252029418945,
+      0,
+      10.7703294754028,
+      14.2961313343019
+    ],
+    [
+      "long",
+      89.5499999999962,
+      "alignment",
+      25.0004730224609,
+      6.0665602684021,
+      1.21821534633636,
+      0.340923193259377
+    ],
+    [
+      "long",
+      105.249999999995,
+      "capture_ready",
+      0.489535540342331,
+      0.146826669573784,
+      0.0274766813963652,
+      0.340923193259377
+    ],
+    [
+      "long",
+      105.366666666662,
+      "capture",
+      0.474557518959045,
+      0,
+      0.0275397542864084,
+      0.341496657418547
+    ],
+    [
+      "long",
+      106.449999999995,
+      "locked",
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      "long",
+      113.599999999995,
+      "equalizing",
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      "long",
+      118.449999999995,
+      "transfer",
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      "long",
+      155.88333333335,
+      "equalizing",
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      "long",
+      159.333333333352,
+      "locked",
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      "long",
+      168.416666666693,
+      "undocking",
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      "long",
+      169.13333333336,
+      "approach",
+      0,
+      -0.219999998807907,
+      0,
+      0
+    ],
+    [
+      "long",
+      169.150000000027,
+      "alignment",
+      0.00366687774658203,
+      -0.219999998807907,
+      0,
+      0
+    ]
+  ],
+  "engine": "4.7.2-stable (official)",
+  "engine_input_events": true,
+  "entry": "res://scenes/integration_v1/integration.tscn",
+  "evidence": [
+    {
+      "body_id": 45499811369,
+      "camera_id": 0,
+      "case_id": 0,
+      "docking": {
+        "airlock_state": "closed",
+        "airlock_state_text": "ШЛЮЗ ЗАКРЫТ",
+        "angle_deg": 14.2961313343019,
+        "angular_deg_s": 0,
+        "angular_xy_deg": "(13.33845, 7.644294)",
+        "auto_step": "",
+        "auto_step_text": "",
+        "axial_closing_mps": 0,
+        "axial_m": 230,
+        "bearing_deg": "(-76.71429, -5.20963)",
+        "clearance_blocker": "",
+        "clearance_m": -1,
+        "closing_mps": 0,
+        "detected": false,
+        "event_code": "reset",
+        "event_serial": 1,
+        "events": [
+          {
+            "code": "reset",
+            "serial": 1
+          }
+        ],
+        "lateral_m": 10.7703294754028,
+        "lateral_xy_m": "(10.0, 4.0)",
+        "locked": false,
+        "mode": "manual",
+        "mode_text": "РУЧНОЙ",
+        "phase": "disconnected",
+        "phase_text": "НЕТ СОЕДИНЕНИЯ",
+        "pressure_ratio": 0,
+        "radial_closing_mps": 0,
+        "range_m": 230.252029418945,
+        "ready": false,
+        "reason": "select_target",
+        "reason_active": false,
+        "reason_text": "Обнаружьте и выберите порт",
+        "roll_correction_deg": 5.17400741577148,
+        "roll_deg": 6.9999769108956,
+        "safe_stop": false,
+        "selected": false,
+        "speed_mps": 0,
+        "state": "disconnected",
+        "target_behind": false,
+        "target_id": "",
+        "target_name": ""
+      },
+      "elapsed_s": 0.183333333333333,
+      "floor": false,
+      "mission": {
+        "evidence": [
+          "FAULT_STARTED"
+        ],
+        "fault": true,
+        "issue_count": 0,
+        "kit_issued": false,
+        "next_name": "",
+        "next_position": "(0.0, 0.0, 0.0)",
+        "next_range_m": -1,
+        "phase": "approach",
+        "physical": {
+          "case_at": "none",
+          "case_floor_transform": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (0.0, 0.0, 0.0)]",
+          "case_frame": "ship",
+          "case_open": false,
+          "complete": false,
+          "cover_open": false,
+          "diagnosed": false,
+          "fresh_at": "case",
+          "near_panel": false,
+          "pump": true,
+          "repair_post_available": false,
+          "spent_at": "unavailable",
+          "station_view": false
+        },
+        "ready": true,
+        "repair_count": 0,
+        "repair_post_available": false,
+        "repaired": false,
+        "route_unlocked": false,
+        "spare_held": false
+      },
+      "physical": {
+        "case_at": "none",
+        "case_floor_transform": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (0.0, 0.0, 0.0)]",
+        "case_frame": "ship",
+        "case_open": false,
+        "complete": false,
+        "cover_open": false,
+        "diagnosed": false,
+        "fresh_at": "case",
+        "near_panel": false,
+        "pump": true,
+        "repair_post_available": false,
+        "spent_at": "unavailable",
+        "station_view": false
+      },
+      "seal": {
+        "airlock_state": "closed",
+        "airlock_state_text": "ШЛЮЗ ЗАКРЫТ",
+        "can_equalize": false,
+        "can_undock": false,
+        "changes": 0,
+        "door_fraction": 0,
+        "doors_open": false,
+        "is_traversable": false,
+        "passage_open": false,
+        "phase": "SEALED",
+        "pressure": 0,
+        "pressure_progress": 0,
+        "pressure_ratio": 0,
+        "reason": "",
+        "seal_engaged": false,
+        "sealed": true,
+        "ship_hatch_deg": 0,
+        "ship_hatch_mode": "three_track_cassette",
+        "valid_geometry": true,
+        "visits": 0,
+        "zone": "HELM"
+      },
+      "ship_pos": [
+        2.21235513687134,
+        3.92128992080688,
+        244.172912597656
+      ],
+      "tag": "01-seat",
+      "view": 1,
+      "walk_active": false,
+      "walk_pos": [
+        0,
+        0,
+        0
+      ],
+      "zone": "HELM"
+    },
+    {
+      "body_id": 45499811369,
+      "camera_id": 0,
+      "case_id": 0,
+      "docking": {
+        "airlock_state": "closed",
+        "airlock_state_text": "ШЛЮЗ ЗАКРЫТ",
+        "angle_deg": 0.340923193259377,
+        "angular_deg_s": 0,
+        "angular_xy_deg": "(-0.000382, 0.000388)",
+        "auto_step": "",
+        "auto_step_text": "",
+        "axial_closing_mps": 0.146826669573784,
+        "axial_m": 0.488763809204102,
+        "bearing_deg": "(-49.09059, 0.568547)",
+        "clearance_blocker": "",
+        "clearance_m": -1,
+        "closing_mps": 0.146826669573784,
+        "detected": true,
+        "event_code": "warning",
+        "event_serial": 6,
+        "events": [
+          {
+            "code": "reset",
+            "serial": 1
+          },
+          {
+            "code": "rejected",
+            "serial": 2
+          },
+          {
+            "code": "detected",
+            "serial": 3
+          },
+          {
+            "code": "selected",
+            "serial": 4
+          },
+          {
+            "code": "rejected",
+            "serial": 5
+          },
+          {
+            "code": "warning",
+            "serial": 6
+          }
+        ],
+        "lateral_m": 0.0274766813963652,
+        "lateral_xy_m": "(0.017365, -0.021293)",
+        "locked": false,
+        "mode": "manual",
+        "mode_text": "РУЧНОЙ",
+        "phase": "capture_ready",
+        "phase_text": "ЗАХВАТ РАЗРЕШЁН",
+        "pressure_ratio": 0,
+        "radial_closing_mps": 0.146548599004745,
+        "range_m": 0.489535540342331,
+        "ready": true,
+        "reason": "ready",
+        "reason_active": false,
+        "reason_text": "Окно захвата открыто",
+        "roll_correction_deg": -0.00101169210392982,
+        "roll_deg": 0.121946562464894,
+        "safe_stop": false,
+        "selected": true,
+        "speed_mps": 0.146829277276993,
+        "state": "capture_ready",
+        "target_behind": false,
+        "target_id": "orbital-station-main-01",
+        "target_name": "Орбитальная станция • порт 01"
+      },
+      "elapsed_s": 105.249999999995,
+      "floor": false,
+      "mission": {
+        "evidence": [
+          "FAULT_STARTED"
+        ],
+        "fault": true,
+        "issue_count": 0,
+        "kit_issued": false,
+        "next_name": "",
+        "next_position": "(0.0, 0.0, 0.0)",
+        "next_range_m": -1,
+        "phase": "approach",
+        "physical": {
+          "case_at": "none",
+          "case_floor_transform": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (0.0, 0.0, 0.0)]",
+          "case_frame": "ship",
+          "case_open": false,
+          "complete": false,
+          "cover_open": false,
+          "diagnosed": false,
+          "fresh_at": "case",
+          "near_panel": false,
+          "pump": true,
+          "repair_post_available": false,
+          "spent_at": "unavailable",
+          "station_view": false
+        },
+        "ready": true,
+        "repair_count": 0,
+        "repair_post_available": false,
+        "repaired": false,
+        "route_unlocked": false,
+        "spare_held": false
+      },
+      "physical": {
+        "case_at": "none",
+        "case_floor_transform": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (0.0, 0.0, 0.0)]",
+        "case_frame": "ship",
+        "case_open": false,
+        "complete": false,
+        "cover_open": false,
+        "diagnosed": false,
+        "fresh_at": "case",
+        "near_panel": false,
+        "pump": true,
+        "repair_post_available": false,
+        "spent_at": "unavailable",
+        "station_view": false
+      },
+      "seal": {
+        "airlock_state": "closed",
+        "airlock_state_text": "ШЛЮЗ ЗАКРЫТ",
+        "can_equalize": false,
+        "can_undock": false,
+        "changes": 0,
+        "door_fraction": 0,
+        "doors_open": false,
+        "is_traversable": false,
+        "passage_open": false,
+        "phase": "SEALED",
+        "pressure": 0,
+        "pressure_progress": 0,
+        "pressure_ratio": 0,
+        "reason": "",
+        "seal_engaged": false,
+        "sealed": true,
+        "ship_hatch_deg": 0,
+        "ship_hatch_mode": "three_track_cassette",
+        "valid_geometry": true,
+        "visits": 0,
+        "zone": "HELM"
+      },
+      "ship_pos": [
+        -10.848087310791,
+        -0.0711531937122345,
+        12.4664373397827
+      ],
+      "tag": "02-manual-ready",
+      "view": 1,
+      "walk_active": false,
+      "walk_pos": [
+        0,
+        0,
+        0
+      ],
+      "zone": "HELM"
+    },
+    {
+      "body_id": 45499811369,
+      "camera_id": 0,
+      "case_id": 0,
+      "docking": {
+        "airlock_state": "closed",
+        "airlock_state_text": "ШЛЮЗ ЗАКРЫТ",
+        "angle_deg": 0,
+        "angular_deg_s": 0,
+        "angular_xy_deg": "(0.0, 0.0)",
+        "auto_step": "",
+        "auto_step_text": "",
+        "axial_closing_mps": 0,
+        "axial_m": 0,
+        "bearing_deg": "(-47.90744, 0.49602)",
+        "clearance_blocker": "",
+        "clearance_m": -1,
+        "closing_mps": 0,
+        "detected": true,
+        "event_code": "locked",
+        "event_serial": 8,
+        "events": [
+          {
+            "code": "reset",
+            "serial": 1
+          },
+          {
+            "code": "rejected",
+            "serial": 2
+          },
+          {
+            "code": "detected",
+            "serial": 3
+          },
+          {
+            "code": "selected",
+            "serial": 4
+          },
+          {
+            "code": "rejected",
+            "serial": 5
+          },
+          {
+            "code": "warning",
+            "serial": 6
+          },
+          {
+            "code": "capture",
+            "serial": 7
+          },
+          {
+            "code": "locked",
+            "serial": 8
+          }
+        ],
+        "lateral_m": 0,
+        "lateral_xy_m": "(0.0, 0.0)",
+        "locked": true,
+        "mode": "manual",
+        "mode_text": "РУЧНОЙ",
+        "phase": "locked",
+        "phase_text": "ЗАМОК ЗАКРЫТ",
+        "pressure_ratio": 0,
+        "radial_closing_mps": 0,
+        "range_m": 0,
+        "ready": false,
+        "reason": "",
+        "reason_active": false,
+        "reason_text": "",
+        "roll_correction_deg": 0,
+        "roll_deg": 0,
+        "safe_stop": false,
+        "selected": true,
+        "speed_mps": 0,
+        "state": "locked",
+        "target_behind": false,
+        "target_id": "orbital-station-main-01",
+        "target_name": "Орбитальная станция • порт 01"
+      },
+      "elapsed_s": 106.716666666662,
+      "floor": false,
+      "mission": {
+        "evidence": [
+          "FAULT_STARTED",
+          "PHYSICAL_CAPTURE"
+        ],
+        "fault": true,
+        "issue_count": 0,
+        "kit_issued": false,
+        "next_name": "",
+        "next_position": "(0.0, 0.0, 0.0)",
+        "next_range_m": -1,
+        "phase": "terminal",
+        "physical": {
+          "case_at": "none",
+          "case_floor_transform": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (0.0, 0.0, 0.0)]",
+          "case_frame": "ship",
+          "case_open": false,
+          "complete": false,
+          "cover_open": false,
+          "diagnosed": false,
+          "fresh_at": "case",
+          "near_panel": false,
+          "pump": true,
+          "repair_post_available": false,
+          "spent_at": "unavailable",
+          "station_view": false
+        },
+        "ready": true,
+        "repair_count": 0,
+        "repair_post_available": false,
+        "repaired": false,
+        "route_unlocked": false,
+        "spare_held": false
+      },
+      "physical": {
+        "case_at": "none",
+        "case_floor_transform": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (0.0, 0.0, 0.0)]",
+        "case_frame": "ship",
+        "case_open": false,
+        "complete": false,
+        "cover_open": false,
+        "diagnosed": false,
+        "fresh_at": "case",
+        "near_panel": false,
+        "pump": true,
+        "repair_post_available": false,
+        "spent_at": "unavailable",
+        "station_view": false
+      },
+      "seal": {
+        "airlock_state": "closed",
+        "airlock_state_text": "ШЛЮЗ ЗАКРЫТ",
+        "can_equalize": false,
+        "can_undock": true,
+        "changes": 0,
+        "door_fraction": 0,
+        "doors_open": false,
+        "is_traversable": false,
+        "passage_open": false,
+        "phase": "SEALED",
+        "pressure": 0,
+        "pressure_progress": 0,
+        "pressure_ratio": 0,
+        "reason": "",
+        "seal_engaged": false,
+        "sealed": true,
+        "ship_hatch_deg": 0,
+        "ship_hatch_mode": "three_track_cassette",
+        "valid_geometry": true,
+        "visits": 0,
+        "zone": "HELM"
+      },
+      "ship_pos": [
+        -10.8399991989136,
+        -0.140000000596046,
+        12.0000009536743
+      ],
+      "tag": "03-docked",
+      "view": 1,
+      "walk_active": false,
+      "walk_pos": [
+        0,
+        0,
+        0
+      ],
+      "zone": "HELM"
+    },
+    {
+      "body_id": 45499811369,
+      "camera_id": 2,
+      "case_id": 0,
+      "docking": {
+        "airlock_state": "closed",
+        "airlock_state_text": "ШЛЮЗ ЗАКРЫТ",
+        "angle_deg": 0,
+        "angular_deg_s": 0,
+        "angular_xy_deg": "(0.0, 0.0)",
+        "auto_step": "",
+        "auto_step_text": "",
+        "axial_closing_mps": 0,
+        "axial_m": 0,
+        "bearing_deg": "(-47.90744, 0.49602)",
+        "clearance_blocker": "",
+        "clearance_m": -1,
+        "closing_mps": 0,
+        "detected": true,
+        "event_code": "locked",
+        "event_serial": 8,
+        "events": [
+          {
+            "code": "reset",
+            "serial": 1
+          },
+          {
+            "code": "rejected",
+            "serial": 2
+          },
+          {
+            "code": "detected",
+            "serial": 3
+          },
+          {
+            "code": "selected",
+            "serial": 4
+          },
+          {
+            "code": "rejected",
+            "serial": 5
+          },
+          {
+            "code": "warning",
+            "serial": 6
+          },
+          {
+            "code": "capture",
+            "serial": 7
+          },
+          {
+            "code": "locked",
+            "serial": 8
+          }
+        ],
+        "lateral_m": 0,
+        "lateral_xy_m": "(0.0, 0.0)",
+        "locked": true,
+        "mode": "manual",
+        "mode_text": "РУЧНОЙ",
+        "phase": "locked",
+        "phase_text": "ЗАМОК ЗАКРЫТ",
+        "pressure_ratio": 0,
+        "radial_closing_mps": 0,
+        "range_m": 0,
+        "ready": false,
+        "reason": "",
+        "reason_active": false,
+        "reason_text": "",
+        "roll_correction_deg": 0,
+        "roll_deg": 0,
+        "safe_stop": false,
+        "selected": true,
+        "speed_mps": 0,
+        "state": "locked",
+        "target_behind": false,
+        "target_id": "orbital-station-main-01",
+        "target_name": "Орбитальная станция • порт 01"
+      },
+      "elapsed_s": 112.049999999995,
+      "floor": true,
+      "mission": {
+        "evidence": [
+          "FAULT_STARTED",
+          "PHYSICAL_CAPTURE"
+        ],
+        "fault": true,
+        "issue_count": 0,
+        "kit_issued": false,
+        "next_name": "",
+        "next_position": "(0.0, 0.0, 0.0)",
+        "next_range_m": -1,
+        "phase": "terminal",
+        "physical": {
+          "case_at": "none",
+          "case_floor_transform": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (0.0, 0.0, 0.0)]",
+          "case_frame": "ship",
+          "case_open": false,
+          "complete": false,
+          "cover_open": false,
+          "diagnosed": false,
+          "fresh_at": "case",
+          "near_panel": false,
+          "pump": true,
+          "repair_post_available": false,
+          "spent_at": "unavailable",
+          "station_view": false
+        },
+        "ready": true,
+        "repair_count": 0,
+        "repair_post_available": false,
+        "repaired": false,
+        "route_unlocked": false,
+        "spare_held": false
+      },
+      "physical": {
+        "case_at": "none",
+        "case_floor_transform": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (0.0, 0.0, 0.0)]",
+        "case_frame": "ship",
+        "case_open": false,
+        "complete": false,
+        "cover_open": false,
+        "diagnosed": false,
+        "fresh_at": "case",
+        "near_panel": false,
+        "pump": true,
+        "repair_post_available": false,
+        "spent_at": "unavailable",
+        "station_view": false
+      },
+      "seal": {
+        "airlock_state": "closed",
+        "airlock_state_text": "ШЛЮЗ ЗАКРЫТ",
+        "can_equalize": false,
+        "can_undock": false,
+        "changes": 0,
+        "door_fraction": 0,
+        "doors_open": false,
+        "is_traversable": false,
+        "passage_open": false,
+        "phase": "SEALED",
+        "pressure": 0,
+        "pressure_progress": 0,
+        "pressure_ratio": 0,
+        "reason": "",
+        "seal_engaged": true,
+        "sealed": true,
+        "ship_hatch_deg": 0,
+        "ship_hatch_mode": "three_track_cassette",
+        "valid_geometry": true,
+        "visits": 0,
+        "zone": "SHIP"
+      },
+      "ship_pos": [
+        -10.8399991989136,
+        -0.140000000596046,
+        12.0000009536743
+      ],
+      "tag": "04-corridor",
+      "view": 5,
+      "walk_active": true,
+      "walk_pos": [
+        -10.9146327972412,
+        -0.261228710412979,
+        0.00000539530537935207
+      ],
+      "zone": "SHIP"
+    },
+    {
+      "body_id": 45499811369,
+      "camera_id": 2,
+      "case_id": 0,
+      "docking": {
+        "airlock_state": "transfer",
+        "airlock_state_text": "ПРОХОД ОТКРЫТ",
+        "angle_deg": 0,
+        "angular_deg_s": 0,
+        "angular_xy_deg": "(0.0, 0.0)",
+        "auto_step": "",
+        "auto_step_text": "",
+        "axial_closing_mps": 0,
+        "axial_m": 0,
+        "bearing_deg": "(-47.90744, 0.49602)",
+        "clearance_blocker": "",
+        "clearance_m": -1,
+        "closing_mps": 0,
+        "detected": true,
+        "event_code": "locked",
+        "event_serial": 8,
+        "events": [
+          {
+            "code": "reset",
+            "serial": 1
+          },
+          {
+            "code": "rejected",
+            "serial": 2
+          },
+          {
+            "code": "detected",
+            "serial": 3
+          },
+          {
+            "code": "selected",
+            "serial": 4
+          },
+          {
+            "code": "rejected",
+            "serial": 5
+          },
+          {
+            "code": "warning",
+            "serial": 6
+          },
+          {
+            "code": "capture",
+            "serial": 7
+          },
+          {
+            "code": "locked",
+            "serial": 8
+          }
+        ],
+        "lateral_m": 0,
+        "lateral_xy_m": "(0.0, 0.0)",
+        "locked": true,
+        "mode": "manual",
+        "mode_text": "РУЧНОЙ",
+        "phase": "transfer",
+        "phase_text": "ПРОХОД РАЗРЕШЁН",
+        "pressure_ratio": 1,
+        "radial_closing_mps": 0,
+        "range_m": 0,
+        "ready": false,
+        "reason": "",
+        "reason_active": false,
+        "reason_text": "",
+        "roll_correction_deg": 0,
+        "roll_deg": 0,
+        "safe_stop": false,
+        "selected": true,
+        "speed_mps": 0,
+        "state": "transfer",
+        "target_behind": false,
+        "target_id": "orbital-station-main-01",
+        "target_name": "Орбитальная станция • порт 01"
+      },
+      "elapsed_s": 118.449999999995,
+      "floor": true,
+      "mission": {
+        "evidence": [
+          "FAULT_STARTED",
+          "PHYSICAL_CAPTURE"
+        ],
+        "fault": true,
+        "issue_count": 0,
+        "kit_issued": false,
+        "next_name": "",
+        "next_position": "(0.0, 0.0, 0.0)",
+        "next_range_m": -1,
+        "phase": "terminal",
+        "physical": {
+          "case_at": "none",
+          "case_floor_transform": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (0.0, 0.0, 0.0)]",
+          "case_frame": "ship",
+          "case_open": false,
+          "complete": false,
+          "cover_open": false,
+          "diagnosed": false,
+          "fresh_at": "case",
+          "near_panel": false,
+          "pump": true,
+          "repair_post_available": false,
+          "spent_at": "unavailable",
+          "station_view": false
+        },
+        "ready": true,
+        "repair_count": 0,
+        "repair_post_available": false,
+        "repaired": false,
+        "route_unlocked": false,
+        "spare_held": false
+      },
+      "physical": {
+        "case_at": "none",
+        "case_floor_transform": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (0.0, 0.0, 0.0)]",
+        "case_frame": "ship",
+        "case_open": false,
+        "complete": false,
+        "cover_open": false,
+        "diagnosed": false,
+        "fresh_at": "case",
+        "near_panel": false,
+        "pump": true,
+        "repair_post_available": false,
+        "spent_at": "unavailable",
+        "station_view": false
+      },
+      "seal": {
+        "airlock_state": "transfer",
+        "airlock_state_text": "ПРОХОД ОТКРЫТ",
+        "can_equalize": false,
+        "can_undock": false,
+        "changes": 3,
+        "door_fraction": 1,
+        "doors_open": true,
+        "is_traversable": true,
+        "passage_open": true,
+        "phase": "OPEN",
+        "pressure": 1,
+        "pressure_progress": 1,
+        "pressure_ratio": 1,
+        "reason": "",
+        "seal_engaged": true,
+        "sealed": false,
+        "ship_hatch_deg": 0,
+        "ship_hatch_mode": "three_track_cassette",
+        "valid_geometry": true,
+        "visits": 0,
+        "zone": "SHIP_AIRLOCK"
+      },
+      "ship_pos": [
+        -10.8399991989136,
+        -0.140000000596046,
+        12.0000009536743
+      ],
+      "tag": "05-airlock",
+      "view": 5,
+      "walk_active": true,
+      "walk_pos": [
+        -10.8409099578857,
+        0.0972309485077858,
+        3.48272728919983
+      ],
+      "zone": "SHIP_AIRLOCK"
+    },
+    {
+      "body_id": 45499811369,
+      "camera_id": 2,
+      "case_id": 0,
+      "docking": {
+        "airlock_state": "transfer",
+        "airlock_state_text": "ПРОХОД ОТКРЫТ",
+        "angle_deg": 0,
+        "angular_deg_s": 0,
+        "angular_xy_deg": "(0.0, 0.0)",
+        "auto_step": "",
+        "auto_step_text": "",
+        "axial_closing_mps": 0,
+        "axial_m": 0,
+        "bearing_deg": "(-47.90744, 0.49602)",
+        "clearance_blocker": "",
+        "clearance_m": -1,
+        "closing_mps": 0,
+        "detected": true,
+        "event_code": "locked",
+        "event_serial": 8,
+        "events": [
+          {
+            "code": "reset",
+            "serial": 1
+          },
+          {
+            "code": "rejected",
+            "serial": 2
+          },
+          {
+            "code": "detected",
+            "serial": 3
+          },
+          {
+            "code": "selected",
+            "serial": 4
+          },
+          {
+            "code": "rejected",
+            "serial": 5
+          },
+          {
+            "code": "warning",
+            "serial": 6
+          },
+          {
+            "code": "capture",
+            "serial": 7
+          },
+          {
+            "code": "locked",
+            "serial": 8
+          }
+        ],
+        "lateral_m": 0,
+        "lateral_xy_m": "(0.0, 0.0)",
+        "locked": true,
+        "mode": "manual",
+        "mode_text": "РУЧНОЙ",
+        "phase": "transfer",
+        "phase_text": "ПРОХОД РАЗРЕШЁН",
+        "pressure_ratio": 1,
+        "radial_closing_mps": 0,
+        "range_m": 0,
+        "ready": false,
+        "reason": "",
+        "reason_active": false,
+        "reason_text": "",
+        "roll_correction_deg": 0,
+        "roll_deg": 0,
+        "safe_stop": false,
+        "selected": true,
+        "speed_mps": 0,
+        "state": "transfer",
+        "target_behind": false,
+        "target_id": "orbital-station-main-01",
+        "target_name": "Орбитальная станция • порт 01"
+      },
+      "elapsed_s": 123.916666666661,
+      "floor": true,
+      "mission": {
+        "evidence": [
+          "FAULT_STARTED",
+          "PHYSICAL_CAPTURE"
+        ],
+        "fault": true,
+        "issue_count": 0,
+        "kit_issued": false,
+        "next_name": "",
+        "next_position": "(0.0, 0.0, 0.0)",
+        "next_range_m": -1,
+        "phase": "terminal",
+        "physical": {
+          "case_at": "none",
+          "case_floor_transform": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (0.0, 0.0, 0.0)]",
+          "case_frame": "ship",
+          "case_open": false,
+          "complete": false,
+          "cover_open": false,
+          "diagnosed": false,
+          "fresh_at": "case",
+          "near_panel": false,
+          "pump": true,
+          "repair_post_available": false,
+          "spent_at": "unavailable",
+          "station_view": true
+        },
+        "ready": true,
+        "repair_count": 0,
+        "repair_post_available": false,
+        "repaired": false,
+        "route_unlocked": false,
+        "spare_held": false
+      },
+      "physical": {
+        "case_at": "none",
+        "case_floor_transform": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (0.0, 0.0, 0.0)]",
+        "case_frame": "ship",
+        "case_open": false,
+        "complete": false,
+        "cover_open": false,
+        "diagnosed": false,
+        "fresh_at": "case",
+        "near_panel": false,
+        "pump": true,
+        "repair_post_available": false,
+        "spent_at": "unavailable",
+        "station_view": true
+      },
+      "seal": {
+        "airlock_state": "transfer",
+        "airlock_state_text": "ПРОХОД ОТКРЫТ",
+        "can_equalize": false,
+        "can_undock": false,
+        "changes": 3,
+        "door_fraction": 1,
+        "doors_open": true,
+        "is_traversable": true,
+        "passage_open": true,
+        "phase": "OPEN",
+        "pressure": 1,
+        "pressure_progress": 1,
+        "pressure_ratio": 1,
+        "reason": "",
+        "seal_engaged": true,
+        "sealed": false,
+        "ship_hatch_deg": 0,
+        "ship_hatch_mode": "three_track_cassette",
+        "valid_geometry": true,
+        "visits": 0,
+        "zone": "MODULE_CORRIDOR"
+      },
+      "ship_pos": [
+        -10.8399991989136,
+        -0.140000000596046,
+        12.0000009536743
+      ],
+      "tag": "06-passage",
+      "view": 5,
+      "walk_active": true,
+      "walk_pos": [
+        -10.8400220870972,
+        -0.459172278642654,
+        14.7552967071533
+      ],
+      "zone": "MODULE_CORRIDOR"
+    },
+    {
+      "body_id": 45499811369,
+      "camera_id": 2,
+      "case_id": 0,
+      "docking": {
+        "airlock_state": "transfer",
+        "airlock_state_text": "ПРОХОД ОТКРЫТ",
+        "angle_deg": 0,
+        "angular_deg_s": 0,
+        "angular_xy_deg": "(0.0, 0.0)",
+        "auto_step": "",
+        "auto_step_text": "",
+        "axial_closing_mps": 0,
+        "axial_m": 0,
+        "bearing_deg": "(-47.90744, 0.49602)",
+        "clearance_blocker": "",
+        "clearance_m": -1,
+        "closing_mps": 0,
+        "detected": true,
+        "event_code": "locked",
+        "event_serial": 8,
+        "events": [
+          {
+            "code": "reset",
+            "serial": 1
+          },
+          {
+            "code": "rejected",
+            "serial": 2
+          },
+          {
+            "code": "detected",
+            "serial": 3
+          },
+          {
+            "code": "selected",
+            "serial": 4
+          },
+          {
+            "code": "rejected",
+            "serial": 5
+          },
+          {
+            "code": "warning",
+            "serial": 6
+          },
+          {
+            "code": "capture",
+            "serial": 7
+          },
+          {
+            "code": "locked",
+            "serial": 8
+          }
+        ],
+        "lateral_m": 0,
+        "lateral_xy_m": "(0.0, 0.0)",
+        "locked": true,
+        "mode": "manual",
+        "mode_text": "РУЧНОЙ",
+        "phase": "transfer",
+        "phase_text": "ПРОХОД РАЗРЕШЁН",
+        "pressure_ratio": 1,
+        "radial_closing_mps": 0,
+        "range_m": 0,
+        "ready": false,
+        "reason": "",
+        "reason_active": false,
+        "reason_text": "",
+        "roll_correction_deg": 0,
+        "roll_deg": 0,
+        "safe_stop": false,
+        "selected": true,
+        "speed_mps": 0,
+        "state": "transfer",
+        "target_behind": false,
+        "target_id": "orbital-station-main-01",
+        "target_name": "Орбитальная станция • порт 01"
+      },
+      "elapsed_s": 125.383333333328,
+      "floor": true,
+      "mission": {
+        "evidence": [
+          "FAULT_STARTED",
+          "PHYSICAL_CAPTURE"
+        ],
+        "fault": true,
+        "issue_count": 0,
+        "kit_issued": false,
+        "next_name": "",
+        "next_position": "(0.0, 0.0, 0.0)",
+        "next_range_m": -1,
+        "phase": "terminal",
+        "physical": {
+          "case_at": "none",
+          "case_floor_transform": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (0.0, 0.0, 0.0)]",
+          "case_frame": "ship",
+          "case_open": false,
+          "complete": false,
+          "cover_open": false,
+          "diagnosed": false,
+          "fresh_at": "case",
+          "near_panel": false,
+          "pump": true,
+          "repair_post_available": false,
+          "spent_at": "unavailable",
+          "station_view": true
+        },
+        "ready": true,
+        "repair_count": 0,
+        "repair_post_available": false,
+        "repaired": false,
+        "route_unlocked": false,
+        "spare_held": false
+      },
+      "physical": {
+        "case_at": "none",
+        "case_floor_transform": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (0.0, 0.0, 0.0)]",
+        "case_frame": "ship",
+        "case_open": false,
+        "complete": false,
+        "cover_open": false,
+        "diagnosed": false,
+        "fresh_at": "case",
+        "near_panel": false,
+        "pump": true,
+        "repair_post_available": false,
+        "spent_at": "unavailable",
+        "station_view": true
+      },
+      "seal": {
+        "airlock_state": "transfer",
+        "airlock_state_text": "ПРОХОД ОТКРЫТ",
+        "can_equalize": false,
+        "can_undock": false,
+        "changes": 3,
+        "door_fraction": 1,
+        "doors_open": true,
+        "is_traversable": true,
+        "passage_open": true,
+        "phase": "OPEN",
+        "pressure": 1,
+        "pressure_progress": 1,
+        "pressure_ratio": 1,
+        "reason": "",
+        "seal_engaged": true,
+        "sealed": false,
+        "ship_hatch_deg": 0,
+        "ship_hatch_mode": "three_track_cassette",
+        "valid_geometry": true,
+        "visits": 1,
+        "zone": "MODULE_CORRIDOR"
+      },
+      "ship_pos": [
+        -10.8399991989136,
+        -0.140000000596046,
+        12.0000009536743
+      ],
+      "tag": "07-gallery",
+      "view": 5,
+      "walk_active": true,
+      "walk_pos": [
+        -10.8400220870972,
+        -0.459178566932678,
+        18.4653282165527
+      ],
+      "zone": "MODULE_CORRIDOR"
+    },
+    {
+      "body_id": 45499811369,
+      "camera_id": 2,
+      "case_id": 0,
+      "docking": {
+        "airlock_state": "transfer",
+        "airlock_state_text": "ПРОХОД ОТКРЫТ",
+        "angle_deg": 0,
+        "angular_deg_s": 0,
+        "angular_xy_deg": "(0.0, 0.0)",
+        "auto_step": "",
+        "auto_step_text": "",
+        "axial_closing_mps": 0,
+        "axial_m": 0,
+        "bearing_deg": "(-47.90744, 0.49602)",
+        "clearance_blocker": "",
+        "clearance_m": -1,
+        "closing_mps": 0,
+        "detected": true,
+        "event_code": "locked",
+        "event_serial": 8,
+        "events": [
+          {
+            "code": "reset",
+            "serial": 1
+          },
+          {
+            "code": "rejected",
+            "serial": 2
+          },
+          {
+            "code": "detected",
+            "serial": 3
+          },
+          {
+            "code": "selected",
+            "serial": 4
+          },
+          {
+            "code": "rejected",
+            "serial": 5
+          },
+          {
+            "code": "warning",
+            "serial": 6
+          },
+          {
+            "code": "capture",
+            "serial": 7
+          },
+          {
+            "code": "locked",
+            "serial": 8
+          }
+        ],
+        "lateral_m": 0,
+        "lateral_xy_m": "(0.0, 0.0)",
+        "locked": true,
+        "mode": "manual",
+        "mode_text": "РУЧНОЙ",
+        "phase": "transfer",
+        "phase_text": "ПРОХОД РАЗРЕШЁН",
+        "pressure_ratio": 1,
+        "radial_closing_mps": 0,
+        "range_m": 0,
+        "ready": false,
+        "reason": "",
+        "reason_active": false,
+        "reason_text": "",
+        "roll_correction_deg": 0,
+        "roll_deg": 0,
+        "safe_stop": false,
+        "selected": true,
+        "speed_mps": 0,
+        "state": "transfer",
+        "target_behind": false,
+        "target_id": "orbital-station-main-01",
+        "target_name": "Орбитальная станция • порт 01"
+      },
+      "elapsed_s": 135.4,
+      "floor": true,
+      "mission": {
+        "evidence": [
+          "FAULT_STARTED",
+          "PHYSICAL_CAPTURE",
+          "ENTERED_STATION"
+        ],
+        "fault": true,
+        "issue_count": 0,
+        "kit_issued": false,
+        "next_name": "",
+        "next_position": "(0.0, 0.0, 0.0)",
+        "next_range_m": -1,
+        "phase": "terminal",
+        "physical": {
+          "case_at": "none",
+          "case_floor_transform": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (0.0, 0.0, 0.0)]",
+          "case_frame": "ship",
+          "case_open": false,
+          "complete": false,
+          "cover_open": false,
+          "diagnosed": false,
+          "fresh_at": "case",
+          "near_panel": false,
+          "pump": true,
+          "repair_post_available": false,
+          "spent_at": "unavailable",
+          "station_view": true
+        },
+        "ready": true,
+        "repair_count": 0,
+        "repair_post_available": false,
+        "repaired": false,
+        "route_unlocked": false,
+        "spare_held": false
+      },
+      "physical": {
+        "case_at": "none",
+        "case_floor_transform": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (0.0, 0.0, 0.0)]",
+        "case_frame": "ship",
+        "case_open": false,
+        "complete": false,
+        "cover_open": false,
+        "diagnosed": false,
+        "fresh_at": "case",
+        "near_panel": false,
+        "pump": true,
+        "repair_post_available": false,
+        "spent_at": "unavailable",
+        "station_view": true
+      },
+      "seal": {
+        "airlock_state": "transfer",
+        "airlock_state_text": "ПРОХОД ОТКРЫТ",
+        "can_equalize": false,
+        "can_undock": false,
+        "changes": 3,
+        "door_fraction": 1,
+        "doors_open": true,
+        "is_traversable": true,
+        "passage_open": true,
+        "phase": "OPEN",
+        "pressure": 1,
+        "pressure_progress": 1,
+        "pressure_ratio": 1,
+        "reason": "",
+        "seal_engaged": true,
+        "sealed": false,
+        "ship_hatch_deg": 0,
+        "ship_hatch_mode": "three_track_cassette",
+        "valid_geometry": true,
+        "visits": 1,
+        "zone": "MODULE_ROOM"
+      },
+      "ship_pos": [
+        -10.8399991989136,
+        -0.140000000596046,
+        12.0000009536743
+      ],
+      "tag": "08-sector14-terminal",
+      "view": 5,
+      "walk_active": true,
+      "walk_pos": [
+        2.81685400009155,
+        -0.459169089794159,
+        32.0994300842285
+      ],
+      "zone": "MODULE_ROOM"
+    },
+    {
+      "body_id": 45499811369,
+      "camera_id": 2,
+      "case_id": 156783088960,
+      "docking": {
+        "airlock_state": "transfer",
+        "airlock_state_text": "ПРОХОД ОТКРЫТ",
+        "angle_deg": 0,
+        "angular_deg_s": 0,
+        "angular_xy_deg": "(0.0, 0.0)",
+        "auto_step": "",
+        "auto_step_text": "",
+        "axial_closing_mps": 0,
+        "axial_m": 0,
+        "bearing_deg": "(-47.90744, 0.49602)",
+        "clearance_blocker": "",
+        "clearance_m": -1,
+        "closing_mps": 0,
+        "detected": true,
+        "event_code": "locked",
+        "event_serial": 8,
+        "events": [
+          {
+            "code": "reset",
+            "serial": 1
+          },
+          {
+            "code": "rejected",
+            "serial": 2
+          },
+          {
+            "code": "detected",
+            "serial": 3
+          },
+          {
+            "code": "selected",
+            "serial": 4
+          },
+          {
+            "code": "rejected",
+            "serial": 5
+          },
+          {
+            "code": "warning",
+            "serial": 6
+          },
+          {
+            "code": "capture",
+            "serial": 7
+          },
+          {
+            "code": "locked",
+            "serial": 8
+          }
+        ],
+        "lateral_m": 0,
+        "lateral_xy_m": "(0.0, 0.0)",
+        "locked": true,
+        "mode": "manual",
+        "mode_text": "РУЧНОЙ",
+        "phase": "transfer",
+        "phase_text": "ПРОХОД РАЗРЕШЁН",
+        "pressure_ratio": 1,
+        "radial_closing_mps": 0,
+        "range_m": 0,
+        "ready": false,
+        "reason": "",
+        "reason_active": false,
+        "reason_text": "",
+        "roll_correction_deg": 0,
+        "roll_deg": 0,
+        "safe_stop": false,
+        "selected": true,
+        "speed_mps": 0,
+        "state": "transfer",
+        "target_behind": false,
+        "target_id": "orbital-station-main-01",
+        "target_name": "Орбитальная станция • порт 01"
+      },
+      "elapsed_s": 135.6,
+      "floor": true,
+      "mission": {
+        "evidence": [
+          "FAULT_STARTED",
+          "PHYSICAL_CAPTURE",
+          "ENTERED_STATION",
+          "CASE_DISPENSED"
+        ],
+        "fault": true,
+        "issue_count": 1,
+        "kit_issued": true,
+        "next_name": "",
+        "next_position": "(0.0, 0.0, 0.0)",
+        "next_range_m": -1,
+        "phase": "return",
+        "physical": {
+          "case_at": "tray",
+          "case_floor_transform": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (0.0, 0.0, 0.0)]",
+          "case_frame": "station",
+          "case_open": false,
+          "complete": false,
+          "cover_open": false,
+          "diagnosed": false,
+          "fresh_at": "case",
+          "near_panel": false,
+          "pump": true,
+          "repair_post_available": false,
+          "spent_at": "unavailable",
+          "station_view": true
+        },
+        "ready": true,
+        "repair_count": 0,
+        "repair_post_available": false,
+        "repaired": false,
+        "route_unlocked": false,
+        "spare_held": false
+      },
+      "physical": {
+        "case_at": "tray",
+        "case_floor_transform": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (0.0, 0.0, 0.0)]",
+        "case_frame": "station",
+        "case_open": false,
+        "complete": false,
+        "cover_open": false,
+        "diagnosed": false,
+        "fresh_at": "case",
+        "near_panel": false,
+        "pump": true,
+        "repair_post_available": false,
+        "spent_at": "unavailable",
+        "station_view": true
+      },
+      "seal": {
+        "airlock_state": "transfer",
+        "airlock_state_text": "ПРОХОД ОТКРЫТ",
+        "can_equalize": false,
+        "can_undock": false,
+        "changes": 3,
+        "door_fraction": 1,
+        "doors_open": true,
+        "is_traversable": true,
+        "passage_open": true,
+        "phase": "OPEN",
+        "pressure": 1,
+        "pressure_progress": 1,
+        "pressure_ratio": 1,
+        "reason": "",
+        "seal_engaged": true,
+        "sealed": false,
+        "ship_hatch_deg": 0,
+        "ship_hatch_mode": "three_track_cassette",
+        "valid_geometry": true,
+        "visits": 1,
+        "zone": "MODULE_ROOM"
+      },
+      "ship_pos": [
+        -10.8399991989136,
+        -0.140000000596046,
+        12.0000009536743
+      ],
+      "tag": "09-real-issued-case",
+      "view": 5,
+      "walk_active": true,
+      "walk_pos": [
+        2.81685400009155,
+        -0.459169089794159,
+        32.0994300842285
+      ],
+      "zone": "MODULE_ROOM"
+    },
+    {
+      "body_id": 45499811369,
+      "camera_id": 2,
+      "case_id": 156783088960,
+      "docking": {
+        "airlock_state": "transfer",
+        "airlock_state_text": "ПРОХОД ОТКРЫТ",
+        "angle_deg": 0,
+        "angular_deg_s": 0,
+        "angular_xy_deg": "(0.0, 0.0)",
+        "auto_step": "",
+        "auto_step_text": "",
+        "axial_closing_mps": 0,
+        "axial_m": 0,
+        "bearing_deg": "(-47.90744, 0.49602)",
+        "clearance_blocker": "",
+        "clearance_m": -1,
+        "closing_mps": 0,
+        "detected": true,
+        "event_code": "locked",
+        "event_serial": 8,
+        "events": [
+          {
+            "code": "reset",
+            "serial": 1
+          },
+          {
+            "code": "rejected",
+            "serial": 2
+          },
+          {
+            "code": "detected",
+            "serial": 3
+          },
+          {
+            "code": "selected",
+            "serial": 4
+          },
+          {
+            "code": "rejected",
+            "serial": 5
+          },
+          {
+            "code": "warning",
+            "serial": 6
+          },
+          {
+            "code": "capture",
+            "serial": 7
+          },
+          {
+            "code": "locked",
+            "serial": 8
+          }
+        ],
+        "lateral_m": 0,
+        "lateral_xy_m": "(0.0, 0.0)",
+        "locked": true,
+        "mode": "manual",
+        "mode_text": "РУЧНОЙ",
+        "phase": "transfer",
+        "phase_text": "ПРОХОД РАЗРЕШЁН",
+        "pressure_ratio": 1,
+        "radial_closing_mps": 0,
+        "range_m": 0,
+        "ready": false,
+        "reason": "",
+        "reason_active": false,
+        "reason_text": "",
+        "roll_correction_deg": 0,
+        "roll_deg": 0,
+        "safe_stop": false,
+        "selected": true,
+        "speed_mps": 0,
+        "state": "transfer",
+        "target_behind": false,
+        "target_id": "orbital-station-main-01",
+        "target_name": "Орбитальная станция • порт 01"
+      },
+      "elapsed_s": 136.233333333334,
+      "floor": true,
+      "mission": {
+        "evidence": [
+          "FAULT_STARTED",
+          "PHYSICAL_CAPTURE",
+          "ENTERED_STATION",
+          "CASE_DISPENSED",
+          "CASE_PICKED_UP"
+        ],
+        "fault": true,
+        "issue_count": 1,
+        "kit_issued": true,
+        "next_name": "",
+        "next_position": "(0.0, 0.0, 0.0)",
+        "next_range_m": -1,
+        "phase": "return",
+        "physical": {
+          "case_at": "hand",
+          "case_floor_transform": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (0.0, 0.0, 0.0)]",
+          "case_frame": "station",
+          "case_open": false,
+          "complete": false,
+          "cover_open": false,
+          "diagnosed": false,
+          "fresh_at": "case",
+          "near_panel": false,
+          "pump": true,
+          "repair_post_available": false,
+          "spent_at": "unavailable",
+          "station_view": true
+        },
+        "ready": true,
+        "repair_count": 0,
+        "repair_post_available": false,
+        "repaired": false,
+        "route_unlocked": false,
+        "spare_held": false
+      },
+      "physical": {
+        "case_at": "hand",
+        "case_floor_transform": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (0.0, 0.0, 0.0)]",
+        "case_frame": "station",
+        "case_open": false,
+        "complete": false,
+        "cover_open": false,
+        "diagnosed": false,
+        "fresh_at": "case",
+        "near_panel": false,
+        "pump": true,
+        "repair_post_available": false,
+        "spent_at": "unavailable",
+        "station_view": true
+      },
+      "seal": {
+        "airlock_state": "transfer",
+        "airlock_state_text": "ПРОХОД ОТКРЫТ",
+        "can_equalize": false,
+        "can_undock": false,
+        "changes": 3,
+        "door_fraction": 1,
+        "doors_open": true,
+        "is_traversable": true,
+        "passage_open": true,
+        "phase": "OPEN",
+        "pressure": 1,
+        "pressure_progress": 1,
+        "pressure_ratio": 1,
+        "reason": "",
+        "seal_engaged": true,
+        "sealed": false,
+        "ship_hatch_deg": 0,
+        "ship_hatch_mode": "three_track_cassette",
+        "valid_geometry": true,
+        "visits": 1,
+        "zone": "MODULE_ROOM"
+      },
+      "ship_pos": [
+        -10.8399991989136,
+        -0.140000000596046,
+        12.0000009536743
+      ],
+      "tag": "10-carry",
+      "view": 5,
+      "walk_active": true,
+      "walk_pos": [
+        2.81685400009155,
+        -0.459169089794159,
+        32.0994300842285
+      ],
+      "zone": "MODULE_ROOM"
+    },
+    {
+      "body_id": 45499811369,
+      "camera_id": 2,
+      "case_id": 156783088960,
+      "docking": {
+        "airlock_state": "transfer",
+        "airlock_state_text": "ПРОХОД ОТКРЫТ",
+        "angle_deg": 0,
+        "angular_deg_s": 0,
+        "angular_xy_deg": "(0.0, 0.0)",
+        "auto_step": "",
+        "auto_step_text": "",
+        "axial_closing_mps": 0,
+        "axial_m": 0,
+        "bearing_deg": "(-47.90744, 0.49602)",
+        "clearance_blocker": "",
+        "clearance_m": -1,
+        "closing_mps": 0,
+        "detected": true,
+        "event_code": "locked",
+        "event_serial": 8,
+        "events": [
+          {
+            "code": "reset",
+            "serial": 1
+          },
+          {
+            "code": "rejected",
+            "serial": 2
+          },
+          {
+            "code": "detected",
+            "serial": 3
+          },
+          {
+            "code": "selected",
+            "serial": 4
+          },
+          {
+            "code": "rejected",
+            "serial": 5
+          },
+          {
+            "code": "warning",
+            "serial": 6
+          },
+          {
+            "code": "capture",
+            "serial": 7
+          },
+          {
+            "code": "locked",
+            "serial": 8
+          }
+        ],
+        "lateral_m": 0,
+        "lateral_xy_m": "(0.0, 0.0)",
+        "locked": true,
+        "mode": "manual",
+        "mode_text": "РУЧНОЙ",
+        "phase": "transfer",
+        "phase_text": "ПРОХОД РАЗРЕШЁН",
+        "pressure_ratio": 1,
+        "radial_closing_mps": 0,
+        "range_m": 0,
+        "ready": false,
+        "reason": "",
+        "reason_active": false,
+        "reason_text": "",
+        "roll_correction_deg": 0,
+        "roll_deg": 0,
+        "safe_stop": false,
+        "selected": true,
+        "speed_mps": 0,
+        "state": "transfer",
+        "target_behind": false,
+        "target_id": "orbital-station-main-01",
+        "target_name": "Орбитальная станция • порт 01"
+      },
+      "elapsed_s": 136.866666666668,
+      "floor": true,
+      "mission": {
+        "evidence": [
+          "FAULT_STARTED",
+          "PHYSICAL_CAPTURE",
+          "ENTERED_STATION",
+          "CASE_DISPENSED",
+          "CASE_PICKED_UP"
+        ],
+        "fault": true,
+        "issue_count": 1,
+        "kit_issued": true,
+        "next_name": "",
+        "next_position": "(0.0, 0.0, 0.0)",
+        "next_range_m": -1,
+        "phase": "return",
+        "physical": {
+          "case_at": "floor",
+          "case_floor_transform": "[X: (-0.960761, 0.0, -0.277376), Y: (0.0, 1.0, 0.0), Z: (0.277376, 0.0, -0.960761), O: (-13.91217, -1.496, -19.21507)]",
+          "case_frame": "station",
+          "case_open": true,
+          "complete": false,
+          "cover_open": false,
+          "diagnosed": false,
+          "fresh_at": "case",
+          "near_panel": false,
+          "pump": true,
+          "repair_post_available": false,
+          "spent_at": "unavailable",
+          "station_view": true
+        },
+        "ready": true,
+        "repair_count": 0,
+        "repair_post_available": false,
+        "repaired": false,
+        "route_unlocked": false,
+        "spare_held": false
+      },
+      "physical": {
+        "case_at": "floor",
+        "case_floor_transform": "[X: (-0.960761, 0.0, -0.277376), Y: (0.0, 1.0, 0.0), Z: (0.277376, 0.0, -0.960761), O: (-13.91217, -1.496, -19.21507)]",
+        "case_frame": "station",
+        "case_open": true,
+        "complete": false,
+        "cover_open": false,
+        "diagnosed": false,
+        "fresh_at": "case",
+        "near_panel": false,
+        "pump": true,
+        "repair_post_available": false,
+        "spent_at": "unavailable",
+        "station_view": true
+      },
+      "seal": {
+        "airlock_state": "transfer",
+        "airlock_state_text": "ПРОХОД ОТКРЫТ",
+        "can_equalize": false,
+        "can_undock": false,
+        "changes": 3,
+        "door_fraction": 1,
+        "doors_open": true,
+        "is_traversable": true,
+        "passage_open": true,
+        "phase": "OPEN",
+        "pressure": 1,
+        "pressure_progress": 1,
+        "pressure_ratio": 1,
+        "reason": "",
+        "seal_engaged": true,
+        "sealed": false,
+        "ship_hatch_deg": 0,
+        "ship_hatch_mode": "three_track_cassette",
+        "valid_geometry": true,
+        "visits": 1,
+        "zone": "MODULE_ROOM"
+      },
+      "ship_pos": [
+        -10.8399991989136,
+        -0.140000000596046,
+        12.0000009536743
+      ],
+      "tag": "11-open-case",
+      "view": 5,
+      "walk_active": true,
+      "walk_pos": [
+        2.81685400009155,
+        -0.459169089794159,
+        32.0994300842285
+      ],
+      "zone": "MODULE_ROOM"
+    },
+    {
+      "body_id": 45499811369,
+      "camera_id": 2,
+      "case_id": 156783088960,
+      "docking": {
+        "airlock_state": "transfer",
+        "airlock_state_text": "ПРОХОД ОТКРЫТ",
+        "angle_deg": 0,
+        "angular_deg_s": 0,
+        "angular_xy_deg": "(0.0, 0.0)",
+        "auto_step": "",
+        "auto_step_text": "",
+        "axial_closing_mps": 0,
+        "axial_m": 0,
+        "bearing_deg": "(-47.90744, 0.49602)",
+        "clearance_blocker": "",
+        "clearance_m": -1,
+        "closing_mps": 0,
+        "detected": true,
+        "event_code": "locked",
+        "event_serial": 8,
+        "events": [
+          {
+            "code": "reset",
+            "serial": 1
+          },
+          {
+            "code": "rejected",
+            "serial": 2
+          },
+          {
+            "code": "detected",
+            "serial": 3
+          },
+          {
+            "code": "selected",
+            "serial": 4
+          },
+          {
+            "code": "rejected",
+            "serial": 5
+          },
+          {
+            "code": "warning",
+            "serial": 6
+          },
+          {
+            "code": "capture",
+            "serial": 7
+          },
+          {
+            "code": "locked",
+            "serial": 8
+          }
+        ],
+        "lateral_m": 0,
+        "lateral_xy_m": "(0.0, 0.0)",
+        "locked": true,
+        "mode": "manual",
+        "mode_text": "РУЧНОЙ",
+        "phase": "transfer",
+        "phase_text": "ПРОХОД РАЗРЕШЁН",
+        "pressure_ratio": 1,
+        "radial_closing_mps": 0,
+        "range_m": 0,
+        "ready": false,
+        "reason": "",
+        "reason_active": false,
+        "reason_text": "",
+        "roll_correction_deg": 0,
+        "roll_deg": 0,
+        "safe_stop": false,
+        "selected": true,
+        "speed_mps": 0,
+        "state": "transfer",
+        "target_behind": false,
+        "target_id": "orbital-station-main-01",
+        "target_name": "Орбитальная станция • порт 01"
+      },
+      "elapsed_s": 151.350000000013,
+      "floor": true,
+      "mission": {
+        "evidence": [
+          "FAULT_STARTED",
+          "PHYSICAL_CAPTURE",
+          "ENTERED_STATION",
+          "CASE_DISPENSED",
+          "CASE_PICKED_UP"
+        ],
+        "fault": true,
+        "issue_count": 1,
+        "kit_issued": true,
+        "next_name": "",
+        "next_position": "(0.0, 0.0, 0.0)",
+        "next_range_m": -1,
+        "phase": "return",
+        "physical": {
+          "case_at": "hand",
+          "case_floor_transform": "[X: (-0.960761, 0.0, -0.277376), Y: (0.0, 1.0, 0.0), Z: (0.277376, 0.0, -0.960761), O: (-13.91217, -1.496, -19.21507)]",
+          "case_frame": "station",
+          "case_open": false,
+          "complete": false,
+          "cover_open": false,
+          "diagnosed": false,
+          "fresh_at": "case",
+          "near_panel": false,
+          "pump": true,
+          "repair_post_available": false,
+          "spent_at": "unavailable",
+          "station_view": true
+        },
+        "ready": true,
+        "repair_count": 0,
+        "repair_post_available": false,
+        "repaired": false,
+        "route_unlocked": false,
+        "spare_held": false
+      },
+      "physical": {
+        "case_at": "hand",
+        "case_floor_transform": "[X: (-0.960761, 0.0, -0.277376), Y: (0.0, 1.0, 0.0), Z: (0.277376, 0.0, -0.960761), O: (-13.91217, -1.496, -19.21507)]",
+        "case_frame": "station",
+        "case_open": false,
+        "complete": false,
+        "cover_open": false,
+        "diagnosed": false,
+        "fresh_at": "case",
+        "near_panel": false,
+        "pump": true,
+        "repair_post_available": false,
+        "spent_at": "unavailable",
+        "station_view": true
+      },
+      "seal": {
+        "airlock_state": "transfer",
+        "airlock_state_text": "ПРОХОД ОТКРЫТ",
+        "can_equalize": false,
+        "can_undock": false,
+        "changes": 3,
+        "door_fraction": 1,
+        "doors_open": true,
+        "is_traversable": true,
+        "passage_open": true,
+        "phase": "OPEN",
+        "pressure": 1,
+        "pressure_progress": 1,
+        "pressure_ratio": 1,
+        "reason": "",
+        "seal_engaged": true,
+        "sealed": false,
+        "ship_hatch_deg": 0,
+        "ship_hatch_mode": "three_track_cassette",
+        "valid_geometry": true,
+        "visits": 1,
+        "zone": "MODULE_VESTIBULE"
+      },
+      "ship_pos": [
+        -10.8399991989136,
+        -0.140000000596046,
+        12.0000009536743
+      ],
+      "tag": "12-return-passage",
+      "view": 5,
+      "walk_active": true,
+      "walk_pos": [
+        -10.839994430542,
+        -0.00261369347572327,
+        12.3629150390625
+      ],
+      "zone": "MODULE_VESTIBULE"
+    },
+    {
+      "body_id": 45499811369,
+      "camera_id": 2,
+      "case_id": 156783088960,
+      "docking": {
+        "airlock_state": "closed",
+        "airlock_state_text": "ШЛЮЗ ЗАКРЫТ",
+        "angle_deg": 0,
+        "angular_deg_s": 0,
+        "angular_xy_deg": "(0.0, 0.0)",
+        "auto_step": "",
+        "auto_step_text": "",
+        "axial_closing_mps": 0,
+        "axial_m": 0,
+        "bearing_deg": "(-47.90744, 0.49602)",
+        "clearance_blocker": "",
+        "clearance_m": -1,
+        "closing_mps": 0,
+        "detected": true,
+        "event_code": "locked",
+        "event_serial": 8,
+        "events": [
+          {
+            "code": "reset",
+            "serial": 1
+          },
+          {
+            "code": "rejected",
+            "serial": 2
+          },
+          {
+            "code": "detected",
+            "serial": 3
+          },
+          {
+            "code": "selected",
+            "serial": 4
+          },
+          {
+            "code": "rejected",
+            "serial": 5
+          },
+          {
+            "code": "warning",
+            "serial": 6
+          },
+          {
+            "code": "capture",
+            "serial": 7
+          },
+          {
+            "code": "locked",
+            "serial": 8
+          }
+        ],
+        "lateral_m": 0,
+        "lateral_xy_m": "(0.0, 0.0)",
+        "locked": true,
+        "mode": "manual",
+        "mode_text": "РУЧНОЙ",
+        "phase": "locked",
+        "phase_text": "ЗАМОК ЗАКРЫТ",
+        "pressure_ratio": 0,
+        "radial_closing_mps": 0,
+        "range_m": 0,
+        "ready": false,
+        "reason": "",
+        "reason_active": false,
+        "reason_text": "",
+        "roll_correction_deg": 0,
+        "roll_deg": 0,
+        "safe_stop": false,
+        "selected": true,
+        "speed_mps": 0,
+        "state": "locked",
+        "target_behind": false,
+        "target_id": "orbital-station-main-01",
+        "target_name": "Орбитальная станция • порт 01"
+      },
+      "elapsed_s": 160.95000000002,
+      "floor": true,
+      "mission": {
+        "evidence": [
+          "FAULT_STARTED",
+          "PHYSICAL_CAPTURE",
+          "ENTERED_STATION",
+          "CASE_DISPENSED",
+          "CASE_PICKED_UP",
+          "RETURNED_ABOARD"
+        ],
+        "fault": true,
+        "issue_count": 1,
+        "kit_issued": true,
+        "next_name": "",
+        "next_position": "(0.0, 0.0, 0.0)",
+        "next_range_m": -1,
+        "phase": "repair_unavailable",
+        "physical": {
+          "case_at": "hand",
+          "case_floor_transform": "[X: (-0.960761, 0.0, -0.277376), Y: (0.0, 1.0, 0.0), Z: (0.277376, 0.0, -0.960761), O: (-13.91217, -1.496, -19.21507)]",
+          "case_frame": "station",
+          "case_open": false,
+          "complete": false,
+          "cover_open": false,
+          "diagnosed": false,
+          "fresh_at": "case",
+          "near_panel": false,
+          "pump": true,
+          "repair_post_available": false,
+          "spent_at": "unavailable",
+          "station_view": false
+        },
+        "ready": true,
+        "repair_count": 0,
+        "repair_post_available": false,
+        "repaired": false,
+        "route_unlocked": false,
+        "spare_held": false
+      },
+      "physical": {
+        "case_at": "hand",
+        "case_floor_transform": "[X: (-0.960761, 0.0, -0.277376), Y: (0.0, 1.0, 0.0), Z: (0.277376, 0.0, -0.960761), O: (-13.91217, -1.496, -19.21507)]",
+        "case_frame": "station",
+        "case_open": false,
+        "complete": false,
+        "cover_open": false,
+        "diagnosed": false,
+        "fresh_at": "case",
+        "near_panel": false,
+        "pump": true,
+        "repair_post_available": false,
+        "spent_at": "unavailable",
+        "station_view": false
+      },
+      "seal": {
+        "airlock_state": "closed",
+        "airlock_state_text": "ШЛЮЗ ЗАКРЫТ",
+        "can_equalize": false,
+        "can_undock": false,
+        "changes": 6,
+        "door_fraction": 0,
+        "doors_open": false,
+        "is_traversable": false,
+        "passage_open": false,
+        "phase": "SEALED",
+        "pressure": 0,
+        "pressure_progress": 0,
+        "pressure_ratio": 0,
+        "reason": "",
+        "seal_engaged": true,
+        "sealed": true,
+        "ship_hatch_deg": 0,
+        "ship_hatch_mode": "three_track_cassette",
+        "valid_geometry": true,
+        "visits": 1,
+        "zone": "SHIP"
+      },
+      "ship_pos": [
+        -10.8399991989136,
+        -0.140000000596046,
+        12.0000009536743
+      ],
+      "tag": "13-return-aboard-no-post",
+      "view": 5,
+      "walk_active": true,
+      "walk_pos": [
+        -10.8399858474731,
+        -0.260175853967667,
+        0.05864292755723
+      ],
+      "zone": "SHIP"
+    },
+    {
+      "body_id": 45499811369,
+      "camera_id": 2,
+      "case_id": 156783088960,
+      "docking": {
+        "airlock_state": "closed",
+        "airlock_state_text": "ШЛЮЗ ЗАКРЫТ",
+        "angle_deg": 0,
+        "angular_deg_s": 0,
+        "angular_xy_deg": "(0.0, 0.0)",
+        "auto_step": "",
+        "auto_step_text": "",
+        "axial_closing_mps": 0,
+        "axial_m": 0,
+        "bearing_deg": "(-47.90744, 0.49602)",
+        "clearance_blocker": "",
+        "clearance_m": -1,
+        "closing_mps": 0,
+        "detected": true,
+        "event_code": "locked",
+        "event_serial": 8,
+        "events": [
+          {
+            "code": "reset",
+            "serial": 1
+          },
+          {
+            "code": "rejected",
+            "serial": 2
+          },
+          {
+            "code": "detected",
+            "serial": 3
+          },
+          {
+            "code": "selected",
+            "serial": 4
+          },
+          {
+            "code": "rejected",
+            "serial": 5
+          },
+          {
+            "code": "warning",
+            "serial": 6
+          },
+          {
+            "code": "capture",
+            "serial": 7
+          },
+          {
+            "code": "locked",
+            "serial": 8
+          }
+        ],
+        "lateral_m": 0,
+        "lateral_xy_m": "(0.0, 0.0)",
+        "locked": true,
+        "mode": "manual",
+        "mode_text": "РУЧНОЙ",
+        "phase": "locked",
+        "phase_text": "ЗАМОК ЗАКРЫТ",
+        "pressure_ratio": 0,
+        "radial_closing_mps": 0,
+        "range_m": 0,
+        "ready": false,
+        "reason": "",
+        "reason_active": false,
+        "reason_text": "",
+        "roll_correction_deg": 0,
+        "roll_deg": 0,
+        "safe_stop": false,
+        "selected": true,
+        "speed_mps": 0,
+        "state": "locked",
+        "target_behind": false,
+        "target_id": "orbital-station-main-01",
+        "target_name": "Орбитальная станция • порт 01"
+      },
+      "elapsed_s": 161.05000000002,
+      "floor": true,
+      "mission": {
+        "evidence": [
+          "FAULT_STARTED",
+          "PHYSICAL_CAPTURE",
+          "ENTERED_STATION",
+          "CASE_DISPENSED",
+          "CASE_PICKED_UP",
+          "RETURNED_ABOARD"
+        ],
+        "fault": true,
+        "issue_count": 1,
+        "kit_issued": true,
+        "next_name": "",
+        "next_position": "(0.0, 0.0, 0.0)",
+        "next_range_m": -1,
+        "phase": "repair_unavailable",
+        "physical": {
+          "case_at": "hand",
+          "case_floor_transform": "[X: (-0.960761, 0.0, -0.277376), Y: (0.0, 1.0, 0.0), Z: (0.277376, 0.0, -0.960761), O: (-13.91217, -1.496, -19.21507)]",
+          "case_frame": "station",
+          "case_open": false,
+          "complete": false,
+          "cover_open": false,
+          "diagnosed": false,
+          "fresh_at": "case",
+          "near_panel": false,
+          "pump": true,
+          "repair_post_available": false,
+          "spent_at": "unavailable",
+          "station_view": false
+        },
+        "ready": true,
+        "repair_count": 0,
+        "repair_post_available": false,
+        "repaired": false,
+        "route_unlocked": false,
+        "spare_held": false
+      },
+      "physical": {
+        "case_at": "hand",
+        "case_floor_transform": "[X: (-0.960761, 0.0, -0.277376), Y: (0.0, 1.0, 0.0), Z: (0.277376, 0.0, -0.960761), O: (-13.91217, -1.496, -19.21507)]",
+        "case_frame": "station",
+        "case_open": false,
+        "complete": false,
+        "cover_open": false,
+        "diagnosed": false,
+        "fresh_at": "case",
+        "near_panel": false,
+        "pump": true,
+        "repair_post_available": false,
+        "spent_at": "unavailable",
+        "station_view": false
+      },
+      "seal": {
+        "airlock_state": "closed",
+        "airlock_state_text": "ШЛЮЗ ЗАКРЫТ",
+        "can_equalize": false,
+        "can_undock": false,
+        "changes": 6,
+        "door_fraction": 0,
+        "doors_open": false,
+        "is_traversable": false,
+        "passage_open": false,
+        "phase": "SEALED",
+        "pressure": 0,
+        "pressure_progress": 0,
+        "pressure_ratio": 0,
+        "reason": "",
+        "seal_engaged": true,
+        "sealed": true,
+        "ship_hatch_deg": 0,
+        "ship_hatch_mode": "three_track_cassette",
+        "valid_geometry": true,
+        "visits": 1,
+        "zone": "SHIP"
+      },
+      "ship_pos": [
+        -10.8399991989136,
+        -0.140000000596046,
+        12.0000009536743
+      ],
+      "tag": "13b-engineering-awaiting-journal",
+      "view": 5,
+      "walk_active": true,
+      "walk_pos": [
+        -10.8399858474731,
+        -0.260175853967667,
+        0.05864292755723
+      ],
+      "zone": "SHIP"
+    },
+    {
+      "body_id": 45499811369,
+      "camera_id": 2,
+      "case_id": 156783088960,
+      "docking": {
+        "airlock_state": "closed",
+        "airlock_state_text": "ШЛЮЗ ЗАКРЫТ",
+        "angle_deg": 0,
+        "angular_deg_s": 0,
+        "angular_xy_deg": "(0.0, 0.0)",
+        "auto_step": "",
+        "auto_step_text": "",
+        "axial_closing_mps": 0,
+        "axial_m": 0,
+        "bearing_deg": "(-47.90744, 0.49602)",
+        "clearance_blocker": "",
+        "clearance_m": -1,
+        "closing_mps": 0,
+        "detected": true,
+        "event_code": "locked",
+        "event_serial": 8,
+        "events": [
+          {
+            "code": "reset",
+            "serial": 1
+          },
+          {
+            "code": "rejected",
+            "serial": 2
+          },
+          {
+            "code": "detected",
+            "serial": 3
+          },
+          {
+            "code": "selected",
+            "serial": 4
+          },
+          {
+            "code": "rejected",
+            "serial": 5
+          },
+          {
+            "code": "warning",
+            "serial": 6
+          },
+          {
+            "code": "capture",
+            "serial": 7
+          },
+          {
+            "code": "locked",
+            "serial": 8
+          }
+        ],
+        "lateral_m": 0,
+        "lateral_xy_m": "(0.0, 0.0)",
+        "locked": true,
+        "mode": "manual",
+        "mode_text": "РУЧНОЙ",
+        "phase": "locked",
+        "phase_text": "ЗАМОК ЗАКРЫТ",
+        "pressure_ratio": 0,
+        "radial_closing_mps": 0,
+        "range_m": 0,
+        "ready": false,
+        "reason": "",
+        "reason_active": false,
+        "reason_text": "",
+        "roll_correction_deg": 0,
+        "roll_deg": 0,
+        "safe_stop": false,
+        "selected": true,
+        "speed_mps": 0,
+        "state": "locked",
+        "target_behind": false,
+        "target_id": "orbital-station-main-01",
+        "target_name": "Орбитальная станция • порт 01"
+      },
+      "elapsed_s": 163.583333333356,
+      "floor": true,
+      "mission": {
+        "evidence": [
+          "FAULT_STARTED",
+          "PHYSICAL_CAPTURE",
+          "ENTERED_STATION",
+          "CASE_DISPENSED",
+          "CASE_PICKED_UP",
+          "RETURNED_ABOARD"
+        ],
+        "fault": true,
+        "issue_count": 1,
+        "kit_issued": true,
+        "next_name": "",
+        "next_position": "(0.0, 0.0, 0.0)",
+        "next_range_m": -1,
+        "phase": "repair_unavailable",
+        "physical": {
+          "case_at": "floor",
+          "case_floor_transform": "[X: (0.840843, 0.0, -0.541279), Y: (0.0, 1.0, 0.0), Z: (0.541279, 0.0, 0.840843), O: (-7.781109, -1.157, -0.431723)]",
+          "case_frame": "ship",
+          "case_open": false,
+          "complete": false,
+          "cover_open": false,
+          "diagnosed": false,
+          "fresh_at": "case",
+          "near_panel": false,
+          "pump": true,
+          "repair_post_available": false,
+          "spent_at": "unavailable",
+          "station_view": false
+        },
+        "ready": true,
+        "repair_count": 0,
+        "repair_post_available": false,
+        "repaired": false,
+        "route_unlocked": false,
+        "spare_held": false
+      },
+      "physical": {
+        "case_at": "floor",
+        "case_floor_transform": "[X: (0.840843, 0.0, -0.541279), Y: (0.0, 1.0, 0.0), Z: (0.541279, 0.0, 0.840843), O: (-7.781109, -1.157, -0.431723)]",
+        "case_frame": "ship",
+        "case_open": false,
+        "complete": false,
+        "cover_open": false,
+        "diagnosed": false,
+        "fresh_at": "case",
+        "near_panel": false,
+        "pump": true,
+        "repair_post_available": false,
+        "spent_at": "unavailable",
+        "station_view": false
+      },
+      "seal": {
+        "airlock_state": "closed",
+        "airlock_state_text": "ШЛЮЗ ЗАКРЫТ",
+        "can_equalize": false,
+        "can_undock": false,
+        "changes": 6,
+        "door_fraction": 0,
+        "doors_open": false,
+        "is_traversable": false,
+        "passage_open": false,
+        "phase": "SEALED",
+        "pressure": 0,
+        "pressure_progress": 0,
+        "pressure_ratio": 0,
+        "reason": "",
+        "seal_engaged": true,
+        "sealed": true,
+        "ship_hatch_deg": 0,
+        "ship_hatch_mode": "three_track_cassette",
+        "valid_geometry": true,
+        "visits": 1,
+        "zone": "SHIP"
+      },
+      "ship_pos": [
+        -10.8399991989136,
+        -0.140000000596046,
+        12.0000009536743
+      ],
+      "tag": "14-case-parked-aboard",
+      "view": 5,
+      "walk_active": true,
+      "walk_pos": [
+        -8.89152717590332,
+        -0.260917693376541,
+        0.0393708050251007
+      ],
+      "zone": "SHIP"
+    },
+    {
+      "body_id": 45499811369,
+      "camera_id": 2,
+      "case_id": 156783088960,
+      "docking": {
+        "airlock_state": "closed",
+        "airlock_state_text": "ШЛЮЗ ЗАКРЫТ",
+        "angle_deg": 0,
+        "angular_deg_s": 0,
+        "angular_xy_deg": "(0.0, 0.0)",
+        "auto_step": "",
+        "auto_step_text": "",
+        "axial_closing_mps": -0.219999998807907,
+        "axial_m": 0.0916719436645508,
+        "bearing_deg": "(-48.12426, 0.493939)",
+        "clearance_blocker": "",
+        "clearance_m": -1,
+        "closing_mps": -0.219999998807907,
+        "detected": true,
+        "event_code": "released",
+        "event_serial": 10,
+        "events": [
+          {
+            "code": "reset",
+            "serial": 1
+          },
+          {
+            "code": "rejected",
+            "serial": 2
+          },
+          {
+            "code": "detected",
+            "serial": 3
+          },
+          {
+            "code": "selected",
+            "serial": 4
+          },
+          {
+            "code": "rejected",
+            "serial": 5
+          },
+          {
+            "code": "warning",
+            "serial": 6
+          },
+          {
+            "code": "capture",
+            "serial": 7
+          },
+          {
+            "code": "locked",
+            "serial": 8
+          },
+          {
+            "code": "undocking",
+            "serial": 9
+          },
+          {
+            "code": "released",
+            "serial": 10
+          }
+        ],
+        "lateral_m": 0,
+        "lateral_xy_m": "(0.0, 0.0)",
+        "locked": false,
+        "mode": "manual",
+        "mode_text": "РУЧНОЙ",
+        "phase": "alignment",
+        "phase_text": "ВЫРАВНИВАНИЕ",
+        "pressure_ratio": 0,
+        "radial_closing_mps": -0.219999998807907,
+        "range_m": 0.0916719436645508,
+        "ready": false,
+        "reason": "retreat",
+        "reason_active": false,
+        "reason_text": "Корабль удаляется от порта",
+        "roll_correction_deg": 0,
+        "roll_deg": 0,
+        "safe_stop": false,
+        "selected": true,
+        "speed_mps": 0.219999998807907,
+        "state": "alignment",
+        "target_behind": false,
+        "target_id": "orbital-station-main-01",
+        "target_name": "Орбитальная станция • порт 01"
+      },
+      "elapsed_s": 169.550000000027,
+      "floor": true,
+      "mission": {
+        "evidence": [
+          "FAULT_STARTED",
+          "PHYSICAL_CAPTURE",
+          "ENTERED_STATION",
+          "CASE_DISPENSED",
+          "CASE_PICKED_UP",
+          "RETURNED_ABOARD"
+        ],
+        "fault": true,
+        "issue_count": 1,
+        "kit_issued": true,
+        "next_name": "",
+        "next_position": "(0.0, 0.0, 0.0)",
+        "next_range_m": -1,
+        "phase": "repair_unavailable",
+        "physical": {
+          "case_at": "floor",
+          "case_floor_transform": "[X: (0.840843, 0.0, -0.541279), Y: (0.0, 1.0, 0.0), Z: (0.541279, 0.0, 0.840843), O: (-7.781109, -1.157, -0.431723)]",
+          "case_frame": "ship",
+          "case_open": false,
+          "complete": false,
+          "cover_open": false,
+          "diagnosed": false,
+          "fresh_at": "case",
+          "near_panel": false,
+          "pump": true,
+          "repair_post_available": false,
+          "spent_at": "unavailable",
+          "station_view": false
+        },
+        "ready": true,
+        "repair_count": 0,
+        "repair_post_available": false,
+        "repaired": false,
+        "route_unlocked": false,
+        "spare_held": false
+      },
+      "physical": {
+        "case_at": "floor",
+        "case_floor_transform": "[X: (0.840843, 0.0, -0.541279), Y: (0.0, 1.0, 0.0), Z: (0.541279, 0.0, 0.840843), O: (-7.781109, -1.157, -0.431723)]",
+        "case_frame": "ship",
+        "case_open": false,
+        "complete": false,
+        "cover_open": false,
+        "diagnosed": false,
+        "fresh_at": "case",
+        "near_panel": false,
+        "pump": true,
+        "repair_post_available": false,
+        "spent_at": "unavailable",
+        "station_view": false
+      },
+      "seal": {
+        "airlock_state": "closed",
+        "airlock_state_text": "ШЛЮЗ ЗАКРЫТ",
+        "can_equalize": false,
+        "can_undock": false,
+        "changes": 6,
+        "door_fraction": 0,
+        "doors_open": false,
+        "is_traversable": false,
+        "passage_open": false,
+        "phase": "SEALED",
+        "pressure": 0,
+        "pressure_progress": 0,
+        "pressure_ratio": 0,
+        "reason": "",
+        "seal_engaged": false,
+        "sealed": true,
+        "ship_hatch_deg": 0,
+        "ship_hatch_mode": "three_track_cassette",
+        "valid_geometry": true,
+        "visits": 1,
+        "zone": "HELM"
+      },
+      "ship_pos": [
+        -10.8399991989136,
+        -0.140000000596046,
+        12.0916728973389
+      ],
+      "tag": "15-undocked",
+      "view": 1,
+      "walk_active": false,
+      "walk_pos": [
+        -20.8063507080078,
+        0.340834081172943,
+        0.000060687329096254
+      ],
+      "zone": "HELM"
+    }
+  ],
+  "failures": [],
+  "headless": true,
+  "input_events": 354,
+  "manual_requested": true,
+  "motion": {
+    "camera_error_m": 0,
+    "capture_shift_m": 0.457028329372406,
+    "jump_residual_m": 0,
+    "max_floor_loss_ticks": 0,
+    "max_m_per_s": 2.76185408234596,
+    "max_m_per_tick": 0.0460309013724327,
+    "meters": 116.813560968265,
+    "same_body": true,
+    "ticks": 3602
+  },
+  "owner_manual_playthrough": false,
+  "passed": 201,
+  "physical_probes": [
+    {
+      "blocked": 9,
+      "phase": "locked and sealed",
+      "samples": [
+        {
+          "height": 1.01,
+          "hit": {
+            "collider": "/root/GameSpaceIntegrated/@Node3D@70/OrbitalWalkableVolume/PortPressureBlocker",
+            "normal": [
+              8.74227765734759e-8,
+              0,
+              -1
+            ],
+            "world": [
+              -10.6000003814697,
+              -0.350000023841858,
+              12.2639999389648
+            ]
+          },
+          "lateral": -0.24
+        },
+        {
+          "height": 1.01,
+          "hit": {
+            "collider": "/root/GameSpaceIntegrated/@Node3D@70/OrbitalWalkableVolume/PortPressureBlocker",
+            "normal": [
+              8.74227765734759e-8,
+              0,
+              -1
+            ],
+            "world": [
+              -10.8400001525879,
+              -0.350000023841858,
+              12.2639999389648
+            ]
+          },
+          "lateral": 0
+        },
+        {
+          "height": 1.01,
+          "hit": {
+            "collider": "/root/GameSpaceIntegrated/@Node3D@70/OrbitalWalkableVolume/PortPressureBlocker",
+            "normal": [
+              8.74227765734759e-8,
+              0,
+              -1
+            ],
+            "world": [
+              -11.0799999237061,
+              -0.350000023841858,
+              12.2639999389648
+            ]
+          },
+          "lateral": 0.24
+        },
+        {
+          "height": 1.52,
+          "hit": {
+            "collider": "/root/GameSpaceIntegrated/@Node3D@70/OrbitalWalkableVolume/PortPressureBlocker",
+            "normal": [
+              8.74227765734759e-8,
+              0,
+              -1
+            ],
+            "world": [
+              -10.6000003814697,
+              0.15999998152256,
+              12.2639999389648
+            ]
+          },
+          "lateral": -0.24
+        },
+        {
+          "height": 1.52,
+          "hit": {
+            "collider": "/root/GameSpaceIntegrated/@Node3D@70/OrbitalWalkableVolume/PortPressureBlocker",
+            "normal": [
+              8.74227765734759e-8,
+              0,
+              -1
+            ],
+            "world": [
+              -10.8400001525879,
+              0.15999998152256,
+              12.2639999389648
+            ]
+          },
+          "lateral": 0
+        },
+        {
+          "height": 1.52,
+          "hit": {
+            "collider": "/root/GameSpaceIntegrated/@Node3D@70/OrbitalWalkableVolume/PortPressureBlocker",
+            "normal": [
+              8.74227765734759e-8,
+              0,
+              -1
+            ],
+            "world": [
+              -11.0799999237061,
+              0.15999998152256,
+              12.2639999389648
+            ]
+          },
+          "lateral": 0.24
+        },
+        {
+          "height": 2.1,
+          "hit": {
+            "collider": "/root/GameSpaceIntegrated/@Node3D@70/OrbitalWalkableVolume/PortPressureBlocker",
+            "normal": [
+              8.74227765734759e-8,
+              0,
+              -1
+            ],
+            "world": [
+              -10.6000003814697,
+              0.739999890327454,
+              12.2639999389648
+            ]
+          },
+          "lateral": -0.24
+        },
+        {
+          "height": 2.1,
+          "hit": {
+            "collider": "/root/GameSpaceIntegrated/@Node3D@70/OrbitalWalkableVolume/PortPressureBlocker",
+            "normal": [
+              8.74227765734759e-8,
+              0,
+              -1
+            ],
+            "world": [
+              -10.8400001525879,
+              0.739999890327454,
+              12.2639999389648
+            ]
+          },
+          "lateral": 0
+        },
+        {
+          "height": 2.1,
+          "hit": {
+            "collider": "/root/GameSpaceIntegrated/@Node3D@70/OrbitalWalkableVolume/PortPressureBlocker",
+            "normal": [
+              8.74227765734759e-8,
+              0,
+              -1
+            ],
+            "world": [
+              -11.0799999237061,
+              0.739999890327454,
+              12.2639999389648
+            ]
+          },
+          "lateral": 0.24
+        }
+      ]
+    },
+    {
+      "blocked": 0,
+      "phase": "opened for transfer",
+      "samples": [
+        {
+          "height": 1.01,
+          "hit": {},
+          "lateral": -0.24
+        },
+        {
+          "height": 1.01,
+          "hit": {},
+          "lateral": 0
+        },
+        {
+          "height": 1.01,
+          "hit": {},
+          "lateral": 0.24
+        },
+        {
+          "height": 1.52,
+          "hit": {},
+          "lateral": -0.24
+        },
+        {
+          "height": 1.52,
+          "hit": {},
+          "lateral": 0
+        },
+        {
+          "height": 1.52,
+          "hit": {},
+          "lateral": 0.24
+        },
+        {
+          "height": 2.1,
+          "hit": {},
+          "lateral": -0.24
+        },
+        {
+          "height": 2.1,
+          "hit": {},
+          "lateral": 0
+        },
+        {
+          "height": 2.1,
+          "hit": {},
+          "lateral": 0.24
+        }
+      ]
+    },
+    {
+      "floor_names": [
+        "/root/GameSpaceIntegrated/@Node3D@70/MeasuredShipExtensionCollisions",
+        "/root/GameSpaceIntegrated/@Node3D@70/OrbitalWalkableVolume/AuthoredStationCollision"
+      ],
+      "max_height_step_over_.1m": 0.0294089317321777,
+      "miss": [],
+      "phase": "floor-sweep-open"
+    },
+    {
+      "blocked": 0,
+      "phase": "old pressure vestibule open",
+      "samples": [
+        {
+          "height": 1.01,
+          "hit": {},
+          "lateral": -0.24
+        },
+        {
+          "height": 1.01,
+          "hit": {},
+          "lateral": 0
+        },
+        {
+          "height": 1.01,
+          "hit": {},
+          "lateral": 0.24
+        },
+        {
+          "height": 1.52,
+          "hit": {},
+          "lateral": -0.24
+        },
+        {
+          "height": 1.52,
+          "hit": {},
+          "lateral": 0
+        },
+        {
+          "height": 1.52,
+          "hit": {},
+          "lateral": 0.24
+        },
+        {
+          "height": 2.1,
+          "hit": {},
+          "lateral": -0.24
+        },
+        {
+          "height": 2.1,
+          "hit": {},
+          "lateral": 0
+        },
+        {
+          "height": 2.1,
+          "hit": {},
+          "lateral": 0.24
+        }
+      ]
+    },
+    {
+      "blocked": 9,
+      "phase": "closed again on return",
+      "samples": [
+        {
+          "height": 1.01,
+          "hit": {
+            "collider": "/root/GameSpaceIntegrated/@Node3D@70/OrbitalWalkableVolume/PortPressureBlocker",
+            "normal": [
+              8.74227765734759e-8,
+              0,
+              -1
+            ],
+            "world": [
+              -10.6000003814697,
+              -0.350000023841858,
+              12.2639999389648
+            ]
+          },
+          "lateral": -0.24
+        },
+        {
+          "height": 1.01,
+          "hit": {
+            "collider": "/root/GameSpaceIntegrated/@Node3D@70/OrbitalWalkableVolume/PortPressureBlocker",
+            "normal": [
+              8.74227765734759e-8,
+              0,
+              -1
+            ],
+            "world": [
+              -10.8400001525879,
+              -0.350000023841858,
+              12.2639999389648
+            ]
+          },
+          "lateral": 0
+        },
+        {
+          "height": 1.01,
+          "hit": {
+            "collider": "/root/GameSpaceIntegrated/@Node3D@70/OrbitalWalkableVolume/PortPressureBlocker",
+            "normal": [
+              8.74227765734759e-8,
+              0,
+              -1
+            ],
+            "world": [
+              -11.0799999237061,
+              -0.350000023841858,
+              12.2639999389648
+            ]
+          },
+          "lateral": 0.24
+        },
+        {
+          "height": 1.52,
+          "hit": {
+            "collider": "/root/GameSpaceIntegrated/@Node3D@70/OrbitalWalkableVolume/PortPressureBlocker",
+            "normal": [
+              8.74227765734759e-8,
+              0,
+              -1
+            ],
+            "world": [
+              -10.6000003814697,
+              0.15999998152256,
+              12.2639999389648
+            ]
+          },
+          "lateral": -0.24
+        },
+        {
+          "height": 1.52,
+          "hit": {
+            "collider": "/root/GameSpaceIntegrated/@Node3D@70/OrbitalWalkableVolume/PortPressureBlocker",
+            "normal": [
+              8.74227765734759e-8,
+              0,
+              -1
+            ],
+            "world": [
+              -10.8400001525879,
+              0.15999998152256,
+              12.2639999389648
+            ]
+          },
+          "lateral": 0
+        },
+        {
+          "height": 1.52,
+          "hit": {
+            "collider": "/root/GameSpaceIntegrated/@Node3D@70/OrbitalWalkableVolume/PortPressureBlocker",
+            "normal": [
+              8.74227765734759e-8,
+              0,
+              -1
+            ],
+            "world": [
+              -11.0799999237061,
+              0.15999998152256,
+              12.2639999389648
+            ]
+          },
+          "lateral": 0.24
+        },
+        {
+          "height": 2.1,
+          "hit": {
+            "collider": "/root/GameSpaceIntegrated/@Node3D@70/OrbitalWalkableVolume/PortPressureBlocker",
+            "normal": [
+              8.74227765734759e-8,
+              0,
+              -1
+            ],
+            "world": [
+              -10.6000003814697,
+              0.739999890327454,
+              12.2639999389648
+            ]
+          },
+          "lateral": -0.24
+        },
+        {
+          "height": 2.1,
+          "hit": {
+            "collider": "/root/GameSpaceIntegrated/@Node3D@70/OrbitalWalkableVolume/PortPressureBlocker",
+            "normal": [
+              8.74227765734759e-8,
+              0,
+              -1
+            ],
+            "world": [
+              -10.8400001525879,
+              0.739999890327454,
+              12.2639999389648
+            ]
+          },
+          "lateral": 0
+        },
+        {
+          "height": 2.1,
+          "hit": {
+            "collider": "/root/GameSpaceIntegrated/@Node3D@70/OrbitalWalkableVolume/PortPressureBlocker",
+            "normal": [
+              8.74227765734759e-8,
+              0,
+              -1
+            ],
+            "world": [
+              -11.0799999237061,
+              0.739999890327454,
+              12.2639999389648
+            ]
+          },
+          "lateral": 0.24
+        }
+      ]
+    }
+  ],
+  "repair_scope": "ENGINEERING_POST_NOT_AVAILABLE",
+  "results": {
+    "001 owner launcher default route points to isolated combined scene": [
+      true,
+      "res://scenes/integration_v1/integration.tscn"
+    ],
+    "002 live station, passage, case, mission, ship and docking camera configured": [
+      true,
+      "<null>"
+    ],
+    "003 actual approved bridge, not old cockpit": [
+      true,
+      "<null>"
+    ],
+    "004 actual stage2 corridor module visible": [
+      true,
+      "<null>"
+    ],
+    "005 original full real ring station and sector 14": [
+      true,
+      "<null>"
+    ],
+    "006 no phantom or temporary KH2 repair on stage1": [
+      true,
+      "<null>"
+    ],
+    "007 ordinary fresh start, not QA scenario preset": [
+      true,
+      "{ \"phase\": \"approach\", \"issue_count\": 0, \"repair_count\": 0, \"route_unlocked\": false, \"fault\": true, \"repair_post_available\": false }"
+    ],
+    "008 real default pilot seat, actual distant target, original cooling fault": [
+      true,
+      "{ \"state\": \"disconnected\", \"phase\": \"disconnected\", \"phase_text\": \"НЕТ СОЕДИНЕНИЯ\", \"mode\": \"manual\", \"mode_text\": \"РУЧНОЙ\", \"auto_step\": \"\", \"auto_step_text\": \"\", \"detected\": false, \"selected\": false, \"target_id\": \"\", \"target_name\": \"\", \"locked\": false, \"reason\": \"select_target\", \"reason_text\": \"Обнаружьте и выберите порт\", \"reason_active\": false, \"ready\": false, \"safe_stop\": false, \"clearance_blocker\": \"\", \"clearance_m\": -1.0, \"range_m\": 230.252029418945, \"axial_m\": 230.0, \"closing_mps\": 0.0, \"axial_closing_mps\": 0.0, \"radial_closing_mps\": 0.0, \"speed_mps\": 0.0, \"lateral_m\": 10.7703294754028, \"lateral_xy_m\": (10.0, 4.0), \"angle_deg\": 14.2961313343019, \"roll_deg\": 6.9999769108956, \"angular_deg_s\": 0.0, \"angular_xy_deg\": (13.33845, 7.644294), \"roll_correction_deg\": 5.17400741577148, \"bearing_deg\": (-76.71429, -5.20963), \"target_behind\": false, \"airlock_state\": \"closed\", \"airlock_state_text\": \"ШЛЮЗ ЗАКРЫТ\", \"pressure_ratio\": 0.0, \"event_serial\": 1, \"event_code\": \"reset\", \"events\": [{ \"serial\": 1, \"code\": \"reset\" }] }"
+    ],
+    "009 case not yet dispensed": [
+      true,
+      "{ \"case_at\": \"none\", \"repair_post_available\": false, \"spent_at\": \"unavailable\", \"complete\": false }"
+    ],
+    "010 no visible unissued case at 01-seat": [
+      true,
+      "<null>"
+    ],
+    "011 native F2 journal is readable first mission": [
+      true,
+      "[\"Сбой КХ-2. Курс на орбитальную станцию\", \"Отвод тепла нарушен. Получите физический кейс РК-042 на складе сектора 14. На борту запаса нет.\\nРемонт пока недоступен: инженерный отсек ещё не подключён. Кейс можно получить и доставить на корабль.\\nКейс выдаёт склад сектора 14. КХ-2: 55 °C. Отвода тепла нет.\"]"
+    ],
+    "012 F2 collapse leaves normal controls first mission": [
+      true,
+      "<null>"
+    ],
+    "013 real 3D reticle picks native bridge control: CAPTURE": [
+      true,
+      "{ \"depth\": 3.23135333127671, \"local_uv\": (0.500006, 0.499999), \"world_hit\": (18.34469, -1.853235, -7.054564), \"anchor\": DockBtn3:<Node3D#134536500091>, &\"kind\": \"action\", &\"id\": \"CAPTURE\", &\"panel\": \"DOCK\", &\"source\": \"dock_monitor\" }"
+    ],
+    "014 one native LMB action, camera unchanged: CAPTURE": [
+      true,
+      "[\"CAPTURE\", 1]"
+    ],
+    "015 premature unlocked capture refused": [
+      true,
+      "<null>"
+    ],
+    "016 real 3D reticle picks native bridge control: POWER": [
+      true,
+      "{ \"depth\": 4.42629004258301, \"local_uv\": (0.500004, 0.500002), \"world_hit\": (16.92823, -1.67519, -6.708339), \"anchor\": MonitorPower:<Node3D#134855267226>, &\"kind\": \"action\", &\"id\": \"POWER\", &\"panel\": \"DOCK\", &\"source\": \"dock_monitor\" }"
+    ],
+    "017 one native LMB action, camera unchanged: POWER": [
+      true,
+      "[\"POWER\", 1]"
+    ],
+    "018 real 3D reticle picks native bridge control: SCAN": [
+      true,
+      "{ \"depth\": 4.10868282932007, \"local_uv\": (0.25293, 0.847222), \"world_hit\": (17.33455, -1.44363, -6.920271), \"anchor\": MonitorMesh:<Node3D#134838490009>, &\"kind\": \"action\", &\"id\": \"SCAN\", &\"panel\": \"DOCK\", &\"source\": \"dock_monitor\" }"
+    ],
+    "019 one native LMB action, camera unchanged: SCAN": [
+      true,
+      "[\"SCAN\", 1]"
+    ],
+    "020 real station from ordinary long start monitor detects actual target": [
+      true,
+      "<null>"
+    ],
+    "021 real 3D reticle picks native bridge control: SELECT": [
+      true,
+      "{ \"depth\": 3.34870341758593, \"local_uv\": (0.747072, 0.847222), \"world_hit\": (18.25891, -1.559819, -7.146209), \"anchor\": MonitorMesh:<Node3D#134838490009>, &\"kind\": \"action\", &\"id\": \"SELECT\", &\"panel\": \"DOCK\", &\"source\": \"dock_monitor\" }"
+    ],
+    "022 one native LMB action, camera unchanged: SELECT": [
+      true,
+      "[\"SELECT\", 1]"
+    ],
+    "023 real station from ordinary long start monitor selects active docking port": [
+      true,
+      "<null>"
+    ],
+    "024 real 3D reticle picks native bridge control: CAPTURE": [
+      true,
+      "{ \"depth\": 3.23135333127671, \"local_uv\": (0.500006, 0.499999), \"world_hit\": (18.34469, -1.853235, -7.054564), \"anchor\": DockBtn3:<Node3D#134536500091>, &\"kind\": \"action\", &\"id\": \"CAPTURE\", &\"panel\": \"DOCK\", &\"source\": \"dock_monitor\" }"
+    ],
+    "025 one native LMB action, camera unchanged: CAPTURE": [
+      true,
+      "[\"CAPTURE\", 1]"
+    ],
+    "026 far capture refused": [
+      true,
+      "<null>"
+    ],
+    "027 entire manual approach from regular launch native Q/E A/D ↑↓ align actual port orientation": [
+      true,
+      "0.36261645025782"
+    ],
+    "028 entire manual approach from regular launch player axes correct horizontal and vertical offsets": [
+      true,
+      "(0.015837, 0.025392)"
+    ],
+    "029 entire manual approach from regular launch manual trim near throat": [
+      true,
+      "{ \"state\": \"alignment\", \"phase\": \"alignment\", \"phase_text\": \"ВЫРАВНИВАНИЕ\", \"mode\": \"manual\", \"mode_text\": \"РУЧНОЙ\", \"auto_step\": \"\", \"auto_step_text\": \"\", \"detected\": true, \"selected\": true, \"target_id\": \"orbital-station-main-01\", \"target_name\": \"Орбитальная станция • порт 01\", \"locked\": false, \"reason\": \"distance\", \"reason_text\": \"За пределами дистанции захвата\", \"reason_active\": false, \"ready\": false, \"safe_stop\": false, \"clearance_blocker\": \"\", \"clearance_m\": -1.0, \"range_m\": 1.35402119159698, \"axial_m\": 1.35383033752441, \"closing_mps\": -0.0, \"axial_closing_mps\": -0.0, \"radial_closing_mps\": -0.0, \"speed_mps\": 0.0, \"lateral_m\": 0.02273607254028, \"lateral_xy_m\": (0.015678, -0.016466), \"angle_deg\": 0.34092319325938, \"roll_deg\": 0.12194656246489, \"angular_deg_s\": 0.0, \"angular_xy_deg\": (-0.000382, 0.000388), \"roll_correction_deg\": -0.00101169210393, \"bearing_deg\": (-50.97972, 0.546619), \"target_behind\": false, \"airlock_state\": \"closed\", \"airlock_state_text\": \"ШЛЮЗ ЗАКРЫТ\", \"pressure_ratio\": 0.0, \"event_serial\": 6, \"event_code\": \"warning\", \"events\": [{ \"serial\": 1, \"code\": \"reset\" }, { \"serial\": 2, \"code\": \"rejected\" }, { \"serial\": 3, \"code\": \"detected\" }, { \"serial\": 4, \"code\": \"selected\" }, { \"serial\": 5, \"code\": \"rejected\" }, { \"serial\": 6, \"code\": \"warning\" }] }"
+    ],
+    "030 manual requirements pass from entire manual approach from regular launch": [
+      true,
+      "[0.4887638092041, 0.14682666957378, 0.02747668139637, 0.34092319325938, 0.0]"
+    ],
+    "031 manual approach stays manual until real capture": [
+      true,
+      "<null>"
+    ],
+    "032 no visible unissued case at 02-manual-ready": [
+      true,
+      "<null>"
+    ],
+    "033 real 3D reticle picks native bridge control: CAPTURE": [
+      true,
+      "{ \"depth\": 3.23135333127671, \"local_uv\": (0.500007, 0.5), \"world_hit\": (19.5818, 0.201417, -2.498376), \"anchor\": DockBtn3:<Node3D#134536500091>, &\"kind\": \"action\", &\"id\": \"CAPTURE\", &\"panel\": \"DOCK\", &\"source\": \"dock_monitor\" }"
+    ],
+    "034 one native LMB action, camera unchanged: CAPTURE": [
+      true,
+      "[\"CAPTURE\", 1]"
+    ],
+    "035 mechanical lock main station actual collar": [
+      true,
+      "[\"locked\", \"\", { \"state\": \"locked\", \"phase\": \"locked\", \"phase_text\": \"ЗАМОК ЗАКРЫТ\", \"mode\": \"manual\", \"mode_text\": \"РУЧНОЙ\", \"auto_step\": \"\", \"auto_step_text\": \"\", \"detected\": true, \"selected\": true, \"target_id\": \"orbital-station-main-01\", \"target_name\": \"Орбитальная станция • порт 01\", \"locked\": true, \"reason\": \"\", \"reason_text\": \"\", \"reason_active\": false, \"ready\": false, \"safe_stop\": false, \"clearance_blocker\": \"\", \"clearance_m\": -1.0, \"range_m\": 0.0, \"axial_m\": 0.0, \"closing_mps\": 0.0, \"axial_closing_mps\": 0.0, \"radial_closing_mps\": 0.0, \"speed_mps\": 0.0, \"lateral_m\": 0.0, \"lateral_xy_m\": (0.0, 0.0), \"angle_deg\": 0.0, \"roll_deg\": 0.0, \"angular_deg_s\": 0.0, \"angular_xy_deg\": (0.0, 0.0), \"roll_correction_deg\": 0.0, \"bearing_deg\": (-47.90744, 0.49602), \"target_behind\": false, \"airlock_state\": \"closed\", \"airlock_state_text\": \"ШЛЮЗ ЗАКРЫТ\", \"pressure_ratio\": 0.0, \"event_serial\": 8, \"event_code\": \"locked\", \"events\": [{ \"serial\": 1, \"code\": \"reset\" }, { \"serial\": 2, \"code\": \"rejected\" }, { \"serial\": 3, \"code\": \"detected\" }, { \"serial\": 4, \"code\": \"selected\" }, { \"serial\": 5, \"code\": \"rejected\" }, { \"serial\": 6, \"code\": \"warning\" }, { \"serial\": 7, \"code\": \"capture\" }, { \"serial\": 8, \"code\": \"locked\" }] }]"
+    ],
+    "036 actual port-to-port seam matches main station actual collar": [
+      true,
+      "[0.0, 1.0]"
+    ],
+    "037 bounded mechanical capture, no active-flight teleport main station actual collar": [
+      true,
+      "[0.45702832937241, 0.0]"
+    ],
+    "038 locks prevent thrust and drift main station actual collar": [
+      true,
+      "<null>"
+    ],
+    "039 lock uses requested actual mode": [
+      true,
+      "<null>"
+    ],
+    "040 actual mechanical seam is mated": [
+      true,
+      "0.0"
+    ],
+    "041 locked station objective but no case": [
+      true,
+      "{ \"phase\": \"terminal\", \"issue_count\": 0, \"repair_count\": 0, \"route_unlocked\": false }"
+    ],
+    "042 locked and sealed actual pressure barriers match door state": [
+      true,
+      "{ \"blocked\": 9, \"hits\": [\"/root/GameSpaceIntegrated/@Node3D@70/OrbitalWalkableVolume/PortPressureBlocker\"] }"
+    ],
+    "043 no visible unissued case at 03-docked": [
+      true,
+      "<null>"
+    ],
+    "044 real 3D reticle picks native bridge control: VIEW_A": [
+      true,
+      "{ \"depth\": 3.66665701269734, \"local_uv\": (0.500007, 0.499999), \"world_hit\": (19.012, 0.257401, -2.538332), \"anchor\": DockBtn0:<Node3D#134435836736>, &\"kind\": \"action\", &\"id\": \"VIEW_A\", &\"panel\": \"DOCK\", &\"source\": \"dock_monitor\" }"
+    ],
+    "045 one native LMB action, camera unchanged: VIEW_A": [
+      true,
+      "[\"VIEW_A\", 1]"
+    ],
+    "046 actual corresponding physical optical camera VIEW_A": [
+      true,
+      "<null>"
+    ],
+    "047 real 3D reticle picks native bridge control: VIEW_B": [
+      true,
+      "{ \"depth\": 3.51749526849255, \"local_uv\": (0.5, 0.500003), \"world_hit\": (19.2, 0.257401, -2.538332), \"anchor\": DockBtn1:<Node3D#134469391237>, &\"kind\": \"action\", &\"id\": \"VIEW_B\", &\"panel\": \"DOCK\", &\"source\": \"dock_monitor\" }"
+    ],
+    "048 one native LMB action, camera unchanged: VIEW_B": [
+      true,
+      "[\"VIEW_B\", 1]"
+    ],
+    "049 actual corresponding physical optical camera VIEW_B": [
+      true,
+      "<null>"
+    ],
+    "050 real 3D reticle picks native bridge control: VIEW_C": [
+      true,
+      "{ \"depth\": 3.37221901476358, \"local_uv\": (0.500001, 0.499999), \"world_hit\": (19.388, 0.257401, -2.538332), \"anchor\": DockBtn2:<Node3D#134502945601>, &\"kind\": \"action\", &\"id\": \"VIEW_C\", &\"panel\": \"DOCK\", &\"source\": \"dock_monitor\" }"
+    ],
+    "051 one native LMB action, camera unchanged: VIEW_C": [
+      true,
+      "[\"VIEW_C\", 1]"
+    ],
+    "052 actual corresponding physical optical camera VIEW_C": [
+      true,
+      "<null>"
+    ],
+    "053 real emergency cutoff before walking": [
+      true,
+      "<null>"
+    ],
+    "054 native walk capture active": [
+      true,
+      "<null>"
+    ],
+    "055 bridge to stage2 corridor and inner lock physically reached": [
+      true,
+      "(-10.91463, -0.261229, 0.000005)"
+    ],
+    "056 bridge to stage2 corridor and inner lock stands on floor": [
+      true,
+      "(-10.91463, -0.261229, 0.000005)"
+    ],
+    "057 no visible unissued case at 04-corridor": [
+      true,
+      "<null>"
+    ],
+    "058 ship-side inner hatch opens physically": [
+      true,
+      "<null>"
+    ],
+    "059 inside pressure chamber physically reached": [
+      true,
+      "(-10.84091, 0.097231, 3.482727)"
+    ],
+    "060 inside pressure chamber stands on floor": [
+      true,
+      "(-10.84091, 0.097231, 3.482727)"
+    ],
+    "061 E seals inner hatch and begins real pressure equalization": [
+      true,
+      "<null>"
+    ],
+    "062 outer hatch genuinely open; undock blocked": [
+      true,
+      "<null>"
+    ],
+    "063 opened for transfer actual pressure barriers match door state": [
+      true,
+      "{ \"blocked\": 0, \"hits\": [] }"
+    ],
+    "064 96 independent floor rays continuously span V1.2 seam and ramp": [
+      true,
+      "[0, 0.02940893173218, [\"/root/GameSpaceIntegrated/@Node3D@70/MeasuredShipExtensionCollisions\", \"/root/GameSpaceIntegrated/@Node3D@70/OrbitalWalkableVolume/AuthoredStationCollision\"]]"
+    ],
+    "065 no visible unissued case at 05-airlock": [
+      true,
+      "<null>"
+    ],
+    "066 walk fixture was measured at the active V1.2 port": [
+      true,
+      "[12.0, 12.0]"
+    ],
+    "067 V1.2 custom route has measured path points": [
+      true,
+      "<null>"
+    ],
+    "068 outbound first chamber": [
+      true,
+      "[(-10.84089, 0.097667, 7.457736), 7.44]"
+    ],
+    "069 outbound connects to offset path": [
+      true,
+      "[(-11.50339, 0.097834, 7.457736), -11.47]"
+    ],
+    "070 outbound first shoulder": [
+      true,
+      "[(-11.50338, 0.09784, 8.473551), 8.48]"
+    ],
+    "071 outbound lateral sleeve": [
+      true,
+      "[(-11.72422, 0.09784, 8.473551), -11.73]"
+    ],
+    "072 outbound passes cowl in pressure sleeve": [
+      true,
+      "[(-11.72421, 0.09784, 10.81437), 10.8]"
+    ],
+    "073 outbound second shoulder": [
+      true,
+      "[(-11.50337, 0.097837, 10.81437), -11.51]"
+    ],
+    "074 outbound approaches new port": [
+      true,
+      "[(-11.50337, 0.097839, 11.69772), 11.68]"
+    ],
+    "075 outbound aligns station axis": [
+      true,
+      "[(-10.84087, 0.09784, 11.69759), -10.85]"
+    ],
+    "076 outbound passes V1.2 mating plane": [
+      true,
+      "[(-10.84087, -0.061755, 12.55984), 12.55]"
+    ],
+    "077 out pressure sill and ramp physically reached": [
+      true,
+      "(-10.84002, -0.459172, 14.7553)"
+    ],
+    "078 out pressure sill and ramp stands on floor": [
+      true,
+      "(-10.84002, -0.459172, 14.7553)"
+    ],
+    "079 old pressure vestibule open actual pressure barriers match door state": [
+      true,
+      "{ \"blocked\": 0, \"hits\": [] }"
+    ],
+    "080 no visible unissued case at 06-passage": [
+      true,
+      "<null>"
+    ],
+    "081 out gallery physically reached": [
+      true,
+      "(-10.84002, -0.459179, 18.46533)"
+    ],
+    "082 out gallery stands on floor": [
+      true,
+      "(-10.84002, -0.459179, 18.46533)"
+    ],
+    "083 no visible unissued case at 07-gallery": [
+      true,
+      "<null>"
+    ],
+    "084 out original junction physically reached": [
+      true,
+      "(-10.84002, -0.459163, 23.76534)"
+    ],
+    "085 out original junction stands on floor": [
+      true,
+      "(-10.84002, -0.459163, 23.76534)"
+    ],
+    "086 out-of-reach terminal cannot issue": [
+      true,
+      "{ \"issue_count\": 0 }"
+    ],
+    "087 out bay 00 outer turn physically reached": [
+      true,
+      "(-7.042098, -0.459172, 23.82122)"
+    ],
+    "088 out bay 00 outer turn stands on floor": [
+      true,
+      "(-7.042098, -0.459172, 23.82122)"
+    ],
+    "089 out bay 15 centre physically reached": [
+      true,
+      "(-2.86849, -0.45916, 25.39606)"
+    ],
+    "090 out bay 15 centre stands on floor": [
+      true,
+      "(-2.86849, -0.45916, 25.39606)"
+    ],
+    "091 out bay 15 toward stores physically reached": [
+      true,
+      "(0.723159, -0.45917, 26.8814)"
+    ],
+    "092 out bay 15 toward stores stands on floor": [
+      true,
+      "(0.723159, -0.45917, 26.8814)"
+    ],
+    "093 out bay 14 stores physically reached": [
+      true,
+      "(3.972242, -0.459064, 29.93797)"
+    ],
+    "094 out bay 14 stores stands on floor": [
+      true,
+      "(3.972242, -0.459064, 29.93797)"
+    ],
+    "095 out inside warehouse physically reached": [
+      true,
+      "(3.195338, -0.459065, 30.7836)"
+    ],
+    "096 out inside warehouse stands on floor": [
+      true,
+      "(3.195338, -0.459065, 30.7836)"
+    ],
+    "097 out working supply kiosk physically reached": [
+      true,
+      "(2.816854, -0.459169, 32.09943)"
+    ],
+    "098 out working supply kiosk stands on floor": [
+      true,
+      "(2.816854, -0.459169, 32.09943)"
+    ],
+    "099 physical walk into warehouse, one real crossing": [
+      true,
+      "<null>"
+    ],
+    "100 normal readable interaction distance": [
+      true,
+      "<null>"
+    ],
+    "101 looking at floor cannot issue": [
+      true,
+      "{ \"issue_count\": 0 }"
+    ],
+    "102 no visible unissued case at 08-sector14-terminal": [
+      true,
+      "<null>"
+    ],
+    "103 real terminal creates one case, not repaired": [
+      true,
+      "{ \"issue_count\": 1, \"repair_count\": 0, \"fault\": true, \"route_unlocked\": false }"
+    ],
+    "104 issued real item in tray, not invisible inventory": [
+      true,
+      "{ \"case_at\": \"tray\", \"fresh_at\": \"case\", \"complete\": false }"
+    ],
+    "105 same modeled RK042 and physical parent at 09-real-issued-case": [
+      true,
+      "[156783088960, 156783088960, \"/root/GameSpaceIntegrated/@Node3D@51/OrbitalStation/SupplyTerminalPX04\", \"/root/GameSpaceIntegrated/@Node3D@51/OrbitalStation/SupplyTerminalPX04\"]"
+    ],
+    "106 modeled hand agrees with current case state at 09-real-issued-case": [
+      true,
+      "<null>"
+    ],
+    "107 repeat terminal LMB cannot duplicate case": [
+      true,
+      "{ \"issue_count\": 1, \"repair_count\": 0 }"
+    ],
+    "108 physical closed case picked up into hands": [
+      true,
+      "{ \"case_at\": \"hand\", \"case_open\": false }"
+    ],
+    "109 same modeled RK042 and physical parent at 10-carry": [
+      true,
+      "[156783088960, 156783088960, \"/root/GameSpaceIntegrated/@Node3D@2/WalkingView\", \"/root/GameSpaceIntegrated/@Node3D@2/WalkingView\"]"
+    ],
+    "110 modeled hand agrees with current case state at 10-carry": [
+      true,
+      "<null>"
+    ],
+    "111 real supported station floor placement": [
+      true,
+      "{ \"case_at\": \"floor\", \"case_frame\": \"station\", \"case_open\": false }"
+    ],
+    "112 physical case occupies parked footprint": [
+      true,
+      "ParkedRepairCaseHull"
+    ],
+    "113 the case rests on different physical level floor": [
+      true,
+      "AuthoredStationCollision:<StaticBody3D#117625065817>"
+    ],
+    "114 real hinge opens case on floor": [
+      true,
+      "{ \"case_at\": \"floor\", \"case_open\": true, \"fresh_at\": \"case\" }"
+    ],
+    "115 same modeled RK042 and physical parent at 11-open-case": [
+      true,
+      "[156783088960, 156783088960, \"/root/GameSpaceIntegrated/@Node3D@51/OrbitalStation\", \"/root/GameSpaceIntegrated/@Node3D@51/OrbitalStation\"]"
+    ],
+    "116 modeled hand agrees with current case state at 11-open-case": [
+      true,
+      "<null>"
+    ],
+    "117 fresh cartridge held with no fabricated installed KX2": [
+      true,
+      "{ \"fresh_at\": \"hand\", \"spent_at\": \"unavailable\", \"complete\": false }"
+    ],
+    "118 no repair or route unlock on holding fresh cartridge": [
+      true,
+      "{ \"repair_count\": 0, \"route_unlocked\": false, \"fault\": true }"
+    ],
+    "119 fresh cartridge returned to only physical case": [
+      true,
+      "{ \"fresh_at\": \"case\", \"case_open\": true }"
+    ],
+    "120 same case closed and recovered from station floor": [
+      true,
+      "{ \"case_at\": \"hand\", \"case_open\": false, \"fresh_at\": \"case\" }"
+    ],
+    "121 native F2 journal is readable return to ship": [
+      true,
+      "[\"Заберите кейс и вернитесь на корабль\", \"На станции вернитесь через технический пролёт к первому перекрёстку и поверните направо к шлюзу. В камере корабля нажмите E для закрытия цикла. Инженерный отсек ещё не подключён. Неисправность сохраняется.\\nКейс у вас в руках. КХ-2: 28 °C. Отвода тепла нет.\"]"
+    ],
+    "122 F2 collapse leaves normal controls return to ship": [
+      true,
+      "<null>"
+    ],
+    "123 return inside warehouse physically reached": [
+      true,
+      "(3.149593, -0.459064, 30.86258)"
+    ],
+    "124 return inside warehouse stands on floor": [
+      true,
+      "(3.149593, -0.459064, 30.86258)"
+    ],
+    "125 return bay 14 stores physically reached": [
+      true,
+      "(3.978153, -0.459066, 30.00494)"
+    ],
+    "126 return bay 14 stores stands on floor": [
+      true,
+      "(3.978153, -0.459066, 30.00494)"
+    ],
+    "127 return bay 15 toward stores physically reached": [
+      true,
+      "(0.799524, -0.45907, 26.93848)"
+    ],
+    "128 return bay 15 toward stores stands on floor": [
+      true,
+      "(0.799524, -0.45907, 26.93848)"
+    ],
+    "129 return bay 15 centre physically reached": [
+      true,
+      "(-2.741581, -0.45916, 25.44665)"
+    ],
+    "130 return bay 15 centre stands on floor": [
+      true,
+      "(-2.741581, -0.45916, 25.44665)"
+    ],
+    "131 return bay 00 outer turn physically reached": [
+      true,
+      "(-6.949403, -0.459065, 23.83752)"
+    ],
+    "132 return bay 00 outer turn stands on floor": [
+      true,
+      "(-6.949403, -0.459065, 23.83752)"
+    ],
+    "133 return original junction physically reached": [
+      true,
+      "(-10.79189, -0.459165, 23.82219)"
+    ],
+    "134 return original junction stands on floor": [
+      true,
+      "(-10.79189, -0.459165, 23.82219)"
+    ],
+    "135 return gallery physically reached": [
+      true,
+      "(-10.83959, -0.459177, 18.56657)"
+    ],
+    "136 return gallery stands on floor": [
+      true,
+      "(-10.83959, -0.459177, 18.56657)"
+    ],
+    "137 return pressure sill and ramp physically reached": [
+      true,
+      "(-10.83999, -0.459171, 14.85655)"
+    ],
+    "138 return pressure sill and ramp stands on floor": [
+      true,
+      "(-10.83999, -0.459171, 14.85655)"
+    ],
+    "139 return station threshold physically reached": [
+      true,
+      "(-10.83999, -0.002614, 12.36292)"
+    ],
+    "140 return station threshold stands on floor": [
+      true,
+      "(-10.83999, -0.002614, 12.36292)"
+    ],
+    "141 unsafe threshold placement refused": [
+      true,
+      "{ \"case_at\": \"hand\", \"case_open\": false }"
+    ],
+    "142 same modeled RK042 and physical parent at 12-return-passage": [
+      true,
+      "[156783088960, 156783088960, \"/root/GameSpaceIntegrated/@Node3D@2/WalkingView\", \"/root/GameSpaceIntegrated/@Node3D@2/WalkingView\"]"
+    ],
+    "143 modeled hand agrees with current case state at 12-return-passage": [
+      true,
+      "<null>"
+    ],
+    "144 walk fixture was measured at the active V1.2 port": [
+      true,
+      "[12.0, 12.0]"
+    ],
+    "145 V1.2 custom route has measured path points": [
+      true,
+      "<null>"
+    ],
+    "146 return crosses V1.2 mating plane": [
+      true,
+      "[(-10.9978, 0.097869, 11.31882), 11.31]"
+    ],
+    "147 return first shoulder": [
+      true,
+      "[(-11.48363, 0.097824, 11.31882), -11.46]"
+    ],
+    "148 return enters cowl bypass": [
+      true,
+      "[(-11.48363, 0.097837, 10.78881), 10.81]"
+    ],
+    "149 return maintains pressure sleeve axis": [
+      true,
+      "[(-11.74863, 0.09784, 10.78881), -11.73]"
+    ],
+    "150 return traverses cowl bypass": [
+      true,
+      "[(-11.74863, 0.097831, 8.492148), 8.5]"
+    ],
+    "151 return second shoulder": [
+      true,
+      "[(-11.43946, 0.09784, 8.492148), -11.44]"
+    ],
+    "152 return reaches ship vestibule": [
+      true,
+      "[(-11.43947, 0.09784, 7.432126), 7.44]"
+    ],
+    "153 return aligns native hatch": [
+      true,
+      "[(-10.8653, 0.09784, 7.432194), -10.86]"
+    ],
+    "154 return enters original chamber": [
+      true,
+      "[(-10.8653, 0.097825, 3.766354), 3.8]"
+    ],
+    "155 return to physical ship airlock physically reached": [
+      true,
+      "(-10.84568, 0.097808, 3.59078)"
+    ],
+    "156 return to physical ship airlock stands on floor": [
+      true,
+      "(-10.84568, 0.097808, 3.59078)"
+    ],
+    "157 real crossing back aboard": [
+      true,
+      "<null>"
+    ],
+    "158 physical passage safely resealed": [
+      true,
+      "<null>"
+    ],
+    "159 closed again on return actual pressure barriers match door state": [
+      true,
+      "{ \"blocked\": 9, \"hits\": [\"/root/GameSpaceIntegrated/@Node3D@70/OrbitalWalkableVolume/PortPressureBlocker\"] }"
+    ],
+    "160 inner hatch console again physically reached": [
+      true,
+      "(-10.84015, -0.26266, 1.604203)"
+    ],
+    "161 inner hatch console again stands on floor": [
+      true,
+      "(-10.84015, -0.26266, 1.604203)"
+    ],
+    "162 inner gate accessible only after outer shut": [
+      true,
+      "<null>"
+    ],
+    "163 return to same corridor physically reached": [
+      true,
+      "(-10.83999, -0.260176, 0.058643)"
+    ],
+    "164 return to same corridor stands on floor": [
+      true,
+      "(-10.83999, -0.260176, 0.058643)"
+    ],
+    "165 inner hatch physically returned closed": [
+      true,
+      "<null>"
+    ],
+    "166 same closed case remains carried back aboard": [
+      true,
+      "{ \"case_at\": \"hand\", \"case_open\": false, \"fresh_at\": \"case\", \"repair_post_available\": false }"
+    ],
+    "167 engineering unavailable, no repair or premature next route": [
+      true,
+      "{ \"phase\": \"repair_unavailable\", \"issue_count\": 1, \"repair_count\": 0, \"fault\": true, \"route_unlocked\": false }"
+    ],
+    "168 same modeled RK042 and physical parent at 13-return-aboard-no-post": [
+      true,
+      "[156783088960, 156783088960, \"/root/GameSpaceIntegrated/@Node3D@2/WalkingView\", \"/root/GameSpaceIntegrated/@Node3D@2/WalkingView\"]"
+    ],
+    "169 modeled hand agrees with current case state at 13-return-aboard-no-post": [
+      true,
+      "<null>"
+    ],
+    "170 native F2 journal is readable engineering pending": [
+      true,
+      "[\"Ремонт пока недоступен\", \"Инженерный отсек ещё не подключён. Поставьте кейс на свободный участок палубы. Неисправность КХ-2 сохраняется; МАЯК 07 закрыт. После закрытия шлюза можно расцепиться и снова посетить станцию.\\nКейс у вас в руках. КХ-2: 27 °C. Отвода тепла нет.\"]"
+    ],
+    "171 journal explicitly defers repair pending engineering post": [
+      true,
+      "[\"Ремонт пока недоступен\", \"Инженерный отсек ещё не подключён. Поставьте кейс на свободный участок палубы. Неисправность КХ-2 сохраняется; МАЯК 07 закрыт. После закрытия шлюза можно расцепиться и снова посетить станцию.\\nКейс у вас в руках. КХ-2: 27 °C. Отвода тепла нет.\"]"
+    ],
+    "172 same modeled RK042 and physical parent at 13b-engineering-awaiting-journal": [
+      true,
+      "[156783088960, 156783088960, \"/root/GameSpaceIntegrated/@Node3D@2/WalkingView\", \"/root/GameSpaceIntegrated/@Node3D@2/WalkingView\"]"
+    ],
+    "173 modeled hand agrees with current case state at 13b-engineering-awaiting-journal": [
+      true,
+      "<null>"
+    ],
+    "174 F2 collapse leaves normal controls engineering pending": [
+      true,
+      "<null>"
+    ],
+    "175 reach ordinary open ship corridor physically reached": [
+      true,
+      "(-7.572173, -0.26276, 0.000473)"
+    ],
+    "176 reach ordinary open ship corridor stands on floor": [
+      true,
+      "(-7.572173, -0.26276, 0.000473)"
+    ],
+    "177 walk to tested free deck spot physically reached": [
+      true,
+      "(-7.334554, -0.26019, 0.261972)"
+    ],
+    "178 walk to tested free deck spot stands on floor": [
+      true,
+      "(-7.334554, -0.26019, 0.261972)"
+    ],
+    "179 parked case is closed in the ship frame": [
+      true,
+      "<null>"
+    ],
+    "180 physical case occupies parked footprint": [
+      true,
+      "ParkedRepairCaseHull"
+    ],
+    "181 the case rests on different physical level floor": [
+      true,
+      "@StaticBody3D@92:<StaticBody3D#60414756997>"
+    ],
+    "182 walk around case using remaining physical lane physically reached": [
+      true,
+      "(-8.835778, -0.260202, 0.29844)"
+    ],
+    "183 walk around case using remaining physical lane stands on floor": [
+      true,
+      "(-8.835778, -0.260202, 0.29844)"
+    ],
+    "184 return to clear center lane physically reached": [
+      true,
+      "(-8.891527, -0.260918, 0.039371)"
+    ],
+    "185 return to clear center lane stands on floor": [
+      true,
+      "(-8.891527, -0.260918, 0.039371)"
+    ],
+    "186 same modeled RK042 and physical parent at 14-case-parked-aboard": [
+      true,
+      "[156783088960, 156783088960, \"/root/GameSpaceIntegrated/@Node3D@2\", \"/root/GameSpaceIntegrated/@Node3D@2\"]"
+    ],
+    "187 modeled hand agrees with current case state at 14-case-parked-aboard": [
+      true,
+      "<null>"
+    ],
+    "188 return to existing pilot chair physically reached": [
+      true,
+      "(-20.80635, 0.340834, 0.000061)"
+    ],
+    "189 return to existing pilot chair stands on floor": [
+      true,
+      "(-20.80635, 0.340834, 0.000061)"
+    ],
+    "190 normal reachable pilot seat": [
+      true,
+      "<null>"
+    ],
+    "191 same continuous native walk to station and back; no teleport or falling": [
+      true,
+      "[3602, 116.813560968265, 2.76185408234596, 0.04603090137243, 0, 0.0]"
+    ],
+    "192 pilot returns to native seat with all seals safe": [
+      true,
+      "<null>"
+    ],
+    "193 case remains physically parked aboard, not deleted or installed": [
+      true,
+      "{ \"case_at\": \"floor\", \"case_frame\": \"ship\", \"fresh_at\": \"case\", \"complete\": false }"
+    ],
+    "194 real 3D reticle picks native bridge control: UNDOCK": [
+      true,
+      "{ \"depth\": 2.96534259812641, \"local_uv\": (0.500003, 0.499999), \"world_hit\": (19.952, 0.257401, -2.538332), \"anchor\": DockBtn5:<Node3D#134603608959>, &\"kind\": \"action\", &\"id\": \"UNDOCK\", &\"panel\": \"DOCK\", &\"source\": \"dock_monitor\" }"
+    ],
+    "195 one native LMB action, camera unchanged: UNDOCK": [
+      true,
+      "[\"UNDOCK\", 1]"
+    ],
+    "196 real manual release returns to independent flight": [
+      true,
+      "<null>"
+    ],
+    "197 recorded requested approach type held": [
+      true,
+      "<null>"
+    ],
+    "198 after undock issue remains once, fault unresolved, no next goal": [
+      true,
+      "{ \"repair_count\": 0, \"issue_count\": 1, \"route_unlocked\": false, \"fault\": true }"
+    ],
+    "199 actual annular seal compresses only after mechanical lock and retracts before release": [
+      true,
+      "{ &\"first_lock_tick\": 6389, &\"first_lock_ratio\": 0.05112474437628, &\"engaged_tick\": 6408, &\"undocking_tick\": 10107, &\"fully_stowed_tick\": 10123, &\"release_tick\": 10150, &\"release_ratio\": 0.0 }"
+    ],
+    "200 same modeled RK042 and physical parent at 15-undocked": [
+      true,
+      "[156783088960, 156783088960, \"/root/GameSpaceIntegrated/@Node3D@2\", \"/root/GameSpaceIntegrated/@Node3D@2\"]"
+    ],
+    "201 modeled hand agrees with current case state at 15-undocked": [
+      true,
+      "<null>"
+    ]
+  },
+  "scenario": "long",
+  "seal_timeline": {
+    "engaged_tick": 6408,
+    "first_lock_ratio": 0.0511247443762781,
+    "first_lock_tick": 6389,
+    "fully_stowed_tick": 10123,
+    "release_ratio": 0,
+    "release_tick": 10150,
+    "undocking_tick": 10107
+  },
+  "teleports": false
+}

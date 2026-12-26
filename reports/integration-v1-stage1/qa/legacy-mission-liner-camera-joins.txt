@@ -1,0 +1,10 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+[godot_ai game_helper] registered mcp capture (debugger active=false, logger=true)
+BORE_JOIN|original black wedge pixels, 60 actual 1080p ray projections|true|[60, 60, []]
+BORE_JOIN|downward-oblique continuity of both wing pans and rims through full grade|true|[108, 108, []]
+BORE_JOIN|closed-half backing stays laterally outside socket at 0.98 PortLeafL|true|[(-2.806, 0.26068, -0.499), (-1.435, 2.871, 0.334)]
+BORE_JOIN|closed-half backing stays laterally outside socket at 0.98 PortLeafR|true|[(1.435, 0.26068, -0.499), (2.806, 2.871, 0.334)]
+BORE_JOIN|closed-half backing stays laterally outside socket at 1.0 PortLeafL|true|[(-2.806, 0.26068, -0.499), (-1.435, 2.871, 0.334)]
+BORE_JOIN|closed-half backing stays laterally outside socket at 1.0 PortLeafR|true|[(1.435, 0.26068, -0.499), (2.806, 2.871, 0.334)]
+BORE_JOIN_RESULT 6/6

@@ -1,0 +1,15 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+[godot_ai game_helper] registered mcp capture (debugger active=false, logger=true)
+BEGIN (0.0, 0.0) (-20.847, 0.340078, 0.0)
+RAMP (-16.27628, 0.058597, 0.0) drift 0.0
+CLOSED (-10.82595, -0.260708, 0.628187)
+OUTER (-10.82595, 0.096297, 5.219193)
+RETURN (-20.93026, 0.340834, 0.002791) ship (0.0, 0.0, 0.0) speed 0.0 thrust (0.0, 0.0)
+BEGIN (0.43, 0.21) (-20.847, 0.340332, 0.0)
+RAMP (-16.27628, 0.058598, 0.0) drift 0.0
+CLOSED (-10.82596, -0.261146, 0.623707)
+OUTER (-10.82596, 0.097141, 5.217841)
+RETURN (-20.93032, 0.340834, 0.001587) ship (-332.3204, 0.0, -110.0719) speed 45.9389228820801 thrust (0.43, 0.21)
+External mouse events isolated: 0
+CHECKS 51 FAILURES 0

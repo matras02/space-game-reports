@@ -1,0 +1,452 @@
+{
+  "kind": "Сводка заключения независимого проверяющего; внутренние списки несохранённых файлов не раскрыты",
+  "source_sha256": "8f5e159b6be525c087c9cfe08dede5ba9bcc2d15baa0eb6f2dc763e40c772c11",
+  "checked_utc": "2026-12-26T12:45:01.561Z",
+  "runtime": "9331de4a2492de9c57f4d779c08b1f3a65103695",
+  "source_trees": [
+    {
+      "label": "main",
+      "head": "013148a01b03b450c5762be5fc378e6c90eaed23",
+      "dirty_records": 29,
+      "dirty_bytes": 36629039,
+      "dirty_signature_sha256": "16544d4f83855aff33b4cb11d4eb477e2a72c17dcf564479a131390d9ae45ba7",
+      "unchanged": true
+    },
+    {
+      "label": "Corridor Stage 2",
+      "head": "714bbaea13cbc79d4297ac3497c8e5545d9cba7a",
+      "dirty_records": 0,
+      "dirty_bytes": 0,
+      "dirty_signature_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "unchanged": true
+    },
+    {
+      "label": "Docking V1.2",
+      "head": "43d139f667ce63c1b7260ed97c9ec5202d9ca01d",
+      "dirty_records": 78,
+      "dirty_bytes": 66749,
+      "dirty_signature_sha256": "72d5b460e2dedf1999ddcdd2e722fe4a4d98abb12fa9756a07a4b011bfe2e99f",
+      "unchanged": true
+    },
+    {
+      "label": "Integrated Station",
+      "head": "5169c9bcf96c545b1a8d5e34ba76da696f5416bd",
+      "dirty_records": 96,
+      "dirty_bytes": 84307,
+      "dirty_signature_sha256": "9f7cb06e6684ffa0f03dde77fa4e12444fe9a5f30f121fabb57357cc7ac21dbb",
+      "unchanged": true
+    },
+    {
+      "label": "Physical Repair V1",
+      "head": "97e868287fac33a155b0c1265977168f99f9f626",
+      "dirty_records": 130,
+      "dirty_bytes": 487722,
+      "dirty_signature_sha256": "41d1c90c74818be048cb29f1be254f945d460abaf4c951218377d5fbee2b14ee",
+      "unchanged": true
+    }
+  ],
+  "verified_assets": [
+    {
+      "asset_name": "airlock.glb",
+      "source_label": "Game Space Physical Repair V1",
+      "byte_equal": true,
+      "normalized_equal": true,
+      "source_sha256": "6802f7cde2b565f10c54837bb74b8599805fa163e97711fa5f7b1554e24acee1",
+      "integrated_sha256": "6802f7cde2b565f10c54837bb74b8599805fa163e97711fa5f7b1554e24acee1"
+    },
+    {
+      "asset_name": "cabin.glb",
+      "source_label": "Game Space Physical Repair V1",
+      "byte_equal": true,
+      "normalized_equal": true,
+      "source_sha256": "c1abc86ed4d3a172a1ef6600d4b3cf4b6ff548d28b5090b3d48e0a1a26a5715f",
+      "integrated_sha256": "c1abc86ed4d3a172a1ef6600d4b3cf4b6ff548d28b5090b3d48e0a1a26a5715f"
+    },
+    {
+      "asset_name": "gallery.glb",
+      "source_label": "Game Space Physical Repair V1",
+      "byte_equal": true,
+      "normalized_equal": true,
+      "source_sha256": "7f52f33f49ced79ffe32997188c2100ca3e883125cf8d4a48c13a942d536cc3e",
+      "integrated_sha256": "7f52f33f49ced79ffe32997188c2100ca3e883125cf8d4a48c13a942d536cc3e"
+    },
+    {
+      "asset_name": "hull.glb",
+      "source_label": "Game Space Physical Repair V1",
+      "byte_equal": true,
+      "normalized_equal": true,
+      "source_sha256": "d871e565db9b4868873d7e59407621c70da2f43960cccb5a21de23cd1d529927",
+      "integrated_sha256": "d871e565db9b4868873d7e59407621c70da2f43960cccb5a21de23cd1d529927"
+    },
+    {
+      "asset_name": "lookout.glb",
+      "source_label": "Game Space Physical Repair V1",
+      "byte_equal": true,
+      "normalized_equal": true,
+      "source_sha256": "dabfb7076a055ae996f2593e1e8f1f19e3c077d97d5cfd0a3546dc5c19219816",
+      "integrated_sha256": "dabfb7076a055ae996f2593e1e8f1f19e3c077d97d5cfd0a3546dc5c19219816"
+    },
+    {
+      "asset_name": "mess.glb",
+      "source_label": "Game Space Physical Repair V1",
+      "byte_equal": true,
+      "normalized_equal": true,
+      "source_sha256": "780c5cb8e6514995c0466ee85cfa8acdc3c5db41db9d8062260a3789a83dde92",
+      "integrated_sha256": "780c5cb8e6514995c0466ee85cfa8acdc3c5db41db9d8062260a3789a83dde92"
+    },
+    {
+      "asset_name": "shop.glb",
+      "source_label": "Game Space Physical Repair V1",
+      "byte_equal": true,
+      "normalized_equal": true,
+      "source_sha256": "71256d29a02dee159b7d0217e57b9c41c6c347407f13fc99e64320e0636d2413",
+      "integrated_sha256": "71256d29a02dee159b7d0217e57b9c41c6c347407f13fc99e64320e0636d2413"
+    },
+    {
+      "asset_name": "span_atlas.glb",
+      "source_label": "Game Space Physical Repair V1",
+      "byte_equal": true,
+      "normalized_equal": true,
+      "source_sha256": "50452b88d6a205736c6d03c9cf3eea09e619e751cdd3122b991b730b5476e050",
+      "integrated_sha256": "50452b88d6a205736c6d03c9cf3eea09e619e751cdd3122b991b730b5476e050"
+    },
+    {
+      "asset_name": "span_down.glb",
+      "source_label": "Game Space Physical Repair V1",
+      "byte_equal": true,
+      "normalized_equal": true,
+      "source_sha256": "7ed1f1b159d89a4dc7fd781fe22bc30f7bb7f3744844618e8a86786056cb3a97",
+      "integrated_sha256": "7ed1f1b159d89a4dc7fd781fe22bc30f7bb7f3744844618e8a86786056cb3a97"
+    },
+    {
+      "asset_name": "span_garden.glb",
+      "source_label": "Game Space Physical Repair V1",
+      "byte_equal": true,
+      "normalized_equal": true,
+      "source_sha256": "b49df46f7ff4d01a468091258eb7e0b4f8495f71d1fcb8fb48c32aec93bdf8cf",
+      "integrated_sha256": "b49df46f7ff4d01a468091258eb7e0b4f8495f71d1fcb8fb48c32aec93bdf8cf"
+    },
+    {
+      "asset_name": "span_junction.glb",
+      "source_label": "Game Space Physical Repair V1",
+      "byte_equal": true,
+      "normalized_equal": true,
+      "source_sha256": "be72154af796466469aca77b63d5ec4b10877d55ae06bf1328d8764748792ee1",
+      "integrated_sha256": "be72154af796466469aca77b63d5ec4b10877d55ae06bf1328d8764748792ee1"
+    },
+    {
+      "asset_name": "span_link.glb",
+      "source_label": "Game Space Physical Repair V1",
+      "byte_equal": true,
+      "normalized_equal": true,
+      "source_sha256": "690335a99f3676c7a9e23153f72a674c7fb4d14da25cdbc0baacfc974fdb3fc8",
+      "integrated_sha256": "690335a99f3676c7a9e23153f72a674c7fb4d14da25cdbc0baacfc974fdb3fc8"
+    },
+    {
+      "asset_name": "span_power.glb",
+      "source_label": "Game Space Physical Repair V1",
+      "byte_equal": true,
+      "normalized_equal": true,
+      "source_sha256": "2dcf0832e1114413025215f5ff34a0c98501bb976d46f4f40db23e5ed270e9cc",
+      "integrated_sha256": "2dcf0832e1114413025215f5ff34a0c98501bb976d46f4f40db23e5ed270e9cc"
+    },
+    {
+      "asset_name": "span_residential.glb",
+      "source_label": "Game Space Physical Repair V1",
+      "byte_equal": true,
+      "normalized_equal": true,
+      "source_sha256": "b50c75ef8d9dd9c659bed278a70750761f01720ecf489935b8bca45cab575dfd",
+      "integrated_sha256": "b50c75ef8d9dd9c659bed278a70750761f01720ecf489935b8bca45cab575dfd"
+    },
+    {
+      "asset_name": "span_signals.glb",
+      "source_label": "Game Space Physical Repair V1",
+      "byte_equal": true,
+      "normalized_equal": true,
+      "source_sha256": "e523ce36868f85724127b6652823e2c24153f85fbd39e2251b9655553cb6cd9f",
+      "integrated_sha256": "e523ce36868f85724127b6652823e2c24153f85fbd39e2251b9655553cb6cd9f"
+    },
+    {
+      "asset_name": "span_trunks.glb",
+      "source_label": "Game Space Physical Repair V1",
+      "byte_equal": true,
+      "normalized_equal": true,
+      "source_sha256": "3738828985096d40fa8946ceb0a4adf925869ac16bc31d0754b68215dd5aaa9f",
+      "integrated_sha256": "3738828985096d40fa8946ceb0a4adf925869ac16bc31d0754b68215dd5aaa9f"
+    },
+    {
+      "asset_name": "span_up.glb",
+      "source_label": "Game Space Physical Repair V1",
+      "byte_equal": true,
+      "normalized_equal": true,
+      "source_sha256": "a4fc5a073a24e3369d7ce3225485a4908df33db56ebbacee8fe84bca651e055e",
+      "integrated_sha256": "a4fc5a073a24e3369d7ce3225485a4908df33db56ebbacee8fe84bca651e055e"
+    },
+    {
+      "asset_name": "stores.glb",
+      "source_label": "Game Space Physical Repair V1",
+      "byte_equal": true,
+      "normalized_equal": true,
+      "source_sha256": "f420ea1e58ecb9221eb0985f48847b9b195ce491a3bdb348cd3555c4e72e15c2",
+      "integrated_sha256": "f420ea1e58ecb9221eb0985f48847b9b195ce491a3bdb348cd3555c4e72e15c2"
+    },
+    {
+      "asset_name": "N07_Bridge.glb",
+      "source_label": "Game Space N07 Stage2",
+      "byte_equal": true,
+      "normalized_equal": true,
+      "source_sha256": "6fffaf45e61656ded339cf616daaec5b645011409bcf763c7c8fb4b720de9c33",
+      "integrated_sha256": "6fffaf45e61656ded339cf616daaec5b645011409bcf763c7c8fb4b720de9c33"
+    },
+    {
+      "asset_name": "N07_Dock.glb",
+      "source_label": "Game Space N07 Stage2",
+      "byte_equal": true,
+      "normalized_equal": true,
+      "source_sha256": "89c31ca6660cc3e564fc4e5e9010a3540237d49791f1ef2ff36b96bed53fd923",
+      "integrated_sha256": "89c31ca6660cc3e564fc4e5e9010a3540237d49791f1ef2ff36b96bed53fd923"
+    },
+    {
+      "asset_name": "N07_WindowCut.glb",
+      "source_label": "Game Space N07 Stage2",
+      "byte_equal": true,
+      "normalized_equal": true,
+      "source_sha256": "c28d31d3a833806160968117b76b751425045e225b7dda8fe2704e0f9b291d77",
+      "integrated_sha256": "c28d31d3a833806160968117b76b751425045e225b7dda8fe2704e0f9b291d77"
+    },
+    {
+      "asset_name": "N07_Corridor.glb",
+      "source_label": "Game Space N07 Stage2",
+      "byte_equal": true,
+      "normalized_equal": true,
+      "source_sha256": "0e863aec126b9e6bfd56c4e27aacdcfa3a8f6302f022199abae69eff79a2c5c5",
+      "integrated_sha256": "0e863aec126b9e6bfd56c4e27aacdcfa3a8f6302f022199abae69eff79a2c5c5"
+    },
+    {
+      "asset_name": "corridor_dressing.gd",
+      "source_label": "Game Space N07 Stage2",
+      "byte_equal": false,
+      "normalized_equal": true,
+      "source_sha256": "60b8bb4f09b52590e614fdf2c2e4efaa14efa459a764df088d4771d0f0f653bc",
+      "integrated_sha256": "75363a10e4d06213c06e2488fd108df7c8cbc5e513774311b382ecfa3cf64f06"
+    },
+    {
+      "asset_name": "ship_passage_v12.glb",
+      "source_label": "Game Space Physical Repair V1",
+      "byte_equal": true,
+      "normalized_equal": true,
+      "source_sha256": "4cf1682acadd3b928e3758775d2c6e0c83915fdd8c31b6760189c01de64441f5",
+      "integrated_sha256": "4cf1682acadd3b928e3758775d2c6e0c83915fdd8c31b6760189c01de64441f5"
+    },
+    {
+      "asset_name": "N07_RepairCase.glb",
+      "source_label": "Game Space Physical Repair V1",
+      "byte_equal": true,
+      "normalized_equal": true,
+      "source_sha256": "aa1b87d402beb8f1af96369a89bb0ed6aee9dda73dc0eb2f43e44c72dbcb2488",
+      "integrated_sha256": "aa1b87d402beb8f1af96369a89bb0ed6aee9dda73dc0eb2f43e44c72dbcb2488"
+    },
+    {
+      "asset_name": "N07_Cartridge_Spare.glb",
+      "source_label": "Game Space Physical Repair V1",
+      "byte_equal": true,
+      "normalized_equal": true,
+      "source_sha256": "0e4ddbfc5bae616b286bac097f6c026068134d247cd97565d6e41eeafec3cc6e",
+      "integrated_sha256": "0e4ddbfc5bae616b286bac097f6c026068134d247cd97565d6e41eeafec3cc6e"
+    },
+    {
+      "asset_name": "N07_Cartridge_Spent.glb",
+      "source_label": "Game Space Physical Repair V1",
+      "byte_equal": true,
+      "normalized_equal": true,
+      "source_sha256": "edc9a094a790b3920b4d0651a7ba3a663aa8c0a83cd57258dbde794f95029175",
+      "integrated_sha256": "edc9a094a790b3920b4d0651a7ba3a663aa8c0a83cd57258dbde794f95029175"
+    },
+    {
+      "asset_name": "finishes.gd",
+      "source_label": "Game Space Physical Repair V1",
+      "byte_equal": true,
+      "normalized_equal": true,
+      "source_sha256": "6b08e9f6c684c9bdbc8a8c669d41fb769883ee5b0b124f467d54eb7185cf2425",
+      "integrated_sha256": "6b08e9f6c684c9bdbc8a8c669d41fb769883ee5b0b124f467d54eb7185cf2425"
+    },
+    {
+      "asset_name": "floor_parking.gd",
+      "source_label": "Game Space Physical Repair V1",
+      "byte_equal": false,
+      "normalized_equal": true,
+      "source_sha256": "0a18a7ca7bf0450f4dcb0e19bcf1cc2b62ad5c061464ed1ce536d89950ac260c",
+      "integrated_sha256": "50082744b1ae331bc8f022939ab49fb3a2e8abbd2719fa767e7ae4d3b1b19bfd"
+    },
+    {
+      "asset_name": "ship_pressure_cassette.gd",
+      "source_label": "Game Space Physical Repair V1",
+      "byte_equal": false,
+      "normalized_equal": true,
+      "source_sha256": "12ce790d9130ae2e4b43fab344686fc0b229a740506fb4bd0d0dcd96f609e93c",
+      "integrated_sha256": "4d640debd176fd7f56db294e2ebe9cfa833812cf939eb1c5c7595d1f8983cf20"
+    },
+    {
+      "asset_name": "real_station_adapter.gd",
+      "source_label": "Game Space Physical Repair V1",
+      "byte_equal": false,
+      "normalized_equal": true,
+      "source_sha256": "95f522f9e2113cafe6f15da841ebf3387e947ee4f483e09959a811bcf549dc74",
+      "integrated_sha256": "fc8400dc52e3de92d83ae9b1011e96ec3bc044e9f7aee73548af63a3e2a5915f"
+    },
+    {
+      "asset_name": "integrated_transfer.gd",
+      "source_label": "Game Space Physical Repair V1",
+      "byte_equal": false,
+      "normalized_equal": true,
+      "source_sha256": "c0e839d7904002bedadabdd31e95c9d04b0e0774d665cba98131aa45b8f75c72",
+      "integrated_sha256": "49c1b54da99fa8e73e26e31bd8b52f607f57eff316877b69586a2147b40ee0e2"
+    }
+  ],
+  "approved_duplicate_removals": [
+    {
+      "name": "v12-auto-docking.mp4",
+      "bytes": 10916238,
+      "removed_absent": true,
+      "retained_copy_SHA256": "3ed08e7b76d2e599ffa4e4933c2ff9944385c903418848b9275fb4f0179c7386",
+      "expected_SHA256": "3ed08e7b76d2e599ffa4e4933c2ff9944385c903418848b9275fb4f0179c7386",
+      "copy_equal": true
+    },
+    {
+      "name": "v12-manual-docking.mp4",
+      "bytes": 13304577,
+      "removed_absent": true,
+      "retained_copy_SHA256": "681c1313593d4ecd8e456f67dbb673e3b4dd509a7997829db15d294227537665",
+      "expected_SHA256": "681c1313593d4ecd8e456f67dbb673e3b4dd509a7997829db15d294227537665",
+      "copy_equal": true
+    },
+    {
+      "name": "v12-transfer-and-undock.mp4",
+      "bytes": 16709787,
+      "removed_absent": true,
+      "retained_copy_SHA256": "5eefdd8b52d232960bab0faa24e0a13d0dad5ce9d712ee04d7283bfb15d22bfe",
+      "expected_SHA256": "5eefdd8b52d232960bab0faa24e0a13d0dad5ce9d712ee04d7283bfb15d22bfe",
+      "copy_equal": true
+    }
+  ],
+  "recording_review": {
+    "before_count": 301,
+    "after_count": 304,
+    "missing_count": 0,
+    "changed_count": 0,
+    "actual_changed_count": 0,
+    "added_nonplaying_files": [
+      "headless-auto-03-ring/stage1-route.json",
+      "headless-manual-01/stage1-route.json",
+      "integration_v1/Run-Stage1Bench.ps1"
+    ],
+    "tracked_runtime_diff_count": 0,
+    "manifest_before_SHA256": "107cf7e430b99f208db215839adc34e18cff34bc70d16bbfe5a322150fc4ae56",
+    "manifest_after_SHA256": "842a4de6afb3c877d8447291c05896bc142b7fa8248cf1dadafa0df351c78ea3",
+    "original_broad_gate_failed": true,
+    "native_checks": 193,
+    "shutdown": {
+      "bug_exact": 12,
+      "error_rows": 12,
+      "pre_pass_error_rows": 0
+    }
+  },
+  "runs": [
+    {
+      "name": "headless-auto-01",
+      "sha256": "bb395c40c248e24042b3bd25ef5f816e6d3b1b520f62b7b0fe74f43af110c31e",
+      "checks": 172,
+      "passed": 171,
+      "failures": [
+        "ordinary ship-floor placement can free hands for piloting"
+      ],
+      "manual": false,
+      "auto": true,
+      "motion": {
+        "camera_error_m": 0,
+        "capture_shift_m": 0.450819492340088,
+        "jump_residual_m": 0,
+        "max_floor_loss_ticks": 0,
+        "max_m_per_s": 2.76182413101196,
+        "max_m_per_tick": 0.0460304021835327,
+        "meters": 110.931424433365,
+        "same_body": true,
+        "ticks": 3573
+      },
+      "final": "repair_unavailable",
+      "version": "pre-final F2 UI"
+    },
+    {
+      "name": "headless-auto-02",
+      "sha256": "3f977f4c7f1720faf1202f924c4fd60a2e863ee9044118be110154dd98ca4abe",
+      "checks": 192,
+      "passed": 192,
+      "failures": [],
+      "manual": false,
+      "auto": true,
+      "motion": {
+        "camera_error_m": 0,
+        "capture_shift_m": 0.450819492340088,
+        "jump_residual_m": 0,
+        "max_floor_loss_ticks": 0,
+        "max_m_per_s": 2.7617834508419,
+        "max_m_per_tick": 0.0460297241806984,
+        "meters": 116.816258606268,
+        "same_body": true,
+        "ticks": 3602
+      },
+      "final": "repair_unavailable",
+      "version": "pre-final F2 UI"
+    },
+    {
+      "name": "headless-manual-01",
+      "sha256": "08c096bc4e635cb50da71b09104e46dae4863af593827163b9ed57c718e256e1",
+      "checks": 201,
+      "passed": 201,
+      "failures": [],
+      "manual": true,
+      "auto": false,
+      "motion": {
+        "camera_error_m": 0,
+        "capture_shift_m": 0.457028329372406,
+        "jump_residual_m": 0,
+        "max_floor_loss_ticks": 0,
+        "max_m_per_s": 2.76185408234596,
+        "max_m_per_tick": 0.0460309013724327,
+        "meters": 116.813560968265,
+        "same_body": true,
+        "ticks": 3602
+      },
+      "final": "repair_unavailable",
+      "version": "runtime 9331de4; unchanged gameplay bytes"
+    },
+    {
+      "name": "headless-auto-03-ring",
+      "sha256": "1a18fb553bf569a54ec1dc1c24762ab650baf4870c0d7d898241362a11ea159d",
+      "checks": 278,
+      "passed": 278,
+      "failures": [],
+      "manual": false,
+      "auto": true,
+      "motion": {
+        "camera_error_m": 0,
+        "capture_shift_m": 0.450819492340088,
+        "jump_residual_m": 0,
+        "max_floor_loss_ticks": 0,
+        "max_m_per_s": 2.7618844807148,
+        "max_m_per_tick": 0.0460314080119133,
+        "meters": 264.997211789712,
+        "same_body": true,
+        "ticks": 7125
+      },
+      "final": "repair_unavailable",
+      "version": "runtime 9331de4; unchanged gameplay bytes"
+    }
+  ],
+  "stage3": {
+    "head": "fe1301096e236e9847939421e8ce889a0684c029",
+    "branch": "codex/nerpa-rooms-stage3",
+    "observed_committed_engine": "fe1301096e236e9847939421e8ce889a0684c029",
+    "note": "active Codex; never written by reviewer; committed head/change log must be checked again after stage1 publication"
+  }
+}

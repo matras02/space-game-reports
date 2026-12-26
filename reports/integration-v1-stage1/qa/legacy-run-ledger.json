@@ -1,0 +1,133 @@
+[
+  {
+    "test": "pressure-guard",
+    "script": "res://tools/integrated_station/test_pressure_guard.gd",
+    "arguments": [],
+    "exit": 0,
+    "timeout": false,
+    "seconds": 8.04,
+    "summary": null
+  },
+  {
+    "test": "station-round-motion",
+    "script": "res://tools/integrated_station/verify_round_port_motion.gd",
+    "arguments": [],
+    "exit": 0,
+    "timeout": false,
+    "seconds": 1.52,
+    "summary": "ROUND_PORT_RESULT|17/17|failures=0"
+  },
+  {
+    "test": "liner-camera-joins",
+    "script": "res://tools/integrated_station/verify_liner_camera_joins.gd",
+    "arguments": [],
+    "exit": 0,
+    "timeout": false,
+    "seconds": 1.79,
+    "summary": "BORE_JOIN_RESULT 6/6"
+  },
+  {
+    "test": "ship-cassette",
+    "script": "res://tools/physical_repair/verify_ship_cassette.gd",
+    "arguments": [],
+    "exit": 0,
+    "timeout": false,
+    "seconds": 4.35,
+    "summary": "SHIP_CASSETTE_RUNTIME checks=3603 failures=0 actual fixed meshes=14 cabinet pieces=46"
+  },
+  {
+    "test": "docking",
+    "script": "res://.cache/integration-v1/legacy-mission/docking.gd",
+    "arguments": [
+      "--ordinary"
+    ],
+    "exit": 0,
+    "timeout": false,
+    "seconds": 69.6,
+    "summary": "MISSION_DOCK_REGRESSION res://scenes/docking/docking_test.tscn 690/690"
+  },
+  {
+    "test": "p04-route",
+    "script": "res://.cache/integration-v1/legacy-mission/p04-route.gd",
+    "arguments": [],
+    "exit": 0,
+    "timeout": false,
+    "seconds": 12.93,
+    "summary": "INDEPENDENT_FIRST_STATION 102/102 failures=[]"
+  },
+  {
+    "test": "p04-revisit",
+    "script": "res://.cache/integration-v1/legacy-mission/p04-revisit.gd",
+    "arguments": [],
+    "exit": 0,
+    "timeout": false,
+    "seconds": 15.33,
+    "summary": "INDEPENDENT_REVISIT 156/156 failures=[]"
+  },
+  {
+    "test": "integrated-route",
+    "script": "res://.cache/integration-v1/legacy-mission/integrated-route.gd",
+    "arguments": [
+      "--qa-ring",
+      "--qa-revisit",
+      "--exercise-station-side"
+    ],
+    "exit": 0,
+    "timeout": false,
+    "seconds": 27.4,
+    "summary": "INDEPENDENT_INTEGRATED_STATION 310/310 failures=[]"
+  },
+  {
+    "test": "integrated-manual",
+    "script": "res://.cache/integration-v1/legacy-mission/integrated-route.gd",
+    "arguments": [
+      "--scenario=close",
+      "--qa-close-manual"
+    ],
+    "exit": 0,
+    "timeout": false,
+    "seconds": 7.07,
+    "summary": "INDEPENDENT_INTEGRATED_STATION 35/35 failures=[]"
+  },
+  {
+    "test": "physical-route",
+    "script": "res://.cache/integration-v1/legacy-mission/physical-route.gd",
+    "arguments": [],
+    "exit": 0,
+    "timeout": false,
+    "seconds": 21.26,
+    "summary": "INDEPENDENT_PHYSICAL_REPAIR 339/339 fail=[]"
+  },
+  {
+    "test": "physical-manual",
+    "script": "res://.cache/integration-v1/legacy-mission/physical-route.gd",
+    "arguments": [
+      "--scenario=close",
+      "--qa-close-manual"
+    ],
+    "exit": 0,
+    "timeout": false,
+    "seconds": 8.98,
+    "summary": "INDEPENDENT_PHYSICAL_REPAIR 35/35 fail=[]"
+  },
+  {
+    "test": "physical-revisit",
+    "script": "res://.cache/integration-v1/legacy-mission/physical-revisit.gd",
+    "arguments": [],
+    "exit": 0,
+    "timeout": false,
+    "seconds": 26.07,
+    "summary": "INDEPENDENT_PHYSICAL_REPAIR 418/418 fail=[]"
+  },
+  {
+    "test": "physical-tray-recovery",
+    "script": "res://.cache/integration-v1/legacy-mission/physical-revisit.gd",
+    "arguments": [
+      "--tray-recovery"
+    ],
+    "exit": 0,
+    "timeout": false,
+    "seconds": 25.8,
+    "summary": "INDEPENDENT_PHYSICAL_REPAIR 216/216 fail=[]"
+  }
+]

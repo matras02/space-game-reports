@@ -1,0 +1,1838 @@
+{
+  "strict_original_wrapper_passed": false,
+  "original_wrapper_exit_code": 1,
+  "godot_exit_code": 0,
+  "start_utc": "2026-12-26T12:39:37.2093889Z",
+  "end_utc": "2026-12-26T12:41:58.1236233Z",
+  "wall_seconds": 140.914,
+  "head_at_start": "714bbaea13cbc79d4297ac3497c8e5545d9cba7a",
+  "head_at_end": "9331de4a2492de9c57f4d779c08b1f3a65103695",
+  "manifest_before_sha256": "107cf7e430b99f208db215839adc34e18cff34bc70d16bbfe5a322150fc4ae56",
+  "manifest_after_sha256": "842a4de6afb3c877d8447291c05896bc142b7fa8248cf1dadafa0df351c78ea3",
+  "initial_files": 301,
+  "initial_files_equal": 301,
+  "initial_files_changed_or_missing": [],
+  "added_nonplayed_files": [
+    {
+      "file": "tools/integration_v1/Run-Stage1Bench.ps1",
+      "sha256": "bb9df299bf5a0be2875a03bb652737b7c2fa65bc52848651cd0285aad36c2c50"
+    },
+    {
+      "file": "tools/integration_v1/evidence/headless-auto-03-ring/stage1-route.json",
+      "sha256": "1a18fb553bf569a54ec1dc1c24762ab650baf4870c0d7d898241362a11ea159d"
+    },
+    {
+      "file": "tools/integration_v1/evidence/headless-manual-01/stage1-route.json",
+      "sha256": "08c096bc4e635cb50da71b09104e46dae4863af593827163b9ed57c718e256e1"
+    }
+  ],
+  "reason_ru": "Широкая проверка HEAD/manifest завершилась отказом. Пока шёл захват, уже внесённые изменения сохранены в новый Git-коммит; одновременно дописаны два результата посторонних headless проверок и сценарий отдельного замера FPS. Все 301 исходных файла игры, QA и рекордера сохранили байты; новые файлы не загружались записанным игровым процессом. Вывод относится только к зафиксированному runtime, не к неизменности всего рабочего дерева.",
+  "per_file_hash_comparison": [
+    {
+      "file": "Start_Game_Space_Integrated.cmd",
+      "before_sha256": "5f2fffa0dc2f3dcce9d666bece9798e6a747e4e67fdd6cc4ae2df33493a58f30",
+      "after_sha256": "5f2fffa0dc2f3dcce9d666bece9798e6a747e4e67fdd6cc4ae2df33493a58f30",
+      "unchanged": true
+    },
+    {
+      "file": "assets/audio/.gitkeep",
+      "before_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "after_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "unchanged": true
+    },
+    {
+      "file": "assets/cockpit_ergonomics/nerpa_cockpit_ergonomics.glb",
+      "before_sha256": "b08b55e83371d0e2c5eb0e1d251dc5f061e3f07b268163c15b035ddfdbcb8257",
+      "after_sha256": "b08b55e83371d0e2c5eb0e1d251dc5f061e3f07b268163c15b035ddfdbcb8257",
+      "unchanged": true
+    },
+    {
+      "file": "assets/cockpit_ergonomics/nerpa_cockpit_ergonomics_base.png",
+      "before_sha256": "c61f4f4f19d38a07fbb0dcba00d7f55b004809f518c9b99e9cf134dee0531a5a",
+      "after_sha256": "c61f4f4f19d38a07fbb0dcba00d7f55b004809f518c9b99e9cf134dee0531a5a",
+      "unchanged": true
+    },
+    {
+      "file": "assets/cockpit_ergonomics/nerpa_cockpit_ergonomics_displays.png",
+      "before_sha256": "856346f31c5d9552ccc77ec7dae962d15c4c3647f5e64b1a8825b8b236e02a9a",
+      "after_sha256": "856346f31c5d9552ccc77ec7dae962d15c4c3647f5e64b1a8825b8b236e02a9a",
+      "unchanged": true
+    },
+    {
+      "file": "assets/cockpit_ergonomics/nerpa_cockpit_ergonomics_emit.png",
+      "before_sha256": "7375b3272764734098a258e34c851e77b2d64d94daa137df2a6e3d2cde018d21",
+      "after_sha256": "7375b3272764734098a258e34c851e77b2d64d94daa137df2a6e3d2cde018d21",
+      "unchanged": true
+    },
+    {
+      "file": "assets/cockpit_ergonomics/nerpa_cockpit_ergonomics_normal.png",
+      "before_sha256": "ff5749ff830df1a4d06663aee2cc281e3d3d63c0f1e8289bd7488b66b310d321",
+      "after_sha256": "ff5749ff830df1a4d06663aee2cc281e3d3d63c0f1e8289bd7488b66b310d321",
+      "unchanged": true
+    },
+    {
+      "file": "assets/cockpit_ergonomics/nerpa_cockpit_ergonomics_orm.png",
+      "before_sha256": "7a343f82ccb50a364a8fdba302128a5fb0d3fe6b95b0c1ab34473c888858035c",
+      "after_sha256": "7a343f82ccb50a364a8fdba302128a5fb0d3fe6b95b0c1ab34473c888858035c",
+      "unchanged": true
+    },
+    {
+      "file": "assets/cockpit_ergonomics/nerpa_dock_monitor_ergonomics.glb",
+      "before_sha256": "0fb2a24c0e50dce93e21676b5327be790f28b5f806e5454ac8aafe6e65978ff0",
+      "after_sha256": "0fb2a24c0e50dce93e21676b5327be790f28b5f806e5454ac8aafe6e65978ff0",
+      "unchanged": true
+    },
+    {
+      "file": "assets/cockpit_ergonomics/nerpa_dock_monitor_ergonomics_n07cam_a_base.png",
+      "before_sha256": "2a76dc86f5de645ed487a97d718e851411f3881a60978b3b401e8fb23df3dcac",
+      "after_sha256": "2a76dc86f5de645ed487a97d718e851411f3881a60978b3b401e8fb23df3dcac",
+      "unchanged": true
+    },
+    {
+      "file": "assets/cockpit_ergonomics/nerpa_dock_monitor_ergonomics_n07cam_k_base.png",
+      "before_sha256": "2a0099bfebb21464bfc71128462a60d444d67da35b228214bb4c9cbc40051539",
+      "after_sha256": "2a0099bfebb21464bfc71128462a60d444d67da35b228214bb4c9cbc40051539",
+      "unchanged": true
+    },
+    {
+      "file": "assets/cockpit_ergonomics/nerpa_dock_monitor_ergonomics_n07cam_m_base.png",
+      "before_sha256": "65d8fb9e8d1ad298262c7f135057a18dd3c6cc9bd19f7616948c6dd153a01765",
+      "after_sha256": "65d8fb9e8d1ad298262c7f135057a18dd3c6cc9bd19f7616948c6dd153a01765",
+      "unchanged": true
+    },
+    {
+      "file": "assets/cockpit_ergonomics/nerpa_dock_monitor_ergonomics_n07cam_p_base.png",
+      "before_sha256": "d493353850d27df15f1d361900b2b9442cd3b78a2ba9e3b637cb10c0c818baaa",
+      "after_sha256": "d493353850d27df15f1d361900b2b9442cd3b78a2ba9e3b637cb10c0c818baaa",
+      "unchanged": true
+    },
+    {
+      "file": "assets/cockpit_ergonomics/nerpa_dock_monitor_ergonomics_n07cam_t_base.png",
+      "before_sha256": "f7a3e2b74c0dca27eea32576b60e3513bad81caf1426a895c95196cd560a778a",
+      "after_sha256": "f7a3e2b74c0dca27eea32576b60e3513bad81caf1426a895c95196cd560a778a",
+      "unchanged": true
+    },
+    {
+      "file": "assets/docking/camera/dock_camera_hardware.glb",
+      "before_sha256": "4cafc5786d6099955b9d218701b91f0f24ad575b630c84ceb635449e6c146a83",
+      "after_sha256": "4cafc5786d6099955b9d218701b91f0f24ad575b630c84ceb635449e6c146a83",
+      "unchanged": true
+    },
+    {
+      "file": "assets/docking/camera/dock_camera_hardware_N07Cam_a_base.png",
+      "before_sha256": "2a76dc86f5de645ed487a97d718e851411f3881a60978b3b401e8fb23df3dcac",
+      "after_sha256": "2a76dc86f5de645ed487a97d718e851411f3881a60978b3b401e8fb23df3dcac",
+      "unchanged": true
+    },
+    {
+      "file": "assets/docking/camera/dock_camera_hardware_N07Cam_cu_base.png",
+      "before_sha256": "c37ea9898a01ccdea8c12c3be772f8d6eba3e67ef2a5645f72a373995b499d55",
+      "after_sha256": "c37ea9898a01ccdea8c12c3be772f8d6eba3e67ef2a5645f72a373995b499d55",
+      "unchanged": true
+    },
+    {
+      "file": "assets/docking/camera/dock_camera_hardware_N07Cam_k_base.png",
+      "before_sha256": "2a0099bfebb21464bfc71128462a60d444d67da35b228214bb4c9cbc40051539",
+      "after_sha256": "2a0099bfebb21464bfc71128462a60d444d67da35b228214bb4c9cbc40051539",
+      "unchanged": true
+    },
+    {
+      "file": "assets/docking/camera/dock_camera_hardware_N07Cam_m_base.png",
+      "before_sha256": "65d8fb9e8d1ad298262c7f135057a18dd3c6cc9bd19f7616948c6dd153a01765",
+      "after_sha256": "65d8fb9e8d1ad298262c7f135057a18dd3c6cc9bd19f7616948c6dd153a01765",
+      "unchanged": true
+    },
+    {
+      "file": "assets/docking/camera/dock_camera_hardware_N07Cam_p_base.png",
+      "before_sha256": "d493353850d27df15f1d361900b2b9442cd3b78a2ba9e3b637cb10c0c818baaa",
+      "after_sha256": "d493353850d27df15f1d361900b2b9442cd3b78a2ba9e3b637cb10c0c818baaa",
+      "unchanged": true
+    },
+    {
+      "file": "assets/docking/camera/dock_camera_hardware_N07Cam_t_base.png",
+      "before_sha256": "f7a3e2b74c0dca27eea32576b60e3513bad81caf1426a895c95196cd560a778a",
+      "after_sha256": "f7a3e2b74c0dca27eea32576b60e3513bad81caf1426a895c95196cd560a778a",
+      "unchanged": true
+    },
+    {
+      "file": "assets/docking/camera/dock_camera_hardware_v12.glb",
+      "before_sha256": "7e3484d7fc2ddf5b17a2dbe54421545bc61752ec25087df9dd854dd1b118320c",
+      "after_sha256": "7e3484d7fc2ddf5b17a2dbe54421545bc61752ec25087df9dd854dd1b118320c",
+      "unchanged": true
+    },
+    {
+      "file": "assets/docking/camera/dock_camera_hardware_v12_Nerpa07_native_base.png",
+      "before_sha256": "c61f4f4f19d38a07fbb0dcba00d7f55b004809f518c9b99e9cf134dee0531a5a",
+      "after_sha256": "c61f4f4f19d38a07fbb0dcba00d7f55b004809f518c9b99e9cf134dee0531a5a",
+      "unchanged": true
+    },
+    {
+      "file": "assets/docking/camera/dock_camera_hardware_v12_Nerpa07_native_emit.png",
+      "before_sha256": "7375b3272764734098a258e34c851e77b2d64d94daa137df2a6e3d2cde018d21",
+      "after_sha256": "7375b3272764734098a258e34c851e77b2d64d94daa137df2a6e3d2cde018d21",
+      "unchanged": true
+    },
+    {
+      "file": "assets/docking/camera/dock_camera_hardware_v12_Nerpa07_native_normal.png",
+      "before_sha256": "ff5749ff830df1a4d06663aee2cc281e3d3d63c0f1e8289bd7488b66b310d321",
+      "after_sha256": "ff5749ff830df1a4d06663aee2cc281e3d3d63c0f1e8289bd7488b66b310d321",
+      "unchanged": true
+    },
+    {
+      "file": "assets/docking/camera/dock_camera_hardware_v12_Nerpa07_native_orm.png",
+      "before_sha256": "7a343f82ccb50a364a8fdba302128a5fb0d3fe6b95b0c1ab34473c888858035c",
+      "after_sha256": "7a343f82ccb50a364a8fdba302128a5fb0d3fe6b95b0c1ab34473c888858035c",
+      "unchanged": true
+    },
+    {
+      "file": "assets/docking/module/docking_module.glb",
+      "before_sha256": "e02f1684c00d52f370ef097b40cf4e18d9da78040c763532bf65444f52d135ff",
+      "after_sha256": "e02f1684c00d52f370ef097b40cf4e18d9da78040c763532bf65444f52d135ff",
+      "unchanged": true
+    },
+    {
+      "file": "assets/docking/module/docking_module_SPM04_a_base.png",
+      "before_sha256": "ab4ea89bcf96d965907b070985be48f821ae63f745efd47152feedefe65dd61b",
+      "after_sha256": "ab4ea89bcf96d965907b070985be48f821ae63f745efd47152feedefe65dd61b",
+      "unchanged": true
+    },
+    {
+      "file": "assets/docking/module/docking_module_SPM04_cu_base.png",
+      "before_sha256": "af4259b3b9591da61b75ce1e14e60356f6cf531e9662a344de8be62ef034afeb",
+      "after_sha256": "af4259b3b9591da61b75ce1e14e60356f6cf531e9662a344de8be62ef034afeb",
+      "unchanged": true
+    },
+    {
+      "file": "assets/docking/module/docking_module_SPM04_k_base.png",
+      "before_sha256": "b3be94ba49ab87c3479798770e12fb1fc7790fee02fdd278761e6d113c368115",
+      "after_sha256": "b3be94ba49ab87c3479798770e12fb1fc7790fee02fdd278761e6d113c368115",
+      "unchanged": true
+    },
+    {
+      "file": "assets/docking/module/docking_module_SPM04_m_base.png",
+      "before_sha256": "face7cea13f47e425658ecc2c0f45ce81f799cd8ca960940a46648d83d64b43e",
+      "after_sha256": "face7cea13f47e425658ecc2c0f45ce81f799cd8ca960940a46648d83d64b43e",
+      "unchanged": true
+    },
+    {
+      "file": "assets/docking/module/docking_module_SPM04_p_base.png",
+      "before_sha256": "1a60521457300e072fee588fa1a3f184c98d2d3f0b8f44255bf2881eeee4b747",
+      "after_sha256": "1a60521457300e072fee588fa1a3f184c98d2d3f0b8f44255bf2881eeee4b747",
+      "unchanged": true
+    },
+    {
+      "file": "assets/docking/module/docking_module_SPM04_s_base.png",
+      "before_sha256": "339c3b5c3fb25eebd51e36d284e66af6c43a7fc08f24ceff00ecaa504d4f089c",
+      "after_sha256": "339c3b5c3fb25eebd51e36d284e66af6c43a7fc08f24ceff00ecaa504d4f089c",
+      "unchanged": true
+    },
+    {
+      "file": "assets/docking/module/docking_module_SPM04_t_base.png",
+      "before_sha256": "1cb1e4f49fb3f12cf5ed377377b69b8232d2a32567cd3866b0a94868ee22450d",
+      "after_sha256": "1cb1e4f49fb3f12cf5ed377377b69b8232d2a32567cd3866b0a94868ee22450d",
+      "unchanged": true
+    },
+    {
+      "file": "assets/docking/module/docking_module_SPM04_w_base.png",
+      "before_sha256": "bfbd00f5104b5b57ef2fc6feff85ee30c9d61dc6c752f7847da1e3bf932e6935",
+      "after_sha256": "bfbd00f5104b5b57ef2fc6feff85ee30c9d61dc6c752f7847da1e3bf932e6935",
+      "unchanged": true
+    },
+    {
+      "file": "assets/docking/module/ship_cassette_leaves.glb",
+      "before_sha256": "ae7c6320961f7dcfcb9f8dd1235d46c1ad88f7d66b8daea431720cfdc6c035ba",
+      "after_sha256": "ae7c6320961f7dcfcb9f8dd1235d46c1ad88f7d66b8daea431720cfdc6c035ba",
+      "unchanged": true
+    },
+    {
+      "file": "assets/docking/module/ship_extension_v11.glb",
+      "before_sha256": "31756b3cb94f4af6761b4d286b968a16c461456aa7ca33d75b3dc05ff373a4c6",
+      "after_sha256": "31756b3cb94f4af6761b4d286b968a16c461456aa7ca33d75b3dc05ff373a4c6",
+      "unchanged": true
+    },
+    {
+      "file": "assets/docking/module/ship_extension_v11_NERPA_EXT11_a_base.png",
+      "before_sha256": "ab4ea89bcf96d965907b070985be48f821ae63f745efd47152feedefe65dd61b",
+      "after_sha256": "ab4ea89bcf96d965907b070985be48f821ae63f745efd47152feedefe65dd61b",
+      "unchanged": true
+    },
+    {
+      "file": "assets/docking/module/ship_extension_v11_NERPA_EXT11_k_base.png",
+      "before_sha256": "b3be94ba49ab87c3479798770e12fb1fc7790fee02fdd278761e6d113c368115",
+      "after_sha256": "b3be94ba49ab87c3479798770e12fb1fc7790fee02fdd278761e6d113c368115",
+      "unchanged": true
+    },
+    {
+      "file": "assets/docking/module/ship_extension_v11_NERPA_EXT11_m_base.png",
+      "before_sha256": "face7cea13f47e425658ecc2c0f45ce81f799cd8ca960940a46648d83d64b43e",
+      "after_sha256": "face7cea13f47e425658ecc2c0f45ce81f799cd8ca960940a46648d83d64b43e",
+      "unchanged": true
+    },
+    {
+      "file": "assets/docking/module/ship_extension_v11_NERPA_EXT11_p_base.png",
+      "before_sha256": "1a60521457300e072fee588fa1a3f184c98d2d3f0b8f44255bf2881eeee4b747",
+      "after_sha256": "1a60521457300e072fee588fa1a3f184c98d2d3f0b8f44255bf2881eeee4b747",
+      "unchanged": true
+    },
+    {
+      "file": "assets/docking/module/ship_extension_v11_NERPA_EXT11_s_base.png",
+      "before_sha256": "339c3b5c3fb25eebd51e36d284e66af6c43a7fc08f24ceff00ecaa504d4f089c",
+      "after_sha256": "339c3b5c3fb25eebd51e36d284e66af6c43a7fc08f24ceff00ecaa504d4f089c",
+      "unchanged": true
+    },
+    {
+      "file": "assets/docking/module/ship_passage_v12.glb",
+      "before_sha256": "4cf1682acadd3b928e3758775d2c6e0c83915fdd8c31b6760189c01de64441f5",
+      "after_sha256": "4cf1682acadd3b928e3758775d2c6e0c83915fdd8c31b6760189c01de64441f5",
+      "unchanged": true
+    },
+    {
+      "file": "assets/docking/module/ship_passage_v12_Nerpa07_native_base.png",
+      "before_sha256": "c61f4f4f19d38a07fbb0dcba00d7f55b004809f518c9b99e9cf134dee0531a5a",
+      "after_sha256": "c61f4f4f19d38a07fbb0dcba00d7f55b004809f518c9b99e9cf134dee0531a5a",
+      "unchanged": true
+    },
+    {
+      "file": "assets/docking/module/ship_passage_v12_Nerpa07_native_emit.png",
+      "before_sha256": "7375b3272764734098a258e34c851e77b2d64d94daa137df2a6e3d2cde018d21",
+      "after_sha256": "7375b3272764734098a258e34c851e77b2d64d94daa137df2a6e3d2cde018d21",
+      "unchanged": true
+    },
+    {
+      "file": "assets/docking/module/ship_passage_v12_Nerpa07_native_normal.png",
+      "before_sha256": "ff5749ff830df1a4d06663aee2cc281e3d3d63c0f1e8289bd7488b66b310d321",
+      "after_sha256": "ff5749ff830df1a4d06663aee2cc281e3d3d63c0f1e8289bd7488b66b310d321",
+      "unchanged": true
+    },
+    {
+      "file": "assets/docking/module/ship_passage_v12_Nerpa07_native_orm.png",
+      "before_sha256": "7a343f82ccb50a364a8fdba302128a5fb0d3fe6b95b0c1ab34473c888858035c",
+      "after_sha256": "7a343f82ccb50a364a8fdba302128a5fb0d3fe6b95b0c1ab34473c888858035c",
+      "unchanged": true
+    },
+    {
+      "file": "assets/integrated_station/terminal/Sector14_denied.png",
+      "before_sha256": "e37567559b99463c83e56b2f92767426f0d04b8e33af90d545684e564bf126ec",
+      "after_sha256": "e37567559b99463c83e56b2f92767426f0d04b8e33af90d545684e564bf126ec",
+      "unchanged": true
+    },
+    {
+      "file": "assets/integrated_station/terminal/Sector14_issued.png",
+      "before_sha256": "172fe25439c5805e63bda8b2cce130e86fc4e3d7f6154624b7fc67cadbfc7338",
+      "after_sha256": "172fe25439c5805e63bda8b2cce130e86fc4e3d7f6154624b7fc67cadbfc7338",
+      "unchanged": true
+    },
+    {
+      "file": "assets/integrated_station/terminal/Sector14_locked.png",
+      "before_sha256": "3af5eaec4095c831b0c329214ea20393b0adebe139997750fcf56267a136723b",
+      "after_sha256": "3af5eaec4095c831b0c329214ea20393b0adebe139997750fcf56267a136723b",
+      "unchanged": true
+    },
+    {
+      "file": "assets/integrated_station/terminal/Sector14_ready.png",
+      "before_sha256": "961c498006eb9a84fc6ec8a867d7abed29cb8ab7cfd80dfdae3e34aa43d517c1",
+      "after_sha256": "961c498006eb9a84fc6ec8a867d7abed29cb8ab7cfd80dfdae3e34aa43d517c1",
+      "unchanged": true
+    },
+    {
+      "file": "assets/mission_repair/.gdignore",
+      "before_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "after_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "unchanged": true
+    },
+    {
+      "file": "assets/mission_repair/N07_Cartridge_Spare.glb",
+      "before_sha256": "0e4ddbfc5bae616b286bac097f6c026068134d247cd97565d6e41eeafec3cc6e",
+      "after_sha256": "0e4ddbfc5bae616b286bac097f6c026068134d247cd97565d6e41eeafec3cc6e",
+      "unchanged": true
+    },
+    {
+      "file": "assets/mission_repair/N07_Cartridge_Spent.glb",
+      "before_sha256": "edc9a094a790b3920b4d0651a7ba3a663aa8c0a83cd57258dbde794f95029175",
+      "after_sha256": "edc9a094a790b3920b4d0651a7ba3a663aa8c0a83cd57258dbde794f95029175",
+      "unchanged": true
+    },
+    {
+      "file": "assets/mission_repair/N07_CoolingStation.glb",
+      "before_sha256": "6c3423023e2a01ea919802e0d0ec7aee70980a62d245476d53417a1de4c80b1e",
+      "after_sha256": "6c3423023e2a01ea919802e0d0ec7aee70980a62d245476d53417a1de4c80b1e",
+      "unchanged": true
+    },
+    {
+      "file": "assets/mission_repair/N07_RepairCase.glb",
+      "before_sha256": "aa1b87d402beb8f1af96369a89bb0ed6aee9dda73dc0eb2f43e44c72dbcb2488",
+      "after_sha256": "aa1b87d402beb8f1af96369a89bb0ed6aee9dda73dc0eb2f43e44c72dbcb2488",
+      "unchanged": true
+    },
+    {
+      "file": "assets/mission_repair/RK042_denied.png",
+      "before_sha256": "4a9142d1680b33b3d867d5b74d1e834767f7615aa36dd779f3792d2ada6927a8",
+      "after_sha256": "4a9142d1680b33b3d867d5b74d1e834767f7615aa36dd779f3792d2ada6927a8",
+      "unchanged": true
+    },
+    {
+      "file": "assets/mission_repair/RK042_issued.png",
+      "before_sha256": "1284635eb5967a362e39f986536e506ae5bb1b0a7d1c671298c95bb29dd03aaa",
+      "after_sha256": "1284635eb5967a362e39f986536e506ae5bb1b0a7d1c671298c95bb29dd03aaa",
+      "unchanged": true
+    },
+    {
+      "file": "assets/mission_repair/RK042_locked.png",
+      "before_sha256": "c4d2dc40ee38743915686f56a977ec078ff37121e1015d9949a9a3db3a85b40e",
+      "after_sha256": "c4d2dc40ee38743915686f56a977ec078ff37121e1015d9949a9a3db3a85b40e",
+      "unchanged": true
+    },
+    {
+      "file": "assets/mission_repair/RK042_ready.png",
+      "before_sha256": "41493e46fcdd769f6b01c056b0d266b47d728f7b54da741f4723a30f03624976",
+      "after_sha256": "41493e46fcdd769f6b01c056b0d266b47d728f7b54da741f4723a30f03624976",
+      "unchanged": true
+    },
+    {
+      "file": "assets/mission_repair/RK042_tray.png",
+      "before_sha256": "b334681427293f2cb21f1e4f3cb9879bc279a1a439baebe6bb97c06dec1b1c59",
+      "after_sha256": "b334681427293f2cb21f1e4f3cb9879bc279a1a439baebe6bb97c06dec1b1c59",
+      "unchanged": true
+    },
+    {
+      "file": "assets/mission_repair/build_rk042_faces.ps1",
+      "before_sha256": "90ceffba1c80537afee9d6580536264d852e9ae4b27c57be7dba49365d586e9f",
+      "after_sha256": "90ceffba1c80537afee9d6580536264d852e9ae4b27c57be7dba49365d586e9f",
+      "unchanged": true
+    },
+    {
+      "file": "assets/mission_terminal/PX04_Staged_Cassette.glb",
+      "before_sha256": "cbec0673e3b45fb2584b360742ff8fb2605681070fdb99d31b13a53bb0c3ef24",
+      "after_sha256": "cbec0673e3b45fb2584b360742ff8fb2605681070fdb99d31b13a53bb0c3ef24",
+      "unchanged": true
+    },
+    {
+      "file": "assets/mission_terminal/PX04_Supply_Kiosk.glb",
+      "before_sha256": "748f4666a9e3b74f2538fa7edb88d942f7be8ed1b6163eb15affbbae6b3be550",
+      "after_sha256": "748f4666a9e3b74f2538fa7edb88d942f7be8ed1b6163eb15affbbae6b3be550",
+      "unchanged": true
+    },
+    {
+      "file": "assets/mission_terminal/PX04_denied.png",
+      "before_sha256": "3063eb119cdf1d9ee9704243b81d0990c7cadf68a76f31d337f3d9f69b0ac3b4",
+      "after_sha256": "3063eb119cdf1d9ee9704243b81d0990c7cadf68a76f31d337f3d9f69b0ac3b4",
+      "unchanged": true
+    },
+    {
+      "file": "assets/mission_terminal/PX04_issued.png",
+      "before_sha256": "a7da47d03d5a6d6f78eb123407b39d3df4699c344f53e37ceaa0a9d78dd40a62",
+      "after_sha256": "a7da47d03d5a6d6f78eb123407b39d3df4699c344f53e37ceaa0a9d78dd40a62",
+      "unchanged": true
+    },
+    {
+      "file": "assets/mission_terminal/PX04_locked.png",
+      "before_sha256": "1897bd9d983eee6c6f54332996de40ddde9c20f39b76d1c7ea02036e5ef71932",
+      "after_sha256": "1897bd9d983eee6c6f54332996de40ddde9c20f39b76d1c7ea02036e5ef71932",
+      "unchanged": true
+    },
+    {
+      "file": "assets/mission_terminal/PX04_ready.png",
+      "before_sha256": "7cb2d9de497c2e859ec501ff0ca0b9025cdcc5fefa781b851190eb415ba056df",
+      "after_sha256": "7cb2d9de497c2e859ec501ff0ca0b9025cdcc5fefa781b851190eb415ba056df",
+      "unchanged": true
+    },
+    {
+      "file": "assets/mission_terminal/build_faces.ps1",
+      "before_sha256": "df0e959813952cc78981549d026811be3b2e6e4e59f46372114364a7cfe21b53",
+      "after_sha256": "df0e959813952cc78981549d026811be3b2e6e4e59f46372114364a7cfe21b53",
+      "unchanged": true
+    },
+    {
+      "file": "assets/mission_terminal/build_kiosk.cjs",
+      "before_sha256": "8ad315fbab088187a5bfa7e8687f9abe4bf81b0eacfc8e93dc8c52384613e967",
+      "after_sha256": "8ad315fbab088187a5bfa7e8687f9abe4bf81b0eacfc8e93dc8c52384613e967",
+      "unchanged": true
+    },
+    {
+      "file": "assets/models/.gitkeep",
+      "before_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "after_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "unchanged": true
+    },
+    {
+      "file": "assets/models/ship/airlock_l.glb",
+      "before_sha256": "073d709302d4a1e08beeca08b05e145df666260e2ee33c6607a657d396cada60",
+      "after_sha256": "073d709302d4a1e08beeca08b05e145df666260e2ee33c6607a657d396cada60",
+      "unchanged": true
+    },
+    {
+      "file": "assets/models/ship/airlock_l_base.png",
+      "before_sha256": "c61f4f4f19d38a07fbb0dcba00d7f55b004809f518c9b99e9cf134dee0531a5a",
+      "after_sha256": "c61f4f4f19d38a07fbb0dcba00d7f55b004809f518c9b99e9cf134dee0531a5a",
+      "unchanged": true
+    },
+    {
+      "file": "assets/models/ship/airlock_l_displays.png",
+      "before_sha256": "856346f31c5d9552ccc77ec7dae962d15c4c3647f5e64b1a8825b8b236e02a9a",
+      "after_sha256": "856346f31c5d9552ccc77ec7dae962d15c4c3647f5e64b1a8825b8b236e02a9a",
+      "unchanged": true
+    },
+    {
+      "file": "assets/models/ship/airlock_l_emit.png",
+      "before_sha256": "7375b3272764734098a258e34c851e77b2d64d94daa137df2a6e3d2cde018d21",
+      "after_sha256": "7375b3272764734098a258e34c851e77b2d64d94daa137df2a6e3d2cde018d21",
+      "unchanged": true
+    },
+    {
+      "file": "assets/models/ship/airlock_l_normal.png",
+      "before_sha256": "ff5749ff830df1a4d06663aee2cc281e3d3d63c0f1e8289bd7488b66b310d321",
+      "after_sha256": "ff5749ff830df1a4d06663aee2cc281e3d3d63c0f1e8289bd7488b66b310d321",
+      "unchanged": true
+    },
+    {
+      "file": "assets/models/ship/airlock_l_orm.png",
+      "before_sha256": "7a343f82ccb50a364a8fdba302128a5fb0d3fe6b95b0c1ab34473c888858035c",
+      "after_sha256": "7a343f82ccb50a364a8fdba302128a5fb0d3fe6b95b0c1ab34473c888858035c",
+      "unchanged": true
+    },
+    {
+      "file": "assets/models/ship/airlock_r.glb",
+      "before_sha256": "6d017813e93fc5e1bcd513b13c999bc6d5bc4cb3b50b5b37f810aa67bf905572",
+      "after_sha256": "6d017813e93fc5e1bcd513b13c999bc6d5bc4cb3b50b5b37f810aa67bf905572",
+      "unchanged": true
+    },
+    {
+      "file": "assets/models/ship/airlock_r_base.png",
+      "before_sha256": "c61f4f4f19d38a07fbb0dcba00d7f55b004809f518c9b99e9cf134dee0531a5a",
+      "after_sha256": "c61f4f4f19d38a07fbb0dcba00d7f55b004809f518c9b99e9cf134dee0531a5a",
+      "unchanged": true
+    },
+    {
+      "file": "assets/models/ship/airlock_r_displays.png",
+      "before_sha256": "856346f31c5d9552ccc77ec7dae962d15c4c3647f5e64b1a8825b8b236e02a9a",
+      "after_sha256": "856346f31c5d9552ccc77ec7dae962d15c4c3647f5e64b1a8825b8b236e02a9a",
+      "unchanged": true
+    },
+    {
+      "file": "assets/models/ship/airlock_r_emit.png",
+      "before_sha256": "7375b3272764734098a258e34c851e77b2d64d94daa137df2a6e3d2cde018d21",
+      "after_sha256": "7375b3272764734098a258e34c851e77b2d64d94daa137df2a6e3d2cde018d21",
+      "unchanged": true
+    },
+    {
+      "file": "assets/models/ship/airlock_r_normal.png",
+      "before_sha256": "ff5749ff830df1a4d06663aee2cc281e3d3d63c0f1e8289bd7488b66b310d321",
+      "after_sha256": "ff5749ff830df1a4d06663aee2cc281e3d3d63c0f1e8289bd7488b66b310d321",
+      "unchanged": true
+    },
+    {
+      "file": "assets/models/ship/airlock_r_orm.png",
+      "before_sha256": "7a343f82ccb50a364a8fdba302128a5fb0d3fe6b95b0c1ab34473c888858035c",
+      "after_sha256": "7a343f82ccb50a364a8fdba302128a5fb0d3fe6b95b0c1ab34473c888858035c",
+      "unchanged": true
+    },
+    {
+      "file": "assets/models/ship/cockpit.glb",
+      "before_sha256": "1e3224f8c79f1c66f71caddab3ef9dad1cb46236900e11c6b076afe43b561106",
+      "after_sha256": "1e3224f8c79f1c66f71caddab3ef9dad1cb46236900e11c6b076afe43b561106",
+      "unchanged": true
+    },
+    {
+      "file": "assets/models/ship/cockpit_base.png",
+      "before_sha256": "c61f4f4f19d38a07fbb0dcba00d7f55b004809f518c9b99e9cf134dee0531a5a",
+      "after_sha256": "c61f4f4f19d38a07fbb0dcba00d7f55b004809f518c9b99e9cf134dee0531a5a",
+      "unchanged": true
+    },
+    {
+      "file": "assets/models/ship/cockpit_displays.png",
+      "before_sha256": "856346f31c5d9552ccc77ec7dae962d15c4c3647f5e64b1a8825b8b236e02a9a",
+      "after_sha256": "856346f31c5d9552ccc77ec7dae962d15c4c3647f5e64b1a8825b8b236e02a9a",
+      "unchanged": true
+    },
+    {
+      "file": "assets/models/ship/cockpit_emit.png",
+      "before_sha256": "7375b3272764734098a258e34c851e77b2d64d94daa137df2a6e3d2cde018d21",
+      "after_sha256": "7375b3272764734098a258e34c851e77b2d64d94daa137df2a6e3d2cde018d21",
+      "unchanged": true
+    },
+    {
+      "file": "assets/models/ship/cockpit_flight.glb",
+      "before_sha256": "d97edb1aa76a01953ee46a5ff9f7c346148f6b533cec350b41e81d8128308628",
+      "after_sha256": "d97edb1aa76a01953ee46a5ff9f7c346148f6b533cec350b41e81d8128308628",
+      "unchanged": true
+    },
+    {
+      "file": "assets/models/ship/cockpit_flight_base.png",
+      "before_sha256": "c61f4f4f19d38a07fbb0dcba00d7f55b004809f518c9b99e9cf134dee0531a5a",
+      "after_sha256": "c61f4f4f19d38a07fbb0dcba00d7f55b004809f518c9b99e9cf134dee0531a5a",
+      "unchanged": true
+    },
+    {
+      "file": "assets/models/ship/cockpit_flight_displays.png",
+      "before_sha256": "856346f31c5d9552ccc77ec7dae962d15c4c3647f5e64b1a8825b8b236e02a9a",
+      "after_sha256": "856346f31c5d9552ccc77ec7dae962d15c4c3647f5e64b1a8825b8b236e02a9a",
+      "unchanged": true
+    },
+    {
+      "file": "assets/models/ship/cockpit_flight_emit.png",
+      "before_sha256": "7375b3272764734098a258e34c851e77b2d64d94daa137df2a6e3d2cde018d21",
+      "after_sha256": "7375b3272764734098a258e34c851e77b2d64d94daa137df2a6e3d2cde018d21",
+      "unchanged": true
+    },
+    {
+      "file": "assets/models/ship/cockpit_flight_normal.png",
+      "before_sha256": "ff5749ff830df1a4d06663aee2cc281e3d3d63c0f1e8289bd7488b66b310d321",
+      "after_sha256": "ff5749ff830df1a4d06663aee2cc281e3d3d63c0f1e8289bd7488b66b310d321",
+      "unchanged": true
+    },
+    {
+      "file": "assets/models/ship/cockpit_flight_orm.png",
+      "before_sha256": "7a343f82ccb50a364a8fdba302128a5fb0d3fe6b95b0c1ab34473c888858035c",
+      "after_sha256": "7a343f82ccb50a364a8fdba302128a5fb0d3fe6b95b0c1ab34473c888858035c",
+      "unchanged": true
+    },
+    {
+      "file": "assets/models/ship/cockpit_normal.png",
+      "before_sha256": "ff5749ff830df1a4d06663aee2cc281e3d3d63c0f1e8289bd7488b66b310d321",
+      "after_sha256": "ff5749ff830df1a4d06663aee2cc281e3d3d63c0f1e8289bd7488b66b310d321",
+      "unchanged": true
+    },
+    {
+      "file": "assets/models/ship/cockpit_orm.png",
+      "before_sha256": "7a343f82ccb50a364a8fdba302128a5fb0d3fe6b95b0c1ab34473c888858035c",
+      "after_sha256": "7a343f82ccb50a364a8fdba302128a5fb0d3fe6b95b0c1ab34473c888858035c",
+      "unchanged": true
+    },
+    {
+      "file": "assets/models/ship/corridor.glb",
+      "before_sha256": "d5950e3a44a0976d85ea21297059f94f6677c336822c72d2bcef6c5d9f6897ad",
+      "after_sha256": "d5950e3a44a0976d85ea21297059f94f6677c336822c72d2bcef6c5d9f6897ad",
+      "unchanged": true
+    },
+    {
+      "file": "assets/models/ship/corridor_base.png",
+      "before_sha256": "c61f4f4f19d38a07fbb0dcba00d7f55b004809f518c9b99e9cf134dee0531a5a",
+      "after_sha256": "c61f4f4f19d38a07fbb0dcba00d7f55b004809f518c9b99e9cf134dee0531a5a",
+      "unchanged": true
+    },
+    {
+      "file": "assets/models/ship/corridor_displays.png",
+      "before_sha256": "856346f31c5d9552ccc77ec7dae962d15c4c3647f5e64b1a8825b8b236e02a9a",
+      "after_sha256": "856346f31c5d9552ccc77ec7dae962d15c4c3647f5e64b1a8825b8b236e02a9a",
+      "unchanged": true
+    },
+    {
+      "file": "assets/models/ship/corridor_dressing/C12_stowed_bin.glb",
+      "before_sha256": "003f4b34c90dccbd4ac4686a23ef3cd2d72dc74ad26e18ed6640f0c6ddeda0dd",
+      "after_sha256": "003f4b34c90dccbd4ac4686a23ef3cd2d72dc74ad26e18ed6640f0c6ddeda0dd",
+      "unchanged": true
+    },
+    {
+      "file": "assets/models/ship/corridor_dressing/L17_deck_light.glb",
+      "before_sha256": "7f52e1837e7cfdcd047268f3cc9800b6f17f3a135aef259e7efd48529c1be161",
+      "after_sha256": "7f52e1837e7cfdcd047268f3cc9800b6f17f3a135aef259e7efd48529c1be161",
+      "unchanged": true
+    },
+    {
+      "file": "assets/models/ship/corridor_dressing/T04_cable_trunk.glb",
+      "before_sha256": "cdc708489d33381a4803d6a15051490639fd5382e254c603acd1692b7e00c318",
+      "after_sha256": "cdc708489d33381a4803d6a15051490639fd5382e254c603acd1692b7e00c318",
+      "unchanged": true
+    },
+    {
+      "file": "assets/models/ship/corridor_emit.png",
+      "before_sha256": "7375b3272764734098a258e34c851e77b2d64d94daa137df2a6e3d2cde018d21",
+      "after_sha256": "7375b3272764734098a258e34c851e77b2d64d94daa137df2a6e3d2cde018d21",
+      "unchanged": true
+    },
+    {
+      "file": "assets/models/ship/corridor_normal.png",
+      "before_sha256": "ff5749ff830df1a4d06663aee2cc281e3d3d63c0f1e8289bd7488b66b310d321",
+      "after_sha256": "ff5749ff830df1a4d06663aee2cc281e3d3d63c0f1e8289bd7488b66b310d321",
+      "unchanged": true
+    },
+    {
+      "file": "assets/models/ship/corridor_orm.png",
+      "before_sha256": "7a343f82ccb50a364a8fdba302128a5fb0d3fe6b95b0c1ab34473c888858035c",
+      "after_sha256": "7a343f82ccb50a364a8fdba302128a5fb0d3fe6b95b0c1ab34473c888858035c",
+      "unchanged": true
+    },
+    {
+      "file": "assets/models/ship/hull.glb",
+      "before_sha256": "0193454068d16df53e88ab7ec68b137f703a93e8ab6af40b000d5bed51929416",
+      "after_sha256": "0193454068d16df53e88ab7ec68b137f703a93e8ab6af40b000d5bed51929416",
+      "unchanged": true
+    },
+    {
+      "file": "assets/models/ship/hull_base.png",
+      "before_sha256": "c61f4f4f19d38a07fbb0dcba00d7f55b004809f518c9b99e9cf134dee0531a5a",
+      "after_sha256": "c61f4f4f19d38a07fbb0dcba00d7f55b004809f518c9b99e9cf134dee0531a5a",
+      "unchanged": true
+    },
+    {
+      "file": "assets/models/ship/hull_emit.png",
+      "before_sha256": "7375b3272764734098a258e34c851e77b2d64d94daa137df2a6e3d2cde018d21",
+      "after_sha256": "7375b3272764734098a258e34c851e77b2d64d94daa137df2a6e3d2cde018d21",
+      "unchanged": true
+    },
+    {
+      "file": "assets/models/ship/hull_normal.png",
+      "before_sha256": "ff5749ff830df1a4d06663aee2cc281e3d3d63c0f1e8289bd7488b66b310d321",
+      "after_sha256": "ff5749ff830df1a4d06663aee2cc281e3d3d63c0f1e8289bd7488b66b310d321",
+      "unchanged": true
+    },
+    {
+      "file": "assets/models/ship/hull_orm.png",
+      "before_sha256": "7a343f82ccb50a364a8fdba302128a5fb0d3fe6b95b0c1ab34473c888858035c",
+      "after_sha256": "7a343f82ccb50a364a8fdba302128a5fb0d3fe6b95b0c1ab34473c888858035c",
+      "unchanged": true
+    },
+    {
+      "file": "assets/nerpa_interior/N07_Blockout.glb",
+      "before_sha256": "c742569015abe80447187c12179cc227534ee7c7e041bb961f72f83a4b4be096",
+      "after_sha256": "c742569015abe80447187c12179cc227534ee7c7e041bb961f72f83a4b4be096",
+      "unchanged": true
+    },
+    {
+      "file": "assets/nerpa_interior/N07_Bridge.glb",
+      "before_sha256": "6fffaf45e61656ded339cf616daaec5b645011409bcf763c7c8fb4b720de9c33",
+      "after_sha256": "6fffaf45e61656ded339cf616daaec5b645011409bcf763c7c8fb4b720de9c33",
+      "unchanged": true
+    },
+    {
+      "file": "assets/nerpa_interior/N07_Bridge_N07_Alloy.png",
+      "before_sha256": "ebfd113ec4d4aa0873a97668adb36a39fec7063b5d183ea78ffb52415f5ac079",
+      "after_sha256": "ebfd113ec4d4aa0873a97668adb36a39fec7063b5d183ea78ffb52415f5ac079",
+      "unchanged": true
+    },
+    {
+      "file": "assets/nerpa_interior/N07_Bridge_base.png",
+      "before_sha256": "c61f4f4f19d38a07fbb0dcba00d7f55b004809f518c9b99e9cf134dee0531a5a",
+      "after_sha256": "c61f4f4f19d38a07fbb0dcba00d7f55b004809f518c9b99e9cf134dee0531a5a",
+      "unchanged": true
+    },
+    {
+      "file": "assets/nerpa_interior/N07_Bridge_emit.png",
+      "before_sha256": "7375b3272764734098a258e34c851e77b2d64d94daa137df2a6e3d2cde018d21",
+      "after_sha256": "7375b3272764734098a258e34c851e77b2d64d94daa137df2a6e3d2cde018d21",
+      "unchanged": true
+    },
+    {
+      "file": "assets/nerpa_interior/N07_Bridge_normal.png",
+      "before_sha256": "ff5749ff830df1a4d06663aee2cc281e3d3d63c0f1e8289bd7488b66b310d321",
+      "after_sha256": "ff5749ff830df1a4d06663aee2cc281e3d3d63c0f1e8289bd7488b66b310d321",
+      "unchanged": true
+    },
+    {
+      "file": "assets/nerpa_interior/N07_Bridge_orm.png",
+      "before_sha256": "7a343f82ccb50a364a8fdba302128a5fb0d3fe6b95b0c1ab34473c888858035c",
+      "after_sha256": "7a343f82ccb50a364a8fdba302128a5fb0d3fe6b95b0c1ab34473c888858035c",
+      "unchanged": true
+    },
+    {
+      "file": "assets/nerpa_interior/N07_Corridor.glb",
+      "before_sha256": "0e863aec126b9e6bfd56c4e27aacdcfa3a8f6302f022199abae69eff79a2c5c5",
+      "after_sha256": "0e863aec126b9e6bfd56c4e27aacdcfa3a8f6302f022199abae69eff79a2c5c5",
+      "unchanged": true
+    },
+    {
+      "file": "assets/nerpa_interior/N07_Corridor_N07_Alloy.png",
+      "before_sha256": "ebfd113ec4d4aa0873a97668adb36a39fec7063b5d183ea78ffb52415f5ac079",
+      "after_sha256": "ebfd113ec4d4aa0873a97668adb36a39fec7063b5d183ea78ffb52415f5ac079",
+      "unchanged": true
+    },
+    {
+      "file": "assets/nerpa_interior/N07_Dock.glb",
+      "before_sha256": "89c31ca6660cc3e564fc4e5e9010a3540237d49791f1ef2ff36b96bed53fd923",
+      "after_sha256": "89c31ca6660cc3e564fc4e5e9010a3540237d49791f1ef2ff36b96bed53fd923",
+      "unchanged": true
+    },
+    {
+      "file": "assets/nerpa_interior/N07_Dock_N07_Alloy.png",
+      "before_sha256": "ebfd113ec4d4aa0873a97668adb36a39fec7063b5d183ea78ffb52415f5ac079",
+      "after_sha256": "ebfd113ec4d4aa0873a97668adb36a39fec7063b5d183ea78ffb52415f5ac079",
+      "unchanged": true
+    },
+    {
+      "file": "assets/nerpa_interior/N07_WindowCut.glb",
+      "before_sha256": "c28d31d3a833806160968117b76b751425045e225b7dda8fe2704e0f9b291d77",
+      "after_sha256": "c28d31d3a833806160968117b76b751425045e225b7dda8fe2704e0f9b291d77",
+      "unchanged": true
+    },
+    {
+      "file": "assets/nerpa_interior/type/play/OFL.txt",
+      "before_sha256": "7cd8099725ed4ff086f2b7c8821a839bea0a62150450d62d004b28ac14be4515",
+      "after_sha256": "7cd8099725ed4ff086f2b7c8821a839bea0a62150450d62d004b28ac14be4515",
+      "unchanged": true
+    },
+    {
+      "file": "assets/nerpa_interior/type/play/Play-Bold.ttf",
+      "before_sha256": "45c572eccda4cf335165b750345258e753035bf48ee2fdf37faa07c7db88bce0",
+      "after_sha256": "45c572eccda4cf335165b750345258e753035bf48ee2fdf37faa07c7db88bce0",
+      "unchanged": true
+    },
+    {
+      "file": "assets/nerpa_interior/type/russoone/OFL.txt",
+      "before_sha256": "89648af343ed444a68456c0da0f20488d8e4a79ca4cd1e33c69523bda9692800",
+      "after_sha256": "89648af343ed444a68456c0da0f20488d8e4a79ca4cd1e33c69523bda9692800",
+      "unchanged": true
+    },
+    {
+      "file": "assets/nerpa_interior/type/russoone/RussoOne-Regular.ttf",
+      "before_sha256": "bc0abcc660bd8b7ad3000ecb2898a27c58a29a50f7ec81652fa12e75148d09df",
+      "after_sha256": "bc0abcc660bd8b7ad3000ecb2898a27c58a29a50f7ec81652fa12e75148d09df",
+      "unchanged": true
+    },
+    {
+      "file": "assets/textures/.gitkeep",
+      "before_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "after_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "unchanged": true
+    },
+    {
+      "file": "orbital/barriers.gd",
+      "before_sha256": "31c14c67c5ff909e7f9909fe50857c31ee751dcabdb9978d13ae0075eca4692a",
+      "after_sha256": "31c14c67c5ff909e7f9909fe50857c31ee751dcabdb9978d13ae0075eca4692a",
+      "unchanged": true
+    },
+    {
+      "file": "orbital/finish.gdshader",
+      "before_sha256": "1c1ba3e0cc0a34a8f0268e2728ab9b7977b6d269ae66c32ecd23cfafc8fd993b",
+      "after_sha256": "1c1ba3e0cc0a34a8f0268e2728ab9b7977b6d269ae66c32ecd23cfafc8fd993b",
+      "unchanged": true
+    },
+    {
+      "file": "orbital/finishes.gd",
+      "before_sha256": "6b08e9f6c684c9bdbc8a8c669d41fb769883ee5b0b124f467d54eb7185cf2425",
+      "after_sha256": "6b08e9f6c684c9bdbc8a8c669d41fb769883ee5b0b124f467d54eb7185cf2425",
+      "unchanged": true
+    },
+    {
+      "file": "orbital/integrated_port/airlock_aperture.gltf",
+      "before_sha256": "cf67720b62586521f4d2d1dea5438f5b789e1cb8c3bdb02726bb7393f484ece7",
+      "after_sha256": "cf67720b62586521f4d2d1dea5438f5b789e1cb8c3bdb02726bb7393f484ece7",
+      "unchanged": true
+    },
+    {
+      "file": "orbital/integrated_port/airlock_port_delta.bin",
+      "before_sha256": "dba9ccf97db2b40727451b6ce6470ff1399a8ee08e21fc713ed92e795841cbdd",
+      "after_sha256": "dba9ccf97db2b40727451b6ce6470ff1399a8ee08e21fc713ed92e795841cbdd",
+      "unchanged": true
+    },
+    {
+      "file": "orbital/integrated_port/gallery_piers.gltf",
+      "before_sha256": "f7ecf2d54538190e80b887ec3f88a80c75fb30022b6b87075c1bdc98027f3741",
+      "after_sha256": "f7ecf2d54538190e80b887ec3f88a80c75fb30022b6b87075c1bdc98027f3741",
+      "unchanged": true
+    },
+    {
+      "file": "orbital/integrated_port/gallery_piers_indices.bin",
+      "before_sha256": "4b130844d0a9f1aa5d8ff74e03576b44fc463bf631eaaad0a84f72d6b6269a1d",
+      "after_sha256": "4b130844d0a9f1aa5d8ff74e03576b44fc463bf631eaaad0a84f72d6b6269a1d",
+      "unchanged": true
+    },
+    {
+      "file": "orbital/integrated_port/hull_aperture.gltf",
+      "before_sha256": "df5f6c19c4b7c3557d0ddd9b794766245b152252b528b6a786f71f41be17f459",
+      "after_sha256": "df5f6c19c4b7c3557d0ddd9b794766245b152252b528b6a786f71f41be17f459",
+      "unchanged": true
+    },
+    {
+      "file": "orbital/integrated_port/hull_port_delta.bin",
+      "before_sha256": "eeaf864665062ec3596fd48c55df2c51cd26f92ba1cf39a8d4cec58ad07eddc0",
+      "after_sha256": "eeaf864665062ec3596fd48c55df2c51cd26f92ba1cf39a8d4cec58ad07eddc0",
+      "unchanged": true
+    },
+    {
+      "file": "orbital/light.gd",
+      "before_sha256": "f09092de6748956941c5ef8ca0ba5bc9ccc5a65750c4b5f116548b2447593224",
+      "after_sha256": "f09092de6748956941c5ef8ca0ba5bc9ccc5a65750c4b5f116548b2447593224",
+      "unchanged": true
+    },
+    {
+      "file": "orbital/loop/equipment.gd",
+      "before_sha256": "417e6cbe222539b6779ed7454ac0b29afccc324b60ab35af16ef6292e14d767c",
+      "after_sha256": "417e6cbe222539b6779ed7454ac0b29afccc324b60ab35af16ef6292e14d767c",
+      "unchanged": true
+    },
+    {
+      "file": "orbital/loop/lamps.gd",
+      "before_sha256": "debae304bfc7a1f4425208dabace8bb02cc3cc4fdcdd96c8ebacd92f1339b8f2",
+      "after_sha256": "debae304bfc7a1f4425208dabace8bb02cc3cc4fdcdd96c8ebacd92f1339b8f2",
+      "unchanged": true
+    },
+    {
+      "file": "orbital/loop/layout.gd",
+      "before_sha256": "7f6d60cd683926445b5b9a5d8c68fa2db060ff2bd0dbe48d3b09d6e3ba1f7c49",
+      "after_sha256": "7f6d60cd683926445b5b9a5d8c68fa2db060ff2bd0dbe48d3b09d6e3ba1f7c49",
+      "unchanged": true
+    },
+    {
+      "file": "orbital/loop/orbit.gdshader",
+      "before_sha256": "4ab908a1f6605c3e72c930831f6bab2f57145f830ed0de7f3b8387e0f50e7e82",
+      "after_sha256": "4ab908a1f6605c3e72c930831f6bab2f57145f830ed0de7f3b8387e0f50e7e82",
+      "unchanged": true
+    },
+    {
+      "file": "orbital/loop/plan.json",
+      "before_sha256": "102e65582c6696651de92b53563f27524504ba6fe6970336dd129e72368d416c",
+      "after_sha256": "102e65582c6696651de92b53563f27524504ba6fe6970336dd129e72368d416c",
+      "unchanged": true
+    },
+    {
+      "file": "orbital/loop/space.gd",
+      "before_sha256": "d57dc355957eb33b315dc6496b0b4e2380bbc9f49895f091c9d3a25c06128428",
+      "after_sha256": "d57dc355957eb33b315dc6496b0b4e2380bbc9f49895f091c9d3a25c06128428",
+      "unchanged": true
+    },
+    {
+      "file": "orbital/models/airlock.glb",
+      "before_sha256": "6802f7cde2b565f10c54837bb74b8599805fa163e97711fa5f7b1554e24acee1",
+      "after_sha256": "6802f7cde2b565f10c54837bb74b8599805fa163e97711fa5f7b1554e24acee1",
+      "unchanged": true
+    },
+    {
+      "file": "orbital/models/cabin.glb",
+      "before_sha256": "c1abc86ed4d3a172a1ef6600d4b3cf4b6ff548d28b5090b3d48e0a1a26a5715f",
+      "after_sha256": "c1abc86ed4d3a172a1ef6600d4b3cf4b6ff548d28b5090b3d48e0a1a26a5715f",
+      "unchanged": true
+    },
+    {
+      "file": "orbital/models/gallery.glb",
+      "before_sha256": "7f52f33f49ced79ffe32997188c2100ca3e883125cf8d4a48c13a942d536cc3e",
+      "after_sha256": "7f52f33f49ced79ffe32997188c2100ca3e883125cf8d4a48c13a942d536cc3e",
+      "unchanged": true
+    },
+    {
+      "file": "orbital/models/hull.glb",
+      "before_sha256": "d871e565db9b4868873d7e59407621c70da2f43960cccb5a21de23cd1d529927",
+      "after_sha256": "d871e565db9b4868873d7e59407621c70da2f43960cccb5a21de23cd1d529927",
+      "unchanged": true
+    },
+    {
+      "file": "orbital/models/lookout.glb",
+      "before_sha256": "dabfb7076a055ae996f2593e1e8f1f19e3c077d97d5cfd0a3546dc5c19219816",
+      "after_sha256": "dabfb7076a055ae996f2593e1e8f1f19e3c077d97d5cfd0a3546dc5c19219816",
+      "unchanged": true
+    },
+    {
+      "file": "orbital/models/mess.glb",
+      "before_sha256": "780c5cb8e6514995c0466ee85cfa8acdc3c5db41db9d8062260a3789a83dde92",
+      "after_sha256": "780c5cb8e6514995c0466ee85cfa8acdc3c5db41db9d8062260a3789a83dde92",
+      "unchanged": true
+    },
+    {
+      "file": "orbital/models/shop.glb",
+      "before_sha256": "71256d29a02dee159b7d0217e57b9c41c6c347407f13fc99e64320e0636d2413",
+      "after_sha256": "71256d29a02dee159b7d0217e57b9c41c6c347407f13fc99e64320e0636d2413",
+      "unchanged": true
+    },
+    {
+      "file": "orbital/models/span_atlas.glb",
+      "before_sha256": "50452b88d6a205736c6d03c9cf3eea09e619e751cdd3122b991b730b5476e050",
+      "after_sha256": "50452b88d6a205736c6d03c9cf3eea09e619e751cdd3122b991b730b5476e050",
+      "unchanged": true
+    },
+    {
+      "file": "orbital/models/span_down.glb",
+      "before_sha256": "7ed1f1b159d89a4dc7fd781fe22bc30f7bb7f3744844618e8a86786056cb3a97",
+      "after_sha256": "7ed1f1b159d89a4dc7fd781fe22bc30f7bb7f3744844618e8a86786056cb3a97",
+      "unchanged": true
+    },
+    {
+      "file": "orbital/models/span_garden.glb",
+      "before_sha256": "b49df46f7ff4d01a468091258eb7e0b4f8495f71d1fcb8fb48c32aec93bdf8cf",
+      "after_sha256": "b49df46f7ff4d01a468091258eb7e0b4f8495f71d1fcb8fb48c32aec93bdf8cf",
+      "unchanged": true
+    },
+    {
+      "file": "orbital/models/span_junction.glb",
+      "before_sha256": "be72154af796466469aca77b63d5ec4b10877d55ae06bf1328d8764748792ee1",
+      "after_sha256": "be72154af796466469aca77b63d5ec4b10877d55ae06bf1328d8764748792ee1",
+      "unchanged": true
+    },
+    {
+      "file": "orbital/models/span_link.glb",
+      "before_sha256": "690335a99f3676c7a9e23153f72a674c7fb4d14da25cdbc0baacfc974fdb3fc8",
+      "after_sha256": "690335a99f3676c7a9e23153f72a674c7fb4d14da25cdbc0baacfc974fdb3fc8",
+      "unchanged": true
+    },
+    {
+      "file": "orbital/models/span_power.glb",
+      "before_sha256": "2dcf0832e1114413025215f5ff34a0c98501bb976d46f4f40db23e5ed270e9cc",
+      "after_sha256": "2dcf0832e1114413025215f5ff34a0c98501bb976d46f4f40db23e5ed270e9cc",
+      "unchanged": true
+    },
+    {
+      "file": "orbital/models/span_residential.glb",
+      "before_sha256": "b50c75ef8d9dd9c659bed278a70750761f01720ecf489935b8bca45cab575dfd",
+      "after_sha256": "b50c75ef8d9dd9c659bed278a70750761f01720ecf489935b8bca45cab575dfd",
+      "unchanged": true
+    },
+    {
+      "file": "orbital/models/span_signals.glb",
+      "before_sha256": "e523ce36868f85724127b6652823e2c24153f85fbd39e2251b9655553cb6cd9f",
+      "after_sha256": "e523ce36868f85724127b6652823e2c24153f85fbd39e2251b9655553cb6cd9f",
+      "unchanged": true
+    },
+    {
+      "file": "orbital/models/span_trunks.glb",
+      "before_sha256": "3738828985096d40fa8946ceb0a4adf925869ac16bc31d0754b68215dd5aaa9f",
+      "after_sha256": "3738828985096d40fa8946ceb0a4adf925869ac16bc31d0754b68215dd5aaa9f",
+      "unchanged": true
+    },
+    {
+      "file": "orbital/models/span_up.glb",
+      "before_sha256": "a4fc5a073a24e3369d7ce3225485a4908df33db56ebbacee8fe84bca651e055e",
+      "after_sha256": "a4fc5a073a24e3369d7ce3225485a4908df33db56ebbacee8fe84bca651e055e",
+      "unchanged": true
+    },
+    {
+      "file": "orbital/models/stores.glb",
+      "before_sha256": "f420ea1e58ecb9221eb0985f48847b9b195ce491a3bdb348cd3555c4e72e15c2",
+      "after_sha256": "f420ea1e58ecb9221eb0985f48847b9b195ce491a3bdb348cd3555c4e72e15c2",
+      "unchanged": true
+    },
+    {
+      "file": "orbital/patina.png",
+      "before_sha256": "ac5e8c7a7cb2bc67cec97173c5c26440bf05dd22ad1adbea44cad12397b74f51",
+      "after_sha256": "ac5e8c7a7cb2bc67cec97173c5c26440bf05dd22ad1adbea44cad12397b74f51",
+      "unchanged": true
+    },
+    {
+      "file": "project.godot",
+      "before_sha256": "1d851b264c524077b02b86783a1a1eb8c603cf0b6e6b54e9060ebabe314a763c",
+      "after_sha256": "1d851b264c524077b02b86783a1a1eb8c603cf0b6e6b54e9060ebabe314a763c",
+      "unchanged": true
+    },
+    {
+      "file": "scenes/.gitkeep",
+      "before_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "after_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "unchanged": true
+    },
+    {
+      "file": "scenes/cockpit_ergonomics/cockpit_ergonomics.tscn",
+      "before_sha256": "56d70c20737e3d410f3d64d6ca2514f35cfe5af5a0f9991f421844c4a3742d75",
+      "after_sha256": "56d70c20737e3d410f3d64d6ca2514f35cfe5af5a0f9991f421844c4a3742d75",
+      "unchanged": true
+    },
+    {
+      "file": "scenes/docking/docking_test.tscn",
+      "before_sha256": "28e965657c9a3f179d62f67737ab25b22565021e66f6e5ab7c137bd2beb99646",
+      "after_sha256": "28e965657c9a3f179d62f67737ab25b22565021e66f6e5ab7c137bd2beb99646",
+      "unchanged": true
+    },
+    {
+      "file": "scenes/helm/helm_test.tscn",
+      "before_sha256": "23a69a1a180ea29ba899bb5b1cb42c7739e2da082016de1164bf5056de323013",
+      "after_sha256": "23a69a1a180ea29ba899bb5b1cb42c7739e2da082016de1164bf5056de323013",
+      "unchanged": true
+    },
+    {
+      "file": "scenes/integrated_station/first_station_integrated.tscn",
+      "before_sha256": "fe14820de737366c65427b8568133f0395bddc05537c646ef69641aa658f3bf5",
+      "after_sha256": "fe14820de737366c65427b8568133f0395bddc05537c646ef69641aa658f3bf5",
+      "unchanged": true
+    },
+    {
+      "file": "scenes/integration_v1/integration.tscn",
+      "before_sha256": "2550cc0705b279697a416f40881403f95a2598a7ce3189dfcd4f63b5e0f9aa51",
+      "after_sha256": "2550cc0705b279697a416f40881403f95a2598a7ce3189dfcd4f63b5e0f9aa51",
+      "unchanged": true
+    },
+    {
+      "file": "scenes/mission/first_station.tscn",
+      "before_sha256": "d72d74066c9ee7ecffb27ab8a4f522ec650a88ec641be29277579baad2276aee",
+      "after_sha256": "d72d74066c9ee7ecffb27ab8a4f522ec650a88ec641be29277579baad2276aee",
+      "unchanged": true
+    },
+    {
+      "file": "scenes/mission_terminal/p04_terminal.tscn",
+      "before_sha256": "226eb82a4e12e53bafbc04f1c506598dabe94520d16abc9eaaecd35682840a2a",
+      "after_sha256": "226eb82a4e12e53bafbc04f1c506598dabe94520d16abc9eaaecd35682840a2a",
+      "unchanged": true
+    },
+    {
+      "file": "scenes/nerpa_interior/blockout.tscn",
+      "before_sha256": "a6fd42e6d66d5205ba249112e34714df731c58e946177261d424f193525ebb2b",
+      "after_sha256": "a6fd42e6d66d5205ba249112e34714df731c58e946177261d424f193525ebb2b",
+      "unchanged": true
+    },
+    {
+      "file": "scenes/nerpa_interior/bridge.tscn",
+      "before_sha256": "97029d683d3b5479007a0023c3ca55fc76a8870410e81b201103be11fb26c1de",
+      "after_sha256": "97029d683d3b5479007a0023c3ca55fc76a8870410e81b201103be11fb26c1de",
+      "unchanged": true
+    },
+    {
+      "file": "scenes/physical_repair/physical_repair.tscn",
+      "before_sha256": "b1d8ddf7a744273e49c121a2049c7316d86071c41ddeef09c578fbc38adf578a",
+      "after_sha256": "b1d8ddf7a744273e49c121a2049c7316d86071c41ddeef09c578fbc38adf578a",
+      "unchanged": true
+    },
+    {
+      "file": "scenes/space/presets/01_terra.tres",
+      "before_sha256": "be0f82375f782a45918141d4dc241e009fed1ea1c070c871b86beda3b75b946b",
+      "after_sha256": "be0f82375f782a45918141d4dc241e009fed1ea1c070c871b86beda3b75b946b",
+      "unchanged": true
+    },
+    {
+      "file": "scenes/space/presets/02_cinder.tres",
+      "before_sha256": "59bdbe091e4565676514bf38691166972a3d1d94c3af5ee4b553ea32d81ab2e2",
+      "after_sha256": "59bdbe091e4565676514bf38691166972a3d1d94c3af5ee4b553ea32d81ab2e2",
+      "unchanged": true
+    },
+    {
+      "file": "scenes/space/presets/03_azure.tres",
+      "before_sha256": "9480b09a782818f489654d454c403dca7522a1f8bc46dcd4d3c3a3b69d5f63d7",
+      "after_sha256": "9480b09a782818f489654d454c403dca7522a1f8bc46dcd4d3c3a3b69d5f63d7",
+      "unchanged": true
+    },
+    {
+      "file": "scenes/space/screenshots/.gdignore",
+      "before_sha256": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+      "after_sha256": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+      "unchanged": true
+    },
+    {
+      "file": "scenes/space/screenshots/01_terra.png",
+      "before_sha256": "b5f8b2dfa5ad9215e229c33503d3c05c1109167c2de4eafee53926b92b231164",
+      "after_sha256": "b5f8b2dfa5ad9215e229c33503d3c05c1109167c2de4eafee53926b92b231164",
+      "unchanged": true
+    },
+    {
+      "file": "scenes/space/screenshots/01_terra_day.png",
+      "before_sha256": "3e7f39e1b8d0caa2a8c02e8ffcb4011399d1d205624455dcdc3e5e2a0cf54e7e",
+      "after_sha256": "3e7f39e1b8d0caa2a8c02e8ffcb4011399d1d205624455dcdc3e5e2a0cf54e7e",
+      "unchanged": true
+    },
+    {
+      "file": "scenes/space/screenshots/02_cinder.png",
+      "before_sha256": "247808a6d312b28efd9ed9e5bde64ee75575678007306b7b616d2cd6542002a6",
+      "after_sha256": "247808a6d312b28efd9ed9e5bde64ee75575678007306b7b616d2cd6542002a6",
+      "unchanged": true
+    },
+    {
+      "file": "scenes/space/screenshots/02_cinder_day.png",
+      "before_sha256": "aa10bf6698c2362adaa86cd4bff786acbac49280ae2d3bcb610d9024f8c5d69c",
+      "after_sha256": "aa10bf6698c2362adaa86cd4bff786acbac49280ae2d3bcb610d9024f8c5d69c",
+      "unchanged": true
+    },
+    {
+      "file": "scenes/space/screenshots/03_azure.png",
+      "before_sha256": "5db0654d3ae9d814680211ae4fa4122f4cb1492951932105333deff9342abcd2",
+      "after_sha256": "5db0654d3ae9d814680211ae4fa4122f4cb1492951932105333deff9342abcd2",
+      "unchanged": true
+    },
+    {
+      "file": "scenes/space/screenshots/03_azure_day.png",
+      "before_sha256": "a1010cde4f67d1b7fcc29e8ef2f541540d8dc76487734b04b51394d6b0920f78",
+      "after_sha256": "a1010cde4f67d1b7fcc29e8ef2f541540d8dc76487734b04b51394d6b0920f78",
+      "unchanged": true
+    },
+    {
+      "file": "scenes/space/space_environment_test.tscn",
+      "before_sha256": "a6635a0ca15c9f9c9c01032a7ada63347c57e7276ffa7331e35534f7a596aee0",
+      "after_sha256": "a6635a0ca15c9f9c9c01032a7ada63347c57e7276ffa7331e35534f7a596aee0",
+      "unchanged": true
+    },
+    {
+      "file": "scenes/tutorial/first_flight.tscn",
+      "before_sha256": "5c3fff479af457cd2a2cce8a323a45af64fcb2441e037e5ea29db84bd43eb231",
+      "after_sha256": "5c3fff479af457cd2a2cce8a323a45af64fcb2441e037e5ea29db84bd43eb231",
+      "unchanged": true
+    },
+    {
+      "file": "scripts/.gitkeep",
+      "before_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "after_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "unchanged": true
+    },
+    {
+      "file": "scripts/cockpit_ergonomics/cockpit_aim.gd",
+      "before_sha256": "ffc65c05f57b777ccd12fe7c404b01f3321315d67f0599352160c0f594a5812e",
+      "after_sha256": "ffc65c05f57b777ccd12fe7c404b01f3321315d67f0599352160c0f594a5812e",
+      "unchanged": true
+    },
+    {
+      "file": "scripts/cockpit_ergonomics/ergonomics_hud.gd",
+      "before_sha256": "1b119f63f98d326287a04edcb2fa9bd8af54ae41ceadfba3e9e21980459576ca",
+      "after_sha256": "1b119f63f98d326287a04edcb2fa9bd8af54ae41ceadfba3e9e21980459576ca",
+      "unchanged": true
+    },
+    {
+      "file": "scripts/cockpit_ergonomics/ergonomics_test.gd",
+      "before_sha256": "479478885f424ee82882586a529e5535d2be6ed1570f2d7d7e3932c07c544758",
+      "after_sha256": "479478885f424ee82882586a529e5535d2be6ed1570f2d7d7e3932c07c544758",
+      "unchanged": true
+    },
+    {
+      "file": "scripts/cockpit_ergonomics/panels/dock_mfd.gd",
+      "before_sha256": "5fb946a702506f240e3bac69e304d6cb158667876610732270cec4baadc9f3d6",
+      "after_sha256": "5fb946a702506f240e3bac69e304d6cb158667876610732270cec4baadc9f3d6",
+      "unchanged": true
+    },
+    {
+      "file": "scripts/cockpit_ergonomics/panels/dockcam_face.gd",
+      "before_sha256": "f65c91b6bd087d9d3d7b55841babf002224d435a64836595af5c9acef8fa33f2",
+      "after_sha256": "f65c91b6bd087d9d3d7b55841babf002224d435a64836595af5c9acef8fa33f2",
+      "unchanged": true
+    },
+    {
+      "file": "scripts/cockpit_ergonomics/panels/instrument_face.gd",
+      "before_sha256": "a8a95801c34b6f569b3ee16a95441463bb28c866bfd9b3ea9dc144cc8a1026fb",
+      "after_sha256": "a8a95801c34b6f569b3ee16a95441463bb28c866bfd9b3ea9dc144cc8a1026fb",
+      "unchanged": true
+    },
+    {
+      "file": "scripts/cockpit_ergonomics/panels/physical_type.gd",
+      "before_sha256": "c39e1efa518012a17c88eab14a5f305e7d62938f4e529b503f48bb02f0bfb127",
+      "after_sha256": "c39e1efa518012a17c88eab14a5f305e7d62938f4e529b503f48bb02f0bfb127",
+      "unchanged": true
+    },
+    {
+      "file": "scripts/cockpit_ergonomics/pilot_focus.gd",
+      "before_sha256": "6d4b657fc7e9e93341aaf351627d39fecd0ec45bc31c01eb22f381cb017c0b82",
+      "after_sha256": "6d4b657fc7e9e93341aaf351627d39fecd0ec45bc31c01eb22f381cb017c0b82",
+      "unchanged": true
+    },
+    {
+      "file": "scripts/docking/cockpit/dock_cockpit.gd",
+      "before_sha256": "15c27b214ffde22a1f0c5f62af90e7d8d2ed77411b422c49b179fb426cf2a98c",
+      "after_sha256": "15c27b214ffde22a1f0c5f62af90e7d8d2ed77411b422c49b179fb426cf2a98c",
+      "unchanged": true
+    },
+    {
+      "file": "scripts/docking/cockpit/dock_mfd.gd",
+      "before_sha256": "74fb0f51fa2c0d7ca5d40d3c3ad7ceb451b28c60c85f643ce4fdabb419e2afb2",
+      "after_sha256": "74fb0f51fa2c0d7ca5d40d3c3ad7ceb451b28c60c85f643ce4fdabb419e2afb2",
+      "unchanged": true
+    },
+    {
+      "file": "scripts/docking/cockpit/dock_neutral_hud.gd",
+      "before_sha256": "b3845beb098e9ea950d0c1d0bc62fd88900fe7a6e02cb91d5846fe796ac15e42",
+      "after_sha256": "b3845beb098e9ea950d0c1d0bc62fd88900fe7a6e02cb91d5846fe796ac15e42",
+      "unchanged": true
+    },
+    {
+      "file": "scripts/docking/cockpit/dock_tones.gd",
+      "before_sha256": "2d95d1adc227f816d82845f922a75cad5aab0f4800596a7a2c76250598ed779a",
+      "after_sha256": "2d95d1adc227f816d82845f922a75cad5aab0f4800596a7a2c76250598ed779a",
+      "unchanged": true
+    },
+    {
+      "file": "scripts/docking/cockpit/dockcam_face.gd",
+      "before_sha256": "f0f19bee8694d2314cd8ae8414ebf3cfaf2aa09d38695151e302a0b188444c07",
+      "after_sha256": "f0f19bee8694d2314cd8ae8414ebf3cfaf2aa09d38695151e302a0b188444c07",
+      "unchanged": true
+    },
+    {
+      "file": "scripts/docking/cockpit/dockcam_system.gd",
+      "before_sha256": "ce69938c4a5a2725d2dd06ac957dfee7bfbf02fd3ccb025ecbdbc2a9fd7dfbac",
+      "after_sha256": "ce69938c4a5a2725d2dd06ac957dfee7bfbf02fd3ccb025ecbdbc2a9fd7dfbac",
+      "unchanged": true
+    },
+    {
+      "file": "scripts/docking/docking_systems.gd",
+      "before_sha256": "24bdc36ac998f2f66d0babf978016a647740a483afc5a091ae5a45905449bc4f",
+      "after_sha256": "24bdc36ac998f2f66d0babf978016a647740a483afc5a091ae5a45905449bc4f",
+      "unchanged": true
+    },
+    {
+      "file": "scripts/docking/docking_test.gd",
+      "before_sha256": "ae8d35bba7085adee03fcd7478de95aae11595042943547e98a3a781153d21d5",
+      "after_sha256": "ae8d35bba7085adee03fcd7478de95aae11595042943547e98a3a781153d21d5",
+      "unchanged": true
+    },
+    {
+      "file": "scripts/docking/flight/CCD-v11-ru.md",
+      "before_sha256": "9cfd3d9b853e81e75885e1a330ebc4cae0a6e450e0b2b09d2cbec3d756cee5a3",
+      "after_sha256": "9cfd3d9b853e81e75885e1a330ebc4cae0a6e450e0b2b09d2cbec3d756cee5a3",
+      "unchanged": true
+    },
+    {
+      "file": "scripts/docking/flight/CCD-v12-ru.md",
+      "before_sha256": "c40427e5be26c0d038eb7fe741d95692b41f54ad101f4c40fb97b9b5d70a747a",
+      "after_sha256": "c40427e5be26c0d038eb7fe741d95692b41f54ad101f4c40fb97b9b5d70a747a",
+      "unchanged": true
+    },
+    {
+      "file": "scripts/docking/flight/auto_docking.gd",
+      "before_sha256": "09a05f0dbf58291097774e2a396e3289978825a2df5c42fcbfadeb31f5a76160",
+      "after_sha256": "09a05f0dbf58291097774e2a396e3289978825a2df5c42fcbfadeb31f5a76160",
+      "unchanged": true
+    },
+    {
+      "file": "scripts/docking/flight/bake_nerpa_collision.cjs",
+      "before_sha256": "0c444385cf3b382370fcd08a5ed6cf7940315e58d7aca6adeb5f51f58e42bf09",
+      "after_sha256": "0c444385cf3b382370fcd08a5ed6cf7940315e58d7aca6adeb5f51f58e42bf09",
+      "unchanged": true
+    },
+    {
+      "file": "scripts/docking/flight/docking_controller.gd",
+      "before_sha256": "6eaca48bfe26912a0cf8dd0e516a7f94a43a5b6aca0b2c2b13b38add3238aa60",
+      "after_sha256": "6eaca48bfe26912a0cf8dd0e516a7f94a43a5b6aca0b2c2b13b38add3238aa60",
+      "unchanged": true
+    },
+    {
+      "file": "scripts/docking/flight/docking_hazard.gd",
+      "before_sha256": "b0d473dae32583df78478787afd529135696feaee034d31ff24afc83962cfa26",
+      "after_sha256": "b0d473dae32583df78478787afd529135696feaee034d31ff24afc83962cfa26",
+      "unchanged": true
+    },
+    {
+      "file": "scripts/docking/flight/docking_metrics.gd",
+      "before_sha256": "53d0dca4ce4e0b414baee04475201cd9cfb781eb0fedb032fac6ed9c2a53c658",
+      "after_sha256": "53d0dca4ce4e0b414baee04475201cd9cfb781eb0fedb032fac6ed9c2a53c658",
+      "unchanged": true
+    },
+    {
+      "file": "scripts/docking/flight/docking_port.gd",
+      "before_sha256": "9b02c10cb602bda5f30a59a66aac9c2333a1429d48bbf8e6640629068c91fdc6",
+      "after_sha256": "9b02c10cb602bda5f30a59a66aac9c2333a1429d48bbf8e6640629068c91fdc6",
+      "unchanged": true
+    },
+    {
+      "file": "scripts/docking/flight/nerpa_collision.json",
+      "before_sha256": "3756c59bb9f6d43f62d3af06e83df45e7816186f939d89e36223b92d94b3f5d9",
+      "after_sha256": "3756c59bb9f6d43f62d3af06e83df45e7816186f939d89e36223b92d94b3f5d9",
+      "unchanged": true
+    },
+    {
+      "file": "scripts/docking/flight/station_native_collision.json",
+      "before_sha256": "3522416d84224f27b8e05cd45c18b81c9d712dffcaa1f05304e0e3207291f149",
+      "after_sha256": "3522416d84224f27b8e05cd45c18b81c9d712dffcaa1f05304e0e3207291f149",
+      "unchanged": true
+    },
+    {
+      "file": "scripts/docking/flight/verify_cockpit_projection_v12.gd",
+      "before_sha256": "5006025999d63132d44f30e9ad13f2f7f50f18ee909f82525e019d870acd025f",
+      "after_sha256": "5006025999d63132d44f30e9ad13f2f7f50f18ee909f82525e019d870acd025f",
+      "unchanged": true
+    },
+    {
+      "file": "scripts/docking/flight/verify_frozen_entry.gd",
+      "before_sha256": "6babfb643b9119d27f4e86eaaad2547edd3283773d78cdc8f094e568df87f30e",
+      "after_sha256": "6babfb643b9119d27f4e86eaaad2547edd3283773d78cdc8f094e568df87f30e",
+      "unchanged": true
+    },
+    {
+      "file": "scripts/docking/flight/verify_hazard.gd",
+      "before_sha256": "77ce1bf809829e12dc6038678aef36bde72c099387ace33ac6642684d723726b",
+      "after_sha256": "77ce1bf809829e12dc6038678aef36bde72c099387ace33ac6642684d723726b",
+      "unchanged": true
+    },
+    {
+      "file": "scripts/docking/flight/verify_hazard_scenarios.gd",
+      "before_sha256": "47f570fe728e14afa65b2ef6c988edbc271e5d42ae17fd51ad7128cdddc80d56",
+      "after_sha256": "47f570fe728e14afa65b2ef6c988edbc271e5d42ae17fd51ad7128cdddc80d56",
+      "unchanged": true
+    },
+    {
+      "file": "scripts/docking/flight/verify_native_endpoints_v12.gd",
+      "before_sha256": "832d3d59ca0686a98d37d1a72b1806acff9711da7b3b877cf357d2da41961db8",
+      "after_sha256": "832d3d59ca0686a98d37d1a72b1806acff9711da7b3b877cf357d2da41961db8",
+      "unchanged": true
+    },
+    {
+      "file": "scripts/docking/station_feedback.gd",
+      "before_sha256": "bebf34333290f77971b290e4d04a94aded0d9c17441546c8cd13e203c20a7ca2",
+      "after_sha256": "bebf34333290f77971b290e4d04a94aded0d9c17441546c8cd13e203c20a7ca2",
+      "unchanged": true
+    },
+    {
+      "file": "scripts/docking/transfer/airlock_transfer.gd",
+      "before_sha256": "7a93df761bc6528487ef2898a53b0182ac4e461272eb424598be51299018bdf8",
+      "after_sha256": "7a93df761bc6528487ef2898a53b0182ac4e461272eb424598be51299018bdf8",
+      "unchanged": true
+    },
+    {
+      "file": "scripts/docking/transfer/module_walk_volume.gd",
+      "before_sha256": "0ae1cb70878f0af1bebd7577d1a33800673c42bccb797e77396df9616d2b5a8e",
+      "after_sha256": "0ae1cb70878f0af1bebd7577d1a33800673c42bccb797e77396df9616d2b5a8e",
+      "unchanged": true
+    },
+    {
+      "file": "scripts/docking/transfer/transfer_test.gd",
+      "before_sha256": "00ff845449f8f284612655146cb03366ed2b6535db2f6727399f5c948519354f",
+      "after_sha256": "00ff845449f8f284612655146cb03366ed2b6535db2f6727399f5c948519354f",
+      "unchanged": true
+    },
+    {
+      "file": "scripts/docking/transfer/verify_hatch_clearance.py",
+      "before_sha256": "9469707b489704b70c657a83fb0898afc58c4ead04c0cbb5dbbd0ee69e73e5b9",
+      "after_sha256": "9469707b489704b70c657a83fb0898afc58c4ead04c0cbb5dbbd0ee69e73e5b9",
+      "unchanged": true
+    },
+    {
+      "file": "scripts/docking/v11_clearance_data.gd",
+      "before_sha256": "2b8000db0ed8454360d3053954f6071d18b0e7048dda5a2915ae2f93fdc729eb",
+      "after_sha256": "2b8000db0ed8454360d3053954f6071d18b0e7048dda5a2915ae2f93fdc729eb",
+      "unchanged": true
+    },
+    {
+      "file": "scripts/docking/v12_clearance_data.gd",
+      "before_sha256": "95e4d21224bfaf98c266372600ad4fd32aa7a6f7918d523bd93e8aa95a664d12",
+      "after_sha256": "95e4d21224bfaf98c266372600ad4fd32aa7a6f7918d523bd93e8aa95a664d12",
+      "unchanged": true
+    },
+    {
+      "file": "scripts/helm/.gitattributes",
+      "before_sha256": "dd1d48a252d6466b0b6cc4a9abdf467923e6d140e2d4862b5ec6b90bfa2f412e",
+      "after_sha256": "dd1d48a252d6466b0b6cc4a9abdf467923e6d140e2d4862b5ec6b90bfa2f412e",
+      "unchanged": true
+    },
+    {
+      "file": "scripts/helm/Play_Helm.cmd",
+      "before_sha256": "aee7e222f07851c610d741ec3934acb5aefc3df3acc3d19264048252bb67a3c8",
+      "after_sha256": "aee7e222f07851c610d741ec3934acb5aefc3df3acc3d19264048252bb67a3c8",
+      "unchanged": true
+    },
+    {
+      "file": "scripts/helm/controls.gd",
+      "before_sha256": "fe8339b8650928557690c22406b5c051f02f86b08f82b59da32f7aa5e6fdb16d",
+      "after_sha256": "fe8339b8650928557690c22406b5c051f02f86b08f82b59da32f7aa5e6fdb16d",
+      "unchanged": true
+    },
+    {
+      "file": "scripts/helm/corridor_dressing.gd",
+      "before_sha256": "75363a10e4d06213c06e2488fd108df7c8cbc5e513774311b382ecfa3cf64f06",
+      "after_sha256": "75363a10e4d06213c06e2488fd108df7c8cbc5e513774311b382ecfa3cf64f06",
+      "unchanged": true
+    },
+    {
+      "file": "scripts/helm/deck_walk.gd",
+      "before_sha256": "cce1019466c0388266676a0bb7970a373fbf6eafc1352d5b94adea3f6e2cc951",
+      "after_sha256": "cce1019466c0388266676a0bb7970a373fbf6eafc1352d5b94adea3f6e2cc951",
+      "unchanged": true
+    },
+    {
+      "file": "scripts/helm/exhaust.gd",
+      "before_sha256": "54d1f90ff42f717fd7da31fe017609e3177de82df151fb91adf3e2667256b09e",
+      "after_sha256": "54d1f90ff42f717fd7da31fe017609e3177de82df151fb91adf3e2667256b09e",
+      "unchanged": true
+    },
+    {
+      "file": "scripts/helm/flight.gd",
+      "before_sha256": "b5e1069e297e21c39f911f14566a6fdb1c38f3491a55f9494e66f3d3046132a8",
+      "after_sha256": "b5e1069e297e21c39f911f14566a6fdb1c38f3491a55f9494e66f3d3046132a8",
+      "unchanged": true
+    },
+    {
+      "file": "scripts/helm/hud.gd",
+      "before_sha256": "32b51168fb2fa46b72d36bc0aac956659bad2f1642d5b9614e1c201d69830e77",
+      "after_sha256": "32b51168fb2fa46b72d36bc0aac956659bad2f1642d5b9614e1c201d69830e77",
+      "unchanged": true
+    },
+    {
+      "file": "scripts/helm/instruments.gd",
+      "before_sha256": "9bf00ed29d14590ac0eeb1845a2377c6926e694581e3ce6d977fb2ef1aa15b0e",
+      "after_sha256": "9bf00ed29d14590ac0eeb1845a2377c6926e694581e3ce6d977fb2ef1aa15b0e",
+      "unchanged": true
+    },
+    {
+      "file": "scripts/helm/rear.gd",
+      "before_sha256": "c417c75ac436c6deb2f23c1e0cb49fe187ca780905b4e49d2941d4df8202cfc0",
+      "after_sha256": "c417c75ac436c6deb2f23c1e0cb49fe187ca780905b4e49d2941d4df8202cfc0",
+      "unchanged": true
+    },
+    {
+      "file": "scripts/helm/rig.gd",
+      "before_sha256": "e13ae785ad379641c6cb444ce097254e0f41728355d7f01dc0dd250e6e6057ca",
+      "after_sha256": "e13ae785ad379641c6cb444ce097254e0f41728355d7f01dc0dd250e6e6057ca",
+      "unchanged": true
+    },
+    {
+      "file": "scripts/helm/sound.gd",
+      "before_sha256": "a2a71e1142cce784ec3e9d93b0d851820c0ffb731702015d7df5e6e30e168615",
+      "after_sha256": "a2a71e1142cce784ec3e9d93b0d851820c0ffb731702015d7df5e6e30e168615",
+      "unchanged": true
+    },
+    {
+      "file": "scripts/helm/systems.gd",
+      "before_sha256": "7032b680ee5d42ede2886cb9eb01318e89eeaddaa98976a74f443aa3c6c63452",
+      "after_sha256": "7032b680ee5d42ede2886cb9eb01318e89eeaddaa98976a74f443aa3c6c63452",
+      "unchanged": true
+    },
+    {
+      "file": "scripts/helm/world.gd",
+      "before_sha256": "e0f4bd7dda6326cc4a99ac9358e11313b899b79ae15afec1175d9eb0301c8db2",
+      "after_sha256": "e0f4bd7dda6326cc4a99ac9358e11313b899b79ae15afec1175d9eb0301c8db2",
+      "unchanged": true
+    },
+    {
+      "file": "scripts/integrated_station/annular_seal.gd",
+      "before_sha256": "86bdfa6c71661d8ea349986fa55c75ae5adc197ff8a209372d993353756eab64",
+      "after_sha256": "86bdfa6c71661d8ea349986fa55c75ae5adc197ff8a209372d993353756eab64",
+      "unchanged": true
+    },
+    {
+      "file": "scripts/integrated_station/integrated_mission.gd",
+      "before_sha256": "83e04134597248e90eadc57f54b621c01ba1634b1f3b2181e433ec7d6d37b964",
+      "after_sha256": "83e04134597248e90eadc57f54b621c01ba1634b1f3b2181e433ec7d6d37b964",
+      "unchanged": true
+    },
+    {
+      "file": "scripts/integrated_station/integrated_transfer.gd",
+      "before_sha256": "49c1b54da99fa8e73e26e31bd8b52f607f57eff316877b69586a2147b40ee0e2",
+      "after_sha256": "49c1b54da99fa8e73e26e31bd8b52f607f57eff316877b69586a2147b40ee0e2",
+      "unchanged": true
+    },
+    {
+      "file": "scripts/integrated_station/port_lining.gd",
+      "before_sha256": "324d3deafd0f29bdd411caf22a4288f1da41fc6770f5ac993ee37c5fbbde222b",
+      "after_sha256": "324d3deafd0f29bdd411caf22a4288f1da41fc6770f5ac993ee37c5fbbde222b",
+      "unchanged": true
+    },
+    {
+      "file": "scripts/integrated_station/qa_independent_route.gd",
+      "before_sha256": "2b1165564f5b9cc7aab0a678c7fa82663f6c01384111c7850493f0db192d3a89",
+      "after_sha256": "2b1165564f5b9cc7aab0a678c7fa82663f6c01384111c7850493f0db192d3a89",
+      "unchanged": true
+    },
+    {
+      "file": "scripts/integrated_station/real_station_adapter.gd",
+      "before_sha256": "fc8400dc52e3de92d83ae9b1011e96ec3bc044e9f7aee73548af63a3e2a5915f",
+      "after_sha256": "fc8400dc52e3de92d83ae9b1011e96ec3bc044e9f7aee73548af63a3e2a5915f",
+      "unchanged": true
+    },
+    {
+      "file": "scripts/integrated_station/real_station_dockcam.gd",
+      "before_sha256": "709d3d3efd9e261a6a54751935fd1158cdb3cf95e471bb6b33220b93407a2a92",
+      "after_sha256": "709d3d3efd9e261a6a54751935fd1158cdb3cf95e471bb6b33220b93407a2a92",
+      "unchanged": true
+    },
+    {
+      "file": "scripts/integrated_station/round_port_fixture.gd",
+      "before_sha256": "a72afb3149f235eb16c2b6a6d10e647ad558e65437f5275b490a2c9d87b1cbe9",
+      "after_sha256": "a72afb3149f235eb16c2b6a6d10e647ad558e65437f5275b490a2c9d87b1cbe9",
+      "unchanged": true
+    },
+    {
+      "file": "scripts/integrated_station/ship_pressure_cassette.gd",
+      "before_sha256": "4d640debd176fd7f56db294e2ebe9cfa833812cf939eb1c5c7595d1f8983cf20",
+      "after_sha256": "4d640debd176fd7f56db294e2ebe9cfa833812cf939eb1c5c7595d1f8983cf20",
+      "unchanged": true
+    },
+    {
+      "file": "scripts/integrated_station/station_clearance.gd",
+      "before_sha256": "242766328ad28aad22219fefdf9a104cd1324df5db0cadc7bd641a39a7539a63",
+      "after_sha256": "242766328ad28aad22219fefdf9a104cd1324df5db0cadc7bd641a39a7539a63",
+      "unchanged": true
+    },
+    {
+      "file": "scripts/integrated_station/station_hull_field.json",
+      "before_sha256": "430471fda20a1b2c6159b127ae45b58afa89b2ad6a60c641359cb283000162e5",
+      "after_sha256": "430471fda20a1b2c6159b127ae45b58afa89b2ad6a60c641359cb283000162e5",
+      "unchanged": true
+    },
+    {
+      "file": "scripts/integrated_station/station_mission_walk.gd",
+      "before_sha256": "fd8a5a259f0d290c8ec946ea0f87d29fd514c654a710eafe71a6e2a3bb970c23",
+      "after_sha256": "fd8a5a259f0d290c8ec946ea0f87d29fd514c654a710eafe71a6e2a3bb970c23",
+      "unchanged": true
+    },
+    {
+      "file": "scripts/integrated_station/station_walk_volume.gd",
+      "before_sha256": "02a2349e2e786d81afc15729db4edb227371909151206874d31ff8fadca812ba",
+      "after_sha256": "02a2349e2e786d81afc15729db4edb227371909151206874d31ff8fadca812ba",
+      "unchanged": true
+    },
+    {
+      "file": "scripts/mission/first_station.gd",
+      "before_sha256": "0a09afb3aa7ac48e81a3b80d9409c10c4243565b61b381d711bc6e5b9eba6a3d",
+      "after_sha256": "0a09afb3aa7ac48e81a3b80d9409c10c4243565b61b381d711bc6e5b9eba6a3d",
+      "unchanged": true
+    },
+    {
+      "file": "scripts/mission/mission_card.gd",
+      "before_sha256": "ed62d1ba418789758d01c86070e2db93939d86082242ed142af4fe02bb252aa9",
+      "after_sha256": "ed62d1ba418789758d01c86070e2db93939d86082242ed142af4fe02bb252aa9",
+      "unchanged": true
+    },
+    {
+      "file": "scripts/mission/runtime_checks.gd",
+      "before_sha256": "b3322f09c054ffbe1c5fbd6082dd871042d388d1c84add825737e943cf6085da",
+      "after_sha256": "b3322f09c054ffbe1c5fbd6082dd871042d388d1c84add825737e943cf6085da",
+      "unchanged": true
+    },
+    {
+      "file": "scripts/mission_repair/cooling_service.gd",
+      "before_sha256": "db94bc1d5760af46be62b3eab59c179d2b14a6b9cde72923b80ff27c617c6519",
+      "after_sha256": "db94bc1d5760af46be62b3eab59c179d2b14a6b9cde72923b80ff27c617c6519",
+      "unchanged": true
+    },
+    {
+      "file": "scripts/mission_repair/ship_repair.gd",
+      "before_sha256": "04a7dd50a4b0b447d085ceb1b4c7ab54a9ce5d368ffc60a7cdcc25ea3805ece3",
+      "after_sha256": "04a7dd50a4b0b447d085ceb1b4c7ab54a9ce5d368ffc60a7cdcc25ea3805ece3",
+      "unchanged": true
+    },
+    {
+      "file": "scripts/mission_repair/verify_service.gd",
+      "before_sha256": "fdd4768fe1b67bab98b89d78580e29080117e68eaf457f93b856b8ccf5914424",
+      "after_sha256": "fdd4768fe1b67bab98b89d78580e29080117e68eaf457f93b856b8ccf5914424",
+      "unchanged": true
+    },
+    {
+      "file": "scripts/mission_terminal/p04_terminal.gd",
+      "before_sha256": "ba642d927a42a791c2ca5988b8f734dac7c77a51cfea658adddc41361075c123",
+      "after_sha256": "ba642d927a42a791c2ca5988b8f734dac7c77a51cfea658adddc41361075c123",
+      "unchanged": true
+    },
+    {
+      "file": "scripts/mission_terminal/verify_terminal.gd",
+      "before_sha256": "8cf1c4d50ec5984e64c30e964cf145106c9f6fe0f5b985bba05e63bb1ba68246",
+      "after_sha256": "8cf1c4d50ec5984e64c30e964cf145106c9f6fe0f5b985bba05e63bb1ba68246",
+      "unchanged": true
+    },
+    {
+      "file": "scripts/nerpa_interior/blockout.gd",
+      "before_sha256": "b46b78caf12c08aecc8f794574d1235501e244d14e9dea7eb533bfad21a1e5e9",
+      "after_sha256": "b46b78caf12c08aecc8f794574d1235501e244d14e9dea7eb533bfad21a1e5e9",
+      "unchanged": true
+    },
+    {
+      "file": "scripts/nerpa_interior/bridge.gd",
+      "before_sha256": "6d15cc318fe05a76ad2aaaf892f06c1618f0dfe89b0c849e3e418b627a4a7d7a",
+      "after_sha256": "6d15cc318fe05a76ad2aaaf892f06c1618f0dfe89b0c849e3e418b627a4a7d7a",
+      "unchanged": true
+    },
+    {
+      "file": "scripts/nerpa_interior/bridge_glass.gd",
+      "before_sha256": "1295693671db0c217911c263304d0e90475ad89f6e2500baf26fb4250399780f",
+      "after_sha256": "1295693671db0c217911c263304d0e90475ad89f6e2500baf26fb4250399780f",
+      "unchanged": true
+    },
+    {
+      "file": "scripts/nerpa_interior/docking_glass.gd",
+      "before_sha256": "c56d49b76fd266e51e6efcebacf82077e138ea7c1a0af0c60bd810e7c8dacfef",
+      "after_sha256": "c56d49b76fd266e51e6efcebacf82077e138ea7c1a0af0c60bd810e7c8dacfef",
+      "unchanged": true
+    },
+    {
+      "file": "scripts/nerpa_interior/passage.gd",
+      "before_sha256": "8bbc660913f6ac71396efa17c905f2f8b163138d101a0525b0b7c9f9ff849f86",
+      "after_sha256": "8bbc660913f6ac71396efa17c905f2f8b163138d101a0525b0b7c9f9ff849f86",
+      "unchanged": true
+    },
+    {
+      "file": "scripts/physical_repair/floor_parking.gd",
+      "before_sha256": "50082744b1ae331bc8f022939ab49fb3a2e8abbd2719fa767e7ae4d3b1b19bfd",
+      "after_sha256": "50082744b1ae331bc8f022939ab49fb3a2e8abbd2719fa767e7ae4d3b1b19bfd",
+      "unchanged": true
+    },
+    {
+      "file": "scripts/physical_repair/physical_loop.gd",
+      "before_sha256": "84056fb03a01cc07d1d5e118307dddce9e125487947c972b0d0cb0a7902f9a07",
+      "after_sha256": "84056fb03a01cc07d1d5e118307dddce9e125487947c972b0d0cb0a7902f9a07",
+      "unchanged": true
+    },
+    {
+      "file": "scripts/physical_repair/physical_mission.gd",
+      "before_sha256": "821309bee205b3a9a25af7f87b99c5e6600f36fa495fdd05fe2b3d2e65d46704",
+      "after_sha256": "821309bee205b3a9a25af7f87b99c5e6600f36fa495fdd05fe2b3d2e65d46704",
+      "unchanged": true
+    },
+    {
+      "file": "scripts/physical_repair/repair_fabrication.gd",
+      "before_sha256": "4d4ebfa3e2a45d65e9945ef9c0a24c85cdc088d323c6a1e2343b08556d7bd043",
+      "after_sha256": "4d4ebfa3e2a45d65e9945ef9c0a24c85cdc088d323c6a1e2343b08556d7bd043",
+      "unchanged": true
+    },
+    {
+      "file": "scripts/physical_repair/repair_props.gd",
+      "before_sha256": "3c0869983e069140294847fcc4e0af1ef5784433dabb08a3514baae7c0775bcb",
+      "after_sha256": "3c0869983e069140294847fcc4e0af1ef5784433dabb08a3514baae7c0775bcb",
+      "unchanged": true
+    },
+    {
+      "file": "scripts/space/.gitattributes",
+      "before_sha256": "9b99f6346d717d4f0147811b8619893f95ae925c1513c55fb898ab01402baffc",
+      "after_sha256": "9b99f6346d717d4f0147811b8619893f95ae925c1513c55fb898ab01402baffc",
+      "unchanged": true
+    },
+    {
+      "file": "scripts/space/Play_Space.cmd",
+      "before_sha256": "03e634373f68b5eecf85ab323e286b61c5dd7839e9955bc74b3a7fb4d3febbb8",
+      "after_sha256": "03e634373f68b5eecf85ab323e286b61c5dd7839e9955bc74b3a7fb4d3febbb8",
+      "unchanged": true
+    },
+    {
+      "file": "scripts/space/benchmark.gd",
+      "before_sha256": "d23e371baa28c586cd8333703683cac12e63a3e97ac8346dcf58ad6e92427b1d",
+      "after_sha256": "d23e371baa28c586cd8333703683cac12e63a3e97ac8346dcf58ad6e92427b1d",
+      "unchanged": true
+    },
+    {
+      "file": "scripts/space/flight_hud.gd",
+      "before_sha256": "385b7bc66dbf5bd5e4beefcdfb4189b40517911520c4e7ce64d34e6c9fb28bc8",
+      "after_sha256": "385b7bc66dbf5bd5e4beefcdfb4189b40517911520c4e7ce64d34e6c9fb28bc8",
+      "unchanged": true
+    },
+    {
+      "file": "scripts/space/free_camera.gd",
+      "before_sha256": "fb670644ab791d633cc45da474a5db0ade5d9dca85173311c9b5cecc9f56dc0d",
+      "after_sha256": "fb670644ab791d633cc45da474a5db0ade5d9dca85173311c9b5cecc9f56dc0d",
+      "unchanged": true
+    },
+    {
+      "file": "scripts/space/planet.gd",
+      "before_sha256": "10b6b63cbab26d5dcab4ca4df4d28222d95a51136349d3355a78122f8d4f3c1d",
+      "after_sha256": "10b6b63cbab26d5dcab4ca4df4d28222d95a51136349d3355a78122f8d4f3c1d",
+      "unchanged": true
+    },
+    {
+      "file": "scripts/space/smoke_test.gd",
+      "before_sha256": "3f2db9010e079619d04e74aab0a44036417a2f610bfbbdbdff9a8f6e8cafa59c",
+      "after_sha256": "3f2db9010e079619d04e74aab0a44036417a2f610bfbbdbdff9a8f6e8cafa59c",
+      "unchanged": true
+    },
+    {
+      "file": "scripts/space/space_environment_test.gd",
+      "before_sha256": "d099fcd4e559e3b8fda30d98d5e85f3ce99ad39a0b06d19ba4b6426009c7336a",
+      "after_sha256": "d099fcd4e559e3b8fda30d98d5e85f3ce99ad39a0b06d19ba4b6426009c7336a",
+      "unchanged": true
+    },
+    {
+      "file": "scripts/space/space_light.gd",
+      "before_sha256": "79a90f6fb8ebabe2848c942fcf6165a39e07967595fa291630ea28087f3bd9e7",
+      "after_sha256": "79a90f6fb8ebabe2848c942fcf6165a39e07967595fa291630ea28087f3bd9e7",
+      "unchanged": true
+    },
+    {
+      "file": "scripts/space/space_scale.gd",
+      "before_sha256": "b6ad875b3941cd705ef8d0532f18187fb4cfdd4f915d17668e7d1ffa2dcdf3b4",
+      "after_sha256": "b6ad875b3941cd705ef8d0532f18187fb4cfdd4f915d17668e7d1ffa2dcdf3b4",
+      "unchanged": true
+    },
+    {
+      "file": "scripts/space/system_preset.gd",
+      "before_sha256": "a3bd871736eec8263f371c6e47cec4999b5274ed5cb3ee2b1b081a0c7bfafd63",
+      "after_sha256": "a3bd871736eec8263f371c6e47cec4999b5274ed5cb3ee2b1b081a0c7bfafd63",
+      "unchanged": true
+    },
+    {
+      "file": "scripts/tutorial/flight_lesson.gd",
+      "before_sha256": "8bda6cc230f7b1ac7200f23b3aeb15ff76d0f535581a86c6135ab294f57f8b27",
+      "after_sha256": "8bda6cc230f7b1ac7200f23b3aeb15ff76d0f535581a86c6135ab294f57f8b27",
+      "unchanged": true
+    },
+    {
+      "file": "scripts/tutorial/flight_overlay.gd",
+      "before_sha256": "3301e681d39726cdca13223e92738538677fb59ecf5f0a523992f10ec092a3d4",
+      "after_sha256": "3301e681d39726cdca13223e92738538677fb59ecf5f0a523992f10ec092a3d4",
+      "unchanged": true
+    },
+    {
+      "file": "shaders/helm/plume.gdshader",
+      "before_sha256": "54d78a51e218d956841d21ee40496638706e6f2043ef767f4506de2a4bccf2a2",
+      "after_sha256": "54d78a51e218d956841d21ee40496638706e6f2043ef767f4506de2a4bccf2a2",
+      "unchanged": true
+    },
+    {
+      "file": "shaders/space/atmosphere.gdshader",
+      "before_sha256": "0cc0b3d32a6afb8c45ce41bd29f7b70e156be16e874c78380001a5fd16bb44ab",
+      "after_sha256": "0cc0b3d32a6afb8c45ce41bd29f7b70e156be16e874c78380001a5fd16bb44ab",
+      "unchanged": true
+    },
+    {
+      "file": "shaders/space/clouds.gdshader",
+      "before_sha256": "7a870929e893091750c4d48c141c796dab675cc776f9445196b35116838ee5e8",
+      "after_sha256": "7a870929e893091750c4d48c141c796dab675cc776f9445196b35116838ee5e8",
+      "unchanged": true
+    },
+    {
+      "file": "shaders/space/deep_sky.gdshader",
+      "before_sha256": "392e45b9276ca27e8055a22dfbecbf82c23a95af58dbb77a1fae22813ac876ff",
+      "after_sha256": "392e45b9276ca27e8055a22dfbecbf82c23a95af58dbb77a1fae22813ac876ff",
+      "unchanged": true
+    },
+    {
+      "file": "shaders/space/field.gdshaderinc",
+      "before_sha256": "f82d9688907d2b850b7c853f7611aafa65596beb4d68321532971543f3ad40ae",
+      "after_sha256": "f82d9688907d2b850b7c853f7611aafa65596beb4d68321532971543f3ad40ae",
+      "unchanged": true
+    },
+    {
+      "file": "shaders/space/flare.gdshader",
+      "before_sha256": "9c9dea7c0169f067f21277324c0f27affaac36e962e41ad8a7d2f544ca8c470b",
+      "after_sha256": "9c9dea7c0169f067f21277324c0f27affaac36e962e41ad8a7d2f544ca8c470b",
+      "unchanged": true
+    },
+    {
+      "file": "shaders/space/planet_common.gdshaderinc",
+      "before_sha256": "e2e3ba21397c922cbc4cad5f473a6fb7372ee37c3c5d888297335808d1cfbd03",
+      "after_sha256": "e2e3ba21397c922cbc4cad5f473a6fb7372ee37c3c5d888297335808d1cfbd03",
+      "unchanged": true
+    },
+    {
+      "file": "shaders/space/rings.gdshader",
+      "before_sha256": "e4357e43a7a5be332bf21980e6f23c4bdf7846c02d498a592a188370a4ba1f11",
+      "after_sha256": "e4357e43a7a5be332bf21980e6f23c4bdf7846c02d498a592a188370a4ba1f11",
+      "unchanged": true
+    },
+    {
+      "file": "shaders/space/surface.gdshader",
+      "before_sha256": "badf415d93548bb0c681c59df25a753118fafc4f29ca75f965231a706d8148e2",
+      "after_sha256": "badf415d93548bb0c681c59df25a753118fafc4f29ca75f965231a706d8148e2",
+      "unchanged": true
+    },
+    {
+      "file": "shaders/space/test_cube.gdshader",
+      "before_sha256": "89958d1615c8089de9dbb72ba46c3ac3bbad9f8b5da458dbf57c76bd81d702fc",
+      "after_sha256": "89958d1615c8089de9dbb72ba46c3ac3bbad9f8b5da458dbf57c76bd81d702fc",
+      "unchanged": true
+    },
+    {
+      "file": "tools/integration_v1/evidence/headless-auto-01/stage1-route.json",
+      "before_sha256": "bb395c40c248e24042b3bd25ef5f816e6d3b1b520f62b7b0fe74f43af110c31e",
+      "after_sha256": "bb395c40c248e24042b3bd25ef5f816e6d3b1b520f62b7b0fe74f43af110c31e",
+      "unchanged": true
+    },
+    {
+      "file": "tools/integration_v1/evidence/headless-auto-02/stage1-route.json",
+      "before_sha256": "3f977f4c7f1720faf1202f924c4fd60a2e863ee9044118be110154dd98ca4abe",
+      "after_sha256": "3f977f4c7f1720faf1202f924c4fd60a2e863ee9044118be110154dd98ca4abe",
+      "unchanged": true
+    },
+    {
+      "file": "tools/integration_v1/qa_stage1.gd",
+      "before_sha256": "0f1a44bb7c3072c6ff4a949923c7c1e121193f2f577061229599e04cc49550a4",
+      "after_sha256": "0f1a44bb7c3072c6ff4a949923c7c1e121193f2f577061229599e04cc49550a4",
+      "unchanged": true
+    },
+    {
+      "file": "tools/nerpa/interior/cabin_controls.gd",
+      "before_sha256": "2788a1ec516f65f6a184a5feae530086721d1cb323acc97f1ace57ee3d5bcbd7",
+      "after_sha256": "2788a1ec516f65f6a184a5feae530086721d1cb323acc97f1ace57ee3d5bcbd7",
+      "unchanged": true
+    },
+    {
+      "file": "tools/qa_first_station_media/viewport_recorder.gd",
+      "before_sha256": "b2e2e7c4ff5aa666be1a9fd55584cd76ff0125c48500093125c6dba86174a314",
+      "after_sha256": "b2e2e7c4ff5aa666be1a9fd55584cd76ff0125c48500093125c6dba86174a314",
+      "unchanged": true
+    },
+    {
+      "file": "tools/qa_integration_v1_media/Run-Capture.ps1",
+      "before_sha256": "7bd2fd6e5bcb13a56fdc28e8ae8d4f9b350e7a4bc062ce5bff435a76f41e537a",
+      "after_sha256": "7bd2fd6e5bcb13a56fdc28e8ae8d4f9b350e7a4bc062ce5bff435a76f41e537a",
+      "unchanged": true
+    },
+    {
+      "file": "tools/qa_integration_v1_media/package-stage1.cjs",
+      "before_sha256": "be5e1b378d4e2bd19cc92d267216eefde8b0ec4e5aeff0212afe4809fe6a3a66",
+      "after_sha256": "be5e1b378d4e2bd19cc92d267216eefde8b0ec4e5aeff0212afe4809fe6a3a66",
+      "unchanged": true
+    },
+    {
+      "file": "tools/qa_integration_v1_media/stage1_movie.gd",
+      "before_sha256": "c7f5747b1f87cbac976020a889a35a09cd37e8194464f65da82515997bcc2d16",
+      "after_sha256": "c7f5747b1f87cbac976020a889a35a09cd37e8194464f65da82515997bcc2d16",
+      "unchanged": true
+    },
+    {
+      "file": "tools/qa_physical_repair_media/PrivateRenderer.cs",
+      "before_sha256": "d4408378f7bfb44898a987db3ca467e757b58e5ba54b813f16b7d86767a0c81d",
+      "after_sha256": "d4408378f7bfb44898a987db3ca467e757b58e5ba54b813f16b7d86767a0c81d",
+      "unchanged": true
+    }
+  ]
+}

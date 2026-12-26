@@ -1,0 +1,227 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+[godot_ai game_helper] registered mcp capture (debugger active=false, logger=true)
+[OK] owner launcher default route points to isolated combined scene res://scenes/integration_v1/integration.tscn
+DOCKING_V12_READY scenario=long
+COCKPIT_ERGONOMICS_READY panels=["PFD", "NAV", "SYS", "CHART", "DOCK", "THROTTLE", "ENGINE", "LIGHTS", "NAV_KEYS", "FLIGHT_KEYS", "SYSTEM_KEYS"] grip_shapes=4
+N07_BRIDGE_READY res://scenes/integration_v1/integration.tscn dock=(-19.0, 0.907, 2.68) size=(1.94, 1.09125)
+FIRST_STATION_MISSION_READY scenario=long
+INTEGRATED_STATION_MISSION_READY scenario=long shapes=272 dock_gate=1 kiosk=Bay14_stores
+PHYSICAL_REPAIR_READY case=none fault=true
+[OK] live station, passage, case, mission, ship and docking camera configured <null>
+[OK] actual approved bridge, not old cockpit <null>
+[OK] actual stage2 corridor module visible <null>
+[OK] original full real ring station and sector 14 <null>
+[OK] no phantom or temporary KH2 repair on stage1 <null>
+[OK] ordinary fresh start, not QA scenario preset { "phase": "approach", "issue_count": 0, "repair_count": 0, "route_unlocked": false, "fault": true, "repair_post_available": false }
+[OK] real default pilot seat, actual distant target, original cooling fault { "state": "disconnected", "phase": "disconnected", "phase_text": "НЕТ СОЕДИНЕНИЯ", "mode": "manual", "mode_text": "РУЧНОЙ", "auto_step": "", "auto_step_text": "", "detected": false, "selected": false, "target_id": "", "target_name": "", "locked": false, "reason": "select_target", "reason_text": "Обнаружьте и выберите порт", "reason_active": false, "ready": false, "safe_stop": false, "clearance_blocker": "", "clearance_m": -1.0, "range_m": 230.252029418945, "axial_m": 230.0, "closing_mps": 0.0, "axial_closing_mps": 0.0, "radial_closing_mps": 0.0, "speed_mps": 0.0, "lateral_m": 10.7703294754028, "lateral_xy_m": (10.0, 4.0), "angle_deg": 14.2961313343019, "roll_deg": 6.9999769108956, "angular_deg_s": 0.0, "angular_xy_deg": (13.33845, 7.644294), "roll_correction_deg": 5.17400741577148, "bearing_deg": (-76.71429, -5.20963), "target_behind": false, "airlock_state": "closed", "airlock_state_text": "ШЛЮЗ ЗАКРЫТ", "pressure_ratio": 0.0, "event_serial": 1, "event_code": "reset", "events": [{ "serial": 1, "code": "reset" }] }
+[OK] case not yet dispensed { "case_at": "none", "repair_post_available": false, "spent_at": "unavailable", "complete": false }
+[OK] no visible unissued case at 01-seat <null>
+INTEGRATION_STAGE 01-seat dock=disconnected case=none at=(0.0, 0.0, 0.0) phase=approach
+[OK] native F2 journal is readable first mission ["Сбой КХ-2. Курс на орбитальную станцию", "Отвод тепла нарушен. Получите физический кейс РК-042 на складе сектора 14. На борту запаса нет.\nРемонт пока недоступен: инженерный отсек ещё не подключён. Кейс можно получить и доставить на корабль.\nКейс выдаёт склад сектора 14. КХ-2: 55 °C. Отвода тепла нет."]
+[OK] F2 collapse leaves normal controls first mission <null>
+[OK] real 3D reticle picks native bridge control: CAPTURE { "depth": 3.23135333127671, "local_uv": (0.500006, 0.499999), "world_hit": (18.34469, -1.853235, -7.054564), "anchor": DockBtn3:<Node3D#134536500091>, &"kind": "action", &"id": "CAPTURE", &"panel": "DOCK", &"source": "dock_monitor" }
+[OK] one native LMB action, camera unchanged: CAPTURE ["CAPTURE", 1]
+[OK] premature unlocked capture refused <null>
+[OK] real 3D reticle picks native bridge control: POWER { "depth": 4.42629004258301, "local_uv": (0.500004, 0.500002), "world_hit": (16.92823, -1.67519, -6.708339), "anchor": MonitorPower:<Node3D#134855267226>, &"kind": "action", &"id": "POWER", &"panel": "DOCK", &"source": "dock_monitor" }
+[OK] one native LMB action, camera unchanged: POWER ["POWER", 1]
+[OK] real 3D reticle picks native bridge control: SCAN { "depth": 4.10868282932007, "local_uv": (0.25293, 0.847222), "world_hit": (17.33455, -1.44363, -6.920271), "anchor": MonitorMesh:<Node3D#134838490009>, &"kind": "action", &"id": "SCAN", &"panel": "DOCK", &"source": "dock_monitor" }
+[OK] one native LMB action, camera unchanged: SCAN ["SCAN", 1]
+[OK] real station from ordinary long start monitor detects actual target <null>
+[OK] real 3D reticle picks native bridge control: SELECT { "depth": 3.34870341758593, "local_uv": (0.747072, 0.847222), "world_hit": (18.25891, -1.559819, -7.146209), "anchor": MonitorMesh:<Node3D#134838490009>, &"kind": "action", &"id": "SELECT", &"panel": "DOCK", &"source": "dock_monitor" }
+[OK] one native LMB action, camera unchanged: SELECT ["SELECT", 1]
+[OK] real station from ordinary long start monitor selects active docking port <null>
+[OK] real 3D reticle picks native bridge control: CAPTURE { "depth": 3.23135333127671, "local_uv": (0.500006, 0.499999), "world_hit": (18.34469, -1.853235, -7.054564), "anchor": DockBtn3:<Node3D#134536500091>, &"kind": "action", &"id": "CAPTURE", &"panel": "DOCK", &"source": "dock_monitor" }
+[OK] one native LMB action, camera unchanged: CAPTURE ["CAPTURE", 1]
+[OK] far capture refused <null>
+[OK] entire manual approach from regular launch native Q/E A/D ↑↓ align actual port orientation 0.36261645025782
+[OK] entire manual approach from regular launch player axes correct horizontal and vertical offsets (0.015837, 0.025392)
+[OK] entire manual approach from regular launch manual trim near throat { "state": "alignment", "phase": "alignment", "phase_text": "ВЫРАВНИВАНИЕ", "mode": "manual", "mode_text": "РУЧНОЙ", "auto_step": "", "auto_step_text": "", "detected": true, "selected": true, "target_id": "orbital-station-main-01", "target_name": "Орбитальная станция • порт 01", "locked": false, "reason": "distance", "reason_text": "За пределами дистанции захвата", "reason_active": false, "ready": false, "safe_stop": false, "clearance_blocker": "", "clearance_m": -1.0, "range_m": 1.35402119159698, "axial_m": 1.35383033752441, "closing_mps": -0.0, "axial_closing_mps": -0.0, "radial_closing_mps": -0.0, "speed_mps": 0.0, "lateral_m": 0.02273607254028, "lateral_xy_m": (0.015678, -0.016466), "angle_deg": 0.34092319325938, "roll_deg": 0.12194656246489, "angular_deg_s": 0.0, "angular_xy_deg": (-0.000382, 0.000388), "roll_correction_deg": -0.00101169210393, "bearing_deg": (-50.97972, 0.546619), "target_behind": false, "airlock_state": "closed", "airlock_state_text": "ШЛЮЗ ЗАКРЫТ", "pressure_ratio": 0.0, "event_serial": 6, "event_code": "warning", "events": [{ "serial": 1, "code": "reset" }, { "serial": 2, "code": "rejected" }, { "serial": 3, "code": "detected" }, { "serial": 4, "code": "selected" }, { "serial": 5, "code": "rejected" }, { "serial": 6, "code": "warning" }] }
+[OK] manual requirements pass from entire manual approach from regular launch [0.4887638092041, 0.14682666957378, 0.02747668139637, 0.34092319325938, 0.0]
+[OK] manual approach stays manual until real capture <null>
+[OK] no visible unissued case at 02-manual-ready <null>
+INTEGRATION_STAGE 02-manual-ready dock=capture_ready case=none at=(0.0, 0.0, 0.0) phase=approach
+[OK] real 3D reticle picks native bridge control: CAPTURE { "depth": 3.23135333127671, "local_uv": (0.500007, 0.5), "world_hit": (19.5818, 0.201417, -2.498376), "anchor": DockBtn3:<Node3D#134536500091>, &"kind": "action", &"id": "CAPTURE", &"panel": "DOCK", &"source": "dock_monitor" }
+[OK] one native LMB action, camera unchanged: CAPTURE ["CAPTURE", 1]
+[OK] mechanical lock main station actual collar ["locked", "", { "state": "locked", "phase": "locked", "phase_text": "ЗАМОК ЗАКРЫТ", "mode": "manual", "mode_text": "РУЧНОЙ", "auto_step": "", "auto_step_text": "", "detected": true, "selected": true, "target_id": "orbital-station-main-01", "target_name": "Орбитальная станция • порт 01", "locked": true, "reason": "", "reason_text": "", "reason_active": false, "ready": false, "safe_stop": false, "clearance_blocker": "", "clearance_m": -1.0, "range_m": 0.0, "axial_m": 0.0, "closing_mps": 0.0, "axial_closing_mps": 0.0, "radial_closing_mps": 0.0, "speed_mps": 0.0, "lateral_m": 0.0, "lateral_xy_m": (0.0, 0.0), "angle_deg": 0.0, "roll_deg": 0.0, "angular_deg_s": 0.0, "angular_xy_deg": (0.0, 0.0), "roll_correction_deg": 0.0, "bearing_deg": (-47.90744, 0.49602), "target_behind": false, "airlock_state": "closed", "airlock_state_text": "ШЛЮЗ ЗАКРЫТ", "pressure_ratio": 0.0, "event_serial": 8, "event_code": "locked", "events": [{ "serial": 1, "code": "reset" }, { "serial": 2, "code": "rejected" }, { "serial": 3, "code": "detected" }, { "serial": 4, "code": "selected" }, { "serial": 5, "code": "rejected" }, { "serial": 6, "code": "warning" }, { "serial": 7, "code": "capture" }, { "serial": 8, "code": "locked" }] }]
+[OK] actual port-to-port seam matches main station actual collar [0.0, 1.0]
+[OK] bounded mechanical capture, no active-flight teleport main station actual collar [0.45702832937241, 0.0]
+[OK] locks prevent thrust and drift main station actual collar <null>
+[OK] lock uses requested actual mode <null>
+[OK] actual mechanical seam is mated 0.0
+[OK] locked station objective but no case { "phase": "terminal", "issue_count": 0, "repair_count": 0, "route_unlocked": false }
+[OK] locked and sealed actual pressure barriers match door state { "blocked": 9, "hits": ["/root/GameSpaceIntegrated/@Node3D@70/OrbitalWalkableVolume/PortPressureBlocker"] }
+[OK] no visible unissued case at 03-docked <null>
+INTEGRATION_STAGE 03-docked dock=locked case=none at=(0.0, 0.0, 0.0) phase=terminal
+[OK] real 3D reticle picks native bridge control: VIEW_A { "depth": 3.66665701269734, "local_uv": (0.500007, 0.499999), "world_hit": (19.012, 0.257401, -2.538332), "anchor": DockBtn0:<Node3D#134435836736>, &"kind": "action", &"id": "VIEW_A", &"panel": "DOCK", &"source": "dock_monitor" }
+[OK] one native LMB action, camera unchanged: VIEW_A ["VIEW_A", 1]
+[OK] actual corresponding physical optical camera VIEW_A <null>
+[OK] real 3D reticle picks native bridge control: VIEW_B { "depth": 3.51749526849255, "local_uv": (0.5, 0.500003), "world_hit": (19.2, 0.257401, -2.538332), "anchor": DockBtn1:<Node3D#134469391237>, &"kind": "action", &"id": "VIEW_B", &"panel": "DOCK", &"source": "dock_monitor" }
+[OK] one native LMB action, camera unchanged: VIEW_B ["VIEW_B", 1]
+[OK] actual corresponding physical optical camera VIEW_B <null>
+[OK] real 3D reticle picks native bridge control: VIEW_C { "depth": 3.37221901476358, "local_uv": (0.500001, 0.499999), "world_hit": (19.388, 0.257401, -2.538332), "anchor": DockBtn2:<Node3D#134502945601>, &"kind": "action", &"id": "VIEW_C", &"panel": "DOCK", &"source": "dock_monitor" }
+[OK] one native LMB action, camera unchanged: VIEW_C ["VIEW_C", 1]
+[OK] actual corresponding physical optical camera VIEW_C <null>
+[OK] real emergency cutoff before walking <null>
+[OK] native walk capture active <null>
+[OK] bridge to stage2 corridor and inner lock physically reached (-10.91463, -0.261229, 0.000005)
+[OK] bridge to stage2 corridor and inner lock stands on floor (-10.91463, -0.261229, 0.000005)
+[OK] no visible unissued case at 04-corridor <null>
+INTEGRATION_STAGE 04-corridor dock=locked case=none at=(-10.91463, -0.261229, 0.000005) phase=terminal
+[OK] ship-side inner hatch opens physically <null>
+[OK] inside pressure chamber physically reached (-10.84091, 0.097231, 3.482727)
+[OK] inside pressure chamber stands on floor (-10.84091, 0.097231, 3.482727)
+[OK] E seals inner hatch and begins real pressure equalization <null>
+[OK] outer hatch genuinely open; undock blocked <null>
+[OK] opened for transfer actual pressure barriers match door state { "blocked": 0, "hits": [] }
+[OK] 96 independent floor rays continuously span V1.2 seam and ramp [0, 0.02940893173218, ["/root/GameSpaceIntegrated/@Node3D@70/MeasuredShipExtensionCollisions", "/root/GameSpaceIntegrated/@Node3D@70/OrbitalWalkableVolume/AuthoredStationCollision"]]
+[OK] no visible unissued case at 05-airlock <null>
+INTEGRATION_STAGE 05-airlock dock=transfer case=none at=(-10.84091, 0.097231, 3.482727) phase=terminal
+[OK] walk fixture was measured at the active V1.2 port [12.0, 12.0]
+[OK] V1.2 custom route has measured path points <null>
+[OK] outbound first chamber [(-10.84089, 0.097667, 7.457736), 7.44]
+[OK] outbound connects to offset path [(-11.50339, 0.097834, 7.457736), -11.47]
+[OK] outbound first shoulder [(-11.50338, 0.09784, 8.473551), 8.48]
+[OK] outbound lateral sleeve [(-11.72422, 0.09784, 8.473551), -11.73]
+[OK] outbound passes cowl in pressure sleeve [(-11.72421, 0.09784, 10.81437), 10.8]
+[OK] outbound second shoulder [(-11.50337, 0.097837, 10.81437), -11.51]
+[OK] outbound approaches new port [(-11.50337, 0.097839, 11.69772), 11.68]
+[OK] outbound aligns station axis [(-10.84087, 0.09784, 11.69759), -10.85]
+[OK] outbound passes V1.2 mating plane [(-10.84087, -0.061755, 12.55984), 12.55]
+[OK] out pressure sill and ramp physically reached (-10.84002, -0.459172, 14.7553)
+[OK] out pressure sill and ramp stands on floor (-10.84002, -0.459172, 14.7553)
+[OK] old pressure vestibule open actual pressure barriers match door state { "blocked": 0, "hits": [] }
+[OK] no visible unissued case at 06-passage <null>
+INTEGRATION_STAGE 06-passage dock=transfer case=none at=(-10.84002, -0.459172, 14.7553) phase=terminal
+[OK] out gallery physically reached (-10.84002, -0.459179, 18.46533)
+[OK] out gallery stands on floor (-10.84002, -0.459179, 18.46533)
+[OK] no visible unissued case at 07-gallery <null>
+INTEGRATION_STAGE 07-gallery dock=transfer case=none at=(-10.84002, -0.459179, 18.46533) phase=terminal
+[OK] out original junction physically reached (-10.84002, -0.459163, 23.76534)
+[OK] out original junction stands on floor (-10.84002, -0.459163, 23.76534)
+[OK] out-of-reach terminal cannot issue { "issue_count": 0 }
+[OK] out bay 00 outer turn physically reached (-7.042098, -0.459172, 23.82122)
+[OK] out bay 00 outer turn stands on floor (-7.042098, -0.459172, 23.82122)
+[OK] out bay 15 centre physically reached (-2.86849, -0.45916, 25.39606)
+[OK] out bay 15 centre stands on floor (-2.86849, -0.45916, 25.39606)
+[OK] out bay 15 toward stores physically reached (0.723159, -0.45917, 26.8814)
+[OK] out bay 15 toward stores stands on floor (0.723159, -0.45917, 26.8814)
+[OK] out bay 14 stores physically reached (3.972242, -0.459064, 29.93797)
+[OK] out bay 14 stores stands on floor (3.972242, -0.459064, 29.93797)
+[OK] out inside warehouse physically reached (3.195338, -0.459065, 30.7836)
+[OK] out inside warehouse stands on floor (3.195338, -0.459065, 30.7836)
+[OK] out working supply kiosk physically reached (2.816854, -0.459169, 32.09943)
+[OK] out working supply kiosk stands on floor (2.816854, -0.459169, 32.09943)
+[OK] physical walk into warehouse, one real crossing <null>
+[OK] normal readable interaction distance <null>
+[OK] looking at floor cannot issue { "issue_count": 0 }
+[OK] no visible unissued case at 08-sector14-terminal <null>
+INTEGRATION_STAGE 08-sector14-terminal dock=transfer case=none at=(2.816854, -0.459169, 32.09943) phase=terminal
+[OK] real terminal creates one case, not repaired { "issue_count": 1, "repair_count": 0, "fault": true, "route_unlocked": false }
+[OK] issued real item in tray, not invisible inventory { "case_at": "tray", "fresh_at": "case", "complete": false }
+[OK] same modeled RK042 and physical parent at 09-real-issued-case [156783088960, 156783088960, "/root/GameSpaceIntegrated/@Node3D@51/OrbitalStation/SupplyTerminalPX04", "/root/GameSpaceIntegrated/@Node3D@51/OrbitalStation/SupplyTerminalPX04"]
+[OK] modeled hand agrees with current case state at 09-real-issued-case <null>
+INTEGRATION_STAGE 09-real-issued-case dock=transfer case=tray at=(2.816854, -0.459169, 32.09943) phase=return
+[OK] repeat terminal LMB cannot duplicate case { "issue_count": 1, "repair_count": 0 }
+[OK] physical closed case picked up into hands { "case_at": "hand", "case_open": false }
+[OK] same modeled RK042 and physical parent at 10-carry [156783088960, 156783088960, "/root/GameSpaceIntegrated/@Node3D@2/WalkingView", "/root/GameSpaceIntegrated/@Node3D@2/WalkingView"]
+[OK] modeled hand agrees with current case state at 10-carry <null>
+INTEGRATION_STAGE 10-carry dock=transfer case=hand at=(2.816854, -0.459169, 32.09943) phase=return
+[OK] real supported station floor placement { "case_at": "floor", "case_frame": "station", "case_open": false }
+[OK] physical case occupies parked footprint ParkedRepairCaseHull
+[OK] the case rests on different physical level floor AuthoredStationCollision:<StaticBody3D#117625065817>
+[OK] real hinge opens case on floor { "case_at": "floor", "case_open": true, "fresh_at": "case" }
+[OK] same modeled RK042 and physical parent at 11-open-case [156783088960, 156783088960, "/root/GameSpaceIntegrated/@Node3D@51/OrbitalStation", "/root/GameSpaceIntegrated/@Node3D@51/OrbitalStation"]
+[OK] modeled hand agrees with current case state at 11-open-case <null>
+INTEGRATION_STAGE 11-open-case dock=transfer case=floor at=(2.816854, -0.459169, 32.09943) phase=return
+[OK] fresh cartridge held with no fabricated installed KX2 { "fresh_at": "hand", "spent_at": "unavailable", "complete": false }
+[OK] no repair or route unlock on holding fresh cartridge { "repair_count": 0, "route_unlocked": false, "fault": true }
+[OK] fresh cartridge returned to only physical case { "fresh_at": "case", "case_open": true }
+[OK] same case closed and recovered from station floor { "case_at": "hand", "case_open": false, "fresh_at": "case" }
+[OK] native F2 journal is readable return to ship ["Заберите кейс и вернитесь на корабль", "На станции вернитесь через технический пролёт к первому перекрёстку и поверните направо к шлюзу. В камере корабля нажмите E для закрытия цикла. Инженерный отсек ещё не подключён. Неисправность сохраняется.\nКейс у вас в руках. КХ-2: 28 °C. Отвода тепла нет."]
+[OK] F2 collapse leaves normal controls return to ship <null>
+[OK] return inside warehouse physically reached (3.149593, -0.459064, 30.86258)
+[OK] return inside warehouse stands on floor (3.149593, -0.459064, 30.86258)
+[OK] return bay 14 stores physically reached (3.978153, -0.459066, 30.00494)
+[OK] return bay 14 stores stands on floor (3.978153, -0.459066, 30.00494)
+[OK] return bay 15 toward stores physically reached (0.799524, -0.45907, 26.93848)
+[OK] return bay 15 toward stores stands on floor (0.799524, -0.45907, 26.93848)
+[OK] return bay 15 centre physically reached (-2.741581, -0.45916, 25.44665)
+[OK] return bay 15 centre stands on floor (-2.741581, -0.45916, 25.44665)
+[OK] return bay 00 outer turn physically reached (-6.949403, -0.459065, 23.83752)
+[OK] return bay 00 outer turn stands on floor (-6.949403, -0.459065, 23.83752)
+[OK] return original junction physically reached (-10.79189, -0.459165, 23.82219)
+[OK] return original junction stands on floor (-10.79189, -0.459165, 23.82219)
+[OK] return gallery physically reached (-10.83959, -0.459177, 18.56657)
+[OK] return gallery stands on floor (-10.83959, -0.459177, 18.56657)
+[OK] return pressure sill and ramp physically reached (-10.83999, -0.459171, 14.85655)
+[OK] return pressure sill and ramp stands on floor (-10.83999, -0.459171, 14.85655)
+[OK] return station threshold physically reached (-10.83999, -0.002614, 12.36292)
+[OK] return station threshold stands on floor (-10.83999, -0.002614, 12.36292)
+[OK] unsafe threshold placement refused { "case_at": "hand", "case_open": false }
+[OK] same modeled RK042 and physical parent at 12-return-passage [156783088960, 156783088960, "/root/GameSpaceIntegrated/@Node3D@2/WalkingView", "/root/GameSpaceIntegrated/@Node3D@2/WalkingView"]
+[OK] modeled hand agrees with current case state at 12-return-passage <null>
+INTEGRATION_STAGE 12-return-passage dock=transfer case=hand at=(-10.83999, -0.002614, 12.36292) phase=return
+[OK] walk fixture was measured at the active V1.2 port [12.0, 12.0]
+[OK] V1.2 custom route has measured path points <null>
+[OK] return crosses V1.2 mating plane [(-10.9978, 0.097869, 11.31882), 11.31]
+[OK] return first shoulder [(-11.48363, 0.097824, 11.31882), -11.46]
+[OK] return enters cowl bypass [(-11.48363, 0.097837, 10.78881), 10.81]
+[OK] return maintains pressure sleeve axis [(-11.74863, 0.09784, 10.78881), -11.73]
+[OK] return traverses cowl bypass [(-11.74863, 0.097831, 8.492148), 8.5]
+[OK] return second shoulder [(-11.43946, 0.09784, 8.492148), -11.44]
+[OK] return reaches ship vestibule [(-11.43947, 0.09784, 7.432126), 7.44]
+[OK] return aligns native hatch [(-10.8653, 0.09784, 7.432194), -10.86]
+[OK] return enters original chamber [(-10.8653, 0.097825, 3.766354), 3.8]
+[OK] return to physical ship airlock physically reached (-10.84568, 0.097808, 3.59078)
+[OK] return to physical ship airlock stands on floor (-10.84568, 0.097808, 3.59078)
+[OK] real crossing back aboard <null>
+[OK] physical passage safely resealed <null>
+[OK] closed again on return actual pressure barriers match door state { "blocked": 9, "hits": ["/root/GameSpaceIntegrated/@Node3D@70/OrbitalWalkableVolume/PortPressureBlocker"] }
+[OK] inner hatch console again physically reached (-10.84015, -0.26266, 1.604203)
+[OK] inner hatch console again stands on floor (-10.84015, -0.26266, 1.604203)
+[OK] inner gate accessible only after outer shut <null>
+[OK] return to same corridor physically reached (-10.83999, -0.260176, 0.058643)
+[OK] return to same corridor stands on floor (-10.83999, -0.260176, 0.058643)
+[OK] inner hatch physically returned closed <null>
+[OK] same closed case remains carried back aboard { "case_at": "hand", "case_open": false, "fresh_at": "case", "repair_post_available": false }
+[OK] engineering unavailable, no repair or premature next route { "phase": "repair_unavailable", "issue_count": 1, "repair_count": 0, "fault": true, "route_unlocked": false }
+[OK] same modeled RK042 and physical parent at 13-return-aboard-no-post [156783088960, 156783088960, "/root/GameSpaceIntegrated/@Node3D@2/WalkingView", "/root/GameSpaceIntegrated/@Node3D@2/WalkingView"]
+[OK] modeled hand agrees with current case state at 13-return-aboard-no-post <null>
+INTEGRATION_STAGE 13-return-aboard-no-post dock=locked case=hand at=(-10.83999, -0.260176, 0.058643) phase=repair_unavailable
+[OK] native F2 journal is readable engineering pending ["Ремонт пока недоступен", "Инженерный отсек ещё не подключён. Поставьте кейс на свободный участок палубы. Неисправность КХ-2 сохраняется; МАЯК 07 закрыт. После закрытия шлюза можно расцепиться и снова посетить станцию.\nКейс у вас в руках. КХ-2: 27 °C. Отвода тепла нет."]
+[OK] journal explicitly defers repair pending engineering post ["Ремонт пока недоступен", "Инженерный отсек ещё не подключён. Поставьте кейс на свободный участок палубы. Неисправность КХ-2 сохраняется; МАЯК 07 закрыт. После закрытия шлюза можно расцепиться и снова посетить станцию.\nКейс у вас в руках. КХ-2: 27 °C. Отвода тепла нет."]
+[OK] same modeled RK042 and physical parent at 13b-engineering-awaiting-journal [156783088960, 156783088960, "/root/GameSpaceIntegrated/@Node3D@2/WalkingView", "/root/GameSpaceIntegrated/@Node3D@2/WalkingView"]
+[OK] modeled hand agrees with current case state at 13b-engineering-awaiting-journal <null>
+INTEGRATION_STAGE 13b-engineering-awaiting-journal dock=locked case=hand at=(-10.83999, -0.260176, 0.058643) phase=repair_unavailable
+[OK] F2 collapse leaves normal controls engineering pending <null>
+[OK] reach ordinary open ship corridor physically reached (-7.572173, -0.26276, 0.000473)
+[OK] reach ordinary open ship corridor stands on floor (-7.572173, -0.26276, 0.000473)
+[OK] walk to tested free deck spot physically reached (-7.334554, -0.26019, 0.261972)
+[OK] walk to tested free deck spot stands on floor (-7.334554, -0.26019, 0.261972)
+[OK] parked case is closed in the ship frame <null>
+[OK] physical case occupies parked footprint ParkedRepairCaseHull
+[OK] the case rests on different physical level floor @StaticBody3D@92:<StaticBody3D#60414756997>
+[OK] walk around case using remaining physical lane physically reached (-8.835778, -0.260202, 0.29844)
+[OK] walk around case using remaining physical lane stands on floor (-8.835778, -0.260202, 0.29844)
+[OK] return to clear center lane physically reached (-8.891527, -0.260918, 0.039371)
+[OK] return to clear center lane stands on floor (-8.891527, -0.260918, 0.039371)
+[OK] same modeled RK042 and physical parent at 14-case-parked-aboard [156783088960, 156783088960, "/root/GameSpaceIntegrated/@Node3D@2", "/root/GameSpaceIntegrated/@Node3D@2"]
+[OK] modeled hand agrees with current case state at 14-case-parked-aboard <null>
+INTEGRATION_STAGE 14-case-parked-aboard dock=locked case=floor at=(-8.891527, -0.260918, 0.039371) phase=repair_unavailable
+[OK] return to existing pilot chair physically reached (-20.80635, 0.340834, 0.000061)
+[OK] return to existing pilot chair stands on floor (-20.80635, 0.340834, 0.000061)
+[OK] normal reachable pilot seat <null>
+[OK] same continuous native walk to station and back; no teleport or falling [3602, 116.813560968265, 2.76185408234596, 0.04603090137243, 0, 0.0]
+[OK] pilot returns to native seat with all seals safe <null>
+[OK] case remains physically parked aboard, not deleted or installed { "case_at": "floor", "case_frame": "ship", "fresh_at": "case", "complete": false }
+[OK] real 3D reticle picks native bridge control: UNDOCK { "depth": 2.96534259812641, "local_uv": (0.500003, 0.499999), "world_hit": (19.952, 0.257401, -2.538332), "anchor": DockBtn5:<Node3D#134603608959>, &"kind": "action", &"id": "UNDOCK", &"panel": "DOCK", &"source": "dock_monitor" }
+[OK] one native LMB action, camera unchanged: UNDOCK ["UNDOCK", 1]
+[OK] real manual release returns to independent flight <null>
+[OK] recorded requested approach type held <null>
+[OK] after undock issue remains once, fault unresolved, no next goal { "repair_count": 0, "issue_count": 1, "route_unlocked": false, "fault": true }
+[OK] actual annular seal compresses only after mechanical lock and retracts before release { &"first_lock_tick": 6389, &"first_lock_ratio": 0.05112474437628, &"engaged_tick": 6408, &"undocking_tick": 10107, &"fully_stowed_tick": 10123, &"release_tick": 10150, &"release_ratio": 0.0 }
+[OK] same modeled RK042 and physical parent at 15-undocked [156783088960, 156783088960, "/root/GameSpaceIntegrated/@Node3D@2", "/root/GameSpaceIntegrated/@Node3D@2"]
+[OK] modeled hand agrees with current case state at 15-undocked <null>
+INTEGRATION_STAGE 15-undocked dock=alignment case=floor at=(-20.80635, 0.340834, 0.000061) phase=repair_unavailable
+INTEGRATION_STAGE1 201/201 failures=[]

@@ -1,0 +1,330 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+[godot_ai game_helper] registered mcp capture (debugger active=false, logger=true)
+DOCKING_V12_READY scenario=long
+FIRST_STATION_MISSION_READY scenario=long
+INTEGRATED_STATION_MISSION_READY scenario=long shapes=272 dock_gate=1 kiosk=Bay14_stores
+[OK] loaded physical ship, passage and station from mission entry <null>
+[OK] real station ring junction, trunks and warehouse exist <null>
+[OK] starts without spare or access to next flight { "phase": "approach", "issue_count": 0, "repair_count": 0, "route_unlocked": false, "fault": true, "spare_held": false }
+[OK] real ship has cooling failure without module <null>
+[OK] default mission starts in flight away from station 230.252029418945
+MISSION_STAGE 01-start approach kit=false at=(0.0, 0.0, 0.0)
+[OK] starting ship service point physically reached (-7.601783, -0.260233, -0.000098)
+[OK] starting ship service point stands on floor (-7.601783, -0.260233, -0.000098)
+[OK] near faulty socket before station refuses repair { "fault": true, "issue_count": 0, "repair_count": 0, "route_unlocked": false }
+[OK] back to helm for approach physically reached (-20.40014, 0.340835, -0.000056)
+[OK] back to helm for approach stands on floor (-20.40014, 0.340835, -0.000056)
+[OK] normal pilot chair reused <null>
+[OK] real 3D ray to monitor physical control POWER [{ "action": "POWER", "dist": 1.55771231651306 }, (1.474424, -0.317933), (31.99998, 32.0), (32.0, 32.0), true]
+[OK] one monitor LMB, same active pilot view POWER ["POWER", 1]
+[OK] real 3D ray to monitor physical control SCAN [{ "action": "SCAN", "dist": 1.55739855766296 }, (1.463192, -0.26011), (31.99998, 32.0), (32.0, 32.0), true]
+[OK] one monitor LMB, same active pilot view SCAN ["SCAN", 1]
+[OK] mission approach from start monitor detects actual target <null>
+[OK] real 3D ray to monitor physical control SELECT [{ "action": "SELECT", "dist": 1.53782832622528 }, (1.347499, -0.263499), (32.0, 32.0), (32.0, 32.0), true]
+[OK] one monitor LMB, same active pilot view SELECT ["SELECT", 1]
+[OK] mission approach from start monitor selects active docking port <null>
+[OK] real 3D ray to monitor physical control AUTO [{ "action": "AUTO", "dist": 1.53782820701599 }, (1.230216, -0.263499), (31.99999, 32.0), (32.0, 32.0), true]
+[OK] one monitor LMB, same active pilot view AUTO ["AUTO", 1]
+[OK] real monitor activated autopilot <null>
+[OK] passed 18m toward main station collar in flight 17.9974994659424
+MISSION_STAGE 02-approach approach kit=false at=(-20.40014, 0.340835, -0.000056)
+[OK] mechanical lock main collar actual station ["locked", "", { "state": "locked", "phase": "locked", "phase_text": "ЗАМОК ЗАКРЫТ", "mode": "manual", "mode_text": "РУЧНОЙ", "auto_step": "", "auto_step_text": "", "detected": true, "selected": true, "target_id": "orbital-station-main-01", "target_name": "Орбитальная станция • порт 01", "locked": true, "reason": "", "reason_text": "", "reason_active": false, "ready": false, "safe_stop": false, "clearance_blocker": "", "clearance_m": -1.0, "range_m": 0.0, "axial_m": 0.0, "closing_mps": 0.0, "axial_closing_mps": 0.0, "radial_closing_mps": 0.0, "speed_mps": 0.0, "lateral_m": 0.0, "lateral_xy_m": (0.0, 0.0), "angle_deg": 0.0, "roll_deg": 0.0, "angular_deg_s": 0.0, "angular_xy_deg": (0.0, 0.0), "roll_correction_deg": 0.0, "bearing_deg": (-47.90744, 0.49602), "target_behind": false, "airlock_state": "closed", "airlock_state_text": "ШЛЮЗ ЗАКРЫТ", "pressure_ratio": 0.0, "event_serial": 6, "event_code": "locked", "events": [{ "serial": 1, "code": "reset" }, { "serial": 2, "code": "detected" }, { "serial": 3, "code": "selected" }, { "serial": 4, "code": "auto_started" }, { "serial": 5, "code": "capture" }, { "serial": 6, "code": "locked" }] }]
+[OK] actual port-to-port seam matches main collar actual station [0.0, 1.0]
+[OK] bounded mechanical capture, no active-flight teleport main collar actual station [0.45081949234009, 0.0]
+[OK] locks prevent thrust and drift main collar actual station <null>
+[OK] docking solver reached mechanical lock <null>
+[OK] lock exposes station objective but grants no kit { "phase": "terminal", "issue_count": 0, "spare_held": false }
+[OK] locked and sealed actual pressure barriers match door state { "blocked": 9, "hits": ["/root/FirstStationIntegrated/@Node3D@71/OrbitalWalkableVolume/PortPressureBlocker"] }
+MISSION_STAGE 03-docked terminal kit=false at=(-20.40014, 0.340835, -0.000056)
+[OK] real emergency cutoff before going on foot [false, (0.0, 0.0)]
+[OK] native walk capture active <null>
+[OK] original bridge corridor to ship lock physically reached (-10.91429, -0.260172, 0.0)
+[OK] original bridge corridor to ship lock stands on floor (-10.91429, -0.260172, 0.0)
+[OK] ship-side inner hatch opens physically <null>
+[OK] inside pressure chamber physically reached (-10.84093, 0.097304, 3.482752)
+[OK] inside pressure chamber stands on floor (-10.84093, 0.097304, 3.482752)
+[OK] sealed inner door, automatic pressure cycle interlock <null>
+[OK] outer hatch opened; undock blocked <null>
+[OK] opened for transfer actual pressure barriers match door state { "blocked": 0, "hits": [] }
+[OK] 96 independent floor rays continuously span V1.2 seam and ramp [0, 0.02940893173218, ["/root/FirstStationIntegrated/@Node3D@71/MeasuredShipExtensionCollisions", "/root/FirstStationIntegrated/@Node3D@71/OrbitalWalkableVolume/AuthoredStationCollision"]]
+MISSION_STAGE 04-airlock terminal kit=false at=(-10.84093, 0.097304, 3.482752)
+[OK] walk fixture was measured at the active V1.2 port [12.0, 12.0]
+[OK] V1.2 custom route has measured path points <null>
+[OK] outbound first chamber [(-10.84091, 0.09784, 7.457757), 7.44]
+[OK] outbound connects to offset path [(-11.50341, 0.097828, 7.457757), -11.47]
+[OK] outbound first shoulder [(-11.5034, 0.09784, 8.473567), 8.48]
+[OK] outbound lateral sleeve [(-11.72424, 0.09784, 8.473567), -11.73]
+[OK] outbound passes cowl in pressure sleeve [(-11.72423, 0.09784, 10.81439), 10.8]
+[OK] outbound second shoulder [(-11.50339, 0.097837, 10.81439), -11.51]
+[OK] outbound approaches new port [(-11.50339, 0.097842, 11.69774), 11.68]
+[OK] outbound aligns station axis [(-10.84089, 0.09784, 11.69763), -10.85]
+[OK] outbound passes V1.2 mating plane [(-10.84089, -0.060444, 12.5599), 12.55]
+[OK] out pressure sill and ramp physically reached (-10.84004, -0.459182, 14.755)
+[OK] out pressure sill and ramp stands on floor (-10.84004, -0.459182, 14.755)
+[OK] inside original pressure vestibule actual pressure barriers match door state { "blocked": 0, "hits": [] }
+MISSION_STAGE 04b-threshold terminal kit=false at=(-10.84004, -0.459182, 14.755)
+[OK] station-side close refused while operator is beneath moving leaf { "is_traversable": true, "airlock_state": "transfer", "airlock_state_text": "ПРОХОД ОТКРЫТ", "pressure_ratio": 1.0, "phase": "OPEN", "pressure": 1.0, "pressure_progress": 1.0, "sealed": false, "doors_open": true, "passage_open": true, "can_undock": false, "can_equalize": false, "ship_hatch_deg": 0.0, "door_fraction": 1.0, "valid_geometry": true, "visits": 0, "zone": "MODULE_CORRIDOR", "reason": "Зона хода крышки: отойдите к посту в галерее", "changes": 3, "ship_hatch_mode": "three_track_cassette", "seal_engaged": true }
+[OK] safe station-side pressure post physically reached (-10.84, -0.459178, 16.43333)
+[OK] safe station-side pressure post stands on floor (-10.84, -0.459178, 16.43333)
+[OK] native station-side operator can close without being moved { "is_traversable": false, "airlock_state": "closed", "airlock_state_text": "ШЛЮЗ ЗАКРЫТ", "pressure_ratio": 0.0, "phase": "SEALED", "pressure": 0.0, "pressure_progress": 0.0, "sealed": true, "doors_open": false, "passage_open": false, "can_undock": false, "can_equalize": true, "ship_hatch_deg": 0.0, "door_fraction": 0.0, "valid_geometry": true, "visits": 1, "zone": "MODULE_CORRIDOR", "reason": "", "changes": 6, "ship_hatch_mode": "three_track_cassette", "seal_engaged": true }
+[OK] station-side closed safely actual pressure barriers match door state { "blocked": 9, "hits": ["/root/FirstStationIntegrated/@Node3D@71/OrbitalWalkableVolume/PortPressureBlocker"] }
+[OK] native station-side operator can recover and reopen { "is_traversable": true, "airlock_state": "transfer", "airlock_state_text": "ПРОХОД ОТКРЫТ", "pressure_ratio": 1.0, "phase": "OPEN", "pressure": 1.0, "pressure_progress": 1.0, "sealed": false, "doors_open": true, "passage_open": true, "can_undock": false, "can_equalize": false, "ship_hatch_deg": 0.0, "door_fraction": 1.0, "valid_geometry": true, "visits": 1, "zone": "MODULE_CORRIDOR", "reason": "", "changes": 9, "ship_hatch_mode": "three_track_cassette", "seal_engaged": true }
+[OK] station-side recovery does not issue kit { "issue_count": 0, "spare_held": false, "repair_count": 0 }
+[OK] out gallery physically reached (-10.84, -0.459179, 18.46502)
+[OK] out gallery stands on floor (-10.84, -0.459179, 18.46502)
+MISSION_STAGE 04c-gallery terminal kit=false at=(-10.84, -0.459179, 18.46502)
+[OK] out original junction physically reached (-10.84, -0.459176, 23.76501)
+[OK] out original junction stands on floor (-10.84, -0.459176, 23.76501)
+[OK] real crew cabin, behind native threshold physically reached (-10.84, -0.459175, 26.4592)
+[OK] real crew cabin, behind native threshold stands on floor (-10.84, -0.459175, 26.4592)
+[OK] exit from crew into junction physically reached (-10.84, -0.459175, 23.85334)
+[OK] exit from crew into junction stands on floor (-10.84, -0.459175, 23.85334)
+[OK] ring tour Bay00_junction stands on floor (-10.84, -0.459175, 23.85334)
+[OK] ring joint Bay00_junction physically reached (-14.94738, -0.459066, 23.82255)
+[OK] ring joint Bay00_junction stands on floor (-14.94738, -0.459066, 23.82255)
+[OK] ring tour Bay01_garden physically reached (-18.83406, -0.459176, 25.40331)
+[OK] ring tour Bay01_garden stands on floor (-18.83406, -0.459176, 25.40331)
+[OK] ring joint Bay01_garden physically reached (-22.6698, -0.45907, 26.99184)
+[OK] ring joint Bay01_garden stands on floor (-22.6698, -0.45907, 26.99184)
+[OK] ring tour Bay02_mess physically reached (-25.6557, -0.459064, 29.93962)
+[OK] ring tour Bay02_mess stands on floor (-25.6557, -0.459064, 29.93962)
+[OK] enter room Bay02_mess physically reached (-24.84514, -0.459065, 30.81428)
+[OK] enter room Bay02_mess stands on floor (-24.84514, -0.459065, 30.81428)
+[OK] return through room Bay02_mess physically reached (-25.65836, -0.459066, 30.00352)
+[OK] return through room Bay02_mess stands on floor (-25.65836, -0.459066, 30.00352)
+[OK] ring joint Bay02_mess physically reached (-28.59297, -0.459065, 32.87748)
+[OK] ring joint Bay02_mess stands on floor (-28.59297, -0.459065, 32.87748)
+[OK] ring tour Bay03_residential physically reached (-30.22368, -0.45916, 36.74346)
+[OK] ring tour Bay03_residential stands on floor (-30.22368, -0.45916, 36.74346)
+[OK] ring joint Bay03_residential physically reached (-31.81272, -0.459065, 40.579)
+[OK] ring joint Bay03_residential stands on floor (-31.81272, -0.459065, 40.579)
+[OK] ring tour Bay04_power physically reached (-31.83971, -0.45916, 44.77478)
+[OK] ring tour Bay04_power stands on floor (-31.83971, -0.45916, 44.77478)
+[OK] ring joint Bay04_power physically reached (-31.8399, -0.459068, 48.92644)
+[OK] ring joint Bay04_power stands on floor (-31.8399, -0.459068, 48.92644)
+[OK] ring tour Bay05_up physically reached (-30.2636, -0.103476, 52.80418)
+[OK] ring tour Bay05_up stands on floor (-30.2636, -0.103476, 52.80418)
+[OK] ring joint Bay05_up physically reached (-28.66237, 0.260933, 56.6706)
+[OK] ring joint Bay05_up stands on floor (-28.66237, 0.260933, 56.6706)
+[OK] ring tour Bay06_signals physically reached (-25.74026, 0.26084, 59.61976)
+[OK] ring tour Bay06_signals stands on floor (-25.74026, 0.26084, 59.61976)
+[OK] ring joint Bay06_signals physically reached (-22.77358, 0.259869, 62.58691)
+[OK] ring joint Bay06_signals stands on floor (-22.77358, 0.259869, 62.58691)
+[OK] ring tour Bay07_atlas physically reached (-18.90499, 0.260816, 64.21143)
+[OK] ring tour Bay07_atlas stands on floor (-18.90499, 0.260816, 64.21143)
+[OK] ring joint Bay07_atlas physically reached (-15.06942, 0.260935, 65.80032)
+[OK] ring joint Bay07_atlas stands on floor (-15.06942, 0.260935, 65.80032)
+[OK] ring tour Bay08_lookout physically reached (-10.87363, 0.260934, 65.82181)
+[OK] ring tour Bay08_lookout stands on floor (-10.87363, 0.260934, 65.82181)
+[OK] enter room Bay08_lookout physically reached (-10.84129, 0.260935, 64.62971)
+[OK] enter room Bay08_lookout stands on floor (-10.84129, 0.260935, 64.62971)
+[OK] return through room Bay08_lookout physically reached (-10.84005, 0.260935, 65.77803)
+[OK] return through room Bay08_lookout stands on floor (-10.84005, 0.260935, 65.77803)
+[OK] ring joint Bay08_lookout physically reached (-6.732771, 0.260932, 65.82142)
+[OK] ring joint Bay08_lookout stands on floor (-6.732771, 0.260932, 65.82142)
+[OK] ring tour Bay09_atlas physically reached (-2.846078, 0.26084, 64.24072)
+[OK] ring tour Bay09_atlas stands on floor (-2.846078, 0.26084, 64.24072)
+[OK] ring joint Bay09_atlas physically reached (0.989675, 0.260931, 62.6522)
+[OK] ring joint Bay09_atlas stands on floor (0.989675, 0.260931, 62.6522)
+[OK] ring tour Bay10_down physically reached (3.973772, -0.070854, 59.70626)
+[OK] ring tour Bay10_down stands on floor (3.973772, -0.070854, 59.70626)
+[OK] ring joint Bay10_down physically reached (6.931301, -0.459065, 56.74913)
+[OK] ring joint Bay10_down stands on floor (6.931301, -0.459065, 56.74913)
+[OK] ring tour Bay11_shop physically reached (8.535661, -0.459064, 52.92)
+[OK] ring tour Bay11_shop stands on floor (8.535661, -0.459064, 52.92)
+[OK] enter room Bay11_shop physically reached (7.460093, -0.459065, 52.405)
+[OK] enter room Bay11_shop stands on floor (7.460093, -0.459065, 52.405)
+[OK] return through room Bay11_shop physically reached (8.521987, -0.459064, 52.8421)
+[OK] return through room Bay11_shop stands on floor (8.521987, -0.459064, 52.8421)
+[OK] ring joint Bay11_shop physically reached (10.13257, -0.460192, 49.06349)
+[OK] ring joint Bay11_shop stands on floor (10.13257, -0.460192, 49.06349)
+[OK] ring tour Bay12_trunks physically reached (10.1597, -0.45916, 44.86774)
+[OK] ring tour Bay12_trunks stands on floor (10.1597, -0.45916, 44.86774)
+[OK] ring joint Bay12_trunks physically reached (10.16005, -0.460192, 40.71608)
+[OK] ring joint Bay12_trunks stands on floor (10.16005, -0.460192, 40.71608)
+[OK] ring tour Bay13_power physically reached (8.579268, -0.45916, 36.82938)
+[OK] ring tour Bay13_power stands on floor (8.579268, -0.45916, 36.82938)
+[OK] ring joint Bay13_power physically reached (6.990767, -0.46019, 32.99363)
+[OK] ring joint Bay13_power stands on floor (6.990767, -0.46019, 32.99363)
+[OK] ring tour Bay14_stores physically reached (4.043378, -0.459064, 30.00729)
+[OK] ring tour Bay14_stores stands on floor (4.043378, -0.459064, 30.00729)
+[OK] enter room Bay14_stores physically reached (3.167799, -0.459064, 30.81687)
+[OK] enter room Bay14_stores stands on floor (3.167799, -0.459064, 30.81687)
+[OK] return through room Bay14_stores physically reached (3.978504, -0.459065, 30.00358)
+[OK] return through room Bay14_stores stands on floor (3.978504, -0.459065, 30.00358)
+[OK] ring joint Bay14_stores physically reached (1.104493, -0.459068, 27.06906)
+[OK] ring joint Bay14_stores stands on floor (1.104493, -0.459068, 27.06906)
+[OK] ring tour Bay15_trunks physically reached (-2.761474, -0.45916, 25.43831)
+[OK] ring tour Bay15_trunks stands on floor (-2.761474, -0.45916, 25.43831)
+[OK] ring joint Bay15_trunks physically reached (-6.596996, -0.459064, 23.84929)
+[OK] ring joint Bay15_trunks stands on floor (-6.596996, -0.459064, 23.84929)
+[OK] ring completes at original junction physically reached (-10.79276, -0.459178, 23.82231)
+[OK] ring completes at original junction stands on floor (-10.79276, -0.459178, 23.82231)
+[OK] actual ring all 16 sectors, four rooms and two grade transitions without entering another scene [16, [0.35652446746826, 0.38914632797241]]
+[OK] out-of-reach terminal cannot issue { "issue_count": 0, "spare_held": false }
+[OK] out bay 00 outer turn physically reached (-7.038591, -0.459163, 23.82215)
+[OK] out bay 00 outer turn stands on floor (-7.038591, -0.459163, 23.82215)
+[OK] out bay 15 centre physically reached (-2.865118, -0.45916, 25.39732)
+[OK] out bay 15 centre stands on floor (-2.865118, -0.45916, 25.39732)
+[OK] out bay 15 toward stores physically reached (0.68567, -0.459199, 26.86588)
+[OK] out bay 15 toward stores stands on floor (0.68567, -0.459199, 26.86588)
+[OK] out bay 14 stores physically reached (3.976663, -0.459064, 29.9423)
+[OK] out bay 14 stores stands on floor (3.976663, -0.459064, 29.9423)
+MISSION_STAGE 04d-store terminal kit=false at=(3.976663, -0.459064, 29.9423)
+[OK] out inside warehouse physically reached (3.195408, -0.459065, 30.7839)
+[OK] out inside warehouse stands on floor (3.195408, -0.459065, 30.7839)
+[OK] out working supply kiosk physically reached (2.816785, -0.459169, 32.09967)
+[OK] out working supply kiosk stands on floor (2.816785, -0.459169, 32.09967)
+[OK] true physical walk across original station into stores { "is_traversable": true, "airlock_state": "transfer", "airlock_state_text": "ПРОХОД ОТКРЫТ", "pressure_ratio": 1.0, "phase": "OPEN", "pressure": 1.0, "pressure_progress": 1.0, "sealed": false, "doors_open": true, "passage_open": true, "can_undock": false, "can_equalize": false, "ship_hatch_deg": 0.0, "door_fraction": 1.0, "valid_geometry": true, "visits": 1, "zone": "MODULE_ROOM", "reason": "", "changes": 9, "ship_hatch_mode": "three_track_cassette", "seal_engaged": true }
+[OK] normal read and claim reach 0.93620425462723
+[OK] looking at the floor gives no kit { "issue_count": 0 }
+[OK] stores terminal QA wall really blocks ray @StaticBody3D@772:<StaticBody3D#2993978086349>
+[OK] stores terminal click cannot pass through wall { "issue_count": 0, "repair_count": 0 }
+MISSION_STAGE 05-terminal-available terminal kit=false at=(2.816785, -0.459169, 32.09967)
+[OK] successful single kit enters live ship inventory { "kit_issued": true, "spare_held": true, "fault": true, "issue_count": 1, "repair_count": 0, "route_unlocked": false }
+[OK] issuing part did not repair the pump <null>
+MISSION_STAGE 06-terminal-issued return kit=true at=(2.816785, -0.459169, 32.09967)
+[OK] duplicate terminal LMB denied { "issue_count": 1, "spare_held": true, "repair_count": 0 }
+[OK] return inside warehouse physically reached (3.149527, -0.459065, 30.86282)
+[OK] return inside warehouse stands on floor (3.149527, -0.459065, 30.86282)
+[OK] return bay 14 stores physically reached (3.978002, -0.459066, 30.00512)
+[OK] return bay 14 stores stands on floor (3.978002, -0.459066, 30.00512)
+[OK] return bay 15 toward stores physically reached (0.799531, -0.460133, 26.93846)
+[OK] return bay 15 toward stores stands on floor (0.799531, -0.460133, 26.93846)
+[OK] return bay 15 centre physically reached (-2.741581, -0.45916, 25.44664)
+[OK] return bay 15 centre stands on floor (-2.741581, -0.45916, 25.44664)
+[OK] return bay 00 outer turn physically reached (-6.949402, -0.459065, 23.83751)
+[OK] return bay 00 outer turn stands on floor (-6.949402, -0.459065, 23.83751)
+[OK] return original junction physically reached (-10.79189, -0.45916, 23.82217)
+[OK] return original junction stands on floor (-10.79189, -0.45916, 23.82217)
+[OK] return gallery physically reached (-10.83959, -0.459175, 18.56655)
+[OK] return gallery stands on floor (-10.83959, -0.459175, 18.56655)
+[OK] return pressure sill and ramp physically reached (-10.83999, -0.459169, 14.85654)
+[OK] return pressure sill and ramp stands on floor (-10.83999, -0.459169, 14.85654)
+[OK] return station threshold physically reached (-10.83999, -0.002686, 12.36309)
+[OK] return station threshold stands on floor (-10.83999, -0.002686, 12.36309)
+MISSION_STAGE 07-return return kit=true at=(-10.83999, -0.002686, 12.36309)
+[OK] walk fixture was measured at the active V1.2 port [12.0, 12.0]
+[OK] V1.2 custom route has measured path points <null>
+[OK] return crosses V1.2 mating plane [(-11.01929, 0.097861, 11.30205), 11.31]
+[OK] return first shoulder [(-11.46095, 0.09784, 11.30205), -11.46]
+[OK] return enters cowl bypass [(-11.46096, 0.097837, 10.81622), 10.81]
+[OK] return maintains pressure sleeve axis [(-11.72596, 0.09784, 10.81622), -11.73]
+[OK] return traverses cowl bypass [(-11.72596, 0.097831, 8.475418), 8.5]
+[OK] return second shoulder [(-11.41679, 0.09784, 8.475418), -11.44]
+[OK] return reaches ship vestibule [(-11.41678, 0.097831, 7.415476), 7.44]
+[OK] return aligns native hatch [(-10.84261, 0.09784, 7.415538), -10.86]
+[OK] return enters original chamber [(-10.8426, 0.097814, 3.793919), 3.8]
+[OK] return to ship airlock physically reached (-10.84034, 0.097832, 3.573098)
+[OK] return to ship airlock stands on floor (-10.84034, 0.097832, 3.573098)
+[OK] real crossing back to ship <null>
+[OK] properly resealed <null>
+[OK] closed again on return actual pressure barriers match door state { "blocked": 9, "hits": ["/root/FirstStationIntegrated/@Node3D@71/OrbitalWalkableVolume/PortPressureBlocker"] }
+[OK] inner hatch console again physically reached (-10.83999, -0.26266, 1.582309)
+[OK] inner hatch console again stands on floor (-10.83999, -0.26266, 1.582309)
+[OK] inner gate accessible on return <null>
+[OK] normal reachable corridor physically reached (-10.83999, -0.261482, 0.036769)
+[OK] normal reachable corridor stands on floor (-10.83999, -0.261482, 0.036769)
+[OK] physical KH2 servicing socket physically reached (-7.571871, -0.262916, 0.000274)
+[OK] physical KH2 servicing socket stands on floor (-7.571871, -0.262916, 0.000274)
+[OK] KH2 socket QA wall really blocks ray @StaticBody3D@774:<StaticBody3D#3374099469266>
+[OK] KH2 socket click cannot pass through wall { "issue_count": 1, "repair_count": 0 }
+MISSION_STAGE 08-module-spent repair kit=true at=(-7.571871, -0.262916, 0.000274)
+[OK] installed single module and unlocked next goal { "fault": false, "spare_held": false, "issue_count": 1, "repair_count": 1, "route_unlocked": true, "phase": "complete" }
+[OK] actual repair service completed <null>
+[OK] operative pump follows actual requested power true
+[OK] repair preserves heat, throttle and engine state [26.7378059751076, 26.7186915818006, false, (0.0, 0.0)]
+MISSION_STAGE 09-module-installed complete kit=false at=(-7.571871, -0.262916, 0.000274)
+[OK] natural live heat falls faster after repair (unforced ship state) [-0.04122664983555, -0.27833592962657]
+[OK] second installation is a no-op { "repair_count": 1, "issue_count": 1, "spare_held": false }
+[OK] revisit ship lock physically reached (-10.79605, -0.260225, -0.000116)
+[OK] revisit ship lock stands on floor (-10.79605, -0.260225, -0.000116)
+[OK] revisit pressure chamber physically reached (-10.83947, 0.097324, 3.4831)
+[OK] revisit pressure chamber stands on floor (-10.83947, 0.097324, 3.4831)
+[OK] revisit reuses physical lock <null>
+[OK] walk fixture was measured at the active V1.2 port [12.0, 12.0]
+[OK] V1.2 custom route has measured path points <null>
+[OK] outbound first chamber [(-10.83945, 0.09784, 7.458107), 7.44]
+[OK] outbound connects to offset path [(-11.50195, 0.097828, 7.458107), -11.47]
+[OK] outbound first shoulder [(-11.50194, 0.097838, 8.473919), 8.48]
+[OK] outbound lateral sleeve [(-11.72277, 0.097834, 8.473919), -11.73]
+[OK] outbound passes cowl in pressure sleeve [(-11.72277, 0.097837, 10.81474), 10.8]
+[OK] outbound second shoulder [(-11.50194, 0.097837, 10.81474), -11.51]
+[OK] outbound approaches new port [(-11.50193, 0.097808, 11.69808), 11.68]
+[OK] outbound aligns station axis [(-10.83943, 0.097842, 11.69796), -10.85]
+[OK] outbound passes V1.2 mating plane [(-10.83943, -0.060527, 12.56018), 12.55]
+[OK] second visit pressure sill and ramp physically reached (-10.83998, -0.459175, 14.75528)
+[OK] second visit pressure sill and ramp stands on floor (-10.83998, -0.459175, 14.75528)
+[OK] second visit gallery physically reached (-10.83998, -0.459169, 18.46529)
+[OK] second visit gallery stands on floor (-10.83998, -0.459169, 18.46529)
+[OK] second visit original junction physically reached (-10.83998, -0.459175, 23.7653)
+[OK] second visit original junction stands on floor (-10.83998, -0.459175, 23.7653)
+[OK] second visit bay 00 outer turn physically reached (-7.042067, -0.459166, 23.82121)
+[OK] second visit bay 00 outer turn stands on floor (-7.042067, -0.459166, 23.82121)
+[OK] second visit bay 15 centre physically reached (-2.868464, -0.45916, 25.39609)
+[OK] second visit bay 15 centre stands on floor (-2.868464, -0.45916, 25.39609)
+[OK] second visit bay 15 toward stores physically reached (0.723191, -0.459172, 26.88142)
+[OK] second visit bay 15 toward stores stands on floor (0.723191, -0.459172, 26.88142)
+[OK] second visit bay 14 stores physically reached (3.972267, -0.459064, 29.93799)
+[OK] second visit bay 14 stores stands on floor (3.972267, -0.459064, 29.93799)
+[OK] second visit inside warehouse physically reached (3.195338, -0.459065, 30.78361)
+[OK] second visit inside warehouse stands on floor (3.195338, -0.459065, 30.78361)
+[OK] second visit working supply kiosk physically reached (2.816851, -0.459163, 32.09945)
+[OK] second visit working supply kiosk stands on floor (2.816851, -0.459163, 32.09945)
+[OK] second distinct visit reaches warehouse after repair { "is_traversable": true, "airlock_state": "transfer", "airlock_state_text": "ПРОХОД ОТКРЫТ", "pressure_ratio": 1.0, "phase": "OPEN", "pressure": 1.0, "pressure_progress": 1.0, "sealed": false, "doors_open": true, "passage_open": true, "can_undock": false, "can_equalize": false, "ship_hatch_deg": 0.0, "door_fraction": 1.0, "valid_geometry": true, "visits": 2, "zone": "MODULE_ROOM", "reason": "", "changes": 15, "ship_hatch_mode": "three_track_cassette", "seal_engaged": true }
+[OK] repeat visitor really aims at issue terminal from correct side <null>
+[OK] repaired player cannot receive second spare on return visit { "phase": "complete", "issue_count": 1, "repair_count": 1, "spare_held": false, "route_unlocked": true }
+[OK] empty supply drawer stays empty on new visit <null>
+[OK] second return inside warehouse physically reached (3.149588, -0.459064, 30.86259)
+[OK] second return inside warehouse stands on floor (3.149588, -0.459064, 30.86259)
+[OK] second return bay 14 stores physically reached (3.978143, -0.459066, 30.00495)
+[OK] second return bay 14 stores stands on floor (3.978143, -0.459066, 30.00495)
+[OK] second return bay 15 toward stores physically reached (0.799524, -0.460219, 26.93848)
+[OK] second return bay 15 toward stores stands on floor (0.799524, -0.460219, 26.93848)
+[OK] second return bay 15 centre physically reached (-2.74157, -0.45916, 25.44668)
+[OK] second return bay 15 centre stands on floor (-2.74157, -0.45916, 25.44668)
+[OK] second return bay 00 outer turn physically reached (-6.949379, -0.459065, 23.83753)
+[OK] second return bay 00 outer turn stands on floor (-6.949379, -0.459065, 23.83753)
+[OK] second return original junction physically reached (-10.79188, -0.459159, 23.82218)
+[OK] second return original junction stands on floor (-10.79188, -0.459159, 23.82218)
+[OK] second return gallery physically reached (-10.83959, -0.459166, 18.56656)
+[OK] second return gallery stands on floor (-10.83959, -0.459166, 18.56656)
+[OK] second return pressure sill and ramp physically reached (-10.83999, -0.459169, 14.85654)
+[OK] second return pressure sill and ramp stands on floor (-10.83999, -0.459169, 14.85654)
+[OK] second return station threshold physically reached (-10.83999, -0.002686, 12.36309)
+[OK] second return station threshold stands on floor (-10.83999, -0.002686, 12.36309)
+[OK] walk fixture was measured at the active V1.2 port [12.0, 12.0]
+[OK] V1.2 custom route has measured path points <null>
+[OK] return crosses V1.2 mating plane [(-11.01929, 0.097861, 11.30205), 11.31]
+[OK] return first shoulder [(-11.46095, 0.09784, 11.30205), -11.46]
+[OK] return enters cowl bypass [(-11.46096, 0.097837, 10.81622), 10.81]
+[OK] return maintains pressure sleeve axis [(-11.72596, 0.09784, 10.81622), -11.73]
+[OK] return traverses cowl bypass [(-11.72596, 0.097831, 8.475418), 8.5]
+[OK] return second shoulder [(-11.41679, 0.09784, 8.475418), -11.44]
+[OK] return reaches ship vestibule [(-11.41678, 0.097831, 7.415476), 7.44]
+[OK] return aligns native hatch [(-10.84261, 0.09784, 7.415538), -10.86]
+[OK] return enters original chamber [(-10.8426, 0.097814, 3.793919), 3.8]
+[OK] second return to chamber physically reached (-10.84034, 0.097832, 3.573098)
+[OK] second return to chamber stands on floor (-10.84034, 0.097832, 3.573098)
+[OK] second return ship operator physically reached (-10.83999, -0.26266, 1.582309)
+[OK] second return ship operator stands on floor (-10.83999, -0.26266, 1.582309)
+[OK] second return ship corridor physically reached (-10.84, -0.261314, 0.036808)
+[OK] second return ship corridor stands on floor (-10.84, -0.261314, 0.036808)
+[OK] original KH2 after second visit physically reached (-7.571889, -0.260931, 0.000181)
+[OK] original KH2 after second visit stands on floor (-7.571889, -0.260931, 0.000181)
+[OK] actual next navigation marker (not just log text) ["МАЯК 07", 1708.79956054688, true]
+[OK] reach pilot chair after repair physically reached (-20.4139, 0.340829, -0.000058)
+[OK] reach pilot chair after repair stands on floor (-20.4139, 0.340829, -0.000058)
+[OK] same continuous native walk to station and back; no teleport or falling [10309, 359.741205256432, 2.73907274007797, 0.04565121233463, 0]
+[OK] ready to undock without restarting engines <null>
+MISSION_STAGE 10-next-route complete kit=false at=(-20.4139, 0.340829, -0.000058)
+[OK] real 3D ray to monitor physical control UNDOCK [{ "action": "UNDOCK", "dist": 1.56061255931854 }, (1.113914, -0.27999), (32.0, 32.0), (32.0, 32.0), true]
+[OK] one monitor LMB, same active pilot view UNDOCK ["UNDOCK", 1]
+[OK] repaired ship physically disconnects <null>
+[OK] undock does not double-issue or retract repair { "repair_count": 1, "issue_count": 1, "route_unlocked": true }
+[OK] single R does not discard mission { "repair_count": 1, "issue_count": 1, "route_unlocked": true }
+[OK] explicit new run resets module, ticket and marker { "phase": "approach", "issue_count": 0, "repair_count": 0, "route_unlocked": false, "fault": true }
+[OK] early direct equalize request explicitly rejected by seal interlock; no phase advance { &"first_lock_tick": 2677, &"first_lock_ratio": 0.05112474437628, &"early_equalize_refused": true, &"early_reason": "Дождитесь обжатия стыка", &"early_phase": "SEALED", &"engaged_tick": 2696, &"undocking_tick": 13036, &"fully_stowed_tick": 13052, &"release_tick": 13079, &"release_ratio": 0.0 }
+[OK] actual seal compressed after mechanical lock and fully retracted before release [19, 27]
+INDEPENDENT_INTEGRATED_STATION 310/310 failures=[]

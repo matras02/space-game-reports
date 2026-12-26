@@ -1,0 +1,10 @@
+{
+  "commit": "8333eb02aeab95c55341a25a3aecf03a760f24a7",
+  "initial_fresh_clone": "939f872733f87a89bc10e460a0d81055195c4c51",
+  "fresh_clone_from_private_remote": true,
+  "empty_new_lfs_store_before_fetch": true,
+  "files_verified": 188,
+  "bytes": 680901615,
+  "final_docs_fast_forward_and_identical_LFS": true,
+  "fsck": "OK"
+}

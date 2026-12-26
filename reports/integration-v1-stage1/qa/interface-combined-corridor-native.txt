@@ -1,0 +1,50 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+Vulkan 1.4.341 - Forward+ - Using Device #0: NVIDIA - NVIDIA GeForce RTX 3070
+
+[godot_ai game_helper] registered mcp capture (debugger active=false, logger=true)
+DOCKING_V12_READY scenario=long
+COCKPIT_ERGONOMICS_READY panels=["PFD", "NAV", "SYS", "CHART", "DOCK", "THROTTLE", "ENGINE", "LIGHTS", "NAV_KEYS", "FLIGHT_KEYS", "SYSTEM_KEYS"] grip_shapes=4
+N07_BRIDGE_READY res://scenes/integration_v1/integration.tscn dock=(-19.0, 0.907, 2.68) size=(1.94, 1.09125)
+FIRST_STATION_MISSION_READY scenario=long
+INTEGRATED_STATION_MISSION_READY scenario=long shapes=272 dock_gate=1 kiosk=Bay14_stores
+PHYSICAL_REPAIR_READY case=none fault=true
+CORRIDOR_ENTRY res://scenes/integration_v1/integration.tscn
+STAGE2 NVIDIA GeForce RTX 3070 (1920.0, 1080.0) 4.7.2-stable (official) vsync=1
+Before_CABIN true [P: (-2.204, -1.1735, -0.912), S: (0.208, 2.2625, 1.824)]
+Before_CABIN-col true [P: (-2.17, -1.16, -0.912), S: (0.14, 2.391, 1.824)]
+Before_SERVICE true [P: (-4.962, -1.1735, -1.104), S: (1.324, 2.2625, 0.208)]
+Before_SERVICE-col true [P: (-4.962, -1.16, -1.07), S: (1.324, 2.391, 0.14)]
+C02 • ribbed passage false [P: (-14.3925, -1.32, -1.1015), S: (12.45455, 2.734, 2.2055)]
+Corridor_displays false [P: (-14.06733, -0.102, -0.797), S: (11.43633, 0.284, 1.594)]
+Passage true [P: (-14.39, -1.283, -1.04), S: (12.325, 2.649, 2.11)]
+Port caution 0.17609858512878 (1.0, 0.472, 0.2238, 1.0)
+Slider_CABIN true [P: (-0.562, -1.05, -0.209938), S: (1.124, 2.1, 0.419876)]
+Slider_CARGO true [P: (-0.209938, -1.05, -0.812), S: (0.419876, 2.1, 1.624)]
+Slider_SERVICE true [P: (-0.562, -1.05, -0.209938), S: (1.124, 2.1, 0.419876)]
+Tunnel strip 0 0.74841898679733 (0.8083, 0.9333, 1.0, 1.0)
+Tunnel strip 1 0.74841898679733 (0.8083, 0.9333, 1.0, 1.0)
+Tunnel strip 2 0.39622181653976 (1.0, 0.4016, 0.2029, 1.0)
+Tunnel strip 3 0.74841898679733 (0.8083, 0.9333, 1.0, 1.0)
+Tunnel strip 4 0.74841898679733 (0.8083, 0.9333, 1.0, 1.0)
+WINDOW focus=true help=false
+VIEW 01-forward (-13.78546, -0.261357, 0.000005) yaw=-1.5707963267949 pitch=-0.085
+VIEW 02-lock (-10.8263, -0.260166, 0.000005) yaw=-3.14159246632126 pitch=-0.12000000367165
+VIEW 03-open (-10.8263, -0.260166, 0.000005) yaw=-3.14159246632126 pitch=-0.12000000367165
+VIEW 04-cross (-10.8263, -0.193265, 2.10405) yaw=0.00000038646194 pitch=-0.12999999575615
+VIEW 04-port (-10.8263, -0.193265, 2.10405) yaw=0.78000001109573 pitch=-0.18999999756813
+VIEW 04-starboard (-10.8263, -0.193265, 2.10405) yaw=-0.78000009876755 pitch=-0.18999999761581
+VIEW 05-reserve (-10.78214, -0.260172, -0.006239) yaw=0.0000000278804 pitch=-0.07999999728203
+CONTACT 05-reserve (-10.78214, -0.261537, -0.624572)
+VIEW 06-mid (-9.898806, -0.261198, -0.006239) yaw=-1.57079639851121 pitch=-0.08500000116825
+VIEW 07-service (-8.308818, -0.260197, -0.315436) yaw=-3.14159253803757 pitch=-0.31799997675419
+VIEW 08-vestibule (-6.056322, -0.261227, -0.006374) yaw=-3.14159253803757 pitch=-0.08000000288486
+CONTACT 08-vestibule (-6.056322, -0.261411, 0.625057)
+VIEW 09-cabin (-4.289653, -0.260175, 0.006724) yaw=0.0000000278804 pitch=-0.07999999784231
+CONTACT 09-cabin (-4.289653, -0.261718, -0.62605)
+VIEW 10-hold (-3.627151, -0.261432, -0.007717) yaw=-1.5707963985112 pitch=-0.08500000116825
+CONTACT hold (-2.474245, -0.261351, -0.007717)
+VIEW 11-aft (-3.843411, -0.260198, -0.007717) yaw=1.570796454272 pitch=-0.14499999849796
+VIEW 12-manifold (-8.922585, -0.260179, -0.007806) yaw=-0.27000011250046 pitch=-0.32000000116825
+VIEW 13-return (-8.922585, -0.260179, -0.007806) yaw=1.570796454272 pitch=-0.21999999964237
+VIEW 14-bridge (-12.58842, -0.260214, -0.007805) yaw=1.570796454272 pitch=-0.21999999964237
+CORRIDOR 49/49
