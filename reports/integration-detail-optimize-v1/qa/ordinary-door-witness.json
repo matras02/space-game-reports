@@ -1,0 +1,251 @@
+{
+  "case_id": 180019534111,
+  "checks": 726,
+  "contacts": 0,
+  "engine_input_events": true,
+  "failures": [],
+  "no_teleports": true,
+  "passed": 726,
+  "sampled_ticks": 3409,
+  "witnesses": [
+    {
+      "actual_instance": 180019534111,
+      "body": [
+        -10.840087890625,
+        -0.192735761404037,
+        -2.10604286193848
+      ],
+      "case_id": 180019534111,
+      "contacts": 0,
+      "direction": "in",
+      "door": "LOCK_R",
+      "gate_open": true,
+      "sampled_ticks": 1471,
+      "target": [
+        -10.8400001525879,
+        -2.16000008583069
+      ],
+      "visible": true
+    },
+    {
+      "body": [
+        -10.8400211334229,
+        0.0979359671473503,
+        -3.70612859725952
+      ],
+      "contacts": 0,
+      "direction": "ordinary sealed boundary",
+      "door": "LOCK_R_OUTER",
+      "sampled_ticks": 1521
+    },
+    {
+      "actual_instance": 180019534111,
+      "body": [
+        -10.8400030136108,
+        -0.261355757713318,
+        -0.0347781404852867
+      ],
+      "case_id": 180019534111,
+      "contacts": 0,
+      "direction": "out",
+      "door": "LOCK_R",
+      "gate_open": false,
+      "sampled_ticks": 1626,
+      "target": [
+        -10.8400001525879,
+        0.0
+      ],
+      "visible": true
+    },
+    {
+      "actual_instance": 180019534111,
+      "body": [
+        -15.0255041122437,
+        -0.150775924324989,
+        -0.00000775519220042042
+      ],
+      "case_id": 180019534111,
+      "contacts": 0,
+      "direction": "in",
+      "door": "BRIDGE",
+      "gate_open": true,
+      "sampled_ticks": 1735,
+      "target": [
+        -15.1000003814697,
+        0.0
+      ],
+      "visible": true
+    },
+    {
+      "actual_instance": 180019534111,
+      "body": [
+        -13.5328950881958,
+        -0.261199712753296,
+        -0.000000388538040851927
+      ],
+      "case_id": 180019534111,
+      "contacts": 0,
+      "direction": "out",
+      "door": "BRIDGE",
+      "gate_open": true,
+      "sampled_ticks": 1773,
+      "target": [
+        -13.5,
+        0.0
+      ],
+      "visible": true
+    },
+    {
+      "actual_instance": 180019534111,
+      "body": [
+        -4.30013036727905,
+        -0.260230749845505,
+        -1.89821982383728
+      ],
+      "case_id": 180019534111,
+      "contacts": 0,
+      "direction": "in",
+      "door": "CABIN",
+      "gate_open": true,
+      "sampled_ticks": 2059,
+      "target": [
+        -4.30000019073486,
+        -1.93400001525879
+      ],
+      "visible": true
+    },
+    {
+      "actual_instance": 180019534111,
+      "body": [
+        -4.30000782012939,
+        -0.260203838348389,
+        -0.0432527922093868
+      ],
+      "case_id": 180019534111,
+      "contacts": 0,
+      "direction": "out",
+      "door": "CABIN",
+      "gate_open": false,
+      "sampled_ticks": 2122,
+      "target": [
+        -4.30000019073486,
+        0.0
+      ],
+      "visible": true
+    },
+    {
+      "actual_instance": 180019534111,
+      "body": [
+        -6.06974172592163,
+        -0.259159505367279,
+        1.63180243968964
+      ],
+      "case_id": 180019534111,
+      "contacts": 0,
+      "direction": "in",
+      "door": "SERVICE",
+      "gate_open": true,
+      "sampled_ticks": 2233,
+      "target": [
+        -6.07000017166138,
+        1.68799996376038
+      ],
+      "visible": true
+    },
+    {
+      "actual_instance": 180019534111,
+      "body": [
+        -6.13004636764526,
+        -0.259335160255432,
+        3.77017331123352
+      ],
+      "case_id": 180019534111,
+      "contacts": 0,
+      "direction": "in",
+      "door": "SEAL_A",
+      "gate_open": true,
+      "sampled_ticks": 2319,
+      "target": [
+        -6.10400009155273,
+        3.83999991416931
+      ],
+      "visible": true
+    },
+    {
+      "actual_instance": 180019534111,
+      "body": [
+        -1.48573446273804,
+        -0.259164810180664,
+        9.72698593139648
+      ],
+      "case_id": 180019534111,
+      "contacts": 0,
+      "direction": "in",
+      "door": "SEAL_B",
+      "gate_open": true,
+      "sampled_ticks": 2564,
+      "target": [
+        -1.41799998283386,
+        9.72700023651123
+      ],
+      "visible": true
+    },
+    {
+      "actual_instance": 180019534111,
+      "body": [
+        -3.25238347053528,
+        -0.260314106941223,
+        9.72981262207031
+      ],
+      "case_id": 180019534111,
+      "contacts": 0,
+      "direction": "out",
+      "door": "SEAL_B",
+      "gate_open": false,
+      "sampled_ticks": 2625,
+      "target": [
+        -3.30999994277954,
+        9.72999954223633
+      ],
+      "visible": true
+    },
+    {
+      "actual_instance": 180019534111,
+      "body": [
+        -6.36964082717896,
+        -0.259202271699905,
+        2.26369571685791
+      ],
+      "case_id": 180019534111,
+      "contacts": 0,
+      "direction": "out",
+      "door": "SEAL_A",
+      "gate_open": false,
+      "sampled_ticks": 2855,
+      "target": [
+        -6.36999988555908,
+        2.21099996566772
+      ],
+      "visible": true
+    },
+    {
+      "actual_instance": 180019534111,
+      "body": [
+        -6.07007026672363,
+        -0.261437714099884,
+        0.0326129123568535
+      ],
+      "case_id": 180019534111,
+      "contacts": 0,
+      "direction": "out",
+      "door": "SERVICE",
+      "gate_open": false,
+      "sampled_ticks": 2932,
+      "target": [
+        -6.07000017166138,
+        0.0
+      ],
+      "visible": true
+    }
+  ]
+}

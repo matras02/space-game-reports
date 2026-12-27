@@ -1,0 +1,1174 @@
+[
+  {
+    "set": "legacy",
+    "test": "pressure-guard",
+    "pass": true,
+    "exit": 0,
+    "timeout": false,
+    "elapsed_seconds": 8.8573426,
+    "matches": null,
+    "expected": "INTEGRATED_PRESSURE_GUARD 9/9",
+    "summary_matches": true,
+    "error_count": 0,
+    "source_ledger_sha256": "69c1ddbfdff9df40bdc88a2a3adaa32e6a208258887f4d8c3189d83c58d1c35f",
+    "log_sha256": null
+  },
+  {
+    "set": "legacy",
+    "test": "station-round-motion",
+    "pass": true,
+    "exit": 0,
+    "timeout": false,
+    "elapsed_seconds": 1.4219718,
+    "matches": null,
+    "expected": "ROUND_PORT_RESULT|17/17|failures=0",
+    "summary_matches": true,
+    "error_count": 0,
+    "source_ledger_sha256": "69c1ddbfdff9df40bdc88a2a3adaa32e6a208258887f4d8c3189d83c58d1c35f",
+    "log_sha256": null
+  },
+  {
+    "set": "legacy",
+    "test": "liner-camera-joins",
+    "pass": true,
+    "exit": 0,
+    "timeout": false,
+    "elapsed_seconds": 1.885042,
+    "matches": null,
+    "expected": "BORE_JOIN_RESULT 6/6",
+    "summary_matches": true,
+    "error_count": 0,
+    "source_ledger_sha256": "69c1ddbfdff9df40bdc88a2a3adaa32e6a208258887f4d8c3189d83c58d1c35f",
+    "log_sha256": null
+  },
+  {
+    "set": "legacy",
+    "test": "ship-cassette",
+    "pass": true,
+    "exit": 0,
+    "timeout": false,
+    "elapsed_seconds": 4.5024572,
+    "matches": null,
+    "expected": "SHIP_CASSETTE_RUNTIME checks=3603 failures=0 actual fixed meshes=14 cabinet pieces=46",
+    "summary_matches": true,
+    "error_count": 0,
+    "source_ledger_sha256": "69c1ddbfdff9df40bdc88a2a3adaa32e6a208258887f4d8c3189d83c58d1c35f",
+    "log_sha256": null
+  },
+  {
+    "set": "legacy",
+    "test": "docking",
+    "pass": true,
+    "exit": 0,
+    "timeout": false,
+    "elapsed_seconds": 65.3643688,
+    "matches": null,
+    "expected": "MISSION_DOCK_REGRESSION res://scenes/docking/docking_test.tscn 690/690",
+    "summary_matches": true,
+    "error_count": 0,
+    "source_ledger_sha256": "69c1ddbfdff9df40bdc88a2a3adaa32e6a208258887f4d8c3189d83c58d1c35f",
+    "log_sha256": null
+  },
+  {
+    "set": "legacy",
+    "test": "p04-route",
+    "pass": true,
+    "exit": 0,
+    "timeout": false,
+    "elapsed_seconds": 11.1530528,
+    "matches": null,
+    "expected": "INDEPENDENT_FIRST_STATION 102/102 failures=[]",
+    "summary_matches": true,
+    "error_count": 0,
+    "source_ledger_sha256": "69c1ddbfdff9df40bdc88a2a3adaa32e6a208258887f4d8c3189d83c58d1c35f",
+    "log_sha256": null
+  },
+  {
+    "set": "legacy",
+    "test": "p04-revisit",
+    "pass": true,
+    "exit": 0,
+    "timeout": false,
+    "elapsed_seconds": 14.1105964,
+    "matches": null,
+    "expected": "INDEPENDENT_REVISIT 156/156 failures=[]",
+    "summary_matches": true,
+    "error_count": 0,
+    "source_ledger_sha256": "69c1ddbfdff9df40bdc88a2a3adaa32e6a208258887f4d8c3189d83c58d1c35f",
+    "log_sha256": null
+  },
+  {
+    "set": "legacy",
+    "test": "integrated-route",
+    "pass": true,
+    "exit": 0,
+    "timeout": false,
+    "elapsed_seconds": 25.5688676,
+    "matches": null,
+    "expected": "INDEPENDENT_INTEGRATED_STATION 310/310 failures=[]",
+    "summary_matches": true,
+    "error_count": 0,
+    "source_ledger_sha256": "69c1ddbfdff9df40bdc88a2a3adaa32e6a208258887f4d8c3189d83c58d1c35f",
+    "log_sha256": null
+  },
+  {
+    "set": "legacy",
+    "test": "integrated-manual",
+    "pass": true,
+    "exit": 0,
+    "timeout": false,
+    "elapsed_seconds": 6.4452806,
+    "matches": null,
+    "expected": "INDEPENDENT_INTEGRATED_STATION 35/35 failures=[]",
+    "summary_matches": true,
+    "error_count": 0,
+    "source_ledger_sha256": "69c1ddbfdff9df40bdc88a2a3adaa32e6a208258887f4d8c3189d83c58d1c35f",
+    "log_sha256": null
+  },
+  {
+    "set": "legacy",
+    "test": "physical-route",
+    "pass": true,
+    "exit": 0,
+    "timeout": false,
+    "elapsed_seconds": 17.2746609,
+    "matches": null,
+    "expected": "INDEPENDENT_PHYSICAL_REPAIR 339/339 fail=[]",
+    "summary_matches": true,
+    "error_count": 0,
+    "source_ledger_sha256": "69c1ddbfdff9df40bdc88a2a3adaa32e6a208258887f4d8c3189d83c58d1c35f",
+    "log_sha256": null
+  },
+  {
+    "set": "legacy",
+    "test": "physical-manual",
+    "pass": true,
+    "exit": 0,
+    "timeout": false,
+    "elapsed_seconds": 6.6572654,
+    "matches": null,
+    "expected": "INDEPENDENT_PHYSICAL_REPAIR 35/35 fail=[]",
+    "summary_matches": true,
+    "error_count": 0,
+    "source_ledger_sha256": "69c1ddbfdff9df40bdc88a2a3adaa32e6a208258887f4d8c3189d83c58d1c35f",
+    "log_sha256": null
+  },
+  {
+    "set": "legacy",
+    "test": "physical-revisit",
+    "pass": true,
+    "exit": 0,
+    "timeout": false,
+    "elapsed_seconds": 21.8521043,
+    "matches": null,
+    "expected": "INDEPENDENT_PHYSICAL_REPAIR 418/418 fail=[]",
+    "summary_matches": true,
+    "error_count": 0,
+    "source_ledger_sha256": "69c1ddbfdff9df40bdc88a2a3adaa32e6a208258887f4d8c3189d83c58d1c35f",
+    "log_sha256": null
+  },
+  {
+    "set": "legacy",
+    "test": "physical-tray-recovery",
+    "pass": true,
+    "exit": 0,
+    "timeout": false,
+    "elapsed_seconds": 19.9014919,
+    "matches": null,
+    "expected": "INDEPENDENT_PHYSICAL_REPAIR 216/216 fail=[]",
+    "summary_matches": true,
+    "error_count": 0,
+    "source_ledger_sha256": "69c1ddbfdff9df40bdc88a2a3adaa32e6a208258887f4d8c3189d83c58d1c35f",
+    "log_sha256": null
+  },
+  {
+    "set": "routes",
+    "test": "opt-original-auto",
+    "pass": true,
+    "exit": 0,
+    "timeout": false,
+    "elapsed_seconds": 20.4361738,
+    "matches": [
+      {
+        "expected": "INTEGRATION_STAGE2 524/524",
+        "found": true
+      }
+    ],
+    "expected": null,
+    "summary_matches": null,
+    "error_count": 0,
+    "source_ledger_sha256": "88215eb11269db05c0f53b4c91c41fce6cb55941e31d552b7a39330edbfacaf0",
+    "log_sha256": "3904dad464e5a6c0b241325c1f36cdb16b670ff4b4324a54b73f7f309773d364",
+    "route": {
+      "passed": 524,
+      "checks": 524,
+      "failure_count": 0,
+      "headless": null,
+      "teleports": false,
+      "direct_gameplay_state_mutation": false,
+      "engine_input_events": true,
+      "manual_requested": false,
+      "any_auto_observed": true,
+      "motion": {
+        "camera_error_m": 0.0,
+        "capture_shift_m": 0.450819492340088,
+        "jump_residual_m": 0.0,
+        "max_floor_loss_ticks": 0,
+        "max_m_per_s": 2.76979945600033,
+        "max_m_per_tick": 0.0461633242666721,
+        "meters": 154.663919394836,
+        "same_body": true,
+        "ticks": 5584
+      },
+      "envelope": {
+        "adjusted_ticks": 5,
+        "checked": true,
+        "contacts": 0,
+        "gameplay_reported_unresolved_carry_updates": 0,
+        "hidden_ticks": 0,
+        "parent_errors": 0,
+        "physics_samples": 912,
+        "scaled_ticks": 0
+      },
+      "thermal": [
+        {
+          "active": false,
+          "dt": 0.599999999999966,
+          "end": 29.8538231507916,
+          "label": "fresh fitted pump stopped",
+          "pump": false,
+          "rate": -0.0882147453956656,
+          "start": 29.906751998029,
+          "thrust": "(0.0, 0.0)"
+        },
+        {
+          "active": true,
+          "dt": 0.599999999999966,
+          "end": 29.2095715432878,
+          "label": "repaired running under normal integration",
+          "pump": true,
+          "rate": -0.565113648067431,
+          "start": 29.5486397321282,
+          "thrust": "(0.0, 0.0)"
+        }
+      ]
+    }
+  },
+  {
+    "set": "routes",
+    "test": "opt-original-manual",
+    "pass": true,
+    "exit": 0,
+    "timeout": false,
+    "elapsed_seconds": 29.1265819,
+    "matches": [
+      {
+        "expected": "INTEGRATION_STAGE2 533/533",
+        "found": true
+      }
+    ],
+    "expected": null,
+    "summary_matches": null,
+    "error_count": 0,
+    "source_ledger_sha256": "88215eb11269db05c0f53b4c91c41fce6cb55941e31d552b7a39330edbfacaf0",
+    "log_sha256": "3ebba49aa4dff27b462cad3b7ad38d2fcd62791cae5cf73d4604b7e9ede9692d",
+    "route": {
+      "passed": 533,
+      "checks": 533,
+      "failure_count": 0,
+      "headless": null,
+      "teleports": false,
+      "direct_gameplay_state_mutation": false,
+      "engine_input_events": true,
+      "manual_requested": true,
+      "any_auto_observed": false,
+      "motion": {
+        "camera_error_m": 0.0,
+        "capture_shift_m": 0.457028329372406,
+        "jump_residual_m": 0.0,
+        "max_floor_loss_ticks": 0,
+        "max_m_per_s": 2.76973731815815,
+        "max_m_per_tick": 0.0461622886359692,
+        "meters": 154.662953373045,
+        "same_body": true,
+        "ticks": 5584
+      },
+      "envelope": {
+        "adjusted_ticks": 5,
+        "checked": true,
+        "contacts": 0,
+        "gameplay_reported_unresolved_carry_updates": 0,
+        "hidden_ticks": 0,
+        "parent_errors": 0,
+        "physics_samples": 912,
+        "scaled_ticks": 0
+      },
+      "thermal": [
+        {
+          "active": false,
+          "dt": 0.600000000000477,
+          "end": 25.9365161368947,
+          "label": "fresh fitted pump stopped",
+          "pump": false,
+          "rate": -0.0291825143278447,
+          "start": 25.9540256454914,
+          "thrust": "(0.0, 0.0)"
+        },
+        {
+          "active": true,
+          "dt": 0.600000000000477,
+          "end": 25.7233898428448,
+          "label": "repaired running under normal integration",
+          "pump": true,
+          "rate": -0.186946491288022,
+          "start": 25.8355577376177,
+          "thrust": "(0.0, 0.0)"
+        }
+      ]
+    }
+  },
+  {
+    "set": "routes",
+    "test": "opt-original-crowd",
+    "pass": true,
+    "exit": 0,
+    "timeout": false,
+    "elapsed_seconds": 20.1703755,
+    "matches": [
+      {
+        "expected": "INTEGRATION_STAGE2 530/530",
+        "found": true
+      }
+    ],
+    "expected": null,
+    "summary_matches": null,
+    "error_count": 0,
+    "source_ledger_sha256": "88215eb11269db05c0f53b4c91c41fce6cb55941e31d552b7a39330edbfacaf0",
+    "log_sha256": "e08f223402cf0fddb566070b014a7ae898c222ee6a2929203f25893213e69740",
+    "route": {
+      "passed": 530,
+      "checks": 530,
+      "failure_count": 0,
+      "headless": null,
+      "teleports": false,
+      "direct_gameplay_state_mutation": false,
+      "engine_input_events": true,
+      "manual_requested": false,
+      "any_auto_observed": true,
+      "motion": {
+        "camera_error_m": 0.0,
+        "capture_shift_m": 0.450819492340088,
+        "jump_residual_m": 0.0,
+        "max_floor_loss_ticks": 0,
+        "max_m_per_s": 2.76639394462109,
+        "max_m_per_tick": 0.0461065657436848,
+        "meters": 155.632219040766,
+        "same_body": true,
+        "ticks": 5610
+      },
+      "envelope": {
+        "adjusted_ticks": 6,
+        "checked": true,
+        "contacts": 0,
+        "gameplay_reported_unresolved_carry_updates": 0,
+        "hidden_ticks": 0,
+        "parent_errors": 0,
+        "physics_samples": 661,
+        "scaled_ticks": 0
+      },
+      "thermal": [
+        {
+          "active": false,
+          "dt": 0.599999999999966,
+          "end": 29.8158919686241,
+          "label": "fresh fitted pump stopped",
+          "pump": false,
+          "rate": -0.0876431378340264,
+          "start": 29.8684778513245,
+          "thrust": "(0.0, 0.0)"
+        },
+        {
+          "active": true,
+          "dt": 0.599999999999966,
+          "end": 29.1758149363434,
+          "label": "repaired running under normal integration",
+          "pump": true,
+          "rate": -0.561451865301198,
+          "start": 29.5126860555241,
+          "thrust": "(0.0, 0.0)"
+        }
+      ]
+    }
+  },
+  {
+    "set": "routes",
+    "test": "codex-strengthened-auto",
+    "pass": true,
+    "exit": 0,
+    "timeout": false,
+    "elapsed_seconds": 19.6122081,
+    "matches": [
+      {
+        "expected": "INTEGRATION_STAGE2 525/525",
+        "found": true
+      }
+    ],
+    "expected": null,
+    "summary_matches": null,
+    "error_count": 0,
+    "source_ledger_sha256": "88215eb11269db05c0f53b4c91c41fce6cb55941e31d552b7a39330edbfacaf0",
+    "log_sha256": "f80dea9cb25669420d34dbdd43b92822ec1d7f31a102049da8a9c6c2d9924ff1",
+    "route": {
+      "passed": 525,
+      "checks": 525,
+      "failure_count": 0,
+      "headless": null,
+      "teleports": false,
+      "direct_gameplay_state_mutation": false,
+      "engine_input_events": true,
+      "manual_requested": false,
+      "any_auto_observed": true,
+      "motion": {
+        "camera_error_m": 0.0,
+        "capture_shift_m": 0.450819492340088,
+        "jump_residual_m": 0.0,
+        "max_floor_loss_ticks": 0,
+        "max_m_per_s": 2.76979945600033,
+        "max_m_per_tick": 0.0461633242666721,
+        "meters": 154.663919394836,
+        "same_body": true,
+        "ticks": 5584
+      },
+      "envelope": {
+        "adjusted_ticks": 58,
+        "checked": true,
+        "contacts": 0,
+        "gameplay_reported_unresolved_carry_updates": 0,
+        "hidden_ticks": 0,
+        "parent_errors": 0,
+        "physics_samples": 1971,
+        "scaled_ticks": 0
+      },
+      "thermal": [
+        {
+          "active": false,
+          "dt": 0.599999999999966,
+          "end": 29.8538231507916,
+          "label": "fresh fitted pump stopped",
+          "pump": false,
+          "rate": -0.0882147453956656,
+          "start": 29.906751998029,
+          "thrust": "(0.0, 0.0)"
+        },
+        {
+          "active": true,
+          "dt": 0.599999999999966,
+          "end": 29.2095715432878,
+          "label": "repaired running under normal integration",
+          "pump": true,
+          "rate": -0.565113648067431,
+          "start": 29.5486397321282,
+          "thrust": "(0.0, 0.0)"
+        }
+      ]
+    }
+  },
+  {
+    "set": "routes",
+    "test": "codex-strengthened-manual",
+    "pass": true,
+    "exit": 0,
+    "timeout": false,
+    "elapsed_seconds": 27.8460657,
+    "matches": [
+      {
+        "expected": "INTEGRATION_STAGE2 534/534",
+        "found": true
+      }
+    ],
+    "expected": null,
+    "summary_matches": null,
+    "error_count": 0,
+    "source_ledger_sha256": "88215eb11269db05c0f53b4c91c41fce6cb55941e31d552b7a39330edbfacaf0",
+    "log_sha256": "079c924e6044ec40f3c97d8d74b56c1766805c2febfa51181ec9aeb542b4a9ff",
+    "route": {
+      "passed": 534,
+      "checks": 534,
+      "failure_count": 0,
+      "headless": null,
+      "teleports": false,
+      "direct_gameplay_state_mutation": false,
+      "engine_input_events": true,
+      "manual_requested": true,
+      "any_auto_observed": false,
+      "motion": {
+        "camera_error_m": 0.0,
+        "capture_shift_m": 0.457028329372406,
+        "jump_residual_m": 0.0,
+        "max_floor_loss_ticks": 0,
+        "max_m_per_s": 2.76973731815815,
+        "max_m_per_tick": 0.0461622886359692,
+        "meters": 154.662953373045,
+        "same_body": true,
+        "ticks": 5584
+      },
+      "envelope": {
+        "adjusted_ticks": 58,
+        "checked": true,
+        "contacts": 0,
+        "gameplay_reported_unresolved_carry_updates": 0,
+        "hidden_ticks": 0,
+        "parent_errors": 0,
+        "physics_samples": 1971,
+        "scaled_ticks": 0
+      },
+      "thermal": [
+        {
+          "active": false,
+          "dt": 0.600000000000477,
+          "end": 25.9365161368947,
+          "label": "fresh fitted pump stopped",
+          "pump": false,
+          "rate": -0.0291825143278447,
+          "start": 25.9540256454914,
+          "thrust": "(0.0, 0.0)"
+        },
+        {
+          "active": true,
+          "dt": 0.600000000000477,
+          "end": 25.7233898428448,
+          "label": "repaired running under normal integration",
+          "pump": true,
+          "rate": -0.186946491288022,
+          "start": 25.8355577376177,
+          "thrust": "(0.0, 0.0)"
+        }
+      ]
+    }
+  },
+  {
+    "set": "routes",
+    "test": "codex-strengthened-crowd",
+    "pass": true,
+    "exit": 0,
+    "timeout": false,
+    "elapsed_seconds": 19.7354715,
+    "matches": [
+      {
+        "expected": "INTEGRATION_STAGE2 531/531",
+        "found": true
+      }
+    ],
+    "expected": null,
+    "summary_matches": null,
+    "error_count": 0,
+    "source_ledger_sha256": "88215eb11269db05c0f53b4c91c41fce6cb55941e31d552b7a39330edbfacaf0",
+    "log_sha256": "082e8d7fbaca085f45da6a1a657b479f6981a945b77587c788776ef313b5c282",
+    "route": {
+      "passed": 531,
+      "checks": 531,
+      "failure_count": 0,
+      "headless": null,
+      "teleports": false,
+      "direct_gameplay_state_mutation": false,
+      "engine_input_events": true,
+      "manual_requested": false,
+      "any_auto_observed": true,
+      "motion": {
+        "camera_error_m": 0.0,
+        "capture_shift_m": 0.450819492340088,
+        "jump_residual_m": 0.0,
+        "max_floor_loss_ticks": 0,
+        "max_m_per_s": 2.76639394462109,
+        "max_m_per_tick": 0.0461065657436848,
+        "meters": 155.632219040766,
+        "same_body": true,
+        "ticks": 5610
+      },
+      "envelope": {
+        "adjusted_ticks": 6,
+        "checked": true,
+        "contacts": 0,
+        "gameplay_reported_unresolved_carry_updates": 0,
+        "hidden_ticks": 0,
+        "parent_errors": 0,
+        "physics_samples": 669,
+        "scaled_ticks": 0
+      },
+      "thermal": [
+        {
+          "active": false,
+          "dt": 0.599999999999966,
+          "end": 29.8158919686241,
+          "label": "fresh fitted pump stopped",
+          "pump": false,
+          "rate": -0.0876431378340264,
+          "start": 29.8684778513245,
+          "thrust": "(0.0, 0.0)"
+        },
+        {
+          "active": true,
+          "dt": 0.599999999999966,
+          "end": 29.1758149363434,
+          "label": "repaired running under normal integration",
+          "pump": true,
+          "rate": -0.561451865301198,
+          "start": 29.5126860555241,
+          "thrust": "(0.0, 0.0)"
+        }
+      ]
+    }
+  },
+  {
+    "set": "routes",
+    "test": "codex-walk",
+    "pass": true,
+    "exit": 0,
+    "timeout": false,
+    "elapsed_seconds": 12.5380038,
+    "matches": [
+      {
+        "expected": "STAGE3 109/109 points=72",
+        "found": true
+      },
+      {
+        "expected": "RK042 502x312x338 mm clear samples=634 lid and access clear",
+        "found": true
+      }
+    ],
+    "expected": null,
+    "summary_matches": null,
+    "error_count": 0,
+    "source_ledger_sha256": "88215eb11269db05c0f53b4c91c41fce6cb55941e31d552b7a39330edbfacaf0",
+    "log_sha256": "fbc57c10634551a5d496f962596bd3c9d46614fe37be5fbf44e444f697df4a67"
+  },
+  {
+    "set": "routes",
+    "test": "codex-grid",
+    "pass": true,
+    "exit": 0,
+    "timeout": false,
+    "elapsed_seconds": 9.2806086,
+    "matches": [
+      {
+        "expected": "CLEARANCE failures=0",
+        "found": true
+      },
+      {
+        "expected": "targets=5/5",
+        "found": true
+      },
+      {
+        "expected": "targets=7/7",
+        "found": true
+      },
+      {
+        "expected": "targets=4/4",
+        "found": true
+      },
+      {
+        "expected": "targets=10/10",
+        "found": true
+      },
+      {
+        "expected": "VOLUME cargo (10.0, 1.8, 1.8) contacts=0",
+        "found": true
+      },
+      {
+        "expected": "VOLUME spar (1.498, 1.8, 5.1) contacts=0",
+        "found": true
+      },
+      {
+        "expected": "VOLUME breach (1.198, 2.095, 1.24) contacts=0",
+        "found": true
+      }
+    ],
+    "expected": null,
+    "summary_matches": null,
+    "error_count": 0,
+    "source_ledger_sha256": "88215eb11269db05c0f53b4c91c41fce6cb55941e31d552b7a39330edbfacaf0",
+    "log_sha256": "5e261ec3aceaf554587c491a478d6b84536db592949c7c0f5b1fc9b3a8c633d1"
+  },
+  {
+    "set": "routes",
+    "test": "codex-components",
+    "pass": true,
+    "exit": 0,
+    "timeout": false,
+    "elapsed_seconds": 0.2440461,
+    "matches": [
+      {
+        "expected": "198255 triangles",
+        "found": true
+      },
+      {
+        "expected": "272572 triangles",
+        "found": true
+      },
+      {
+        "expected": "Fuse 4 shared",
+        "found": true
+      },
+      {
+        "expected": "Regulator 4 shared",
+        "found": true
+      },
+      {
+        "expected": "Cell 4 shared",
+        "found": true
+      },
+      {
+        "expected": "Valve 3 shared",
+        "found": true
+      },
+      {
+        "expected": "Pump 3 shared",
+        "found": true
+      },
+      {
+        "expected": "Patch 6 shared",
+        "found": true
+      },
+      {
+        "expected": "B01 Cell complete",
+        "found": true
+      },
+      {
+        "expected": "B02 Cell complete",
+        "found": true
+      },
+      {
+        "expected": "B03 Cell complete",
+        "found": true
+      },
+      {
+        "expected": "QF Fuse complete",
+        "found": true
+      },
+      {
+        "expected": "T04 Fuse complete",
+        "found": true
+      },
+      {
+        "expected": "R01 Regulator complete",
+        "found": true
+      },
+      {
+        "expected": "V01 Valve complete",
+        "found": true
+      },
+      {
+        "expected": "P01 Pump complete",
+        "found": true
+      },
+      {
+        "expected": "P02 Pump complete",
+        "found": true
+      }
+    ],
+    "expected": null,
+    "summary_matches": null,
+    "error_count": 0,
+    "source_ledger_sha256": "88215eb11269db05c0f53b4c91c41fce6cb55941e31d552b7a39330edbfacaf0",
+    "log_sha256": "4c65d09d9723f00672fdd6d5f8791583d94e82116c5470b4c49b4f546b168394"
+  },
+  {
+    "set": "routes",
+    "test": "codex-hinges",
+    "pass": true,
+    "exit": 0,
+    "timeout": false,
+    "elapsed_seconds": 2.1838096,
+    "matches": [
+      {
+        "expected": "SERVICE 9 assemblies 198 lid poses 0 conflicts",
+        "found": true
+      }
+    ],
+    "expected": null,
+    "summary_matches": null,
+    "error_count": 0,
+    "source_ledger_sha256": "88215eb11269db05c0f53b4c91c41fce6cb55941e31d552b7a39330edbfacaf0",
+    "log_sha256": "e320dc45408b440d53aae03dec19e0c27b47cb54d712e1bf6fecaf0da5cc42d0"
+  },
+  {
+    "set": "routes",
+    "test": "all-accessible-doors",
+    "pass": false,
+    "exit": 1,
+    "timeout": false,
+    "elapsed_seconds": 18.4101951,
+    "matches": [
+      {
+        "expected": "INTEGRATION_STAGE2",
+        "found": true
+      }
+    ],
+    "expected": null,
+    "summary_matches": null,
+    "error_count": 0,
+    "source_ledger_sha256": "88215eb11269db05c0f53b4c91c41fce6cb55941e31d552b7a39330edbfacaf0",
+    "log_sha256": "cb253e250d26558fe7459dcee4fcb7be2f5673e7fb3a2c87f9eab43c517163a6",
+    "route": {
+      "passed": 293,
+      "checks": 298,
+      "failure_count": 5,
+      "headless": null,
+      "teleports": false,
+      "direct_gameplay_state_mutation": false,
+      "engine_input_events": true,
+      "manual_requested": false,
+      "any_auto_observed": true,
+      "motion": {
+        "camera_error_m": 0.0,
+        "capture_shift_m": 0.450819492340088,
+        "jump_residual_m": 0.0,
+        "max_floor_loss_ticks": 0,
+        "max_m_per_s": 2.76979945600033,
+        "max_m_per_tick": 0.0461633242666721,
+        "meters": 110.197931352071,
+        "same_body": true,
+        "ticks": 3700
+      },
+      "envelope": {
+        "adjusted_ticks": 204,
+        "checked": true,
+        "contacts": 72,
+        "gameplay_reported_unresolved_carry_updates": 72,
+        "hidden_ticks": 0,
+        "parent_errors": 0,
+        "physics_samples": 1754,
+        "scaled_ticks": 0
+      },
+      "thermal": []
+    }
+  },
+  {
+    "set": "extra_doors",
+    "test": "all-accessible-doors-normal",
+    "pass": true,
+    "exit": 0,
+    "timeout": false,
+    "elapsed_seconds": 21.4024548,
+    "matches": [
+      {
+        "expected": "INTEGRATION_STAGE2",
+        "found": true
+      }
+    ],
+    "expected": null,
+    "summary_matches": null,
+    "error_count": 0,
+    "source_ledger_sha256": "ae6e2e94a138bd39464645c0400d6b1c03c505018c0100b74156bf8b8ea35d59",
+    "log_sha256": "36d2d29da969a91c5f7db3354f1ac27d6990513a0d7906aaab02dd9491150577",
+    "route": {
+      "passed": 726,
+      "checks": 726,
+      "failure_count": 0,
+      "headless": null,
+      "teleports": false,
+      "direct_gameplay_state_mutation": false,
+      "engine_input_events": true,
+      "manual_requested": false,
+      "any_auto_observed": true,
+      "motion": {
+        "camera_error_m": 0.0,
+        "capture_shift_m": 0.450819492340088,
+        "jump_residual_m": 0.0,
+        "max_floor_loss_ticks": 0,
+        "max_m_per_s": 2.76979945600033,
+        "max_m_per_tick": 0.0461633242666721,
+        "meters": 203.477683434263,
+        "same_body": true,
+        "ticks": 7022
+      },
+      "envelope": {
+        "adjusted_ticks": 362,
+        "checked": true,
+        "contacts": 0,
+        "gameplay_reported_unresolved_carry_updates": 0,
+        "hidden_ticks": 0,
+        "parent_errors": 0,
+        "physics_samples": 3409,
+        "scaled_ticks": 0
+      },
+      "thermal": [
+        {
+          "active": false,
+          "dt": 0.600000000000477,
+          "end": 28.085932730486,
+          "label": "fresh fitted pump stopped",
+          "pump": false,
+          "rate": -0.0615733523611245,
+          "start": 28.1228767419027,
+          "thrust": "(0.0, 0.0)"
+        },
+        {
+          "active": true,
+          "dt": 0.600000000000477,
+          "end": 27.636249051639,
+          "label": "repaired running under normal integration",
+          "pump": true,
+          "rate": -0.394445867529996,
+          "start": 27.8729165721572,
+          "thrust": "(0.0, 0.0)"
+        }
+      ]
+    }
+  },
+  {
+    "set": "ancestors",
+    "test": "stage3-hull",
+    "pass": true,
+    "exit": 0,
+    "timeout": false,
+    "elapsed_seconds": 9.8877548,
+    "matches": [
+      {
+        "expected": "CLEAN 52 / 52 valid poses of 59",
+        "found": true
+      },
+      {
+        "expected": "Negative controls with contact 3",
+        "found": true
+      }
+    ],
+    "expected": null,
+    "summary_matches": null,
+    "error_count": 0,
+    "source_ledger_sha256": "1ea2ed78cabb57c6434b5af06856156f9d01ac00d068abf3b92084ea89e173a7",
+    "log_sha256": "1ce36631e09afacdd481b5e61e5c30c45e67ac124ca5b5fb166d2d3c06e42ff3"
+  },
+  {
+    "set": "ancestors",
+    "test": "stage3-corridor-transfer",
+    "pass": true,
+    "exit": 0,
+    "timeout": false,
+    "elapsed_seconds": 16.9750948,
+    "matches": [
+      {
+        "expected": "NATIVE SILL RAYS 16/16",
+        "found": true
+      },
+      {
+        "expected": "TRANSFER_SUITE FULL PREVIEW 40 checks, failures=0 []",
+        "found": true
+      }
+    ],
+    "expected": null,
+    "summary_matches": null,
+    "error_count": 0,
+    "source_ledger_sha256": "1ea2ed78cabb57c6434b5af06856156f9d01ac00d068abf3b92084ea89e173a7",
+    "log_sha256": "fbd61c303d644160058ecf3718dce0f492e9def3f3f0fc38f40d69f796db249f"
+  },
+  {
+    "set": "ancestors",
+    "test": "stage3-cabin-arc",
+    "pass": true,
+    "exit": 0,
+    "timeout": false,
+    "elapsed_seconds": 9.206964,
+    "matches": [
+      {
+        "expected": "N07_ARC 151/151",
+        "found": true
+      }
+    ],
+    "expected": null,
+    "summary_matches": null,
+    "error_count": 0,
+    "source_ledger_sha256": "1ea2ed78cabb57c6434b5af06856156f9d01ac00d068abf3b92084ea89e173a7",
+    "log_sha256": "4019c235993468ec926cc9d132db4af40c23aae9ac567bf8424fd3b0c17bfa6c"
+  },
+  {
+    "set": "ancestors",
+    "test": "stage3-cabin-standing",
+    "pass": true,
+    "exit": 0,
+    "timeout": false,
+    "elapsed_seconds": 13.156165,
+    "matches": [
+      {
+        "expected": "N07_WALK 252/252",
+        "found": true
+      }
+    ],
+    "expected": null,
+    "summary_matches": null,
+    "error_count": 0,
+    "source_ledger_sha256": "1ea2ed78cabb57c6434b5af06856156f9d01ac00d068abf3b92084ea89e173a7",
+    "log_sha256": "c89e4af053fada45bea67bd5c5798afb9920e6830c5765b3caf9d7e0e4b0d2e9"
+  },
+  {
+    "set": "ancestors",
+    "test": "stage3-cabin-check_v12",
+    "pass": true,
+    "exit": 0,
+    "timeout": false,
+    "elapsed_seconds": 1.2538717,
+    "matches": [
+      {
+        "expected": "TESTS 112 FAILURES 0",
+        "found": true
+      }
+    ],
+    "expected": null,
+    "summary_matches": null,
+    "error_count": 0,
+    "source_ledger_sha256": "1ea2ed78cabb57c6434b5af06856156f9d01ac00d068abf3b92084ea89e173a7",
+    "log_sha256": "bb2a0ce6f1c05daa7e45fe02644fabcb5c49b9c57a9efb53f71d2f6ad94dc1cf"
+  },
+  {
+    "set": "ancestors",
+    "test": "stage3-cabin-check_bridge",
+    "pass": true,
+    "exit": 0,
+    "timeout": false,
+    "elapsed_seconds": 2.8208119,
+    "matches": [
+      {
+        "expected": "TESTS 112 FAILURES 0",
+        "found": true
+      }
+    ],
+    "expected": null,
+    "summary_matches": null,
+    "error_count": 0,
+    "source_ledger_sha256": "1ea2ed78cabb57c6434b5af06856156f9d01ac00d068abf3b92084ea89e173a7",
+    "log_sha256": "10085c7e1c7015c1c350522717c19fb5e1dfb65de404357ffd74d9a8f671aa80"
+  },
+  {
+    "set": "ancestors",
+    "test": "stage3-cabin-walk_test_v12",
+    "pass": true,
+    "exit": 0,
+    "timeout": false,
+    "elapsed_seconds": 2.6396099,
+    "matches": [
+      {
+        "expected": "CHECKS 51 FAILURES 0",
+        "found": true
+      }
+    ],
+    "expected": null,
+    "summary_matches": null,
+    "error_count": 0,
+    "source_ledger_sha256": "1ea2ed78cabb57c6434b5af06856156f9d01ac00d068abf3b92084ea89e173a7",
+    "log_sha256": "0a10d5d5b2751ac150f4a165e6ff24b0eafa48f64f0c526423668755ea83eb9d"
+  },
+  {
+    "set": "ancestors",
+    "test": "stage3-cabin-walk_test_bridge",
+    "pass": true,
+    "exit": 0,
+    "timeout": false,
+    "elapsed_seconds": 4.3836588,
+    "matches": [
+      {
+        "expected": "CHECKS 51 FAILURES 0",
+        "found": true
+      }
+    ],
+    "expected": null,
+    "summary_matches": null,
+    "error_count": 0,
+    "source_ledger_sha256": "1ea2ed78cabb57c6434b5af06856156f9d01ac00d068abf3b92084ea89e173a7",
+    "log_sha256": "ba888df9e8a94d15c2acdc8ab6d14157de9453c373dba49cd101a57a9be4e7c1"
+  },
+  {
+    "set": "ancestors",
+    "test": "stage3-cabin-first_flight_test_v12",
+    "pass": true,
+    "exit": 0,
+    "timeout": false,
+    "elapsed_seconds": 2.5358451,
+    "matches": [
+      {
+        "expected": "TUTORIAL TESTS 44 FAILURES 0",
+        "found": true
+      }
+    ],
+    "expected": null,
+    "summary_matches": null,
+    "error_count": 0,
+    "source_ledger_sha256": "1ea2ed78cabb57c6434b5af06856156f9d01ac00d068abf3b92084ea89e173a7",
+    "log_sha256": "94e18203e2328597ce0e6ee65cbea052aeb3985ba490e483522d8804b8e64d21"
+  },
+  {
+    "set": "ancestors",
+    "test": "stage3-cabin-first_flight_test_bridge",
+    "pass": true,
+    "exit": 0,
+    "timeout": false,
+    "elapsed_seconds": 4.4112273,
+    "matches": [
+      {
+        "expected": "TUTORIAL TESTS 44 FAILURES 0",
+        "found": true
+      }
+    ],
+    "expected": null,
+    "summary_matches": null,
+    "error_count": 0,
+    "source_ledger_sha256": "1ea2ed78cabb57c6434b5af06856156f9d01ac00d068abf3b92084ea89e173a7",
+    "log_sha256": "2c4e20d2e4cf5a78df4bd13927fcfb63435ab0ac19370b0e612a4fe893fde8d1"
+  },
+  {
+    "set": "ancestors",
+    "test": "stage3-cabin-panels",
+    "pass": true,
+    "exit": 0,
+    "timeout": false,
+    "elapsed_seconds": 9.4855127,
+    "matches": [
+      {
+        "expected": "ERGONOMIC_PANEL_ASSERTIONS 65/65",
+        "found": true
+      }
+    ],
+    "expected": null,
+    "summary_matches": null,
+    "error_count": 0,
+    "source_ledger_sha256": "1ea2ed78cabb57c6434b5af06856156f9d01ac00d068abf3b92084ea89e173a7",
+    "log_sha256": "c9472f63a84b8cd2badeda9658a6a4339c8ad5ca7f54d1d30d1caa3f0f91a50a"
+  },
+  {
+    "set": "ancestors",
+    "test": "stage3-cabin-docking",
+    "pass": true,
+    "exit": 0,
+    "timeout": false,
+    "elapsed_seconds": 95.7399898,
+    "matches": [
+      {
+        "expected": "COCKPIT DYNAMIC LEGACY ASSERTIONS ergonomics-docking-regression 690/690 failed=[]",
+        "found": true
+      }
+    ],
+    "expected": null,
+    "summary_matches": null,
+    "error_count": 0,
+    "source_ledger_sha256": "1ea2ed78cabb57c6434b5af06856156f9d01ac00d068abf3b92084ea89e173a7",
+    "log_sha256": "46405fd36044a75f76e96bfd63c0445d20af674a8a3bb2bfec29aeb14ea50d20"
+  },
+  {
+    "set": "ancestors",
+    "test": "stage3-corridor-walk-rendered",
+    "pass": true,
+    "exit": 0,
+    "timeout": false,
+    "elapsed_seconds": 28.2782581,
+    "matches": [
+      {
+        "expected": "CORRIDOR ",
+        "found": true
+      }
+    ],
+    "expected": null,
+    "summary_matches": null,
+    "error_count": 0,
+    "source_ledger_sha256": "1ea2ed78cabb57c6434b5af06856156f9d01ac00d068abf3b92084ea89e173a7",
+    "log_sha256": "fc3aca4770ac59d4639838b4b9df0e73664c7fa2f5c56aa1d2f19794e88de243"
+  }
+]

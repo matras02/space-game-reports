@@ -1,0 +1,102 @@
+[
+  {
+    "size": 328923,
+    "sha256": "83e763a2e0ca750e0d4643c35654d828fd6bfeb106c90fc932fc1dd9abcda037",
+    "path": "performance/comparison.json"
+  },
+  {
+    "size": 29985,
+    "sha256": "f75607ad6e985f455477d12755f43c0d5b3644c01ab277d8072693ca179804a0",
+    "path": "performance/paired-metrics.csv"
+  },
+  {
+    "size": 4751,
+    "sha256": "77c8b9c45f194e688f04441c83f154b7d3ad0aebb54220632099c523ee10beb1",
+    "path": "performance/raw/A1-gpu.csv"
+  },
+  {
+    "size": 9309,
+    "sha256": "0bf5f6c8f6fedfa16297ccccc0fc04d2edc01062871f46578e554b538d4221e7",
+    "path": "performance/raw/A1-renderer-watch.csv"
+  },
+  {
+    "size": 256235,
+    "sha256": "f43aa806b9636f12b5ac516511e75220e4c6127752bda7e1d7cc2b73423f1eaa",
+    "path": "performance/raw/A1.json"
+  },
+  {
+    "size": 4734,
+    "sha256": "fd33df8dd536777fda82210fffb973e7d476cd6baed016fa160173b6b0af767c",
+    "path": "performance/raw/A2-gpu.csv"
+  },
+  {
+    "size": 9309,
+    "sha256": "f3b1ad0b6f59485d10209f3d85d8b33b665517f9c2d2d3808c04815b4ece2a80",
+    "path": "performance/raw/A2-renderer-watch.csv"
+  },
+  {
+    "size": 263127,
+    "sha256": "f643a0192d6a0c8e351611c85b37cf13b9628181ff0d9d4f67b6e23740196ad1",
+    "path": "performance/raw/A2.json"
+  },
+  {
+    "size": 4747,
+    "sha256": "6e68f9f4806590d4cac881335995ee962582682f03b45b19c04a22cd887e4d68",
+    "path": "performance/raw/A3-gpu.csv"
+  },
+  {
+    "size": 9309,
+    "sha256": "5579d7415043441a556c2c2950fc4a0ab51b6dcc507329433f3d7df5a30307f3",
+    "path": "performance/raw/A3-renderer-watch.csv"
+  },
+  {
+    "size": 262571,
+    "sha256": "f7ce16c3c138c905ece80fb871de3899d5f0236488e050a864b4aebf5f6b7973",
+    "path": "performance/raw/A3.json"
+  },
+  {
+    "size": 4756,
+    "sha256": "db94ba427a2c32e137b68202336e114dcbc45a95f207b9b00c62b483c4ece07d",
+    "path": "performance/raw/B1-gpu.csv"
+  },
+  {
+    "size": 9309,
+    "sha256": "7417e858c0004a828b2027f6acfc0fe8678d0568c181354117903df85b324cfb",
+    "path": "performance/raw/B1-renderer-watch.csv"
+  },
+  {
+    "size": 274399,
+    "sha256": "4886364618fb249c43cfd61857efc0a038181860ee16e9dfa15527f42130ba8d",
+    "path": "performance/raw/B1.json"
+  },
+  {
+    "size": 4736,
+    "sha256": "b3a428fac635f58d25dc9073caedc49918a64041145e1234fc8d1fe27291fdc5",
+    "path": "performance/raw/B2-gpu.csv"
+  },
+  {
+    "size": 9309,
+    "sha256": "edef7e0007ac0a4838c84ba27f106a684413b86463b142396420f1c71bcd9dab",
+    "path": "performance/raw/B2-renderer-watch.csv"
+  },
+  {
+    "size": 272721,
+    "sha256": "3b9919d2bbb71d358eb5e01ba87d386b03c30e9a8af7836cc08c55171703d78e",
+    "path": "performance/raw/B2.json"
+  },
+  {
+    "size": 4740,
+    "sha256": "07ab501794f8f932f1b26e0dc72920e5263755f99f1c3a3f18d5f3245ffaa49f",
+    "path": "performance/raw/B3-gpu.csv"
+  },
+  {
+    "size": 9309,
+    "sha256": "d870b36220427f24fcc9fbaf84eb6e6fb7de26ac1e0b231dde9e818afb7cc87a",
+    "path": "performance/raw/B3-renderer-watch.csv"
+  },
+  {
+    "size": 271240,
+    "sha256": "b5efd704427dd50aa705015ed77249c0d98b80650c53e14e9bc93db85af5752d",
+    "path": "performance/raw/B3.json"
+  }
+]

@@ -1,0 +1,265 @@
+{
+  "source": "Godot native root viewport, actual stage2 route; 11 JPEGs from cue PNGs and one decoded H.264 scene frame at 100.5s, no crop or synthetic images",
+  "engine": "4.7.2-stable (official)",
+  "renderer": "forward_plus",
+  "adapter": "NVIDIA GeForce RTX 3070",
+  "git_head": "ead57eb4bc56b2d9bf3e872e43a65b28853ec65b",
+  "runtime_files_sha_same": true,
+  "runtime_file_count": 308,
+  "runtime_manifest_sha256": "765c24a79e9066ac91dacedbde787ebc7ef5ed15bffd0743cb507b9776bff961",
+  "passed": 526,
+  "checks": 526,
+  "exit": 0,
+  "headless": false,
+  "teleports": false,
+  "direct_state_mutation": false,
+  "engine_input_events": true,
+  "native_sim_hz": 60,
+  "capture_fps": 30,
+  "capture_frames": 3916,
+  "source_cues": 31,
+  "capture_errors": [],
+  "capture_closed": true,
+  "raw_h264_mkv_sha256": "6527b746c266dd8967def21dcb4b30c4cca358665dcdb5d9a35c9196cefdf2fd",
+  "video": {
+    "filename": "route-return-repair-1080p.mp4",
+    "sha256": "e9ac9e54fb8147b8033bda400cb1fb35d694826b9485bda8bb4f7e19581bd109",
+    "size_bytes": 13650376,
+    "duration_seconds": 51.533008,
+    "source_start_seconds": 79,
+    "source_end_seconds": 130.53333333333333,
+    "codec": "H.264",
+    "pixel_format": "yuv420p",
+    "dimensions": [
+      1920,
+      1080
+    ],
+    "frames": 1546,
+    "frame_rate": "30/1",
+    "audio": "none",
+    "faststart": true,
+    "full_decode_pass": true
+  },
+  "images": [
+    {
+      "tag": "01-seat",
+      "filename": "01.jpg",
+      "source_png_sha256": "3a4292215faffaead10a04513bcc7efed8ad673b1b636bc0078ed7c06b89fab6",
+      "sha256": "f731fde11870f534fcc021434dba1128a9df98055ffdd65634cb71957f63b7db",
+      "bytes": 736843,
+      "width": 1920,
+      "height": 1080,
+      "frame": 1,
+      "time_s": 0.0333333333333333,
+      "mission": {
+        "kit_issued": false,
+        "next_range_m": -1.0,
+        "phase": "approach",
+        "repaired": false,
+        "route_unlocked": false,
+        "spare_held": false
+      }
+    },
+    {
+      "tag": "03-docked",
+      "filename": "02.jpg",
+      "source_png_sha256": "52a95b661acaa8dcfed44515a393ff368a38dbeda8cb1b34cd613c0887de48f4",
+      "sha256": "f1c6a91d79930de157c522103ea2c70a15a3f03472a28367195683ef05fd6844",
+      "bytes": 504661,
+      "width": 1920,
+      "height": 1080,
+      "frame": 1040,
+      "time_s": 34.6666666666667,
+      "mission": {
+        "kit_issued": false,
+        "next_range_m": -1.0,
+        "phase": "terminal",
+        "repaired": false,
+        "route_unlocked": false,
+        "spare_held": false
+      }
+    },
+    {
+      "tag": "07-gallery",
+      "filename": "03.jpg",
+      "source_png_sha256": "43d10193b04287c130fc29bb5f81f833b4d8d3e0ed54d630d30130da2a680031",
+      "sha256": "330cef0121ac9b1681928e24c8a02a0298242b265e6301563129e201c967898f",
+      "bytes": 559689,
+      "width": 1920,
+      "height": 1080,
+      "frame": 1600,
+      "time_s": 53.3333333333333,
+      "mission": {
+        "kit_issued": false,
+        "next_range_m": -1.0,
+        "phase": "terminal",
+        "repaired": false,
+        "route_unlocked": false,
+        "spare_held": false
+      }
+    },
+    {
+      "tag": "09-real-issued-case",
+      "filename": "04.jpg",
+      "source_png_sha256": "3242c19e980c71b8bd5bb883796525e2223776994958a9bcb0ad2914c736eec3",
+      "sha256": "ad2942398a65ec8ff7391c2f7f387c46c8462174a466e88c56146d0455d6cea9",
+      "bytes": 370962,
+      "width": 1920,
+      "height": 1080,
+      "frame": 1906,
+      "time_s": 63.5333333333333,
+      "mission": {
+        "kit_issued": true,
+        "next_range_m": -1.0,
+        "phase": "return",
+        "repaired": false,
+        "route_unlocked": false,
+        "spare_held": false
+      }
+    },
+    {
+      "tag": "10-carry",
+      "filename": "05.jpg",
+      "source_png_sha256": "c725c39fc5f8bc43ae0687109090b16d981efd4c570dc029bcd559623307b250",
+      "sha256": "cc768a2db4ec21c5ce882d1744d00e2779d1c7f518fd175ae46338d28870641c",
+      "bytes": 395325,
+      "width": 1920,
+      "height": 1080,
+      "frame": 1936,
+      "time_s": 64.5333333333333,
+      "mission": {
+        "kit_issued": true,
+        "next_range_m": -1.0,
+        "phase": "return",
+        "repaired": false,
+        "route_unlocked": false,
+        "spare_held": false
+      }
+    },
+    {
+      "tag": "13a-inner-door-actual-carry-pose",
+      "filename": "06.jpg",
+      "source_png_sha256": "5fcbb18d74288d9289cbd4082475059f691250b901f0278e27c4953c4c946393",
+      "sha256": "e21d38d30fe0a5315a2fff5c7a5e896712317bb0fcb11ff8f0b792b257f33a50",
+      "bytes": 462565,
+      "width": 1920,
+      "height": 1080,
+      "frame": 2733,
+      "time_s": 91.1,
+      "mission": {
+        "kit_issued": true,
+        "next_range_m": -1.0,
+        "phase": "repair",
+        "repaired": false,
+        "route_unlocked": false,
+        "spare_held": false
+      }
+    },
+    {
+      "tag": "14-cargo-carrying-case",
+      "filename": "07.jpg",
+      "source_png_sha256": "d81d09102c2a4b4154cc8d4ce3b9479060190a7c7d1f25603da015ffff47b488",
+      "sha256": "7c37ada01e4492eaae464ef0bce579418b48ee423e3ff776552826c1e3cefb81",
+      "bytes": 589124,
+      "width": 1920,
+      "height": 1080,
+      "frame": 2874,
+      "time_s": 95.8,
+      "mission": {
+        "kit_issued": true,
+        "next_range_m": -1.0,
+        "phase": "repair",
+        "repaired": false,
+        "route_unlocked": false,
+        "spare_held": false
+      }
+    },
+    {
+      "tag": "engineering-wide-native-video-frame",
+      "filename": "08.jpg",
+      "source_recorded_h264_sha256": "6527b746c266dd8967def21dcb4b30c4cca358665dcdb5d9a35c9196cefdf2fd",
+      "source_time_s": 100.5,
+      "sha256": "d8dca5fce0fd7750e2cd25f5b21231c8c9e874cb60f3cb2bfa634c99b8b3fe81",
+      "bytes": 443437,
+      "width": 1920,
+      "height": 1080,
+      "source": "single decoded frame from verified native recording, no crop"
+    },
+    {
+      "tag": "17-case-open-in-engineering",
+      "filename": "09.jpg",
+      "source_png_sha256": "a6ae2162a43ab7b483104d3040c4d358a0578bc72880f39e3e5013a791f275fd",
+      "sha256": "290ce735b53f4fe4f967d4e7a31a4d058b36aea3d5a3f186f4b0aee1437548b4",
+      "bytes": 252725,
+      "width": 1920,
+      "height": 1080,
+      "frame": 3080,
+      "time_s": 102.666666666667,
+      "mission": {
+        "kit_issued": true,
+        "next_range_m": -1.0,
+        "phase": "repair",
+        "repaired": false,
+        "route_unlocked": false,
+        "spare_held": false
+      }
+    },
+    {
+      "tag": "20-cover-open",
+      "filename": "10.jpg",
+      "source_png_sha256": "6efdd896ad520320b29fa552063d8d45cff6a31fa110c82041c745b96742e77c",
+      "sha256": "342ab475a3d91b7cb1b59fb13dfdbb81bf22de417f1e1bdabde27e560d18b326",
+      "bytes": 276241,
+      "width": 1920,
+      "height": 1080,
+      "frame": 3184,
+      "time_s": 106.133333333333,
+      "mission": {
+        "kit_issued": true,
+        "next_range_m": -1.0,
+        "phase": "repair",
+        "repaired": false,
+        "route_unlocked": false,
+        "spare_held": false
+      }
+    },
+    {
+      "tag": "24-fresh-installed",
+      "filename": "11.jpg",
+      "source_png_sha256": "8718848c6780ee7735b9f7bf3cc4967569160444acfc50eaef79097c63881a34",
+      "sha256": "02c9532daa51cc6dadd5e2cf5e412dd3a2e11a7b134f8da92c11c1e2eb29f6cd",
+      "bytes": 272549,
+      "width": 1920,
+      "height": 1080,
+      "frame": 3340,
+      "time_s": 111.333333333333,
+      "mission": {
+        "kit_issued": true,
+        "next_range_m": -1.0,
+        "phase": "repair",
+        "repaired": false,
+        "route_unlocked": false,
+        "spare_held": false
+      }
+    },
+    {
+      "tag": "28-undocked-repaired",
+      "filename": "12.jpg",
+      "source_png_sha256": "6ec725f6b76aaa690370ae69c7646050b9968d32e559bc9a15ddd8266e102d12",
+      "sha256": "60ffd5b30846a252c857f96ddde9c02313dc492447fd6e1e7dab41d7543cfd22",
+      "bytes": 532739,
+      "width": 1920,
+      "height": 1080,
+      "frame": 3916,
+      "time_s": 130.533333333333,
+      "mission": {
+        "kit_issued": true,
+        "next_range_m": 1708.81860351563,
+        "phase": "complete",
+        "repaired": true,
+        "route_unlocked": true,
+        "spare_held": false
+      }
+    }
+  ]
+}

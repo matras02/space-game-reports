@@ -1,0 +1,34 @@
+{
+  "merged": {
+    "source_sha256": "dc98ddf648fea91f837b1774426fd634a27b6bd7f3a720099931b96af1d3581b",
+    "passed": 293,
+    "checks": 298,
+    "failures": [
+      "unchanged handle-inclusive full envelope clear: sealed lock02 outer boundary",
+      "unchanged handle-inclusive full envelope clear: right outer hatch retreat",
+      "unchanged handle-inclusive full envelope clear: LOCK_R threshold from inside",
+      "unchanged handle-inclusive full envelope clear: LOCK_R crossed outside",
+      "unchanged handle-inclusive full envelope clear: LOCK_R closed and case outside"
+    ],
+    "physics_samples": 1754,
+    "contacts": 72,
+    "teleports": false,
+    "direct_gameplay_state_mutation": false
+  },
+  "unchanged_codex": {
+    "source_sha256": "e9560778cb3ece41cb960ed18a9b25103c9e1311ea2b54938aab2a861555d36b",
+    "passed": 293,
+    "checks": 298,
+    "failures": [
+      "unchanged handle-inclusive full envelope clear: sealed lock02 outer boundary",
+      "unchanged handle-inclusive full envelope clear: right outer hatch retreat",
+      "unchanged handle-inclusive full envelope clear: LOCK_R threshold from inside",
+      "unchanged handle-inclusive full envelope clear: LOCK_R crossed outside",
+      "unchanged handle-inclusive full envelope clear: LOCK_R closed and case outside"
+    ],
+    "physics_samples": 1754,
+    "contacts": 72,
+    "teleports": false,
+    "direct_gameplay_state_mutation": false
+  }
+}
