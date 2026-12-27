@@ -1,0 +1,272 @@
+[
+  {
+    "mode": "on",
+    "utc": "2026-12-27T12:26:07.0362117Z",
+    "commit": "70f035094aa36f5d49ca99ba5b6a901acfb78813",
+    "source_fingerprint": "6c3478c28e6d25768bd88806a3cb677021802cdf3092d25d8c7181deb57b7b69",
+    "exit": 0,
+    "settings": "RTX 3070 1920x1080 native Forward+ uncapped, telemetry enabled, normal mission input until first approach to junction and three turns; only 3 station probe nodes hidden in control off before pressure chamber entry.",
+    "background_before": [
+      {
+        "utc": "2026-12-27T12:26:07.0362117Z",
+        "gpu": [
+          "NVIDIA GeForce RTX 3070, 610.88, 29, 5, 2895, 48, 1200, 40.51"
+        ]
+      },
+      {
+        "utc": "2026-12-27T12:26:08.0601289Z",
+        "gpu": [
+          "NVIDIA GeForce RTX 3070, 610.88, 34, 5, 2895, 48, 960, 40.21"
+        ]
+      },
+      {
+        "utc": "2026-12-27T12:26:09.0674176Z",
+        "gpu": [
+          "NVIDIA GeForce RTX 3070, 610.88, 28, 5, 2895, 48, 1275, 40.35"
+        ]
+      }
+    ],
+    "background_after": [
+      {
+        "utc": "2026-12-27T12:28:02.601541Z",
+        "gpu": [
+          "NVIDIA GeForce RTX 3070, 610.88, 31, 6, 2880, 56, 1140, 63.43"
+        ]
+      },
+      {
+        "utc": "2026-12-27T12:28:03.6114684Z",
+        "gpu": [
+          "NVIDIA GeForce RTX 3070, 610.88, 32, 6, 2880, 55, 1035, 40.15"
+        ]
+      },
+      {
+        "utc": "2026-12-27T12:28:04.6184134Z",
+        "gpu": [
+          "NVIDIA GeForce RTX 3070, 610.88, 34, 6, 2880, 55, 960, 39.93"
+        ]
+      }
+    ],
+    "state": "diagnostic_first_reveal_three_turns",
+    "window_summary": [
+      {
+        "avg_fps": 102.660844303202,
+        "engine": "4.7.2-stable (official)",
+        "focused": true,
+        "fps_cap": 0,
+        "frames": 362,
+        "gpu": "NVIDIA GeForce RTX 3070",
+        "height": 1080,
+        "max_ms": 57.266,
+        "median_ms": 8.909,
+        "one_percent_low_fps": 33.3820154391821,
+        "over_16_67": 6,
+        "p95_ms": 12.915,
+        "p99_ms": 17.279,
+        "render_method": "forward_plus",
+        "sample": "moving_station_gallery_to_junction",
+        "seconds": 3.526174,
+        "slow_33": 1,
+        "vsync": 0,
+        "width": 1920
+      },
+      {
+        "avg_fps": 122.632352622406,
+        "engine": "4.7.2-stable (official)",
+        "focused": true,
+        "fps_cap": 0,
+        "frames": 611,
+        "gpu": "NVIDIA GeForce RTX 3070",
+        "height": 1080,
+        "max_ms": 19.043,
+        "median_ms": 7.201,
+        "one_percent_low_fps": 58.2328816125517,
+        "over_16_67": 4,
+        "p95_ms": 14.453,
+        "p99_ms": 16.196,
+        "render_method": "forward_plus",
+        "sample": "junction_full_turn",
+        "seconds": 4.982372,
+        "slow_33": 0,
+        "vsync": 0,
+        "width": 1920
+      },
+      {
+        "avg_fps": 118.693338717306,
+        "engine": "4.7.2-stable (official)",
+        "focused": true,
+        "fps_cap": 0,
+        "frames": 592,
+        "gpu": "NVIDIA GeForce RTX 3070",
+        "height": 1080,
+        "max_ms": 22.431,
+        "median_ms": 7.375,
+        "one_percent_low_fps": 48.3087897843013,
+        "over_16_67": 14,
+        "p95_ms": 14.425,
+        "p99_ms": 19.296,
+        "render_method": "forward_plus",
+        "sample": "junction_full_turn_repeat_2",
+        "seconds": 4.987643,
+        "slow_33": 0,
+        "vsync": 0,
+        "width": 1920
+      },
+      {
+        "avg_fps": 122.307309345461,
+        "engine": "4.7.2-stable (official)",
+        "focused": true,
+        "fps_cap": 0,
+        "frames": 610,
+        "gpu": "NVIDIA GeForce RTX 3070",
+        "height": 1080,
+        "max_ms": 18.372,
+        "median_ms": 7.258,
+        "one_percent_low_fps": 58.8794401406377,
+        "over_16_67": 4,
+        "p95_ms": 14.369,
+        "p99_ms": 16.148,
+        "render_method": "forward_plus",
+        "sample": "junction_full_turn_repeat_3",
+        "seconds": 4.987437,
+        "slow_33": 0,
+        "vsync": 0,
+        "width": 1920
+      }
+    ]
+  },
+  {
+    "mode": "off",
+    "utc": "2026-12-27T12:28:05.0111449Z",
+    "commit": "70f035094aa36f5d49ca99ba5b6a901acfb78813",
+    "source_fingerprint": "6c3478c28e6d25768bd88806a3cb677021802cdf3092d25d8c7181deb57b7b69",
+    "exit": 0,
+    "settings": "RTX 3070 1920x1080 native Forward+ uncapped, telemetry enabled, normal mission input until first approach to junction and three turns; only 3 station probe nodes hidden in control off before pressure chamber entry.",
+    "background_before": [
+      {
+        "utc": "2026-12-27T12:28:05.0111449Z",
+        "gpu": [
+          "NVIDIA GeForce RTX 3070, 610.88, 34, 6, 2880, 55, 915, 39.85"
+        ]
+      },
+      {
+        "utc": "2026-12-27T12:28:06.018266Z",
+        "gpu": [
+          "NVIDIA GeForce RTX 3070, 610.88, 31, 5, 2894, 54, 855, 39.17"
+        ]
+      },
+      {
+        "utc": "2026-12-27T12:28:07.0299402Z",
+        "gpu": [
+          "NVIDIA GeForce RTX 3070, 610.88, 35, 6, 2894, 54, 795, 38.96"
+        ]
+      }
+    ],
+    "background_after": [
+      {
+        "utc": "2026-12-27T12:29:59.5728099Z",
+        "gpu": [
+          "NVIDIA GeForce RTX 3070, 610.88, 30, 6, 2892, 57, 1170, 69.43"
+        ]
+      },
+      {
+        "utc": "2026-12-27T12:30:00.5833409Z",
+        "gpu": [
+          "NVIDIA GeForce RTX 3070, 610.88, 32, 6, 2905, 56, 1050, 41.02"
+        ]
+      },
+      {
+        "utc": "2026-12-27T12:30:01.5937417Z",
+        "gpu": [
+          "NVIDIA GeForce RTX 3070, 610.88, 35, 6, 2885, 56, 975, 40.68"
+        ]
+      }
+    ],
+    "state": "diagnostic_first_reveal_three_turns",
+    "window_summary": [
+      {
+        "avg_fps": 104.577838023706,
+        "engine": "4.7.2-stable (official)",
+        "focused": true,
+        "fps_cap": 0,
+        "frames": 368,
+        "gpu": "NVIDIA GeForce RTX 3070",
+        "height": 1080,
+        "max_ms": 65.849,
+        "median_ms": 8.743,
+        "one_percent_low_fps": 31.187624750499,
+        "over_16_67": 3,
+        "p95_ms": 12.4,
+        "p99_ms": 16.58,
+        "render_method": "forward_plus",
+        "sample": "moving_station_gallery_to_junction",
+        "seconds": 3.51891,
+        "slow_33": 1,
+        "vsync": 0,
+        "width": 1920
+      },
+      {
+        "avg_fps": 120.458229508144,
+        "engine": "4.7.2-stable (official)",
+        "focused": true,
+        "fps_cap": 0,
+        "frames": 602,
+        "gpu": "NVIDIA GeForce RTX 3070",
+        "height": 1080,
+        "max_ms": 18.32,
+        "median_ms": 7.386,
+        "one_percent_low_fps": 56.510858157746,
+        "over_16_67": 8,
+        "p95_ms": 14.499,
+        "p99_ms": 17.161,
+        "render_method": "forward_plus",
+        "sample": "junction_full_turn",
+        "seconds": 4.997583,
+        "slow_33": 0,
+        "vsync": 0,
+        "width": 1920
+      },
+      {
+        "avg_fps": 122.122659999704,
+        "engine": "4.7.2-stable (official)",
+        "focused": true,
+        "fps_cap": 0,
+        "frames": 610,
+        "gpu": "NVIDIA GeForce RTX 3070",
+        "height": 1080,
+        "max_ms": 17.992,
+        "median_ms": 7.301,
+        "one_percent_low_fps": 58.3304168124927,
+        "over_16_67": 6,
+        "p95_ms": 14.316,
+        "p99_ms": 16.36,
+        "render_method": "forward_plus",
+        "sample": "junction_full_turn_repeat_2",
+        "seconds": 4.994978,
+        "slow_33": 0,
+        "vsync": 0,
+        "width": 1920
+      },
+      {
+        "avg_fps": 119.792227258412,
+        "engine": "4.7.2-stable (official)",
+        "focused": true,
+        "fps_cap": 0,
+        "frames": 601,
+        "gpu": "NVIDIA GeForce RTX 3070",
+        "height": 1080,
+        "max_ms": 20.075,
+        "median_ms": 7.35,
+        "one_percent_low_fps": 54.8649538350603,
+        "over_16_67": 8,
+        "p95_ms": 14.621,
+        "p99_ms": 16.928,
+        "render_method": "forward_plus",
+        "sample": "junction_full_turn_repeat_3",
+        "seconds": 5.01702,
+        "slow_33": 0,
+        "vsync": 0,
+        "width": 1920
+      }
+    ]
+  }
+]

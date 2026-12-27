@@ -1,0 +1,38 @@
+{
+  "status": "NO-GO. Геометрическая проверка, НЕ замер FPS. Игровые файлы не изменены.",
+  "runtime": "70f035094aa36f5d49ca99ba5b6a901acfb78813",
+  "coarse_C": {
+    "size": [
+      160,
+      90
+    ],
+    "samples": 14400,
+    "exterior_hits": 6168,
+    "inner_airlock_hits": 11,
+    "misses": 8221,
+    "blockers": 20,
+    "interior_surfaces": 62,
+    "missing_shape": 0
+  },
+  "sphere_gate": {
+    "light_candidates": 11,
+    "unblocked": 9,
+    "no_unblocked_in_dense_sample": 2,
+    "dense_ray_counts": [
+      67763,
+      58800
+    ]
+  },
+  "api": {
+    "camera_cull_mask": true,
+    "light_receiver_cull_mask": true,
+    "light_shadow_caster_mask": true,
+    "observation": "Маски доступны, но безопасность их изменения для всех ракурсов не доказана."
+  },
+  "source_checksums": {
+    "camera-c-geometry-coarse-r2.json": "f28a5b4c48e7932f3769691be98084d9f7c8b8636c2a2925659b02d3bbfd17bb",
+    "camera-c-light-spheres-r1.json": "0422cf112fda0a41ce18e67bb631a8b2954b279671c58e725b75631430d12ced",
+    "render-mask-api.log": "97e08ff11fa5c9aae324ac8e6cebbc9bee61d9888bfb6e3200a8802359a4c7b8"
+  },
+  "conclusion": "Вся внутренняя геометрия потенциально видна через шлюз. 9 из 11 кандидатов нельзя исключить по консервативному тесту. Два результата плотной выборки не являются доказательством для всех поз, материалов и отражений. Кандидат не изменён."
+}

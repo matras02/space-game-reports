@@ -1,0 +1,1208 @@
+{
+  "game_commit": "70f035094aa36f5d49ca99ba5b6a901acfb78813",
+  "native_dimensions": [
+    1920,
+    1080
+  ],
+  "unique_png": 56,
+  "records": [
+    {
+      "view": "01-seat",
+      "role": "candidate",
+      "recording": "B",
+      "game_commit": "70f035094aa36f5d49ca99ba5b6a901acfb78813",
+      "flags": [],
+      "bytes": 2076235,
+      "sha256": "b19da0bb2d62a3d7c7d26c4609332bdf9bb9fa0cd14d113c66f16220a4d32aff",
+      "file": "png/01-seat-B.png"
+    },
+    {
+      "view": "01-seat",
+      "role": "baseline",
+      "recording": "A2",
+      "game_commit": "70f035094aa36f5d49ca99ba5b6a901acfb78813",
+      "flags": [
+        "--station-perf-baseline"
+      ],
+      "bytes": 2076235,
+      "sha256": "b19da0bb2d62a3d7c7d26c4609332bdf9bb9fa0cd14d113c66f16220a4d32aff",
+      "file": "png/01-seat-B.png"
+    },
+    {
+      "view": "03-docked",
+      "role": "candidate",
+      "recording": "B",
+      "game_commit": "70f035094aa36f5d49ca99ba5b6a901acfb78813",
+      "flags": [],
+      "bytes": 2155794,
+      "sha256": "0713678dc6389a2397f2ee8e5521eb54f05c4042c9d0dc61c680d1ec14665302",
+      "file": "png/03-docked-B.png"
+    },
+    {
+      "view": "03-docked",
+      "role": "baseline",
+      "recording": "A2",
+      "game_commit": "70f035094aa36f5d49ca99ba5b6a901acfb78813",
+      "flags": [
+        "--station-perf-baseline"
+      ],
+      "bytes": 2155794,
+      "sha256": "0713678dc6389a2397f2ee8e5521eb54f05c4042c9d0dc61c680d1ec14665302",
+      "file": "png/03-docked-B.png"
+    },
+    {
+      "view": "05-airlock",
+      "role": "candidate",
+      "recording": "B",
+      "game_commit": "70f035094aa36f5d49ca99ba5b6a901acfb78813",
+      "flags": [],
+      "bytes": 1476436,
+      "sha256": "f717cb8f0c5b9a5b164c82d8dc9b661f8bac584cd00d105534fdb498f0d81a06",
+      "file": "png/05-airlock-B.png"
+    },
+    {
+      "view": "05-airlock",
+      "role": "baseline",
+      "recording": "A2",
+      "game_commit": "70f035094aa36f5d49ca99ba5b6a901acfb78813",
+      "flags": [
+        "--station-perf-baseline"
+      ],
+      "bytes": 1476436,
+      "sha256": "f717cb8f0c5b9a5b164c82d8dc9b661f8bac584cd00d105534fdb498f0d81a06",
+      "file": "png/05-airlock-B.png"
+    },
+    {
+      "view": "sill-into-station",
+      "role": "candidate",
+      "recording": "B",
+      "game_commit": "70f035094aa36f5d49ca99ba5b6a901acfb78813",
+      "flags": [],
+      "bytes": 2179266,
+      "sha256": "4fc113e42c6e58bb0ff56164fc96e8c543528407fd5264571e5f5b3a6fca4975",
+      "file": "png/sill-into-station-B.png"
+    },
+    {
+      "view": "sill-into-station",
+      "role": "baseline",
+      "recording": "A2",
+      "game_commit": "70f035094aa36f5d49ca99ba5b6a901acfb78813",
+      "flags": [
+        "--station-perf-baseline"
+      ],
+      "bytes": 2179266,
+      "sha256": "4fc113e42c6e58bb0ff56164fc96e8c543528407fd5264571e5f5b3a6fca4975",
+      "file": "png/sill-into-station-B.png"
+    },
+    {
+      "view": "sill-into-ship",
+      "role": "candidate",
+      "recording": "B",
+      "game_commit": "70f035094aa36f5d49ca99ba5b6a901acfb78813",
+      "flags": [],
+      "bytes": 2348752,
+      "sha256": "286a50731dea8efb437783e1893c848790522e5787cae794c007304369648a57",
+      "file": "png/sill-into-ship-B.png"
+    },
+    {
+      "view": "sill-into-ship",
+      "role": "baseline",
+      "recording": "A2",
+      "game_commit": "70f035094aa36f5d49ca99ba5b6a901acfb78813",
+      "flags": [
+        "--station-perf-baseline"
+      ],
+      "bytes": 2348900,
+      "sha256": "6339f5742f5b0bd1cdcc57371f8760b408958bc6fb0efb28a42b3c347a2502b5",
+      "file": "png/sill-into-ship-A2.png"
+    },
+    {
+      "view": "gallery-ahead",
+      "role": "candidate",
+      "recording": "B",
+      "game_commit": "70f035094aa36f5d49ca99ba5b6a901acfb78813",
+      "flags": [],
+      "bytes": 2650104,
+      "sha256": "c73e4246626aa54da2179a00dce1de47bfa8ab50c01b3781e6182c9bfa2eaa92",
+      "file": "png/gallery-ahead-B.png"
+    },
+    {
+      "view": "gallery-ahead",
+      "role": "baseline",
+      "recording": "A2",
+      "game_commit": "70f035094aa36f5d49ca99ba5b6a901acfb78813",
+      "flags": [
+        "--station-perf-baseline"
+      ],
+      "bytes": 2650104,
+      "sha256": "c73e4246626aa54da2179a00dce1de47bfa8ab50c01b3781e6182c9bfa2eaa92",
+      "file": "png/gallery-ahead-B.png"
+    },
+    {
+      "view": "gallery-back",
+      "role": "candidate",
+      "recording": "B",
+      "game_commit": "70f035094aa36f5d49ca99ba5b6a901acfb78813",
+      "flags": [],
+      "bytes": 2497440,
+      "sha256": "07b9a665e497af6a0d29f9fb47475226083f4d30e39ca9d9f3da1aea6f9dc767",
+      "file": "png/gallery-back-B.png"
+    },
+    {
+      "view": "gallery-back",
+      "role": "baseline",
+      "recording": "A2",
+      "game_commit": "70f035094aa36f5d49ca99ba5b6a901acfb78813",
+      "flags": [
+        "--station-perf-baseline"
+      ],
+      "bytes": 2497439,
+      "sha256": "0a0ed74d4ba75695919bd1684651ad4b07a08a3953588c7b300b34fa8ca39dcc",
+      "file": "png/gallery-back-A2.png"
+    },
+    {
+      "view": "junction-ahead",
+      "role": "candidate",
+      "recording": "B",
+      "game_commit": "70f035094aa36f5d49ca99ba5b6a901acfb78813",
+      "flags": [],
+      "bytes": 2166771,
+      "sha256": "f97e319d8aa2edcdde31b8a7dc8238fdedfae2230b25a39ebf73972ed72a5f82",
+      "file": "png/junction-ahead-B.png"
+    },
+    {
+      "view": "junction-ahead",
+      "role": "baseline",
+      "recording": "A1",
+      "game_commit": "70f035094aa36f5d49ca99ba5b6a901acfb78813",
+      "flags": [
+        "--station-perf-baseline"
+      ],
+      "bytes": 2166771,
+      "sha256": "f97e319d8aa2edcdde31b8a7dc8238fdedfae2230b25a39ebf73972ed72a5f82",
+      "file": "png/junction-ahead-B.png"
+    },
+    {
+      "view": "junction-right",
+      "role": "candidate",
+      "recording": "B",
+      "game_commit": "70f035094aa36f5d49ca99ba5b6a901acfb78813",
+      "flags": [],
+      "bytes": 2170783,
+      "sha256": "cd93907da868dbed19151e0913c643584fed450f9b02612f41b3f6d690bd9f3b",
+      "file": "png/junction-right-B.png"
+    },
+    {
+      "view": "junction-right",
+      "role": "baseline",
+      "recording": "A2",
+      "game_commit": "70f035094aa36f5d49ca99ba5b6a901acfb78813",
+      "flags": [
+        "--station-perf-baseline"
+      ],
+      "bytes": 2170783,
+      "sha256": "cd93907da868dbed19151e0913c643584fed450f9b02612f41b3f6d690bd9f3b",
+      "file": "png/junction-right-B.png"
+    },
+    {
+      "view": "junction-left",
+      "role": "candidate",
+      "recording": "B",
+      "game_commit": "70f035094aa36f5d49ca99ba5b6a901acfb78813",
+      "flags": [],
+      "bytes": 2056694,
+      "sha256": "755cbf01cdaf9f91afd3823837faee1d75ab1e0747384f82e5d405eab233893f",
+      "file": "png/junction-left-B.png"
+    },
+    {
+      "view": "junction-left",
+      "role": "baseline",
+      "recording": "A2",
+      "game_commit": "70f035094aa36f5d49ca99ba5b6a901acfb78813",
+      "flags": [
+        "--station-perf-baseline"
+      ],
+      "bytes": 2056694,
+      "sha256": "755cbf01cdaf9f91afd3823837faee1d75ab1e0747384f82e5d405eab233893f",
+      "file": "png/junction-left-B.png"
+    },
+    {
+      "view": "cabin-inside",
+      "role": "candidate",
+      "recording": "B",
+      "game_commit": "70f035094aa36f5d49ca99ba5b6a901acfb78813",
+      "flags": [],
+      "bytes": 2454693,
+      "sha256": "731e6d33d9fffdefc51aa1e0c5650a6b48da4cb14f5f4e1000fc07b0116dd15b",
+      "file": "png/cabin-inside-B.png"
+    },
+    {
+      "view": "cabin-inside",
+      "role": "baseline",
+      "recording": "A2",
+      "game_commit": "70f035094aa36f5d49ca99ba5b6a901acfb78813",
+      "flags": [
+        "--station-perf-baseline"
+      ],
+      "bytes": 2454693,
+      "sha256": "731e6d33d9fffdefc51aa1e0c5650a6b48da4cb14f5f4e1000fc07b0116dd15b",
+      "file": "png/cabin-inside-B.png"
+    },
+    {
+      "view": "cabin-door",
+      "role": "candidate",
+      "recording": "B",
+      "game_commit": "70f035094aa36f5d49ca99ba5b6a901acfb78813",
+      "flags": [],
+      "bytes": 2154821,
+      "sha256": "a21410b9c946179e4bcc110eeeba39942874d6bc8e356c448e273dd0a919500b",
+      "file": "png/cabin-door-B.png"
+    },
+    {
+      "view": "cabin-door",
+      "role": "baseline",
+      "recording": "A2",
+      "game_commit": "70f035094aa36f5d49ca99ba5b6a901acfb78813",
+      "flags": [
+        "--station-perf-baseline"
+      ],
+      "bytes": 2154821,
+      "sha256": "a21410b9c946179e4bcc110eeeba39942874d6bc8e356c448e273dd0a919500b",
+      "file": "png/cabin-door-B.png"
+    },
+    {
+      "view": "lookout-window",
+      "role": "candidate",
+      "recording": "B",
+      "game_commit": "70f035094aa36f5d49ca99ba5b6a901acfb78813",
+      "flags": [],
+      "bytes": 1784590,
+      "sha256": "4e0ee9e5a535f9994106d2172276b96bfcb616e4f2e68d1bde8cc524d3a3ea95",
+      "file": "png/lookout-window-B.png"
+    },
+    {
+      "view": "lookout-window",
+      "role": "baseline",
+      "recording": "A1",
+      "game_commit": "70f035094aa36f5d49ca99ba5b6a901acfb78813",
+      "flags": [
+        "--station-perf-baseline"
+      ],
+      "bytes": 1784590,
+      "sha256": "4e0ee9e5a535f9994106d2172276b96bfcb616e4f2e68d1bde8cc524d3a3ea95",
+      "file": "png/lookout-window-B.png"
+    },
+    {
+      "view": "lookout-lamp",
+      "role": "candidate",
+      "recording": "B",
+      "game_commit": "70f035094aa36f5d49ca99ba5b6a901acfb78813",
+      "flags": [],
+      "bytes": 1742928,
+      "sha256": "07d62719e192fa54e34aa509f47ce754b60424c0fc6fc25c92fd3479f78663a6",
+      "file": "png/lookout-lamp-B.png"
+    },
+    {
+      "view": "lookout-lamp",
+      "role": "baseline",
+      "recording": "A2",
+      "game_commit": "70f035094aa36f5d49ca99ba5b6a901acfb78813",
+      "flags": [
+        "--station-perf-baseline"
+      ],
+      "bytes": 1742928,
+      "sha256": "07d62719e192fa54e34aa509f47ce754b60424c0fc6fc25c92fd3479f78663a6",
+      "file": "png/lookout-lamp-B.png"
+    },
+    {
+      "view": "ring-turn-oblique",
+      "role": "candidate",
+      "recording": "B",
+      "game_commit": "70f035094aa36f5d49ca99ba5b6a901acfb78813",
+      "flags": [],
+      "bytes": 2114722,
+      "sha256": "d5cde661d8ccad5300bf0e060cdbbc31bb02dd2a236128873bdac99330b22ae0",
+      "file": "png/ring-turn-oblique-B.png"
+    },
+    {
+      "view": "ring-turn-oblique",
+      "role": "baseline",
+      "recording": "A2",
+      "game_commit": "70f035094aa36f5d49ca99ba5b6a901acfb78813",
+      "flags": [
+        "--station-perf-baseline"
+      ],
+      "bytes": 2114714,
+      "sha256": "7ee32bfe8b81fc37c6d35a779c9045ecbbc47394cc7f2c9a13f0d82fbc306ca1",
+      "file": "png/ring-turn-oblique-A2.png"
+    },
+    {
+      "view": "ring-turn-oblique",
+      "role": "older_baseline",
+      "recording": "A1",
+      "game_commit": "70f035094aa36f5d49ca99ba5b6a901acfb78813",
+      "flags": [
+        "--station-perf-baseline"
+      ],
+      "bytes": 2114915,
+      "sha256": "263b7e4a0dae12e8a71df471a3f5bc82205ea271d4ce49460e45eb3840368fab",
+      "file": "png/ring-turn-oblique-A1.png"
+    },
+    {
+      "view": "ring-turn-return",
+      "role": "candidate",
+      "recording": "B",
+      "game_commit": "70f035094aa36f5d49ca99ba5b6a901acfb78813",
+      "flags": [],
+      "bytes": 2047055,
+      "sha256": "37a91051bd01f029f698f19e57231251c328c305d8b57f1621dc1ec7839799c2",
+      "file": "png/ring-turn-return-B.png"
+    },
+    {
+      "view": "ring-turn-return",
+      "role": "baseline",
+      "recording": "A2",
+      "game_commit": "70f035094aa36f5d49ca99ba5b6a901acfb78813",
+      "flags": [
+        "--station-perf-baseline"
+      ],
+      "bytes": 2047060,
+      "sha256": "228aed86a0ff30e289589765d1d9b98b9c3a93a5c478322156f77a860968e5bf",
+      "file": "png/ring-turn-return-A2.png"
+    },
+    {
+      "view": "ring-turn-return",
+      "role": "older_baseline",
+      "recording": "A1",
+      "game_commit": "70f035094aa36f5d49ca99ba5b6a901acfb78813",
+      "flags": [
+        "--station-perf-baseline"
+      ],
+      "bytes": 2059164,
+      "sha256": "1a212d9367db032fb2528a264af0462e65abdc09ce17f6baf1a7cb461b97be01",
+      "file": "png/ring-turn-return-A1.png"
+    },
+    {
+      "view": "warehouse-terminal",
+      "role": "candidate",
+      "recording": "B",
+      "game_commit": "70f035094aa36f5d49ca99ba5b6a901acfb78813",
+      "flags": [],
+      "bytes": 1577889,
+      "sha256": "3d99b283b2c42235fdbf4901c71db94a645f29f0f5c0ba1018b914a8c9aac660",
+      "file": "png/warehouse-terminal-B.png"
+    },
+    {
+      "view": "warehouse-terminal",
+      "role": "baseline",
+      "recording": "A2",
+      "game_commit": "70f035094aa36f5d49ca99ba5b6a901acfb78813",
+      "flags": [
+        "--station-perf-baseline"
+      ],
+      "bytes": 1577903,
+      "sha256": "c6ed7849b2ffc9522904fd26d88f7fa5626e0568032b301c103db57c83de1905",
+      "file": "png/warehouse-terminal-A2.png"
+    },
+    {
+      "view": "warehouse-away",
+      "role": "candidate",
+      "recording": "B",
+      "game_commit": "70f035094aa36f5d49ca99ba5b6a901acfb78813",
+      "flags": [],
+      "bytes": 2059472,
+      "sha256": "88e503423cc39cc88ffb93a276f54170255778fbfadb988a144ce6efc6fdd2e0",
+      "file": "png/warehouse-away-B.png"
+    },
+    {
+      "view": "warehouse-away",
+      "role": "baseline",
+      "recording": "A2",
+      "game_commit": "70f035094aa36f5d49ca99ba5b6a901acfb78813",
+      "flags": [
+        "--station-perf-baseline"
+      ],
+      "bytes": 2059530,
+      "sha256": "baec85d8de8b5d29a561cdb4ad9de3c8e8d9359df0a3f2274cd0b3966f9ceda4",
+      "file": "png/warehouse-away-A2.png"
+    },
+    {
+      "view": "warehouse-fixture",
+      "role": "candidate",
+      "recording": "B",
+      "game_commit": "70f035094aa36f5d49ca99ba5b6a901acfb78813",
+      "flags": [],
+      "bytes": 2244899,
+      "sha256": "26dd27bd50296089498adcafaeb31b645c2ceef750195fbfaa15cbe3b8397a6f",
+      "file": "png/warehouse-fixture-B.png"
+    },
+    {
+      "view": "warehouse-fixture",
+      "role": "baseline",
+      "recording": "A2",
+      "game_commit": "70f035094aa36f5d49ca99ba5b6a901acfb78813",
+      "flags": [
+        "--station-perf-baseline"
+      ],
+      "bytes": 2244907,
+      "sha256": "04f64759e26aba6ec2695c7b00d4c63781a31759bc8b5d5d9ce01644c3b13fe9",
+      "file": "png/warehouse-fixture-A2.png"
+    },
+    {
+      "view": "09-real-issued-case",
+      "role": "candidate",
+      "recording": "B",
+      "game_commit": "70f035094aa36f5d49ca99ba5b6a901acfb78813",
+      "flags": [],
+      "bytes": 1649275,
+      "sha256": "5d2a5c6da89d31d95e26aefa329d55573855868a76d0324cbfb0118ad6522faf",
+      "file": "png/09-real-issued-case-B.png"
+    },
+    {
+      "view": "09-real-issued-case",
+      "role": "baseline",
+      "recording": "A2",
+      "game_commit": "70f035094aa36f5d49ca99ba5b6a901acfb78813",
+      "flags": [
+        "--station-perf-baseline"
+      ],
+      "bytes": 1649280,
+      "sha256": "500b4266de061a56843f93a66c3a6c9f7eb05824202a550ad638ec3560e1a656",
+      "file": "png/09-real-issued-case-A2.png"
+    },
+    {
+      "view": "sill-carry-return",
+      "role": "candidate",
+      "recording": "B",
+      "game_commit": "70f035094aa36f5d49ca99ba5b6a901acfb78813",
+      "flags": [],
+      "bytes": 1782675,
+      "sha256": "b2b78b8e60a4bffa6356527cd8c9242b1d3b60dbcc3e2774418d61ce4613a56f",
+      "file": "png/sill-carry-return-B.png"
+    },
+    {
+      "view": "sill-carry-return",
+      "role": "baseline",
+      "recording": "A2",
+      "game_commit": "70f035094aa36f5d49ca99ba5b6a901acfb78813",
+      "flags": [
+        "--station-perf-baseline"
+      ],
+      "bytes": 1782675,
+      "sha256": "b2b78b8e60a4bffa6356527cd8c9242b1d3b60dbcc3e2774418d61ce4613a56f",
+      "file": "png/sill-carry-return-B.png"
+    },
+    {
+      "view": "14-cargo-carrying-case",
+      "role": "candidate",
+      "recording": "B",
+      "game_commit": "70f035094aa36f5d49ca99ba5b6a901acfb78813",
+      "flags": [],
+      "bytes": 1955258,
+      "sha256": "551ef0aaf9f6ee8f13eee5a5462449a3d68d4fd169c4bb070382daaf7c6955ce",
+      "file": "png/14-cargo-carrying-case-B.png"
+    },
+    {
+      "view": "14-cargo-carrying-case",
+      "role": "baseline",
+      "recording": "A2",
+      "game_commit": "70f035094aa36f5d49ca99ba5b6a901acfb78813",
+      "flags": [
+        "--station-perf-baseline"
+      ],
+      "bytes": 1955258,
+      "sha256": "551ef0aaf9f6ee8f13eee5a5462449a3d68d4fd169c4bb070382daaf7c6955ce",
+      "file": "png/14-cargo-carrying-case-B.png"
+    },
+    {
+      "view": "27-repair-verified-case-closed",
+      "role": "candidate",
+      "recording": "B",
+      "game_commit": "70f035094aa36f5d49ca99ba5b6a901acfb78813",
+      "flags": [],
+      "bytes": 1766733,
+      "sha256": "61fa2d8d6d41947820b19fc510af4ba2fe21080a92eb043b32a4011b4cd103bb",
+      "file": "png/27-repair-verified-case-closed-B.png"
+    },
+    {
+      "view": "27-repair-verified-case-closed",
+      "role": "baseline",
+      "recording": "A2",
+      "game_commit": "70f035094aa36f5d49ca99ba5b6a901acfb78813",
+      "flags": [
+        "--station-perf-baseline"
+      ],
+      "bytes": 1766733,
+      "sha256": "61fa2d8d6d41947820b19fc510af4ba2fe21080a92eb043b32a4011b4cd103bb",
+      "file": "png/27-repair-verified-case-closed-B.png"
+    },
+    {
+      "view": "28-undocked-repaired",
+      "role": "candidate",
+      "recording": "B",
+      "game_commit": "70f035094aa36f5d49ca99ba5b6a901acfb78813",
+      "flags": [],
+      "bytes": 2257153,
+      "sha256": "17c52162574fa641b840eb02d95101c85995462b1edbe64238740c7bbf137fc6",
+      "file": "png/28-undocked-repaired-B.png"
+    },
+    {
+      "view": "28-undocked-repaired",
+      "role": "baseline",
+      "recording": "A2",
+      "game_commit": "70f035094aa36f5d49ca99ba5b6a901acfb78813",
+      "flags": [
+        "--station-perf-baseline"
+      ],
+      "bytes": 2257153,
+      "sha256": "17c52162574fa641b840eb02d95101c85995462b1edbe64238740c7bbf137fc6",
+      "file": "png/28-undocked-repaired-B.png"
+    },
+    {
+      "view": "return-live-dock-monitor-B",
+      "role": "candidate",
+      "recording": "B",
+      "game_commit": "70f035094aa36f5d49ca99ba5b6a901acfb78813",
+      "flags": [],
+      "bytes": 2224239,
+      "sha256": "ef4a70e9773cb543eb6a9797ce0d14e223ad53cb5bbb8b9949ae2f3e35a8eecd",
+      "file": "png/return-live-dock-monitor-B-B.png"
+    },
+    {
+      "view": "return-live-dock-monitor-B",
+      "role": "baseline",
+      "recording": "A2",
+      "game_commit": "70f035094aa36f5d49ca99ba5b6a901acfb78813",
+      "flags": [
+        "--station-perf-baseline"
+      ],
+      "bytes": 2224239,
+      "sha256": "ef4a70e9773cb543eb6a9797ce0d14e223ad53cb5bbb8b9949ae2f3e35a8eecd",
+      "file": "png/return-live-dock-monitor-B-B.png"
+    },
+    {
+      "view": "01-seat",
+      "role": "baseline",
+      "recording": "A1",
+      "game_commit": "70f035094aa36f5d49ca99ba5b6a901acfb78813",
+      "flags": [
+        "--station-perf-baseline"
+      ],
+      "bytes": 2076235,
+      "sha256": "b19da0bb2d62a3d7c7d26c4609332bdf9bb9fa0cd14d113c66f16220a4d32aff",
+      "file": "png/01-seat-B.png"
+    },
+    {
+      "view": "01-seat",
+      "role": "baseline",
+      "recording": "A-old",
+      "game_commit": "cb36e2c9f1c1a29496ab97d307437a28b7dcab5d",
+      "flags": [
+        "--station-perf-baseline"
+      ],
+      "bytes": 2075926,
+      "sha256": "1550e5f31359467bc1984a71a10141248e35f5a87c3a69a9438b33f860d3572d",
+      "file": "png/01-seat-A-old.png"
+    },
+    {
+      "view": "03-docked",
+      "role": "baseline",
+      "recording": "A1",
+      "game_commit": "70f035094aa36f5d49ca99ba5b6a901acfb78813",
+      "flags": [
+        "--station-perf-baseline"
+      ],
+      "bytes": 2155794,
+      "sha256": "0713678dc6389a2397f2ee8e5521eb54f05c4042c9d0dc61c680d1ec14665302",
+      "file": "png/03-docked-B.png"
+    },
+    {
+      "view": "03-docked",
+      "role": "baseline",
+      "recording": "A-old",
+      "game_commit": "cb36e2c9f1c1a29496ab97d307437a28b7dcab5d",
+      "flags": [
+        "--station-perf-baseline"
+      ],
+      "bytes": 2155794,
+      "sha256": "0713678dc6389a2397f2ee8e5521eb54f05c4042c9d0dc61c680d1ec14665302",
+      "file": "png/03-docked-B.png"
+    },
+    {
+      "view": "05-airlock",
+      "role": "baseline",
+      "recording": "A1",
+      "game_commit": "70f035094aa36f5d49ca99ba5b6a901acfb78813",
+      "flags": [
+        "--station-perf-baseline"
+      ],
+      "bytes": 1476436,
+      "sha256": "f717cb8f0c5b9a5b164c82d8dc9b661f8bac584cd00d105534fdb498f0d81a06",
+      "file": "png/05-airlock-B.png"
+    },
+    {
+      "view": "05-airlock",
+      "role": "baseline",
+      "recording": "A-old",
+      "game_commit": "cb36e2c9f1c1a29496ab97d307437a28b7dcab5d",
+      "flags": [
+        "--station-perf-baseline"
+      ],
+      "bytes": 1476436,
+      "sha256": "f717cb8f0c5b9a5b164c82d8dc9b661f8bac584cd00d105534fdb498f0d81a06",
+      "file": "png/05-airlock-B.png"
+    },
+    {
+      "view": "sill-into-station",
+      "role": "baseline",
+      "recording": "A1",
+      "game_commit": "70f035094aa36f5d49ca99ba5b6a901acfb78813",
+      "flags": [
+        "--station-perf-baseline"
+      ],
+      "bytes": 2179266,
+      "sha256": "4fc113e42c6e58bb0ff56164fc96e8c543528407fd5264571e5f5b3a6fca4975",
+      "file": "png/sill-into-station-B.png"
+    },
+    {
+      "view": "sill-into-station",
+      "role": "baseline",
+      "recording": "A-old",
+      "game_commit": "cb36e2c9f1c1a29496ab97d307437a28b7dcab5d",
+      "flags": [
+        "--station-perf-baseline"
+      ],
+      "bytes": 2179266,
+      "sha256": "4fc113e42c6e58bb0ff56164fc96e8c543528407fd5264571e5f5b3a6fca4975",
+      "file": "png/sill-into-station-B.png"
+    },
+    {
+      "view": "sill-into-ship",
+      "role": "baseline",
+      "recording": "A1",
+      "game_commit": "70f035094aa36f5d49ca99ba5b6a901acfb78813",
+      "flags": [
+        "--station-perf-baseline"
+      ],
+      "bytes": 2348900,
+      "sha256": "6339f5742f5b0bd1cdcc57371f8760b408958bc6fb0efb28a42b3c347a2502b5",
+      "file": "png/sill-into-ship-A2.png"
+    },
+    {
+      "view": "sill-into-ship",
+      "role": "baseline",
+      "recording": "A-old",
+      "game_commit": "cb36e2c9f1c1a29496ab97d307437a28b7dcab5d",
+      "flags": [
+        "--station-perf-baseline"
+      ],
+      "bytes": 2348900,
+      "sha256": "6339f5742f5b0bd1cdcc57371f8760b408958bc6fb0efb28a42b3c347a2502b5",
+      "file": "png/sill-into-ship-A2.png"
+    },
+    {
+      "view": "gallery-ahead",
+      "role": "baseline",
+      "recording": "A1",
+      "game_commit": "70f035094aa36f5d49ca99ba5b6a901acfb78813",
+      "flags": [
+        "--station-perf-baseline"
+      ],
+      "bytes": 2650104,
+      "sha256": "c73e4246626aa54da2179a00dce1de47bfa8ab50c01b3781e6182c9bfa2eaa92",
+      "file": "png/gallery-ahead-B.png"
+    },
+    {
+      "view": "gallery-ahead",
+      "role": "baseline",
+      "recording": "A-old",
+      "game_commit": "cb36e2c9f1c1a29496ab97d307437a28b7dcab5d",
+      "flags": [
+        "--station-perf-baseline"
+      ],
+      "bytes": 2650104,
+      "sha256": "c73e4246626aa54da2179a00dce1de47bfa8ab50c01b3781e6182c9bfa2eaa92",
+      "file": "png/gallery-ahead-B.png"
+    },
+    {
+      "view": "gallery-back",
+      "role": "baseline",
+      "recording": "A1",
+      "game_commit": "70f035094aa36f5d49ca99ba5b6a901acfb78813",
+      "flags": [
+        "--station-perf-baseline"
+      ],
+      "bytes": 2497439,
+      "sha256": "0a0ed74d4ba75695919bd1684651ad4b07a08a3953588c7b300b34fa8ca39dcc",
+      "file": "png/gallery-back-A2.png"
+    },
+    {
+      "view": "gallery-back",
+      "role": "baseline",
+      "recording": "A-old",
+      "game_commit": "cb36e2c9f1c1a29496ab97d307437a28b7dcab5d",
+      "flags": [
+        "--station-perf-baseline"
+      ],
+      "bytes": 2497439,
+      "sha256": "0a0ed74d4ba75695919bd1684651ad4b07a08a3953588c7b300b34fa8ca39dcc",
+      "file": "png/gallery-back-A2.png"
+    },
+    {
+      "view": "junction-ahead",
+      "role": "baseline",
+      "recording": "A-old",
+      "game_commit": "cb36e2c9f1c1a29496ab97d307437a28b7dcab5d",
+      "flags": [
+        "--station-perf-baseline"
+      ],
+      "bytes": 2166772,
+      "sha256": "df8b3c90611ad21aa86b46c4a561fcf8f0e2d6369733dc64c42fa0514e1b1f9b",
+      "file": "png/junction-ahead-A-old.png"
+    },
+    {
+      "view": "junction-ahead",
+      "role": "baseline",
+      "recording": "A2",
+      "game_commit": "70f035094aa36f5d49ca99ba5b6a901acfb78813",
+      "flags": [
+        "--station-perf-baseline"
+      ],
+      "bytes": 2166772,
+      "sha256": "df8b3c90611ad21aa86b46c4a561fcf8f0e2d6369733dc64c42fa0514e1b1f9b",
+      "file": "png/junction-ahead-A-old.png"
+    },
+    {
+      "view": "junction-right",
+      "role": "baseline",
+      "recording": "A1",
+      "game_commit": "70f035094aa36f5d49ca99ba5b6a901acfb78813",
+      "flags": [
+        "--station-perf-baseline"
+      ],
+      "bytes": 2170783,
+      "sha256": "cd93907da868dbed19151e0913c643584fed450f9b02612f41b3f6d690bd9f3b",
+      "file": "png/junction-right-B.png"
+    },
+    {
+      "view": "junction-right",
+      "role": "baseline",
+      "recording": "A-old",
+      "game_commit": "cb36e2c9f1c1a29496ab97d307437a28b7dcab5d",
+      "flags": [
+        "--station-perf-baseline"
+      ],
+      "bytes": 2170786,
+      "sha256": "57db820e68f59e73ce834f9a02b54284cdf9566aaefbfea12fe20ec15d891ea1",
+      "file": "png/junction-right-A-old.png"
+    },
+    {
+      "view": "junction-left",
+      "role": "baseline",
+      "recording": "A1",
+      "game_commit": "70f035094aa36f5d49ca99ba5b6a901acfb78813",
+      "flags": [
+        "--station-perf-baseline"
+      ],
+      "bytes": 2056694,
+      "sha256": "755cbf01cdaf9f91afd3823837faee1d75ab1e0747384f82e5d405eab233893f",
+      "file": "png/junction-left-B.png"
+    },
+    {
+      "view": "junction-left",
+      "role": "baseline",
+      "recording": "A-old",
+      "game_commit": "cb36e2c9f1c1a29496ab97d307437a28b7dcab5d",
+      "flags": [
+        "--station-perf-baseline"
+      ],
+      "bytes": 2056694,
+      "sha256": "755cbf01cdaf9f91afd3823837faee1d75ab1e0747384f82e5d405eab233893f",
+      "file": "png/junction-left-B.png"
+    },
+    {
+      "view": "cabin-inside",
+      "role": "baseline",
+      "recording": "A1",
+      "game_commit": "70f035094aa36f5d49ca99ba5b6a901acfb78813",
+      "flags": [
+        "--station-perf-baseline"
+      ],
+      "bytes": 2454693,
+      "sha256": "731e6d33d9fffdefc51aa1e0c5650a6b48da4cb14f5f4e1000fc07b0116dd15b",
+      "file": "png/cabin-inside-B.png"
+    },
+    {
+      "view": "cabin-inside",
+      "role": "baseline",
+      "recording": "A-old",
+      "game_commit": "cb36e2c9f1c1a29496ab97d307437a28b7dcab5d",
+      "flags": [
+        "--station-perf-baseline"
+      ],
+      "bytes": 2454693,
+      "sha256": "731e6d33d9fffdefc51aa1e0c5650a6b48da4cb14f5f4e1000fc07b0116dd15b",
+      "file": "png/cabin-inside-B.png"
+    },
+    {
+      "view": "cabin-door",
+      "role": "baseline",
+      "recording": "A1",
+      "game_commit": "70f035094aa36f5d49ca99ba5b6a901acfb78813",
+      "flags": [
+        "--station-perf-baseline"
+      ],
+      "bytes": 2154821,
+      "sha256": "a21410b9c946179e4bcc110eeeba39942874d6bc8e356c448e273dd0a919500b",
+      "file": "png/cabin-door-B.png"
+    },
+    {
+      "view": "cabin-door",
+      "role": "baseline",
+      "recording": "A-old",
+      "game_commit": "cb36e2c9f1c1a29496ab97d307437a28b7dcab5d",
+      "flags": [
+        "--station-perf-baseline"
+      ],
+      "bytes": 2154821,
+      "sha256": "a21410b9c946179e4bcc110eeeba39942874d6bc8e356c448e273dd0a919500b",
+      "file": "png/cabin-door-B.png"
+    },
+    {
+      "view": "lookout-window",
+      "role": "baseline",
+      "recording": "A-old",
+      "game_commit": "cb36e2c9f1c1a29496ab97d307437a28b7dcab5d",
+      "flags": [
+        "--station-perf-baseline"
+      ],
+      "bytes": 1784648,
+      "sha256": "e2a2d649e0f78fa148be015a483e91a6a02273d0425c33cbfef1fab5011ed7e2",
+      "file": "png/lookout-window-A-old.png"
+    },
+    {
+      "view": "lookout-window",
+      "role": "baseline",
+      "recording": "A2",
+      "game_commit": "70f035094aa36f5d49ca99ba5b6a901acfb78813",
+      "flags": [
+        "--station-perf-baseline"
+      ],
+      "bytes": 1784650,
+      "sha256": "d23fff75709d1047c0b952e742a36dbde8c21e00cfc5baa8942de4b044e635e0",
+      "file": "png/lookout-window-A2.png"
+    },
+    {
+      "view": "lookout-lamp",
+      "role": "baseline",
+      "recording": "A1",
+      "game_commit": "70f035094aa36f5d49ca99ba5b6a901acfb78813",
+      "flags": [
+        "--station-perf-baseline"
+      ],
+      "bytes": 1742928,
+      "sha256": "07d62719e192fa54e34aa509f47ce754b60424c0fc6fc25c92fd3479f78663a6",
+      "file": "png/lookout-lamp-B.png"
+    },
+    {
+      "view": "lookout-lamp",
+      "role": "baseline",
+      "recording": "A-old",
+      "game_commit": "cb36e2c9f1c1a29496ab97d307437a28b7dcab5d",
+      "flags": [
+        "--station-perf-baseline"
+      ],
+      "bytes": 1742928,
+      "sha256": "07d62719e192fa54e34aa509f47ce754b60424c0fc6fc25c92fd3479f78663a6",
+      "file": "png/lookout-lamp-B.png"
+    },
+    {
+      "view": "ring-turn-oblique",
+      "role": "baseline",
+      "recording": "A-old",
+      "game_commit": "cb36e2c9f1c1a29496ab97d307437a28b7dcab5d",
+      "flags": [
+        "--station-perf-baseline"
+      ],
+      "bytes": 2115002,
+      "sha256": "8601fb2439bf54b3148e7fb3d0605ff61e205573561a6f87aeeaf0198d51a49e",
+      "file": "png/ring-turn-oblique-A-old.png"
+    },
+    {
+      "view": "ring-turn-return",
+      "role": "baseline",
+      "recording": "A-old",
+      "game_commit": "cb36e2c9f1c1a29496ab97d307437a28b7dcab5d",
+      "flags": [
+        "--station-perf-baseline"
+      ],
+      "bytes": 2035609,
+      "sha256": "9a2befd7f15ff8a6e299430a37af8fa5990089f9f425bbeed2c160a56ae62984",
+      "file": "png/ring-turn-return-A-old.png"
+    },
+    {
+      "view": "warehouse-terminal",
+      "role": "baseline",
+      "recording": "A1",
+      "game_commit": "70f035094aa36f5d49ca99ba5b6a901acfb78813",
+      "flags": [
+        "--station-perf-baseline"
+      ],
+      "bytes": 1577892,
+      "sha256": "e809ec26031978156092bf83abec0e009e7513b75bedfe984300bd5c33e22aea",
+      "file": "png/warehouse-terminal-A1.png"
+    },
+    {
+      "view": "warehouse-terminal",
+      "role": "baseline",
+      "recording": "A-old",
+      "game_commit": "cb36e2c9f1c1a29496ab97d307437a28b7dcab5d",
+      "flags": [
+        "--station-perf-baseline"
+      ],
+      "bytes": 1577659,
+      "sha256": "75a58982b3639b00ce904b7ddd591c1dbc78ece995fa1edbab92f20ac036f5fa",
+      "file": "png/warehouse-terminal-A-old.png"
+    },
+    {
+      "view": "warehouse-away",
+      "role": "baseline",
+      "recording": "A1",
+      "game_commit": "70f035094aa36f5d49ca99ba5b6a901acfb78813",
+      "flags": [
+        "--station-perf-baseline"
+      ],
+      "bytes": 2059488,
+      "sha256": "c214fcb7d43e37fd93e439f46b4a46d348672d7b5d2ad05f74c0fcf5aebf430c",
+      "file": "png/warehouse-away-A1.png"
+    },
+    {
+      "view": "warehouse-away",
+      "role": "baseline",
+      "recording": "A-old",
+      "game_commit": "cb36e2c9f1c1a29496ab97d307437a28b7dcab5d",
+      "flags": [
+        "--station-perf-baseline"
+      ],
+      "bytes": 2059503,
+      "sha256": "ca4965d6a7e33ab31405e1f7ed2ab9dc78fcd02f5020a84b207ca0fae91f5c0c",
+      "file": "png/warehouse-away-A-old.png"
+    },
+    {
+      "view": "warehouse-fixture",
+      "role": "baseline",
+      "recording": "A1",
+      "game_commit": "70f035094aa36f5d49ca99ba5b6a901acfb78813",
+      "flags": [
+        "--station-perf-baseline"
+      ],
+      "bytes": 2244904,
+      "sha256": "33269e2bb065e4a6b9979c84768ffc4fccaa4470b6d91ce119d6f62ea632f27e",
+      "file": "png/warehouse-fixture-A1.png"
+    },
+    {
+      "view": "warehouse-fixture",
+      "role": "baseline",
+      "recording": "A-old",
+      "game_commit": "cb36e2c9f1c1a29496ab97d307437a28b7dcab5d",
+      "flags": [
+        "--station-perf-baseline"
+      ],
+      "bytes": 2244878,
+      "sha256": "0dd33990ad3bf0e45e9a3cf58ff2cbdb8df616f198a18d2aefb7882a9ead231a",
+      "file": "png/warehouse-fixture-A-old.png"
+    },
+    {
+      "view": "09-real-issued-case",
+      "role": "baseline",
+      "recording": "A1",
+      "game_commit": "70f035094aa36f5d49ca99ba5b6a901acfb78813",
+      "flags": [
+        "--station-perf-baseline"
+      ],
+      "bytes": 1649267,
+      "sha256": "26f99e93c42527c7285e9511982e6926a764641afe007dbad163db9a92841592",
+      "file": "png/09-real-issued-case-A1.png"
+    },
+    {
+      "view": "09-real-issued-case",
+      "role": "baseline",
+      "recording": "A-old",
+      "game_commit": "cb36e2c9f1c1a29496ab97d307437a28b7dcab5d",
+      "flags": [
+        "--station-perf-baseline"
+      ],
+      "bytes": 1649335,
+      "sha256": "1a251555e0a0c25b8302281deb04350d33510c54c6b22e72a881a142e61925c6",
+      "file": "png/09-real-issued-case-A-old.png"
+    },
+    {
+      "view": "sill-carry-return",
+      "role": "baseline",
+      "recording": "A1",
+      "game_commit": "70f035094aa36f5d49ca99ba5b6a901acfb78813",
+      "flags": [
+        "--station-perf-baseline"
+      ],
+      "bytes": 1782694,
+      "sha256": "963ff370dfad1594297e2b75f008efd9202392778c886e40a1b74d251b1e5fd1",
+      "file": "png/sill-carry-return-A1.png"
+    },
+    {
+      "view": "sill-carry-return",
+      "role": "baseline",
+      "recording": "A-old",
+      "game_commit": "cb36e2c9f1c1a29496ab97d307437a28b7dcab5d",
+      "flags": [
+        "--station-perf-baseline"
+      ],
+      "bytes": 1782682,
+      "sha256": "fd028d880a3bd4429ef80c8a265cc545a0b39baed5daf84bd55c99ee23bb03b1",
+      "file": "png/sill-carry-return-A-old.png"
+    },
+    {
+      "view": "14-cargo-carrying-case",
+      "role": "baseline",
+      "recording": "A1",
+      "game_commit": "70f035094aa36f5d49ca99ba5b6a901acfb78813",
+      "flags": [
+        "--station-perf-baseline"
+      ],
+      "bytes": 1955258,
+      "sha256": "551ef0aaf9f6ee8f13eee5a5462449a3d68d4fd169c4bb070382daaf7c6955ce",
+      "file": "png/14-cargo-carrying-case-B.png"
+    },
+    {
+      "view": "14-cargo-carrying-case",
+      "role": "baseline",
+      "recording": "A-old",
+      "game_commit": "cb36e2c9f1c1a29496ab97d307437a28b7dcab5d",
+      "flags": [
+        "--station-perf-baseline"
+      ],
+      "bytes": 1955258,
+      "sha256": "551ef0aaf9f6ee8f13eee5a5462449a3d68d4fd169c4bb070382daaf7c6955ce",
+      "file": "png/14-cargo-carrying-case-B.png"
+    },
+    {
+      "view": "27-repair-verified-case-closed",
+      "role": "baseline",
+      "recording": "A1",
+      "game_commit": "70f035094aa36f5d49ca99ba5b6a901acfb78813",
+      "flags": [
+        "--station-perf-baseline"
+      ],
+      "bytes": 1766733,
+      "sha256": "61fa2d8d6d41947820b19fc510af4ba2fe21080a92eb043b32a4011b4cd103bb",
+      "file": "png/27-repair-verified-case-closed-B.png"
+    },
+    {
+      "view": "27-repair-verified-case-closed",
+      "role": "baseline",
+      "recording": "A-old",
+      "game_commit": "cb36e2c9f1c1a29496ab97d307437a28b7dcab5d",
+      "flags": [
+        "--station-perf-baseline"
+      ],
+      "bytes": 1766733,
+      "sha256": "61fa2d8d6d41947820b19fc510af4ba2fe21080a92eb043b32a4011b4cd103bb",
+      "file": "png/27-repair-verified-case-closed-B.png"
+    },
+    {
+      "view": "28-undocked-repaired",
+      "role": "baseline",
+      "recording": "A1",
+      "game_commit": "70f035094aa36f5d49ca99ba5b6a901acfb78813",
+      "flags": [
+        "--station-perf-baseline"
+      ],
+      "bytes": 2257153,
+      "sha256": "17c52162574fa641b840eb02d95101c85995462b1edbe64238740c7bbf137fc6",
+      "file": "png/28-undocked-repaired-B.png"
+    },
+    {
+      "view": "28-undocked-repaired",
+      "role": "baseline",
+      "recording": "A-old",
+      "game_commit": "cb36e2c9f1c1a29496ab97d307437a28b7dcab5d",
+      "flags": [
+        "--station-perf-baseline"
+      ],
+      "bytes": 2257153,
+      "sha256": "17c52162574fa641b840eb02d95101c85995462b1edbe64238740c7bbf137fc6",
+      "file": "png/28-undocked-repaired-B.png"
+    },
+    {
+      "view": "return-live-dock-monitor-B",
+      "role": "baseline",
+      "recording": "A1",
+      "game_commit": "70f035094aa36f5d49ca99ba5b6a901acfb78813",
+      "flags": [
+        "--station-perf-baseline"
+      ],
+      "bytes": 2224239,
+      "sha256": "ef4a70e9773cb543eb6a9797ce0d14e223ad53cb5bbb8b9949ae2f3e35a8eecd",
+      "file": "png/return-live-dock-monitor-B-B.png"
+    },
+    {
+      "view": "return-live-dock-monitor-B",
+      "role": "baseline",
+      "recording": "A-old",
+      "game_commit": "cb36e2c9f1c1a29496ab97d307437a28b7dcab5d",
+      "flags": [
+        "--station-perf-baseline"
+      ],
+      "bytes": 2224239,
+      "sha256": "ef4a70e9773cb543eb6a9797ce0d14e223ad53cb5bbb8b9949ae2f3e35a8eecd",
+      "file": "png/return-live-dock-monitor-B-B.png"
+    },
+    {
+      "view": "ring-turn-oblique",
+      "role": "diagnostic",
+      "recording": "C-old",
+      "game_commit": "70f035094aa36f5d49ca99ba5b6a901acfb78813",
+      "flags": [
+        "--station-perf-no-exact"
+      ],
+      "bytes": 2114926,
+      "sha256": "7272bb63d3916c9547e8720ca8f363682bb74e35e3c915ba084c4e7807ccbca2",
+      "file": "png/ring-turn-oblique-C-old.png"
+    },
+    {
+      "view": "ring-turn-oblique",
+      "role": "diagnostic",
+      "recording": "C",
+      "game_commit": "70f035094aa36f5d49ca99ba5b6a901acfb78813",
+      "flags": [
+        "--station-perf-no-exact"
+      ],
+      "bytes": 2118802,
+      "sha256": "d2d720f361b1f066fc4821ce273500df44bd967c791f8287d0b1a2b1cc0459f2",
+      "file": "png/ring-turn-oblique-C.png"
+    },
+    {
+      "view": "ring-turn-return",
+      "role": "diagnostic",
+      "recording": "C-old",
+      "game_commit": "70f035094aa36f5d49ca99ba5b6a901acfb78813",
+      "flags": [
+        "--station-perf-no-exact"
+      ],
+      "bytes": 2032467,
+      "sha256": "d087b51f047d805cfe35bcdc40dda48ef4c59d121d71b8e478709858f360bd06",
+      "file": "png/ring-turn-return-C-old.png"
+    },
+    {
+      "view": "ring-turn-return",
+      "role": "diagnostic",
+      "recording": "C",
+      "game_commit": "70f035094aa36f5d49ca99ba5b6a901acfb78813",
+      "flags": [
+        "--station-perf-no-exact"
+      ],
+      "bytes": 2047059,
+      "sha256": "0ebbae7234e9fda191f765176f05c24517fa11104f6324ecc77d0dc6e2f62df0",
+      "file": "png/ring-turn-return-C.png"
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+[
+  {
+    "test": "stage2-auto",
+    "expected": "INTEGRATION_STAGE2 524/524",
+    "pass": true,
+    "exit": 0,
+    "summary_matches": true,
+    "timed_out": false
+  },
+  {
+    "test": "stage2-manual",
+    "expected": "INTEGRATION_STAGE2 533/533",
+    "pass": true,
+    "exit": 0,
+    "summary_matches": true,
+    "timed_out": false
+  },
+  {
+    "test": "stage2-crowd",
+    "expected": "INTEGRATION_STAGE2 530/530",
+    "pass": true,
+    "exit": 0,
+    "summary_matches": true,
+    "timed_out": false
+  },
+  {
+    "test": "pressure-guard",
+    "expected": "INTEGRATED_PRESSURE_GUARD 9/9",
+    "pass": true,
+    "exit": 0,
+    "summary_matches": true,
+    "timed_out": false
+  },
+  {
+    "test": "station-round-motion",
+    "expected": "ROUND_PORT_RESULT|17/17|failures=0",
+    "pass": true,
+    "exit": 0,
+    "summary_matches": true,
+    "timed_out": false
+  },
+  {
+    "test": "liner-camera-joins",
+    "expected": "BORE_JOIN_RESULT 6/6",
+    "pass": true,
+    "exit": 0,
+    "summary_matches": true,
+    "timed_out": false
+  },
+  {
+    "test": "ship-cassette",
+    "expected": "SHIP_CASSETTE_RUNTIME checks=3603 failures=0 actual fixed meshes=14 cabinet pieces=46",
+    "pass": true,
+    "exit": 0,
+    "summary_matches": true,
+    "timed_out": false
+  },
+  {
+    "test": "docking",
+    "expected": "MISSION_DOCK_REGRESSION res://scenes/docking/docking_test.tscn 690/690",
+    "pass": true,
+    "exit": 0,
+    "summary_matches": true,
+    "timed_out": false
+  },
+  {
+    "test": "p04-route",
+    "expected": "INDEPENDENT_FIRST_STATION 102/102 failures=[]",
+    "pass": true,
+    "exit": 0,
+    "summary_matches": true,
+    "timed_out": false
+  },
+  {
+    "test": "p04-revisit",
+    "expected": "INDEPENDENT_REVISIT 156/156 failures=[]",
+    "pass": true,
+    "exit": 0,
+    "summary_matches": true,
+    "timed_out": false
+  },
+  {
+    "test": "integrated-route",
+    "expected": "INDEPENDENT_INTEGRATED_STATION 310/310 failures=[]",
+    "pass": true,
+    "exit": 0,
+    "summary_matches": true,
+    "timed_out": false
+  },
+  {
+    "test": "integrated-manual",
+    "expected": "INDEPENDENT_INTEGRATED_STATION 35/35 failures=[]",
+    "pass": true,
+    "exit": 0,
+    "summary_matches": true,
+    "timed_out": false
+  },
+  {
+    "test": "physical-route",
+    "expected": "INDEPENDENT_PHYSICAL_REPAIR 339/339 fail=[]",
+    "pass": true,
+    "exit": 0,
+    "summary_matches": true,
+    "timed_out": false
+  },
+  {
+    "test": "physical-manual",
+    "expected": "INDEPENDENT_PHYSICAL_REPAIR 35/35 fail=[]",
+    "pass": true,
+    "exit": 0,
+    "summary_matches": true,
+    "timed_out": false
+  },
+  {
+    "test": "physical-revisit",
+    "expected": "INDEPENDENT_PHYSICAL_REPAIR 418/418 fail=[]",
+    "pass": true,
+    "exit": 0,
+    "summary_matches": true,
+    "timed_out": false
+  },
+  {
+    "test": "physical-tray-recovery",
+    "expected": "INDEPENDENT_PHYSICAL_REPAIR 216/216 fail=[]",
+    "pass": true,
+    "exit": 0,
+    "summary_matches": true,
+    "timed_out": false
+  }
+]

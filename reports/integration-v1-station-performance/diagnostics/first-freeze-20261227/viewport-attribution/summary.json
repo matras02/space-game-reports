@@ -1,0 +1,106 @@
+{
+  "kind": "diagnostic-only, no gameplay edits; uninstrumented final performance is separate",
+  "git": "70f035094aa36f5d49ca99ba5b6a901acfb78813",
+  "source_fingerprint": "19d126e889364a4ed3c618e54a116ab99f0589914ed393b8fa71b555ba0b43b6",
+  "before": [
+    {
+      "utc": "2026-12-27T12:34:21.6819436Z",
+      "gpu": [
+        "NVIDIA GeForce RTX 3070, 610.88, 29, 6, 2902, 41, 1290, 43.92"
+      ]
+    },
+    {
+      "utc": "2026-12-27T12:34:22.7136061Z",
+      "gpu": [
+        "NVIDIA GeForce RTX 3070, 610.88, 36, 5, 3003, 41, 1005, 41.31"
+      ]
+    },
+    {
+      "utc": "2026-12-27T12:34:23.7205471Z",
+      "gpu": [
+        "NVIDIA GeForce RTX 3070, 610.88, 30, 4, 3024, 42, 945, 45.36"
+      ]
+    }
+  ],
+  "after": [
+    {
+      "utc": "2026-12-27T12:36:18.4040969Z",
+      "gpu": [
+        "NVIDIA GeForce RTX 3070, 610.88, 31, 6, 2859, 54, 1035, 43.08"
+      ]
+    },
+    {
+      "utc": "2026-12-27T12:36:19.4116358Z",
+      "gpu": [
+        "NVIDIA GeForce RTX 3070, 610.88, 33, 6, 2859, 53, 945, 41.82"
+      ]
+    },
+    {
+      "utc": "2026-12-27T12:36:20.4214916Z",
+      "gpu": [
+        "NVIDIA GeForce RTX 3070, 610.88, 35, 5, 2872, 53, 855, 41.18"
+      ]
+    }
+  ],
+  "state": "complete-three-turns",
+  "total_frames": 2692,
+  "peak_frame": 313,
+  "peak_ms": 120.099,
+  "position": [
+    2.288818359375E-05,
+    1.60669040679932,
+    -9.0436954498291
+  ],
+  "prior_frame_dockcam_counter": [
+    978,
+    11,
+    352
+  ],
+  "peak_frame_dockcam_counter": [
+    978,
+    11,
+    353
+  ],
+  "draw_calls": {
+    "root": 2882.0,
+    "measured_total": 19778,
+    "sum": 19778.0,
+    "compositor": 54.0,
+    "feed_camera_c": 16842.0
+  },
+  "primitives": {
+    "root": 30814243.0,
+    "measured_total": 147437986,
+    "sum": 147437986.0,
+    "compositor": 958.0,
+    "feed_camera_c": 116622785.0
+  },
+  "camera_c_visible_and_shadow": [
+    [
+      437,
+      1910909
+    ],
+    [
+      16405,
+      114711876
+    ],
+    [
+      0,
+      0
+    ]
+  ],
+  "prior_pipeline_totals": [
+    5.0,
+    71.0,
+    119.0,
+    71.0,
+    182.0
+  ],
+  "peak_pipeline_totals": [
+    5.0,
+    71.0,
+    119.0,
+    71.0,
+    192.0
+  ]
+}

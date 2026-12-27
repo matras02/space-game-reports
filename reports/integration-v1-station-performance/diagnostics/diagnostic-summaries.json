@@ -1,0 +1,3021 @@
+{
+  "note": "Diagnostic only, not the uninstrumented final performance comparison. Earlier sessions did not collect every later counter.",
+  "runs": [
+    {
+      "id": "original",
+      "source_proof": "bb66d0b6532d65fd8e1f13707d2fa7efc288603d5bd6757ac496fad179db1c07",
+      "git_checkout": "cb36e2c9f1c1a29496ab97d307437a28b7dcab5d",
+      "experimental_switches": [
+        "--station-perf-baseline",
+        "--perf-telemetry",
+        "--perf-early"
+      ],
+      "state": "verified_station_scan_only",
+      "native_render": true,
+      "checks": 125,
+      "windows": [
+        {
+          "window": "bridge",
+          "summary": {
+            "avg_fps": 231.693372429089,
+            "engine": "4.7.2-stable (official)",
+            "focused": true,
+            "fps_cap": 0,
+            "frames": 1158,
+            "gpu": "NVIDIA GeForce RTX 3070",
+            "height": 1080,
+            "max_ms": 10.048,
+            "median_ms": 3.93,
+            "one_percent_low_fps": 115.653732724224,
+            "over_16_67": 0,
+            "p95_ms": 6.638,
+            "p99_ms": 8.086,
+            "render_method": "forward_plus",
+            "sample": "bridge",
+            "seconds": 4.997985,
+            "slow_33": 0,
+            "vsync": 0,
+            "width": 1920
+          },
+          "scene_light_inventory": {
+            "enabled_in_tree": 2,
+            "scene_lights": 139,
+            "shadow_enabled": 1
+          },
+          "skipped": {
+            "perf_compositor_submissions_skipped": 0,
+            "perf_feed_submissions_skipped": 0,
+            "perf_rig_transforms_skipped": 0,
+            "perf_station_transforms_skipped": 0,
+            "perf_trace_writes_skipped": 0,
+            "perf_volume_transforms_skipped": 0
+          }
+        },
+        {
+          "window": "moving_bridge_corridor",
+          "summary": {
+            "avg_fps": 172.837999959332,
+            "engine": "4.7.2-stable (official)",
+            "focused": true,
+            "fps_cap": 0,
+            "frames": 663,
+            "gpu": "NVIDIA GeForce RTX 3070",
+            "height": 1080,
+            "max_ms": 11.574,
+            "median_ms": 5.567,
+            "one_percent_low_fps": 93.5141273128047,
+            "over_16_67": 0,
+            "p95_ms": 7.981,
+            "p99_ms": 9.618,
+            "render_method": "forward_plus",
+            "sample": "moving_bridge_corridor",
+            "seconds": 3.835962,
+            "slow_33": 0,
+            "vsync": 0,
+            "width": 1920
+          },
+          "scene_light_inventory": {
+            "enabled_in_tree": 2,
+            "scene_lights": 139,
+            "shadow_enabled": 1
+          },
+          "skipped": {
+            "perf_compositor_submissions_skipped": 0,
+            "perf_feed_submissions_skipped": 0,
+            "perf_rig_transforms_skipped": 0,
+            "perf_station_transforms_skipped": 0,
+            "perf_trace_writes_skipped": 0,
+            "perf_volume_transforms_skipped": 0
+          }
+        },
+        {
+          "window": "corridor",
+          "summary": {
+            "avg_fps": 161.216960024195,
+            "engine": "4.7.2-stable (official)",
+            "focused": true,
+            "fps_cap": 0,
+            "frames": 806,
+            "gpu": "NVIDIA GeForce RTX 3070",
+            "height": 1080,
+            "max_ms": 24.685,
+            "median_ms": 5.389,
+            "one_percent_low_fps": 71.5193897012079,
+            "over_16_67": 1,
+            "p95_ms": 9.609,
+            "p99_ms": 11.538,
+            "render_method": "forward_plus",
+            "sample": "corridor",
+            "seconds": 4.999474,
+            "slow_33": 0,
+            "vsync": 0,
+            "width": 1920
+          },
+          "scene_light_inventory": {
+            "enabled_in_tree": 2,
+            "scene_lights": 139,
+            "shadow_enabled": 1
+          },
+          "skipped": {
+            "perf_compositor_submissions_skipped": 0,
+            "perf_feed_submissions_skipped": 0,
+            "perf_rig_transforms_skipped": 0,
+            "perf_station_transforms_skipped": 0,
+            "perf_trace_writes_skipped": 0,
+            "perf_volume_transforms_skipped": 0
+          }
+        },
+        {
+          "window": "airlock_01",
+          "summary": {
+            "avg_fps": 195.329386185409,
+            "engine": "4.7.2-stable (official)",
+            "focused": true,
+            "fps_cap": 0,
+            "frames": 976,
+            "gpu": "NVIDIA GeForce RTX 3070",
+            "height": 1080,
+            "max_ms": 12.775,
+            "median_ms": 4.879,
+            "one_percent_low_fps": 91.2750207650672,
+            "over_16_67": 0,
+            "p95_ms": 6.851,
+            "p99_ms": 10.196,
+            "render_method": "forward_plus",
+            "sample": "airlock_01",
+            "seconds": 4.996688,
+            "slow_33": 0,
+            "vsync": 0,
+            "width": 1920
+          },
+          "scene_light_inventory": {
+            "enabled_in_tree": 6,
+            "scene_lights": 139,
+            "shadow_enabled": 3
+          },
+          "skipped": {
+            "perf_compositor_submissions_skipped": 0,
+            "perf_feed_submissions_skipped": 0,
+            "perf_rig_transforms_skipped": 0,
+            "perf_station_transforms_skipped": 0,
+            "perf_trace_writes_skipped": 0,
+            "perf_volume_transforms_skipped": 0
+          }
+        },
+        {
+          "window": "sill_into_gallery",
+          "summary": {
+            "avg_fps": 110.022576632725,
+            "engine": "4.7.2-stable (official)",
+            "focused": true,
+            "fps_cap": 0,
+            "frames": 550,
+            "gpu": "NVIDIA GeForce RTX 3070",
+            "height": 1080,
+            "max_ms": 15.473,
+            "median_ms": 8.898,
+            "one_percent_low_fps": 68.2151505849449,
+            "over_16_67": 0,
+            "p95_ms": 11.897,
+            "p99_ms": 14.188,
+            "render_method": "forward_plus",
+            "sample": "sill_into_gallery",
+            "seconds": 4.998974,
+            "slow_33": 0,
+            "vsync": 0,
+            "width": 1920
+          },
+          "scene_light_inventory": {
+            "enabled_in_tree": 41,
+            "scene_lights": 139,
+            "shadow_enabled": 19
+          },
+          "skipped": {
+            "perf_compositor_submissions_skipped": 0,
+            "perf_feed_submissions_skipped": 0,
+            "perf_rig_transforms_skipped": 0,
+            "perf_station_transforms_skipped": 0,
+            "perf_trace_writes_skipped": 0,
+            "perf_volume_transforms_skipped": 0
+          }
+        },
+        {
+          "window": "moving_station_gallery_to_junction",
+          "summary": {
+            "avg_fps": 90.3308451890215,
+            "engine": "4.7.2-stable (official)",
+            "focused": true,
+            "fps_cap": 0,
+            "frames": 320,
+            "gpu": "NVIDIA GeForce RTX 3070",
+            "height": 1080,
+            "max_ms": 114.569,
+            "median_ms": 9.984,
+            "one_percent_low_fps": 20.8324653139453,
+            "over_16_67": 8,
+            "p95_ms": 14.754,
+            "p99_ms": 19.601,
+            "render_method": "forward_plus",
+            "sample": "moving_station_gallery_to_junction",
+            "seconds": 3.542533,
+            "slow_33": 2,
+            "vsync": 0,
+            "width": 1920
+          },
+          "scene_light_inventory": {
+            "enabled_in_tree": 73,
+            "scene_lights": 139,
+            "shadow_enabled": 30
+          },
+          "skipped": {
+            "perf_compositor_submissions_skipped": 0,
+            "perf_feed_submissions_skipped": 0,
+            "perf_rig_transforms_skipped": 0,
+            "perf_station_transforms_skipped": 0,
+            "perf_trace_writes_skipped": 0,
+            "perf_volume_transforms_skipped": 0
+          }
+        },
+        {
+          "window": "junction_full_turn",
+          "summary": {
+            "avg_fps": 107.709158096062,
+            "engine": "4.7.2-stable (official)",
+            "focused": true,
+            "fps_cap": 0,
+            "frames": 539,
+            "gpu": "NVIDIA GeForce RTX 3070",
+            "height": 1080,
+            "max_ms": 25.75,
+            "median_ms": 8.105,
+            "one_percent_low_fps": 44.3521263148557,
+            "over_16_67": 20,
+            "p95_ms": 16.058,
+            "p99_ms": 20.985,
+            "render_method": "forward_plus",
+            "sample": "junction_full_turn",
+            "seconds": 5.004217,
+            "slow_33": 0,
+            "vsync": 0,
+            "width": 1920
+          },
+          "scene_light_inventory": {
+            "enabled_in_tree": 78,
+            "scene_lights": 139,
+            "shadow_enabled": 32
+          },
+          "skipped": {
+            "perf_compositor_submissions_skipped": 0,
+            "perf_feed_submissions_skipped": 0,
+            "perf_rig_transforms_skipped": 0,
+            "perf_station_transforms_skipped": 0,
+            "perf_trace_writes_skipped": 0,
+            "perf_volume_transforms_skipped": 0
+          }
+        },
+        {
+          "window": "ring_tangent_to_stores",
+          "summary": {
+            "avg_fps": 125.107943133335,
+            "engine": "4.7.2-stable (official)",
+            "focused": true,
+            "fps_cap": 0,
+            "frames": 625,
+            "gpu": "NVIDIA GeForce RTX 3070",
+            "height": 1080,
+            "max_ms": 19.755,
+            "median_ms": 7.628,
+            "one_percent_low_fps": 56.0165809079488,
+            "over_16_67": 6,
+            "p95_ms": 13.916,
+            "p99_ms": 16.606,
+            "render_method": "forward_plus",
+            "sample": "ring_tangent_to_stores",
+            "seconds": 4.995686,
+            "slow_33": 0,
+            "vsync": 0,
+            "width": 1920
+          },
+          "scene_light_inventory": {
+            "enabled_in_tree": 68,
+            "scene_lights": 139,
+            "shadow_enabled": 28
+          },
+          "skipped": {
+            "perf_compositor_submissions_skipped": 0,
+            "perf_feed_submissions_skipped": 0,
+            "perf_rig_transforms_skipped": 0,
+            "perf_station_transforms_skipped": 0,
+            "perf_trace_writes_skipped": 0,
+            "perf_volume_transforms_skipped": 0
+          }
+        },
+        {
+          "window": "ring_full_turn",
+          "summary": {
+            "avg_fps": 116.585617114928,
+            "engine": "4.7.2-stable (official)",
+            "focused": true,
+            "fps_cap": 0,
+            "frames": 586,
+            "gpu": "NVIDIA GeForce RTX 3070",
+            "height": 1080,
+            "max_ms": 29.402,
+            "median_ms": 7.213,
+            "one_percent_low_fps": 44.3957735223607,
+            "over_16_67": 17,
+            "p95_ms": 16.057,
+            "p99_ms": 18.287,
+            "render_method": "forward_plus",
+            "sample": "ring_full_turn",
+            "seconds": 5.026349,
+            "slow_33": 0,
+            "vsync": 0,
+            "width": 1920
+          },
+          "scene_light_inventory": {
+            "enabled_in_tree": 68,
+            "scene_lights": 139,
+            "shadow_enabled": 28
+          },
+          "skipped": {
+            "perf_compositor_submissions_skipped": 0,
+            "perf_feed_submissions_skipped": 0,
+            "perf_rig_transforms_skipped": 0,
+            "perf_station_transforms_skipped": 0,
+            "perf_trace_writes_skipped": 0,
+            "perf_volume_transforms_skipped": 0
+          }
+        },
+        {
+          "window": "warehouse_sector14",
+          "summary": {
+            "avg_fps": 107.970917963136,
+            "engine": "4.7.2-stable (official)",
+            "focused": true,
+            "fps_cap": 0,
+            "frames": 539,
+            "gpu": "NVIDIA GeForce RTX 3070",
+            "height": 1080,
+            "max_ms": 21.79,
+            "median_ms": 8.804,
+            "one_percent_low_fps": 52.573010768705,
+            "over_16_67": 9,
+            "p95_ms": 14.504,
+            "p99_ms": 17.511,
+            "render_method": "forward_plus",
+            "sample": "warehouse_sector14",
+            "seconds": 4.992085,
+            "slow_33": 0,
+            "vsync": 0,
+            "width": 1920
+          },
+          "scene_light_inventory": {
+            "enabled_in_tree": 76,
+            "scene_lights": 139,
+            "shadow_enabled": 32
+          },
+          "skipped": {
+            "perf_compositor_submissions_skipped": 0,
+            "perf_feed_submissions_skipped": 0,
+            "perf_rig_transforms_skipped": 0,
+            "perf_station_transforms_skipped": 0,
+            "perf_trace_writes_skipped": 0,
+            "perf_volume_transforms_skipped": 0
+          }
+        },
+        {
+          "window": "warehouse_facing_out",
+          "summary": {
+            "avg_fps": 121.169029196137,
+            "engine": "4.7.2-stable (official)",
+            "focused": true,
+            "fps_cap": 0,
+            "frames": 606,
+            "gpu": "NVIDIA GeForce RTX 3070",
+            "height": 1080,
+            "max_ms": 18.087,
+            "median_ms": 7.982,
+            "one_percent_low_fps": 57.862716571882,
+            "over_16_67": 6,
+            "p95_ms": 13.497,
+            "p99_ms": 16.275,
+            "render_method": "forward_plus",
+            "sample": "warehouse_facing_out",
+            "seconds": 5.001278,
+            "slow_33": 0,
+            "vsync": 0,
+            "width": 1920
+          },
+          "scene_light_inventory": {
+            "enabled_in_tree": 76,
+            "scene_lights": 139,
+            "shadow_enabled": 32
+          },
+          "skipped": {
+            "perf_compositor_submissions_skipped": 0,
+            "perf_feed_submissions_skipped": 0,
+            "perf_rig_transforms_skipped": 0,
+            "perf_station_transforms_skipped": 0,
+            "perf_trace_writes_skipped": 0,
+            "perf_volume_transforms_skipped": 0
+          }
+        },
+        {
+          "window": "warehouse_full_turn",
+          "summary": {
+            "avg_fps": 106.793313440538,
+            "engine": "4.7.2-stable (official)",
+            "focused": true,
+            "fps_cap": 0,
+            "frames": 543,
+            "gpu": "NVIDIA GeForce RTX 3070",
+            "height": 1080,
+            "max_ms": 30.29,
+            "median_ms": 7.713,
+            "one_percent_low_fps": 36.2890788017346,
+            "over_16_67": 32,
+            "p95_ms": 16.994,
+            "p99_ms": 24.405,
+            "render_method": "forward_plus",
+            "sample": "warehouse_full_turn",
+            "seconds": 5.084588,
+            "slow_33": 0,
+            "vsync": 0,
+            "width": 1920
+          },
+          "scene_light_inventory": {
+            "enabled_in_tree": 76,
+            "scene_lights": 139,
+            "shadow_enabled": 32
+          },
+          "skipped": {
+            "perf_compositor_submissions_skipped": 0,
+            "perf_feed_submissions_skipped": 0,
+            "perf_rig_transforms_skipped": 0,
+            "perf_station_transforms_skipped": 0,
+            "perf_trace_writes_skipped": 0,
+            "perf_volume_transforms_skipped": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "candidate_shader_plus_core",
+      "source_proof": "bb66d0b6532d65fd8e1f13707d2fa7efc288603d5bd6757ac496fad179db1c07",
+      "git_checkout": "cb36e2c9f1c1a29496ab97d307437a28b7dcab5d",
+      "experimental_switches": [
+        "--perf-telemetry",
+        "--perf-early",
+        "--station-perf-shader-exact"
+      ],
+      "state": "verified_station_scan_only",
+      "native_render": true,
+      "checks": 125,
+      "windows": [
+        {
+          "window": "bridge",
+          "summary": {
+            "avg_fps": 223.890272557895,
+            "engine": "4.7.2-stable (official)",
+            "focused": true,
+            "fps_cap": 0,
+            "frames": 1119,
+            "gpu": "NVIDIA GeForce RTX 3070",
+            "height": 1080,
+            "max_ms": 14.619,
+            "median_ms": 4.205,
+            "one_percent_low_fps": 103.933898040846,
+            "over_16_67": 0,
+            "p95_ms": 6.518,
+            "p99_ms": 8.047,
+            "render_method": "forward_plus",
+            "sample": "bridge",
+            "seconds": 4.997984,
+            "slow_33": 0,
+            "vsync": 0,
+            "width": 1920
+          },
+          "scene_light_inventory": {
+            "enabled_in_tree": 2,
+            "scene_lights": 139,
+            "shadow_enabled": 1
+          },
+          "skipped": {
+            "perf_compositor_submissions_skipped": 0,
+            "perf_feed_submissions_skipped": 0,
+            "perf_rig_transforms_skipped": 0,
+            "perf_station_transforms_skipped": 1120,
+            "perf_trace_writes_skipped": 336000,
+            "perf_volume_transforms_skipped": 0
+          }
+        },
+        {
+          "window": "moving_bridge_corridor",
+          "summary": {
+            "avg_fps": 177.209267678781,
+            "engine": "4.7.2-stable (official)",
+            "focused": true,
+            "fps_cap": 0,
+            "frames": 678,
+            "gpu": "NVIDIA GeForce RTX 3070",
+            "height": 1080,
+            "max_ms": 12.705,
+            "median_ms": 5.384,
+            "one_percent_low_fps": 84.0467299818699,
+            "over_16_67": 0,
+            "p95_ms": 8.069,
+            "p99_ms": 10.806,
+            "render_method": "forward_plus",
+            "sample": "moving_bridge_corridor",
+            "seconds": 3.825985,
+            "slow_33": 0,
+            "vsync": 0,
+            "width": 1920
+          },
+          "scene_light_inventory": {
+            "enabled_in_tree": 2,
+            "scene_lights": 139,
+            "shadow_enabled": 1
+          },
+          "skipped": {
+            "perf_compositor_submissions_skipped": 0,
+            "perf_feed_submissions_skipped": 0,
+            "perf_rig_transforms_skipped": 679,
+            "perf_station_transforms_skipped": 679,
+            "perf_trace_writes_skipped": 203700,
+            "perf_volume_transforms_skipped": 679
+          }
+        },
+        {
+          "window": "corridor",
+          "summary": {
+            "avg_fps": 165.44956869078,
+            "engine": "4.7.2-stable (official)",
+            "focused": true,
+            "fps_cap": 0,
+            "frames": 827,
+            "gpu": "NVIDIA GeForce RTX 3070",
+            "height": 1080,
+            "max_ms": 12.655,
+            "median_ms": 5.207,
+            "one_percent_low_fps": 91.3084500897866,
+            "over_16_67": 0,
+            "p95_ms": 9.376,
+            "p99_ms": 10.356,
+            "render_method": "forward_plus",
+            "sample": "corridor",
+            "seconds": 4.998502,
+            "slow_33": 0,
+            "vsync": 0,
+            "width": 1920
+          },
+          "scene_light_inventory": {
+            "enabled_in_tree": 2,
+            "scene_lights": 139,
+            "shadow_enabled": 1
+          },
+          "skipped": {
+            "perf_compositor_submissions_skipped": 0,
+            "perf_feed_submissions_skipped": 0,
+            "perf_rig_transforms_skipped": 828,
+            "perf_station_transforms_skipped": 828,
+            "perf_trace_writes_skipped": 248400,
+            "perf_volume_transforms_skipped": 828
+          }
+        },
+        {
+          "window": "airlock_01",
+          "summary": {
+            "avg_fps": 211.382708894412,
+            "engine": "4.7.2-stable (official)",
+            "focused": true,
+            "fps_cap": 0,
+            "frames": 1057,
+            "gpu": "NVIDIA GeForce RTX 3070",
+            "height": 1080,
+            "max_ms": 12.092,
+            "median_ms": 4.503,
+            "one_percent_low_fps": 94.6782231479648,
+            "over_16_67": 0,
+            "p95_ms": 6.344,
+            "p99_ms": 9.841,
+            "render_method": "forward_plus",
+            "sample": "airlock_01",
+            "seconds": 5.000409,
+            "slow_33": 0,
+            "vsync": 0,
+            "width": 1920
+          },
+          "scene_light_inventory": {
+            "enabled_in_tree": 6,
+            "scene_lights": 139,
+            "shadow_enabled": 3
+          },
+          "skipped": {
+            "perf_compositor_submissions_skipped": 0,
+            "perf_feed_submissions_skipped": 0,
+            "perf_rig_transforms_skipped": 1058,
+            "perf_station_transforms_skipped": 1058,
+            "perf_trace_writes_skipped": 317400,
+            "perf_volume_transforms_skipped": 1058
+          }
+        },
+        {
+          "window": "sill_into_gallery",
+          "summary": {
+            "avg_fps": 113.211932537689,
+            "engine": "4.7.2-stable (official)",
+            "focused": true,
+            "fps_cap": 0,
+            "frames": 566,
+            "gpu": "NVIDIA GeForce RTX 3070",
+            "height": 1080,
+            "max_ms": 26.077,
+            "median_ms": 8.853,
+            "one_percent_low_fps": 76.7705201202738,
+            "over_16_67": 1,
+            "p95_ms": 9.814,
+            "p99_ms": 10.321,
+            "render_method": "forward_plus",
+            "sample": "sill_into_gallery",
+            "seconds": 4.999473,
+            "slow_33": 0,
+            "vsync": 0,
+            "width": 1920
+          },
+          "scene_light_inventory": {
+            "enabled_in_tree": 41,
+            "scene_lights": 139,
+            "shadow_enabled": 19
+          },
+          "skipped": {
+            "perf_compositor_submissions_skipped": 60,
+            "perf_feed_submissions_skipped": 20,
+            "perf_rig_transforms_skipped": 567,
+            "perf_station_transforms_skipped": 567,
+            "perf_trace_writes_skipped": 170100,
+            "perf_volume_transforms_skipped": 567
+          }
+        },
+        {
+          "window": "moving_station_gallery_to_junction",
+          "summary": {
+            "avg_fps": 96.2916663244536,
+            "engine": "4.7.2-stable (official)",
+            "focused": true,
+            "fps_cap": 0,
+            "frames": 340,
+            "gpu": "NVIDIA GeForce RTX 3070",
+            "height": 1080,
+            "max_ms": 18.172,
+            "median_ms": 9.939,
+            "one_percent_low_fps": 62.8071662976746,
+            "over_16_67": 2,
+            "p95_ms": 13.397,
+            "p99_ms": 13.834,
+            "render_method": "forward_plus",
+            "sample": "moving_station_gallery_to_junction",
+            "seconds": 3.530939,
+            "slow_33": 0,
+            "vsync": 0,
+            "width": 1920
+          },
+          "scene_light_inventory": {
+            "enabled_in_tree": 73,
+            "scene_lights": 139,
+            "shadow_enabled": 30
+          },
+          "skipped": {
+            "perf_compositor_submissions_skipped": 43,
+            "perf_feed_submissions_skipped": 15,
+            "perf_rig_transforms_skipped": 341,
+            "perf_station_transforms_skipped": 341,
+            "perf_trace_writes_skipped": 102300,
+            "perf_volume_transforms_skipped": 341
+          }
+        },
+        {
+          "window": "junction_full_turn",
+          "summary": {
+            "avg_fps": 113.754006861246,
+            "engine": "4.7.2-stable (official)",
+            "focused": true,
+            "fps_cap": 0,
+            "frames": 575,
+            "gpu": "NVIDIA GeForce RTX 3070",
+            "height": 1080,
+            "max_ms": 63.194,
+            "median_ms": 8.356,
+            "one_percent_low_fps": 39.1118991434494,
+            "over_16_67": 2,
+            "p95_ms": 13.252,
+            "p99_ms": 14.798,
+            "render_method": "forward_plus",
+            "sample": "junction_full_turn",
+            "seconds": 5.054767,
+            "slow_33": 1,
+            "vsync": 0,
+            "width": 1920
+          },
+          "scene_light_inventory": {
+            "enabled_in_tree": 78,
+            "scene_lights": 139,
+            "shadow_enabled": 32
+          },
+          "skipped": {
+            "perf_compositor_submissions_skipped": 43,
+            "perf_feed_submissions_skipped": 14,
+            "perf_rig_transforms_skipped": 576,
+            "perf_station_transforms_skipped": 576,
+            "perf_trace_writes_skipped": 172800,
+            "perf_volume_transforms_skipped": 576
+          }
+        },
+        {
+          "window": "ring_tangent_to_stores",
+          "summary": {
+            "avg_fps": 124.895070127381,
+            "engine": "4.7.2-stable (official)",
+            "focused": true,
+            "fps_cap": 0,
+            "frames": 624,
+            "gpu": "NVIDIA GeForce RTX 3070",
+            "height": 1080,
+            "max_ms": 9.704,
+            "median_ms": 7.979,
+            "one_percent_low_fps": 105.139835981856,
+            "over_16_67": 0,
+            "p95_ms": 9.037,
+            "p99_ms": 9.332,
+            "render_method": "forward_plus",
+            "sample": "ring_tangent_to_stores",
+            "seconds": 4.996194,
+            "slow_33": 0,
+            "vsync": 0,
+            "width": 1920
+          },
+          "scene_light_inventory": {
+            "enabled_in_tree": 68,
+            "scene_lights": 139,
+            "shadow_enabled": 28
+          },
+          "skipped": {
+            "perf_compositor_submissions_skipped": 60,
+            "perf_feed_submissions_skipped": 20,
+            "perf_rig_transforms_skipped": 625,
+            "perf_station_transforms_skipped": 625,
+            "perf_trace_writes_skipped": 187500,
+            "perf_volume_transforms_skipped": 625
+          }
+        },
+        {
+          "window": "ring_full_turn",
+          "summary": {
+            "avg_fps": 119.955139185071,
+            "engine": "4.7.2-stable (official)",
+            "focused": true,
+            "fps_cap": 0,
+            "frames": 598,
+            "gpu": "NVIDIA GeForce RTX 3070",
+            "height": 1080,
+            "max_ms": 20.202,
+            "median_ms": 7.635,
+            "one_percent_low_fps": 53.4368821360503,
+            "over_16_67": 9,
+            "p95_ms": 14.499,
+            "p99_ms": 17.521,
+            "render_method": "forward_plus",
+            "sample": "ring_full_turn",
+            "seconds": 4.985197,
+            "slow_33": 0,
+            "vsync": 0,
+            "width": 1920
+          },
+          "scene_light_inventory": {
+            "enabled_in_tree": 68,
+            "scene_lights": 139,
+            "shadow_enabled": 28
+          },
+          "skipped": {
+            "perf_compositor_submissions_skipped": 43,
+            "perf_feed_submissions_skipped": 15,
+            "perf_rig_transforms_skipped": 599,
+            "perf_station_transforms_skipped": 599,
+            "perf_trace_writes_skipped": 179700,
+            "perf_volume_transforms_skipped": 599
+          }
+        },
+        {
+          "window": "warehouse_sector14",
+          "summary": {
+            "avg_fps": 109.005886317861,
+            "engine": "4.7.2-stable (official)",
+            "focused": true,
+            "fps_cap": 0,
+            "frames": 545,
+            "gpu": "NVIDIA GeForce RTX 3070",
+            "height": 1080,
+            "max_ms": 11.095,
+            "median_ms": 9.016,
+            "one_percent_low_fps": 91.8934648430919,
+            "over_16_67": 0,
+            "p95_ms": 10.435,
+            "p99_ms": 10.743,
+            "render_method": "forward_plus",
+            "sample": "warehouse_sector14",
+            "seconds": 4.99973,
+            "slow_33": 0,
+            "vsync": 0,
+            "width": 1920
+          },
+          "scene_light_inventory": {
+            "enabled_in_tree": 76,
+            "scene_lights": 139,
+            "shadow_enabled": 32
+          },
+          "skipped": {
+            "perf_compositor_submissions_skipped": 60,
+            "perf_feed_submissions_skipped": 20,
+            "perf_rig_transforms_skipped": 546,
+            "perf_station_transforms_skipped": 546,
+            "perf_trace_writes_skipped": 163800,
+            "perf_volume_transforms_skipped": 546
+          }
+        },
+        {
+          "window": "warehouse_facing_out",
+          "summary": {
+            "avg_fps": 110.671228002342,
+            "engine": "4.7.2-stable (official)",
+            "focused": true,
+            "fps_cap": 0,
+            "frames": 553,
+            "gpu": "NVIDIA GeForce RTX 3070",
+            "height": 1080,
+            "max_ms": 11.34,
+            "median_ms": 9.286,
+            "one_percent_low_fps": 90.2527075812274,
+            "over_16_67": 0,
+            "p95_ms": 10.243,
+            "p99_ms": 10.623,
+            "render_method": "forward_plus",
+            "sample": "warehouse_facing_out",
+            "seconds": 4.996782,
+            "slow_33": 0,
+            "vsync": 0,
+            "width": 1920
+          },
+          "scene_light_inventory": {
+            "enabled_in_tree": 76,
+            "scene_lights": 139,
+            "shadow_enabled": 32
+          },
+          "skipped": {
+            "perf_compositor_submissions_skipped": 60,
+            "perf_feed_submissions_skipped": 20,
+            "perf_rig_transforms_skipped": 554,
+            "perf_station_transforms_skipped": 554,
+            "perf_trace_writes_skipped": 166200,
+            "perf_volume_transforms_skipped": 554
+          }
+        },
+        {
+          "window": "warehouse_full_turn",
+          "summary": {
+            "avg_fps": 106.74391214235,
+            "engine": "4.7.2-stable (official)",
+            "focused": true,
+            "fps_cap": 0,
+            "frames": 533,
+            "gpu": "NVIDIA GeForce RTX 3070",
+            "height": 1080,
+            "max_ms": 24.55,
+            "median_ms": 8.284,
+            "one_percent_low_fps": 50.0567309617567,
+            "over_16_67": 13,
+            "p95_ms": 16.04,
+            "p99_ms": 17.79,
+            "render_method": "forward_plus",
+            "sample": "warehouse_full_turn",
+            "seconds": 4.993259,
+            "slow_33": 0,
+            "vsync": 0,
+            "width": 1920
+          },
+          "scene_light_inventory": {
+            "enabled_in_tree": 76,
+            "scene_lights": 139,
+            "shadow_enabled": 32
+          },
+          "skipped": {
+            "perf_compositor_submissions_skipped": 43,
+            "perf_feed_submissions_skipped": 15,
+            "perf_rig_transforms_skipped": 534,
+            "perf_station_transforms_skipped": 534,
+            "perf_trace_writes_skipped": 160200,
+            "perf_volume_transforms_skipped": 534
+          }
+        }
+      ]
+    },
+    {
+      "id": "exterior_lighting_plus_core",
+      "source_proof": "d5a2eb2836a75abebbdff118d6c376c2cbc33069879bd32fd650483b56657348",
+      "git_checkout": "cb36e2c9f1c1a29496ab97d307437a28b7dcab5d",
+      "experimental_switches": [
+        "--perf-telemetry",
+        "--perf-early",
+        "--station-perf-exterior-light-layer"
+      ],
+      "state": "verified_station_scan_only",
+      "native_render": true,
+      "checks": 125,
+      "windows": [
+        {
+          "window": "bridge",
+          "summary": {
+            "avg_fps": 241.457708392306,
+            "engine": "4.7.2-stable (official)",
+            "focused": true,
+            "fps_cap": 0,
+            "frames": 1207,
+            "gpu": "NVIDIA GeForce RTX 3070",
+            "height": 1080,
+            "max_ms": 9.985,
+            "median_ms": 3.933,
+            "one_percent_low_fps": 121.165801418572,
+            "over_16_67": 0,
+            "p95_ms": 5.832,
+            "p99_ms": 7.298,
+            "render_method": "forward_plus",
+            "sample": "bridge",
+            "seconds": 4.998805,
+            "slow_33": 0,
+            "vsync": 0,
+            "width": 1920
+          },
+          "quality": {
+            "msaa3d": 2,
+            "render_scale": 1,
+            "root_pixels": "(1920, 1080)",
+            "scale_mode": 0,
+            "screen_aa": 0
+          },
+          "pipeline_delta": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "slow_events": [],
+          "bay_transitions": [],
+          "scene_light_inventory": {
+            "enabled_in_tree": 2,
+            "scene_lights": 139,
+            "shadow_enabled": 1
+          },
+          "skipped": {
+            "perf_compositor_submissions_skipped": 0,
+            "perf_feed_submissions_skipped": 0,
+            "perf_rig_transforms_skipped": 0,
+            "perf_station_transforms_skipped": 1208,
+            "perf_trace_writes_skipped": 362400,
+            "perf_volume_transforms_skipped": 0
+          }
+        },
+        {
+          "window": "moving_bridge_corridor",
+          "summary": {
+            "avg_fps": 183.624641020338,
+            "engine": "4.7.2-stable (official)",
+            "focused": true,
+            "fps_cap": 0,
+            "frames": 705,
+            "gpu": "NVIDIA GeForce RTX 3070",
+            "height": 1080,
+            "max_ms": 12.164,
+            "median_ms": 5.106,
+            "one_percent_low_fps": 90.7564550528656,
+            "over_16_67": 0,
+            "p95_ms": 7.728,
+            "p99_ms": 9.842,
+            "render_method": "forward_plus",
+            "sample": "moving_bridge_corridor",
+            "seconds": 3.839354,
+            "slow_33": 0,
+            "vsync": 0,
+            "width": 1920
+          },
+          "quality": {
+            "msaa3d": 2,
+            "render_scale": 1,
+            "root_pixels": "(1920, 1080)",
+            "scale_mode": 0,
+            "screen_aa": 0
+          },
+          "pipeline_delta": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "slow_events": [],
+          "bay_transitions": [
+            {
+              "frame": 0,
+              "ms": 0,
+              "pipeline_totals": [
+                5,
+                71,
+                77,
+                65,
+                129
+              ],
+              "station_xyz": [
+                10.0070009231567,
+                2.41007804870605,
+                12.8219985961914
+              ],
+              "visible_bay_mask": 0
+            }
+          ],
+          "scene_light_inventory": {
+            "enabled_in_tree": 2,
+            "scene_lights": 139,
+            "shadow_enabled": 1
+          },
+          "skipped": {
+            "perf_compositor_submissions_skipped": 0,
+            "perf_feed_submissions_skipped": 0,
+            "perf_rig_transforms_skipped": 706,
+            "perf_station_transforms_skipped": 706,
+            "perf_trace_writes_skipped": 211800,
+            "perf_volume_transforms_skipped": 706
+          }
+        },
+        {
+          "window": "corridor",
+          "summary": {
+            "avg_fps": 177.002194827216,
+            "engine": "4.7.2-stable (official)",
+            "focused": true,
+            "fps_cap": 0,
+            "frames": 885,
+            "gpu": "NVIDIA GeForce RTX 3070",
+            "height": 1080,
+            "max_ms": 11.138,
+            "median_ms": 4.803,
+            "one_percent_low_fps": 96.8335431393435,
+            "over_16_67": 0,
+            "p95_ms": 8.34,
+            "p99_ms": 9.83,
+            "render_method": "forward_plus",
+            "sample": "corridor",
+            "seconds": 4.999938,
+            "slow_33": 0,
+            "vsync": 0,
+            "width": 1920
+          },
+          "quality": {
+            "msaa3d": 2,
+            "render_scale": 1,
+            "root_pixels": "(1920, 1080)",
+            "scale_mode": 0,
+            "screen_aa": 0
+          },
+          "pipeline_delta": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "slow_events": [],
+          "bay_transitions": [
+            {
+              "frame": 0,
+              "ms": 0,
+              "pipeline_totals": [
+                5,
+                71,
+                77,
+                65,
+                129
+              ],
+              "station_xyz": [
+                0.0746335983276367,
+                1.80877125263214,
+                12.8219938278198
+              ],
+              "visible_bay_mask": 0
+            }
+          ],
+          "scene_light_inventory": {
+            "enabled_in_tree": 2,
+            "scene_lights": 139,
+            "shadow_enabled": 1
+          },
+          "skipped": {
+            "perf_compositor_submissions_skipped": 0,
+            "perf_feed_submissions_skipped": 0,
+            "perf_rig_transforms_skipped": 886,
+            "perf_station_transforms_skipped": 886,
+            "perf_trace_writes_skipped": 265800,
+            "perf_volume_transforms_skipped": 886
+          }
+        },
+        {
+          "window": "airlock_01",
+          "summary": {
+            "avg_fps": 222.895889811797,
+            "engine": "4.7.2-stable (official)",
+            "focused": true,
+            "fps_cap": 0,
+            "frames": 1114,
+            "gpu": "NVIDIA GeForce RTX 3070",
+            "height": 1080,
+            "max_ms": 11.9,
+            "median_ms": 4.24,
+            "one_percent_low_fps": 102.34978037443,
+            "over_16_67": 0,
+            "p95_ms": 5.871,
+            "p99_ms": 8.042,
+            "render_method": "forward_plus",
+            "sample": "airlock_01",
+            "seconds": 4.997849,
+            "slow_33": 0,
+            "vsync": 0,
+            "width": 1920
+          },
+          "quality": {
+            "msaa3d": 2,
+            "render_scale": 1,
+            "root_pixels": "(1920, 1080)",
+            "scale_mode": 0,
+            "screen_aa": 0
+          },
+          "pipeline_delta": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "slow_events": [],
+          "bay_transitions": [
+            {
+              "frame": 0,
+              "ms": 0,
+              "pipeline_totals": [
+                5,
+                71,
+                77,
+                69,
+                149
+              ],
+              "station_xyz": [
+                0.000910758972167969,
+                2.16723108291626,
+                9.33927249908447
+              ],
+              "visible_bay_mask": 1
+            }
+          ],
+          "scene_light_inventory": {
+            "enabled_in_tree": 6,
+            "scene_lights": 139,
+            "shadow_enabled": 3
+          },
+          "skipped": {
+            "perf_compositor_submissions_skipped": 0,
+            "perf_feed_submissions_skipped": 0,
+            "perf_rig_transforms_skipped": 1115,
+            "perf_station_transforms_skipped": 1115,
+            "perf_trace_writes_skipped": 334500,
+            "perf_volume_transforms_skipped": 1115
+          }
+        },
+        {
+          "window": "sill_into_gallery",
+          "summary": {
+            "avg_fps": 125.73199344672,
+            "engine": "4.7.2-stable (official)",
+            "focused": true,
+            "fps_cap": 0,
+            "frames": 628,
+            "gpu": "NVIDIA GeForce RTX 3070",
+            "height": 1080,
+            "max_ms": 9.108,
+            "median_ms": 8.017,
+            "one_percent_low_fps": 110.427512225903,
+            "over_16_67": 0,
+            "p95_ms": 8.858,
+            "p99_ms": 8.982,
+            "render_method": "forward_plus",
+            "sample": "sill_into_gallery",
+            "seconds": 4.994751,
+            "slow_33": 0,
+            "vsync": 0,
+            "width": 1920
+          },
+          "quality": {
+            "msaa3d": 2,
+            "render_scale": 1,
+            "root_pixels": "(1920, 1080)",
+            "scale_mode": 0,
+            "screen_aa": 0
+          },
+          "pipeline_delta": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "slow_events": [],
+          "bay_transitions": [
+            {
+              "frame": 0,
+              "ms": 0,
+              "pipeline_totals": [
+                5,
+                71,
+                119,
+                69,
+                179
+              ],
+              "station_xyz": [
+                0.0000238418579101563,
+                1.61083126068115,
+                -1.93283462524414
+              ],
+              "visible_bay_mask": 1
+            }
+          ],
+          "scene_light_inventory": {
+            "enabled_in_tree": 41,
+            "scene_lights": 139,
+            "shadow_enabled": 19
+          },
+          "skipped": {
+            "perf_compositor_submissions_skipped": 60,
+            "perf_feed_submissions_skipped": 20,
+            "perf_rig_transforms_skipped": 629,
+            "perf_station_transforms_skipped": 629,
+            "perf_trace_writes_skipped": 188700,
+            "perf_volume_transforms_skipped": 629
+          }
+        },
+        {
+          "window": "moving_station_gallery_to_junction",
+          "summary": {
+            "avg_fps": 112.124871340258,
+            "engine": "4.7.2-stable (official)",
+            "focused": true,
+            "fps_cap": 0,
+            "frames": 395,
+            "gpu": "NVIDIA GeForce RTX 3070",
+            "height": 1080,
+            "max_ms": 16.229,
+            "median_ms": 8.436,
+            "one_percent_low_fps": 69.9141803436282,
+            "over_16_67": 0,
+            "p95_ms": 11.729,
+            "p99_ms": 12.423,
+            "render_method": "forward_plus",
+            "sample": "moving_station_gallery_to_junction",
+            "seconds": 3.522858,
+            "slow_33": 0,
+            "vsync": 0,
+            "width": 1920
+          },
+          "quality": {
+            "msaa3d": 2,
+            "render_scale": 1,
+            "root_pixels": "(1920, 1080)",
+            "scale_mode": 0,
+            "screen_aa": 0
+          },
+          "pipeline_delta": [
+            0,
+            0,
+            0,
+            2,
+            3
+          ],
+          "slow_events": [],
+          "bay_transitions": [
+            {
+              "frame": 0,
+              "ms": 0,
+              "pipeline_totals": [
+                5,
+                71,
+                119,
+                69,
+                179
+              ],
+              "station_xyz": [
+                0.0000238418579101563,
+                1.61083126068115,
+                -1.93283462524414
+              ],
+              "visible_bay_mask": 1
+            },
+            {
+              "frame": 319,
+              "ms": 12.17,
+              "pipeline_totals": [
+                5,
+                71,
+                119,
+                71,
+                182
+              ],
+              "station_xyz": [
+                0.00002288818359375,
+                1.60812056064606,
+                -8.77869606018066
+              ],
+              "visible_bay_mask": 49159
+            }
+          ],
+          "scene_light_inventory": {
+            "enabled_in_tree": 73,
+            "scene_lights": 139,
+            "shadow_enabled": 30
+          },
+          "skipped": {
+            "perf_compositor_submissions_skipped": 43,
+            "perf_feed_submissions_skipped": 15,
+            "perf_rig_transforms_skipped": 396,
+            "perf_station_transforms_skipped": 396,
+            "perf_trace_writes_skipped": 118800,
+            "perf_volume_transforms_skipped": 396
+          }
+        },
+        {
+          "window": "junction_full_turn",
+          "summary": {
+            "avg_fps": 134.392683993339,
+            "engine": "4.7.2-stable (official)",
+            "focused": true,
+            "fps_cap": 0,
+            "frames": 682,
+            "gpu": "NVIDIA GeForce RTX 3070",
+            "height": 1080,
+            "max_ms": 88.404,
+            "median_ms": 6.836,
+            "one_percent_low_fps": 35.6838815906855,
+            "over_16_67": 5,
+            "p95_ms": 12.168,
+            "p99_ms": 15.967,
+            "render_method": "forward_plus",
+            "sample": "junction_full_turn",
+            "seconds": 5.074681,
+            "slow_33": 1,
+            "vsync": 0,
+            "width": 1920
+          },
+          "quality": {
+            "msaa3d": 2,
+            "render_scale": 1,
+            "root_pixels": "(1920, 1080)",
+            "scale_mode": 0,
+            "screen_aa": 0
+          },
+          "pipeline_delta": [
+            0,
+            0,
+            0,
+            0,
+            10
+          ],
+          "slow_events": [
+            {
+              "frame": 194,
+              "ms": 88.404,
+              "pipeline_totals": [
+                5,
+                71,
+                119,
+                76,
+                198
+              ],
+              "position": [
+                -7.04210567474365,
+                -0.459169089794159,
+                23.8212718963623
+              ],
+              "station_xyz": [
+                -3.79789543151855,
+                1.61083090305328,
+                -10.9992713928223
+              ],
+              "visible_bay_mask": 57351
+            }
+          ],
+          "bay_transitions": [
+            {
+              "frame": 0,
+              "ms": 0,
+              "pipeline_totals": [
+                5,
+                71,
+                119,
+                76,
+                188
+              ],
+              "station_xyz": [
+                -3.79789543151855,
+                1.61083090305328,
+                -10.9992713928223
+              ],
+              "visible_bay_mask": 57351
+            }
+          ],
+          "scene_light_inventory": {
+            "enabled_in_tree": 78,
+            "scene_lights": 139,
+            "shadow_enabled": 32
+          },
+          "skipped": {
+            "perf_compositor_submissions_skipped": 42,
+            "perf_feed_submissions_skipped": 14,
+            "perf_rig_transforms_skipped": 683,
+            "perf_station_transforms_skipped": 683,
+            "perf_trace_writes_skipped": 204900,
+            "perf_volume_transforms_skipped": 683
+          }
+        },
+        {
+          "window": "ring_tangent_to_stores",
+          "summary": {
+            "avg_fps": 155.864247242713,
+            "engine": "4.7.2-stable (official)",
+            "focused": true,
+            "fps_cap": 0,
+            "frames": 779,
+            "gpu": "NVIDIA GeForce RTX 3070",
+            "height": 1080,
+            "max_ms": 7.659,
+            "median_ms": 6.746,
+            "one_percent_low_fps": 132.078586759122,
+            "over_16_67": 0,
+            "p95_ms": 6.902,
+            "p99_ms": 7.494,
+            "render_method": "forward_plus",
+            "sample": "ring_tangent_to_stores",
+            "seconds": 4.997939,
+            "slow_33": 0,
+            "vsync": 0,
+            "width": 1920
+          },
+          "quality": {
+            "msaa3d": 2,
+            "render_scale": 1,
+            "root_pixels": "(1920, 1080)",
+            "scale_mode": 0,
+            "screen_aa": 0
+          },
+          "pipeline_delta": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "slow_events": [],
+          "bay_transitions": [
+            {
+              "frame": 0,
+              "ms": 0,
+              "pipeline_totals": [
+                5,
+                71,
+                119,
+                76,
+                198
+              ],
+              "station_xyz": [
+                -7.97152805328369,
+                1.61084032058716,
+                -12.5740833282471
+              ],
+              "visible_bay_mask": 57347
+            }
+          ],
+          "scene_light_inventory": {
+            "enabled_in_tree": 68,
+            "scene_lights": 139,
+            "shadow_enabled": 28
+          },
+          "skipped": {
+            "perf_compositor_submissions_skipped": 60,
+            "perf_feed_submissions_skipped": 20,
+            "perf_rig_transforms_skipped": 780,
+            "perf_station_transforms_skipped": 780,
+            "perf_trace_writes_skipped": 234000,
+            "perf_volume_transforms_skipped": 780
+          }
+        },
+        {
+          "window": "ring_full_turn",
+          "summary": {
+            "avg_fps": 146.71290929294,
+            "engine": "4.7.2-stable (official)",
+            "focused": true,
+            "fps_cap": 0,
+            "frames": 732,
+            "gpu": "NVIDIA GeForce RTX 3070",
+            "height": 1080,
+            "max_ms": 16.486,
+            "median_ms": 6.264,
+            "one_percent_low_fps": 71.0643665500027,
+            "over_16_67": 0,
+            "p95_ms": 12.132,
+            "p99_ms": 13.218,
+            "render_method": "forward_plus",
+            "sample": "ring_full_turn",
+            "seconds": 4.989336,
+            "slow_33": 0,
+            "vsync": 0,
+            "width": 1920
+          },
+          "quality": {
+            "msaa3d": 2,
+            "render_scale": 1,
+            "root_pixels": "(1920, 1080)",
+            "scale_mode": 0,
+            "screen_aa": 0
+          },
+          "pipeline_delta": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "slow_events": [],
+          "bay_transitions": [
+            {
+              "frame": 0,
+              "ms": 0,
+              "pipeline_totals": [
+                5,
+                71,
+                119,
+                76,
+                198
+              ],
+              "station_xyz": [
+                -7.97152805328369,
+                1.61084032058716,
+                -12.5740833282471
+              ],
+              "visible_bay_mask": 57347
+            }
+          ],
+          "scene_light_inventory": {
+            "enabled_in_tree": 68,
+            "scene_lights": 139,
+            "shadow_enabled": 28
+          },
+          "skipped": {
+            "perf_compositor_submissions_skipped": 43,
+            "perf_feed_submissions_skipped": 15,
+            "perf_rig_transforms_skipped": 733,
+            "perf_station_transforms_skipped": 733,
+            "perf_trace_writes_skipped": 219900,
+            "perf_volume_transforms_skipped": 733
+          }
+        },
+        {
+          "window": "warehouse_sector14",
+          "summary": {
+            "avg_fps": 144.682584819415,
+            "engine": "4.7.2-stable (official)",
+            "focused": true,
+            "fps_cap": 0,
+            "frames": 723,
+            "gpu": "NVIDIA GeForce RTX 3070",
+            "height": 1080,
+            "max_ms": 8.3,
+            "median_ms": 7.153,
+            "one_percent_low_fps": 121.615664097536,
+            "over_16_67": 0,
+            "p95_ms": 7.455,
+            "p99_ms": 8.07,
+            "render_method": "forward_plus",
+            "sample": "warehouse_sector14",
+            "seconds": 4.997146,
+            "slow_33": 0,
+            "vsync": 0,
+            "width": 1920
+          },
+          "quality": {
+            "msaa3d": 2,
+            "render_scale": 1,
+            "root_pixels": "(1920, 1080)",
+            "scale_mode": 0,
+            "screen_aa": 0
+          },
+          "pipeline_delta": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "slow_events": [],
+          "bay_transitions": [
+            {
+              "frame": 0,
+              "ms": 0,
+              "pipeline_totals": [
+                5,
+                71,
+                119,
+                76,
+                198
+              ],
+              "station_xyz": [
+                -13.6568470001221,
+                1.61083722114563,
+                -19.2774639129639
+              ],
+              "visible_bay_mask": 63489
+            }
+          ],
+          "scene_light_inventory": {
+            "enabled_in_tree": 76,
+            "scene_lights": 139,
+            "shadow_enabled": 32
+          },
+          "skipped": {
+            "perf_compositor_submissions_skipped": 60,
+            "perf_feed_submissions_skipped": 20,
+            "perf_rig_transforms_skipped": 724,
+            "perf_station_transforms_skipped": 724,
+            "perf_trace_writes_skipped": 217200,
+            "perf_volume_transforms_skipped": 724
+          }
+        },
+        {
+          "window": "warehouse_facing_out",
+          "summary": {
+            "avg_fps": 147.000803097031,
+            "engine": "4.7.2-stable (official)",
+            "focused": true,
+            "fps_cap": 0,
+            "frames": 734,
+            "gpu": "NVIDIA GeForce RTX 3070",
+            "height": 1080,
+            "max_ms": 8.23,
+            "median_ms": 7.089,
+            "one_percent_low_fps": 123.306462799982,
+            "over_16_67": 0,
+            "p95_ms": 7.351,
+            "p99_ms": 8.019,
+            "render_method": "forward_plus",
+            "sample": "warehouse_facing_out",
+            "seconds": 4.99317,
+            "slow_33": 0,
+            "vsync": 0,
+            "width": 1920
+          },
+          "quality": {
+            "msaa3d": 2,
+            "render_scale": 1,
+            "root_pixels": "(1920, 1080)",
+            "scale_mode": 0,
+            "screen_aa": 0
+          },
+          "pipeline_delta": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "slow_events": [],
+          "bay_transitions": [
+            {
+              "frame": 0,
+              "ms": 0,
+              "pipeline_totals": [
+                5,
+                71,
+                119,
+                76,
+                198
+              ],
+              "station_xyz": [
+                -13.6568470001221,
+                1.61083722114563,
+                -19.2774639129639
+              ],
+              "visible_bay_mask": 63489
+            }
+          ],
+          "scene_light_inventory": {
+            "enabled_in_tree": 76,
+            "scene_lights": 139,
+            "shadow_enabled": 32
+          },
+          "skipped": {
+            "perf_compositor_submissions_skipped": 60,
+            "perf_feed_submissions_skipped": 20,
+            "perf_rig_transforms_skipped": 735,
+            "perf_station_transforms_skipped": 735,
+            "perf_trace_writes_skipped": 220500,
+            "perf_volume_transforms_skipped": 735
+          }
+        },
+        {
+          "window": "warehouse_full_turn",
+          "summary": {
+            "avg_fps": 140.009586961732,
+            "engine": "4.7.2-stable (official)",
+            "focused": true,
+            "fps_cap": 0,
+            "frames": 701,
+            "gpu": "NVIDIA GeForce RTX 3070",
+            "height": 1080,
+            "max_ms": 20.846,
+            "median_ms": 6.537,
+            "one_percent_low_fps": 63.2601097562904,
+            "over_16_67": 3,
+            "p95_ms": 12.394,
+            "p99_ms": 13.726,
+            "render_method": "forward_plus",
+            "sample": "warehouse_full_turn",
+            "seconds": 5.0068,
+            "slow_33": 0,
+            "vsync": 0,
+            "width": 1920
+          },
+          "quality": {
+            "msaa3d": 2,
+            "render_scale": 1,
+            "root_pixels": "(1920, 1080)",
+            "scale_mode": 0,
+            "screen_aa": 0
+          },
+          "pipeline_delta": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "slow_events": [],
+          "bay_transitions": [
+            {
+              "frame": 0,
+              "ms": 0,
+              "pipeline_totals": [
+                5,
+                71,
+                119,
+                76,
+                198
+              ],
+              "station_xyz": [
+                -13.6568470001221,
+                1.61083722114563,
+                -19.2774639129639
+              ],
+              "visible_bay_mask": 63489
+            }
+          ],
+          "scene_light_inventory": {
+            "enabled_in_tree": 76,
+            "scene_lights": 139,
+            "shadow_enabled": 32
+          },
+          "skipped": {
+            "perf_compositor_submissions_skipped": 43,
+            "perf_feed_submissions_skipped": 15,
+            "perf_rig_transforms_skipped": 702,
+            "perf_station_transforms_skipped": 702,
+            "perf_trace_writes_skipped": 210600,
+            "perf_volume_transforms_skipped": 702
+          }
+        }
+      ]
+    },
+    {
+      "id": "exterior_lighting_deep_stores_plus_core",
+      "source_proof": "4f9253c111db8a874574fa78dd0770dc73bb3afaf693bfb039ee97fc3f60ff5a",
+      "git_checkout": "cb36e2c9f1c1a29496ab97d307437a28b7dcab5d",
+      "experimental_switches": [
+        "--perf-telemetry",
+        "--perf-early",
+        "--perf-turn-repeat",
+        "--station-perf-deep-stores-sun",
+        "--station-perf-exterior-light-layer"
+      ],
+      "state": "verified_station_scan_only",
+      "native_render": true,
+      "checks": 141,
+      "windows": [
+        {
+          "window": "bridge",
+          "summary": {
+            "avg_fps": 255.688161278009,
+            "engine": "4.7.2-stable (official)",
+            "focused": true,
+            "fps_cap": 0,
+            "frames": 1278,
+            "gpu": "NVIDIA GeForce RTX 3070",
+            "height": 1080,
+            "max_ms": 7.818,
+            "median_ms": 3.734,
+            "one_percent_low_fps": 145.775864002332,
+            "over_16_67": 0,
+            "p95_ms": 5.113,
+            "p99_ms": 6.249,
+            "render_method": "forward_plus",
+            "sample": "bridge",
+            "seconds": 4.998276,
+            "slow_33": 0,
+            "vsync": 0,
+            "width": 1920
+          },
+          "quality": {
+            "msaa3d": 2,
+            "render_scale": 1,
+            "root_pixels": "(1920, 1080)",
+            "scale_mode": 0,
+            "screen_aa": 0
+          },
+          "pipeline_delta": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "slow_events": [],
+          "bay_transitions": [],
+          "scene_light_inventory": {
+            "enabled_in_tree": 2,
+            "scene_lights": 139,
+            "shadow_enabled": 1
+          },
+          "skipped": {
+            "perf_compositor_submissions_skipped": 0,
+            "perf_feed_submissions_skipped": 0,
+            "perf_rig_transforms_skipped": 0,
+            "perf_station_transforms_skipped": 1279,
+            "perf_trace_writes_skipped": 383700,
+            "perf_volume_transforms_skipped": 0
+          }
+        },
+        {
+          "window": "moving_bridge_corridor",
+          "summary": {
+            "avg_fps": 185.209966800461,
+            "engine": "4.7.2-stable (official)",
+            "focused": true,
+            "fps_cap": 0,
+            "frames": 710,
+            "gpu": "NVIDIA GeForce RTX 3070",
+            "height": 1080,
+            "max_ms": 12.874,
+            "median_ms": 5.098,
+            "one_percent_low_fps": 91.5530836222977,
+            "over_16_67": 0,
+            "p95_ms": 7.684,
+            "p99_ms": 9.645,
+            "render_method": "forward_plus",
+            "sample": "moving_bridge_corridor",
+            "seconds": 3.833487,
+            "slow_33": 0,
+            "vsync": 0,
+            "width": 1920
+          },
+          "quality": {
+            "msaa3d": 2,
+            "render_scale": 1,
+            "root_pixels": "(1920, 1080)",
+            "scale_mode": 0,
+            "screen_aa": 0
+          },
+          "pipeline_delta": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "slow_events": [],
+          "bay_transitions": [
+            {
+              "frame": 0,
+              "ms": 0,
+              "pipeline_totals": [
+                5,
+                71,
+                77,
+                65,
+                129
+              ],
+              "station_xyz": [
+                10.0070009231567,
+                2.41007804870605,
+                12.8219985961914
+              ],
+              "visible_bay_mask": 0
+            }
+          ],
+          "scene_light_inventory": {
+            "enabled_in_tree": 2,
+            "scene_lights": 139,
+            "shadow_enabled": 1
+          },
+          "skipped": {
+            "perf_compositor_submissions_skipped": 0,
+            "perf_feed_submissions_skipped": 0,
+            "perf_rig_transforms_skipped": 711,
+            "perf_station_transforms_skipped": 711,
+            "perf_trace_writes_skipped": 213300,
+            "perf_volume_transforms_skipped": 711
+          }
+        },
+        {
+          "window": "corridor",
+          "summary": {
+            "avg_fps": 177.213610005248,
+            "engine": "4.7.2-stable (official)",
+            "focused": true,
+            "fps_cap": 0,
+            "frames": 886,
+            "gpu": "NVIDIA GeForce RTX 3070",
+            "height": 1080,
+            "max_ms": 12.004,
+            "median_ms": 4.882,
+            "one_percent_low_fps": 92.1272174509423,
+            "over_16_67": 0,
+            "p95_ms": 8.243,
+            "p99_ms": 10.073,
+            "render_method": "forward_plus",
+            "sample": "corridor",
+            "seconds": 4.999616,
+            "slow_33": 0,
+            "vsync": 0,
+            "width": 1920
+          },
+          "quality": {
+            "msaa3d": 2,
+            "render_scale": 1,
+            "root_pixels": "(1920, 1080)",
+            "scale_mode": 0,
+            "screen_aa": 0
+          },
+          "pipeline_delta": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "slow_events": [],
+          "bay_transitions": [
+            {
+              "frame": 0,
+              "ms": 0,
+              "pipeline_totals": [
+                5,
+                71,
+                77,
+                65,
+                129
+              ],
+              "station_xyz": [
+                0.0746335983276367,
+                1.80877125263214,
+                12.8219938278198
+              ],
+              "visible_bay_mask": 0
+            }
+          ],
+          "scene_light_inventory": {
+            "enabled_in_tree": 2,
+            "scene_lights": 139,
+            "shadow_enabled": 1
+          },
+          "skipped": {
+            "perf_compositor_submissions_skipped": 0,
+            "perf_feed_submissions_skipped": 0,
+            "perf_rig_transforms_skipped": 887,
+            "perf_station_transforms_skipped": 887,
+            "perf_trace_writes_skipped": 266100,
+            "perf_volume_transforms_skipped": 887
+          }
+        },
+        {
+          "window": "airlock_01",
+          "summary": {
+            "avg_fps": 216.394148830331,
+            "engine": "4.7.2-stable (official)",
+            "focused": true,
+            "fps_cap": 0,
+            "frames": 1081,
+            "gpu": "NVIDIA GeForce RTX 3070",
+            "height": 1080,
+            "max_ms": 11.841,
+            "median_ms": 4.263,
+            "one_percent_low_fps": 91.9478739143882,
+            "over_16_67": 0,
+            "p95_ms": 6.18,
+            "p99_ms": 9.443,
+            "render_method": "forward_plus",
+            "sample": "airlock_01",
+            "seconds": 4.995514,
+            "slow_33": 0,
+            "vsync": 0,
+            "width": 1920
+          },
+          "quality": {
+            "msaa3d": 2,
+            "render_scale": 1,
+            "root_pixels": "(1920, 1080)",
+            "scale_mode": 0,
+            "screen_aa": 0
+          },
+          "pipeline_delta": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "slow_events": [],
+          "bay_transitions": [
+            {
+              "frame": 0,
+              "ms": 0,
+              "pipeline_totals": [
+                5,
+                71,
+                77,
+                69,
+                149
+              ],
+              "station_xyz": [
+                0.000910758972167969,
+                2.16723108291626,
+                9.33927249908447
+              ],
+              "visible_bay_mask": 1
+            }
+          ],
+          "scene_light_inventory": {
+            "enabled_in_tree": 6,
+            "scene_lights": 139,
+            "shadow_enabled": 3
+          },
+          "skipped": {
+            "perf_compositor_submissions_skipped": 0,
+            "perf_feed_submissions_skipped": 0,
+            "perf_rig_transforms_skipped": 1082,
+            "perf_station_transforms_skipped": 1082,
+            "perf_trace_writes_skipped": 324600,
+            "perf_volume_transforms_skipped": 1082
+          }
+        },
+        {
+          "window": "sill_into_gallery",
+          "summary": {
+            "avg_fps": 126.277281696398,
+            "engine": "4.7.2-stable (official)",
+            "focused": true,
+            "fps_cap": 0,
+            "frames": 631,
+            "gpu": "NVIDIA GeForce RTX 3070",
+            "height": 1080,
+            "max_ms": 9.065,
+            "median_ms": 8.017,
+            "one_percent_low_fps": 111.137572437882,
+            "over_16_67": 0,
+            "p95_ms": 8.824,
+            "p99_ms": 8.929,
+            "render_method": "forward_plus",
+            "sample": "sill_into_gallery",
+            "seconds": 4.99694,
+            "slow_33": 0,
+            "vsync": 0,
+            "width": 1920
+          },
+          "quality": {
+            "msaa3d": 2,
+            "render_scale": 1,
+            "root_pixels": "(1920, 1080)",
+            "scale_mode": 0,
+            "screen_aa": 0
+          },
+          "pipeline_delta": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "slow_events": [],
+          "bay_transitions": [
+            {
+              "frame": 0,
+              "ms": 0,
+              "pipeline_totals": [
+                5,
+                71,
+                119,
+                69,
+                179
+              ],
+              "station_xyz": [
+                0.0000238418579101563,
+                1.61083126068115,
+                -1.93283462524414
+              ],
+              "visible_bay_mask": 1
+            }
+          ],
+          "scene_light_inventory": {
+            "enabled_in_tree": 41,
+            "scene_lights": 139,
+            "shadow_enabled": 19
+          },
+          "skipped": {
+            "perf_compositor_submissions_skipped": 60,
+            "perf_feed_submissions_skipped": 20,
+            "perf_rig_transforms_skipped": 632,
+            "perf_station_transforms_skipped": 632,
+            "perf_trace_writes_skipped": 189600,
+            "perf_volume_transforms_skipped": 632
+          }
+        },
+        {
+          "window": "moving_station_gallery_to_junction",
+          "summary": {
+            "avg_fps": 111.612087503877,
+            "engine": "4.7.2-stable (official)",
+            "focused": true,
+            "fps_cap": 0,
+            "frames": 393,
+            "gpu": "NVIDIA GeForce RTX 3070",
+            "height": 1080,
+            "max_ms": 16.856,
+            "median_ms": 8.497,
+            "one_percent_low_fps": 64.4433703882713,
+            "over_16_67": 1,
+            "p95_ms": 11.85,
+            "p99_ms": 12.584,
+            "render_method": "forward_plus",
+            "sample": "moving_station_gallery_to_junction",
+            "seconds": 3.521124,
+            "slow_33": 0,
+            "vsync": 0,
+            "width": 1920
+          },
+          "quality": {
+            "msaa3d": 2,
+            "render_scale": 1,
+            "root_pixels": "(1920, 1080)",
+            "scale_mode": 0,
+            "screen_aa": 0
+          },
+          "pipeline_delta": [
+            0,
+            0,
+            0,
+            2,
+            3
+          ],
+          "slow_events": [],
+          "bay_transitions": [
+            {
+              "frame": 0,
+              "ms": 0,
+              "pipeline_totals": [
+                5,
+                71,
+                119,
+                69,
+                179
+              ],
+              "station_xyz": [
+                0.0000238418579101563,
+                1.61083126068115,
+                -1.93283462524414
+              ],
+              "visible_bay_mask": 1
+            },
+            {
+              "frame": 318,
+              "ms": 16.601,
+              "pipeline_totals": [
+                5,
+                71,
+                119,
+                71,
+                182
+              ],
+              "station_xyz": [
+                0.00002288818359375,
+                1.60812056064606,
+                -8.77869606018066
+              ],
+              "visible_bay_mask": 49159
+            }
+          ],
+          "scene_light_inventory": {
+            "enabled_in_tree": 73,
+            "scene_lights": 139,
+            "shadow_enabled": 30
+          },
+          "skipped": {
+            "perf_compositor_submissions_skipped": 43,
+            "perf_feed_submissions_skipped": 15,
+            "perf_rig_transforms_skipped": 394,
+            "perf_station_transforms_skipped": 394,
+            "perf_trace_writes_skipped": 118200,
+            "perf_volume_transforms_skipped": 394
+          }
+        },
+        {
+          "window": "junction_full_turn",
+          "summary": {
+            "avg_fps": 132.707113042278,
+            "engine": "4.7.2-stable (official)",
+            "focused": true,
+            "fps_cap": 0,
+            "frames": 675,
+            "gpu": "NVIDIA GeForce RTX 3070",
+            "height": 1080,
+            "max_ms": 108.207,
+            "median_ms": 6.825,
+            "one_percent_low_fps": 31.694716490761,
+            "over_16_67": 5,
+            "p95_ms": 12.245,
+            "p99_ms": 16.397,
+            "render_method": "forward_plus",
+            "sample": "junction_full_turn",
+            "seconds": 5.086389,
+            "slow_33": 1,
+            "vsync": 0,
+            "width": 1920
+          },
+          "quality": {
+            "msaa3d": 2,
+            "render_scale": 1,
+            "root_pixels": "(1920, 1080)",
+            "scale_mode": 0,
+            "screen_aa": 0
+          },
+          "pipeline_delta": [
+            0,
+            0,
+            0,
+            0,
+            10
+          ],
+          "slow_events": [
+            {
+              "frame": 197,
+              "ms": 108.207,
+              "pipeline_totals": [
+                5,
+                71,
+                119,
+                76,
+                198
+              ],
+              "position": [
+                -7.04210567474365,
+                -0.459169089794159,
+                23.8212718963623
+              ],
+              "station_xyz": [
+                -3.79789543151855,
+                1.61083090305328,
+                -10.9992713928223
+              ],
+              "visible_bay_mask": 57351
+            }
+          ],
+          "bay_transitions": [
+            {
+              "frame": 0,
+              "ms": 0,
+              "pipeline_totals": [
+                5,
+                71,
+                119,
+                76,
+                188
+              ],
+              "station_xyz": [
+                -3.79789543151855,
+                1.61083090305328,
+                -10.9992713928223
+              ],
+              "visible_bay_mask": 57351
+            }
+          ],
+          "scene_light_inventory": {
+            "enabled_in_tree": 78,
+            "scene_lights": 139,
+            "shadow_enabled": 32
+          },
+          "skipped": {
+            "perf_compositor_submissions_skipped": 42,
+            "perf_feed_submissions_skipped": 14,
+            "perf_rig_transforms_skipped": 676,
+            "perf_station_transforms_skipped": 676,
+            "perf_trace_writes_skipped": 202800,
+            "perf_volume_transforms_skipped": 676
+          }
+        },
+        {
+          "window": "junction_full_turn_repeat_2",
+          "summary": {
+            "avg_fps": 136.738619517373,
+            "engine": "4.7.2-stable (official)",
+            "focused": true,
+            "fps_cap": 0,
+            "frames": 682,
+            "gpu": "NVIDIA GeForce RTX 3070",
+            "height": 1080,
+            "max_ms": 18.956,
+            "median_ms": 6.882,
+            "one_percent_low_fps": 62.41918944224,
+            "over_16_67": 2,
+            "p95_ms": 11.981,
+            "p99_ms": 14.442,
+            "render_method": "forward_plus",
+            "sample": "junction_full_turn_repeat_2",
+            "seconds": 4.987618,
+            "slow_33": 0,
+            "vsync": 0,
+            "width": 1920
+          },
+          "quality": {
+            "msaa3d": 2,
+            "render_scale": 1,
+            "root_pixels": "(1920, 1080)",
+            "scale_mode": 0,
+            "screen_aa": 0
+          },
+          "pipeline_delta": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "slow_events": [],
+          "bay_transitions": [
+            {
+              "frame": 0,
+              "ms": 0,
+              "pipeline_totals": [
+                5,
+                71,
+                119,
+                76,
+                198
+              ],
+              "station_xyz": [
+                -3.79789543151855,
+                1.61083090305328,
+                -10.9992713928223
+              ],
+              "visible_bay_mask": 57351
+            }
+          ],
+          "scene_light_inventory": {
+            "enabled_in_tree": 78,
+            "scene_lights": 139,
+            "shadow_enabled": 32
+          },
+          "skipped": {
+            "perf_compositor_submissions_skipped": 42,
+            "perf_feed_submissions_skipped": 14,
+            "perf_rig_transforms_skipped": 683,
+            "perf_station_transforms_skipped": 683,
+            "perf_trace_writes_skipped": 204900,
+            "perf_volume_transforms_skipped": 683
+          }
+        },
+        {
+          "window": "junction_full_turn_repeat_3",
+          "summary": {
+            "avg_fps": 137.859423863827,
+            "engine": "4.7.2-stable (official)",
+            "focused": true,
+            "fps_cap": 0,
+            "frames": 688,
+            "gpu": "NVIDIA GeForce RTX 3070",
+            "height": 1080,
+            "max_ms": 15.489,
+            "median_ms": 6.785,
+            "one_percent_low_fps": 67.876155106711,
+            "over_16_67": 0,
+            "p95_ms": 12.082,
+            "p99_ms": 13.745,
+            "render_method": "forward_plus",
+            "sample": "junction_full_turn_repeat_3",
+            "seconds": 4.990591,
+            "slow_33": 0,
+            "vsync": 0,
+            "width": 1920
+          },
+          "quality": {
+            "msaa3d": 2,
+            "render_scale": 1,
+            "root_pixels": "(1920, 1080)",
+            "scale_mode": 0,
+            "screen_aa": 0
+          },
+          "pipeline_delta": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "slow_events": [],
+          "bay_transitions": [
+            {
+              "frame": 0,
+              "ms": 0,
+              "pipeline_totals": [
+                5,
+                71,
+                119,
+                76,
+                198
+              ],
+              "station_xyz": [
+                -3.79789543151855,
+                1.61083090305328,
+                -10.9992713928223
+              ],
+              "visible_bay_mask": 57351
+            }
+          ],
+          "scene_light_inventory": {
+            "enabled_in_tree": 78,
+            "scene_lights": 139,
+            "shadow_enabled": 32
+          },
+          "skipped": {
+            "perf_compositor_submissions_skipped": 43,
+            "perf_feed_submissions_skipped": 15,
+            "perf_rig_transforms_skipped": 689,
+            "perf_station_transforms_skipped": 689,
+            "perf_trace_writes_skipped": 206700,
+            "perf_volume_transforms_skipped": 689
+          }
+        },
+        {
+          "window": "moving_gallery_back_to_sill",
+          "summary": {
+            "avg_fps": 100.264572784367,
+            "engine": "4.7.2-stable (official)",
+            "focused": true,
+            "fps_cap": 0,
+            "frames": 351,
+            "gpu": "NVIDIA GeForce RTX 3070",
+            "height": 1080,
+            "max_ms": 18.956,
+            "median_ms": 9.604,
+            "one_percent_low_fps": 56.0585251002046,
+            "over_16_67": 4,
+            "p95_ms": 14.518,
+            "p99_ms": 16.726,
+            "render_method": "forward_plus",
+            "sample": "moving_gallery_back_to_sill",
+            "seconds": 3.500738,
+            "slow_33": 0,
+            "vsync": 0,
+            "width": 1920
+          },
+          "quality": {
+            "msaa3d": 2,
+            "render_scale": 1,
+            "root_pixels": "(1920, 1080)",
+            "scale_mode": 0,
+            "screen_aa": 0
+          },
+          "pipeline_delta": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "slow_events": [],
+          "bay_transitions": [
+            {
+              "frame": 0,
+              "ms": 0,
+              "pipeline_totals": [
+                5,
+                71,
+                119,
+                76,
+                198
+              ],
+              "station_xyz": [
+                -0.043705940246582,
+                1.61082744598389,
+                -11.0000762939453
+              ],
+              "visible_bay_mask": 49159
+            },
+            {
+              "frame": 68,
+              "ms": 17.389,
+              "pipeline_totals": [
+                5,
+                71,
+                119,
+                76,
+                198
+              ],
+              "station_xyz": [
+                -0.0251340866088867,
+                1.61083352565765,
+                -8.74765968322754
+              ],
+              "visible_bay_mask": 1
+            }
+          ],
+          "scene_light_inventory": {
+            "enabled_in_tree": 41,
+            "scene_lights": 139,
+            "shadow_enabled": 19
+          },
+          "skipped": {
+            "perf_compositor_submissions_skipped": 0,
+            "perf_feed_submissions_skipped": 0,
+            "perf_rig_transforms_skipped": 352,
+            "perf_station_transforms_skipped": 352,
+            "perf_trace_writes_skipped": 105600,
+            "perf_volume_transforms_skipped": 352
+          }
+        },
+        {
+          "window": "moving_gallery_to_junction_warm_repeat",
+          "summary": {
+            "avg_fps": 111.061718377981,
+            "engine": "4.7.2-stable (official)",
+            "focused": true,
+            "fps_cap": 0,
+            "frames": 386,
+            "gpu": "NVIDIA GeForce RTX 3070",
+            "height": 1080,
+            "max_ms": 16.698,
+            "median_ms": 8.414,
+            "one_percent_low_fps": 67.3922566297132,
+            "over_16_67": 1,
+            "p95_ms": 12.447,
+            "p99_ms": 13.609,
+            "render_method": "forward_plus",
+            "sample": "moving_gallery_to_junction_warm_repeat",
+            "seconds": 3.475545,
+            "slow_33": 0,
+            "vsync": 0,
+            "width": 1920
+          },
+          "quality": {
+            "msaa3d": 2,
+            "render_scale": 1,
+            "root_pixels": "(1920, 1080)",
+            "scale_mode": 0,
+            "screen_aa": 0
+          },
+          "pipeline_delta": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "slow_events": [],
+          "bay_transitions": [
+            {
+              "frame": 0,
+              "ms": 0,
+              "pipeline_totals": [
+                5,
+                71,
+                119,
+                76,
+                198
+              ],
+              "station_xyz": [
+                0.0000276565551757813,
+                1.61082196235657,
+                -2.03440761566162
+              ],
+              "visible_bay_mask": 1
+            },
+            {
+              "frame": 315,
+              "ms": 10.017,
+              "pipeline_totals": [
+                5,
+                71,
+                119,
+                76,
+                198
+              ],
+              "station_xyz": [
+                0.000026702880859375,
+                1.60829067230225,
+                -8.79193687438965
+              ],
+              "visible_bay_mask": 49159
+            }
+          ],
+          "scene_light_inventory": {
+            "enabled_in_tree": 73,
+            "scene_lights": 139,
+            "shadow_enabled": 30
+          },
+          "skipped": {
+            "perf_compositor_submissions_skipped": 42,
+            "perf_feed_submissions_skipped": 14,
+            "perf_rig_transforms_skipped": 387,
+            "perf_station_transforms_skipped": 387,
+            "perf_trace_writes_skipped": 116100,
+            "perf_volume_transforms_skipped": 387
+          }
+        },
+        {
+          "window": "ring_tangent_to_stores",
+          "summary": {
+            "avg_fps": 154.673624645331,
+            "engine": "4.7.2-stable (official)",
+            "focused": true,
+            "fps_cap": 0,
+            "frames": 773,
+            "gpu": "NVIDIA GeForce RTX 3070",
+            "height": 1080,
+            "max_ms": 7.933,
+            "median_ms": 6.788,
+            "one_percent_low_fps": 134.322844957856,
+            "over_16_67": 0,
+            "p95_ms": 6.942,
+            "p99_ms": 7.11,
+            "render_method": "forward_plus",
+            "sample": "ring_tangent_to_stores",
+            "seconds": 4.99762,
+            "slow_33": 0,
+            "vsync": 0,
+            "width": 1920
+          },
+          "quality": {
+            "msaa3d": 2,
+            "render_scale": 1,
+            "root_pixels": "(1920, 1080)",
+            "scale_mode": 0,
+            "screen_aa": 0
+          },
+          "pipeline_delta": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "slow_events": [],
+          "bay_transitions": [
+            {
+              "frame": 0,
+              "ms": 0,
+              "pipeline_totals": [
+                5,
+                71,
+                119,
+                76,
+                198
+              ],
+              "station_xyz": [
+                -7.97171306610107,
+                1.61084127426147,
+                -12.5741558074951
+              ],
+              "visible_bay_mask": 57347
+            }
+          ],
+          "scene_light_inventory": {
+            "enabled_in_tree": 68,
+            "scene_lights": 139,
+            "shadow_enabled": 28
+          },
+          "skipped": {
+            "perf_compositor_submissions_skipped": 60,
+            "perf_feed_submissions_skipped": 20,
+            "perf_rig_transforms_skipped": 774,
+            "perf_station_transforms_skipped": 774,
+            "perf_trace_writes_skipped": 232200,
+            "perf_volume_transforms_skipped": 774
+          }
+        },
+        {
+          "window": "ring_full_turn",
+          "summary": {
+            "avg_fps": 140.355154683411,
+            "engine": "4.7.2-stable (official)",
+            "focused": true,
+            "fps_cap": 0,
+            "frames": 700,
+            "gpu": "NVIDIA GeForce RTX 3070",
+            "height": 1080,
+            "max_ms": 24.221,
+            "median_ms": 6.275,
+            "one_percent_low_fps": 51.5039142974866,
+            "over_16_67": 7,
+            "p95_ms": 15.075,
+            "p99_ms": 16.602,
+            "render_method": "forward_plus",
+            "sample": "ring_full_turn",
+            "seconds": 4.987348,
+            "slow_33": 0,
+            "vsync": 0,
+            "width": 1920
+          },
+          "quality": {
+            "msaa3d": 2,
+            "render_scale": 1,
+            "root_pixels": "(1920, 1080)",
+            "scale_mode": 0,
+            "screen_aa": 0
+          },
+          "pipeline_delta": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "slow_events": [],
+          "bay_transitions": [
+            {
+              "frame": 0,
+              "ms": 0,
+              "pipeline_totals": [
+                5,
+                71,
+                119,
+                76,
+                198
+              ],
+              "station_xyz": [
+                -7.97171306610107,
+                1.61084127426147,
+                -12.5741558074951
+              ],
+              "visible_bay_mask": 57347
+            }
+          ],
+          "scene_light_inventory": {
+            "enabled_in_tree": 68,
+            "scene_lights": 139,
+            "shadow_enabled": 28
+          },
+          "skipped": {
+            "perf_compositor_submissions_skipped": 42,
+            "perf_feed_submissions_skipped": 15,
+            "perf_rig_transforms_skipped": 701,
+            "perf_station_transforms_skipped": 701,
+            "perf_trace_writes_skipped": 210300,
+            "perf_volume_transforms_skipped": 701
+          }
+        },
+        {
+          "window": "warehouse_sector14",
+          "summary": {
+            "avg_fps": 178.697390077592,
+            "engine": "4.7.2-stable (official)",
+            "focused": true,
+            "fps_cap": 0,
+            "frames": 893,
+            "gpu": "NVIDIA GeForce RTX 3070",
+            "height": 1080,
+            "max_ms": 7.22,
+            "median_ms": 5.348,
+            "one_percent_low_fps": 141.498309881299,
+            "over_16_67": 0,
+            "p95_ms": 6.242,
+            "p99_ms": 6.951,
+            "render_method": "forward_plus",
+            "sample": "warehouse_sector14",
+            "seconds": 4.997275,
+            "slow_33": 0,
+            "vsync": 0,
+            "width": 1920
+          },
+          "quality": {
+            "msaa3d": 2,
+            "render_scale": 1,
+            "root_pixels": "(1920, 1080)",
+            "scale_mode": 0,
+            "screen_aa": 0
+          },
+          "pipeline_delta": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "slow_events": [],
+          "bay_transitions": [
+            {
+              "frame": 0,
+              "ms": 0,
+              "pipeline_totals": [
+                5,
+                71,
+                119,
+                76,
+                198
+              ],
+              "station_xyz": [
+                -13.6568565368652,
+                1.61083626747131,
+                -19.2774448394775
+              ],
+              "visible_bay_mask": 63489
+            }
+          ],
+          "scene_light_inventory": {
+            "enabled_in_tree": 76,
+            "scene_lights": 139,
+            "shadow_enabled": 32
+          },
+          "skipped": {
+            "perf_compositor_submissions_skipped": 60,
+            "perf_feed_submissions_skipped": 20,
+            "perf_rig_transforms_skipped": 894,
+            "perf_station_transforms_skipped": 894,
+            "perf_trace_writes_skipped": 268200,
+            "perf_volume_transforms_skipped": 894
+          }
+        },
+        {
+          "window": "warehouse_facing_out",
+          "summary": {
+            "avg_fps": 156.847179631633,
+            "engine": "4.7.2-stable (official)",
+            "focused": true,
+            "fps_cap": 0,
+            "frames": 784,
+            "gpu": "NVIDIA GeForce RTX 3070",
+            "height": 1080,
+            "max_ms": 7.734,
+            "median_ms": 6.716,
+            "one_percent_low_fps": 135.78884834083,
+            "over_16_67": 0,
+            "p95_ms": 6.841,
+            "p99_ms": 7.066,
+            "render_method": "forward_plus",
+            "sample": "warehouse_facing_out",
+            "seconds": 4.998496,
+            "slow_33": 0,
+            "vsync": 0,
+            "width": 1920
+          },
+          "quality": {
+            "msaa3d": 2,
+            "render_scale": 1,
+            "root_pixels": "(1920, 1080)",
+            "scale_mode": 0,
+            "screen_aa": 0
+          },
+          "pipeline_delta": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "slow_events": [],
+          "bay_transitions": [
+            {
+              "frame": 0,
+              "ms": 0,
+              "pipeline_totals": [
+                5,
+                71,
+                119,
+                76,
+                198
+              ],
+              "station_xyz": [
+                -13.6568565368652,
+                1.61083626747131,
+                -19.2774448394775
+              ],
+              "visible_bay_mask": 63489
+            }
+          ],
+          "scene_light_inventory": {
+            "enabled_in_tree": 76,
+            "scene_lights": 139,
+            "shadow_enabled": 32
+          },
+          "skipped": {
+            "perf_compositor_submissions_skipped": 60,
+            "perf_feed_submissions_skipped": 20,
+            "perf_rig_transforms_skipped": 785,
+            "perf_station_transforms_skipped": 785,
+            "perf_trace_writes_skipped": 235500,
+            "perf_volume_transforms_skipped": 785
+          }
+        },
+        {
+          "window": "warehouse_full_turn",
+          "summary": {
+            "avg_fps": 150.277844601149,
+            "engine": "4.7.2-stable (official)",
+            "focused": true,
+            "fps_cap": 0,
+            "frames": 754,
+            "gpu": "NVIDIA GeForce RTX 3070",
+            "height": 1080,
+            "max_ms": 23.555,
+            "median_ms": 5.899,
+            "one_percent_low_fps": 58.950533133884,
+            "over_16_67": 2,
+            "p95_ms": 13.896,
+            "p99_ms": 15.327,
+            "render_method": "forward_plus",
+            "sample": "warehouse_full_turn",
+            "seconds": 5.017373,
+            "slow_33": 0,
+            "vsync": 0,
+            "width": 1920
+          },
+          "quality": {
+            "msaa3d": 2,
+            "render_scale": 1,
+            "root_pixels": "(1920, 1080)",
+            "scale_mode": 0,
+            "screen_aa": 0
+          },
+          "pipeline_delta": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "slow_events": [],
+          "bay_transitions": [
+            {
+              "frame": 0,
+              "ms": 0,
+              "pipeline_totals": [
+                5,
+                71,
+                119,
+                76,
+                198
+              ],
+              "station_xyz": [
+                -13.6568565368652,
+                1.61083626747131,
+                -19.2774448394775
+              ],
+              "visible_bay_mask": 63489
+            }
+          ],
+          "scene_light_inventory": {
+            "enabled_in_tree": 76,
+            "scene_lights": 139,
+            "shadow_enabled": 32
+          },
+          "skipped": {
+            "perf_compositor_submissions_skipped": 43,
+            "perf_feed_submissions_skipped": 15,
+            "perf_rig_transforms_skipped": 755,
+            "perf_station_transforms_skipped": 755,
+            "perf_trace_writes_skipped": 226500,
+            "perf_volume_transforms_skipped": 755
+          }
+        }
+      ]
+    }
+  ]
+}
