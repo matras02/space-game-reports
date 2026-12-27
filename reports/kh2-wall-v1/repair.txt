@@ -1,0 +1,10 @@
+INTEGRATION_STAGE 20-cover-open dock=locked case=floor at=(10.36503, -0.259181, -1.464812) phase=repair
+INTEGRATION_STAGE 21-spent-removed dock=locked case=floor at=(10.36503, -0.259181, -1.464812) phase=repair
+INTEGRATION_STAGE 22-spent-stowed dock=locked case=floor at=(10.36503, -0.259181, -1.464812) phase=repair
+INTEGRATION_STAGE 23-fresh-held dock=locked case=floor at=(10.36503, -0.259181, -1.464812) phase=repair
+INTEGRATION_STAGE 24-fresh-installed dock=locked case=floor at=(10.36503, -0.259181, -1.464812) phase=repair
+INTEGRATION_STAGE 25-cover-closed dock=locked case=floor at=(10.36503, -0.259181, -1.464812) phase=repair
+INTEGRATION_STAGE 26-pump-restarted dock=locked case=floor at=(10.36503, -0.259181, -1.464812) phase=complete
+INTEGRATION_STAGE 27-repair-verified-case-closed dock=locked case=floor at=(10.36503, -0.259181, -1.464812) phase=complete
+INTEGRATION_STAGE 28-undocked-repaired dock=alignment case=floor at=(-20.78902, 0.340834, -0.000036) phase=complete
+INTEGRATION_STAGE2 525/525 failures=[]

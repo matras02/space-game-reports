@@ -1,0 +1,8 @@
+ROOMS NVIDIA GeForce RTX 3070 (1920.0, 1080.0) 4.7.2-stable (official) vsync=0
+RK042 502x312x338 mm clear samples=634 lid and access clear
+STEP 15 (10.02901, -0.259172, -0.606182)
+VIEW engine-01 (10.02901, -0.259172, -0.606182) yaw=0.00000003166199 pitch=-0.29499999102354
+PERF engine-01 1 n=723 fps=240.68 p95_ms=5.315 calls=727
+PERF engine-01 2 n=734 fps=244.47 p95_ms=5.599 calls=727
+PERF engine-01 3 n=770 fps=256.59 p95_ms=4.754 calls=727
+STEP 16 (9.650615, -0.259171, -1.643488)
