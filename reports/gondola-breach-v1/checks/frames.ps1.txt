@@ -1,0 +1,33 @@
+param([string]$samples)
+$results = foreach ($file in Get-ChildItem -LiteralPath $samples -Filter '*.csv') {
+    [long[]]$times = Get-Content -LiteralPath $file.FullName | Select-Object -Skip 1
+    $n = $times.Count
+    [long]$us = 0
+    [long]$window = 0
+    [int]$left = 0
+    [int]$minimum = $n
+    [int]$late = 0
+    for ($i=0; $i -lt $n; $i++) {
+        $us += $times[$i]
+        $window += $times[$i]
+        if ($times[$i] -gt (1e6 / 60)) {$late++}
+        while ($window -ge 1000000) {
+            $minimum = [Math]::Min($minimum,$i - $left)
+            $window -= $times[$left]
+            $left++
+        }
+    }
+    [Array]::Sort($times)
+    [pscustomobject]@{
+        trial = $file.BaseName
+        n = $n
+        micros = $us
+        FPS = [Math]::Round($n * 1e6 / $us,2)
+        min_1s = $minimum
+        p95 = $times[[Math]::Ceiling(.95*$n)-1]/1000
+        worst_ms = $times[$n-1]/1000
+        slow = $late
+    }
+}
+$results | Export-Csv -NoTypeInformation -Path "$PSScriptRoot/frames.csv"
+$results | Format-Table -AutoSize

@@ -1,0 +1,61 @@
+extends "res://tools/nerpa/rooms/route.gd"
+
+var samples := 0
+var unsupported := 0
+var low := 100.
+var far := -100.
+
+func track_floor():
+	if walk.active:
+		var p = walk.body.position
+		samples += 1
+		if not walk.body.is_on_floor(): unsupported += 1
+		low = minf(low,p.y)
+		far = maxf(far,p.z)
+
+func snapshot():
+	var stream = FileAccess.open(OS.get_environment("BREACH_QA")+".collisions",FileAccess.WRITE)
+	var pod = game.rig.find_child("N07_gondola",true,false)
+	var shapes = walk.find_children("*","CollisionShape3D",true,false)
+	var count = 0
+	var total = 0
+	for entry in shapes:
+		var collision = entry.get_parent()
+		if not collision.name.begins_with("gondola_"): continue
+		var geometry = entry.shape
+		var m = collision.transform * entry.transform
+		total += 1
+		stream.store_var([str(collision.name), geometry.get_class(), collision.collision_layer,collision.collision_mask,entry.disabled,m])
+		if geometry is ConcavePolygonShape3D:
+			var faces = geometry.get_faces()
+			stream.store_var(faces)
+			count += faces.size()/3
+		else:
+			print("UNKNOWN ",geometry)
+	stream.close()
+	verify(count>1000,"captured collisions")
+	print("SNAPSHOT pod_shapes=",total," triangles=",count)
+
+func gondola():
+	snapshot()
+	physics_frame.connect(track_floor)
+	await super.gondola()
+	physics_frame.disconnect(track_floor)
+	print("WATCH samples=", samples, " min_y=", low, " max_z=", far, " airborne=", unsupported)
+	verify(low > -.35 and far < 12.077 and unsupported == 0,"stable deck and edge")
+
+func shot(title:String, angle:float, tilt := -.14, _bench := false):
+	await face(angle,tilt)
+	if title != "pod-07": return
+	for target in [3.,2.8,3.2]:
+		await visit(target,11.56)
+		await face(PI)
+		key(KEY_W,true)
+		await frames(120)
+		key(KEY_W,false)
+		await frames(3)
+		var p = walk.body.position
+		print("GUARD ",target," ",p)
+		verify(p.z>11.68 and p.z<12.077 and walk.body.is_on_floor(),"held by guard")
+		await visit(target,11.36)
+	await visit(3.,11.56)

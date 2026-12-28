@@ -1,0 +1,10 @@
+{
+  "ok": true,
+  "pass": true,
+  "bytes": 13451464,
+  "errors": [],
+  "meshes": 12,
+  "tris": 109179,
+  "materials": 22,
+  "missing_uv": null
+}
