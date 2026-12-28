@@ -1,0 +1,12 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+LOOP res://sound/gale.wav 1 308699
+LOOP res://sound/surf.wav 1 352799
+LOOP res://sound/turbine.wav 1 154349
+SCENE [true, true, 4.0, 1.8, 1.8, 0.0] res://sound/wade.wav rms=0.04021356301489 peak=0.357636064291 frames=40960 gains=[0.20378783345222, 0.31845986843109, 0.0000999999902]
+SCENE [true, true, 4.0, 3.0, 1.8, 0.0] res://sound/sand.wav rms=0.07352285120713 peak=0.3494912981987 frames=40960 gains=[0.20499292016029, 0.29246261715889, 0.0000999999902]
+SCENE [true, true, 4.0, 7.0, 1.8, 0.0] res://sound/grass.wav rms=0.06242396330059 peak=0.34405663609505 frames=40960 gains=[0.20500002801418, 0.15038420259953, 0.0000999999902]
+SCENE [true, true, 4.0, 600.0, 1.8, 0.0] res://sound/rock.wav rms=0.05664017815347 peak=0.41083732247353 frames=40960 gains=[0.23906457424164, 0.00088976486586, 0.0000999999902]
+SCENE [true, false, 4.0, 12.0, 6.0, 0.0] res://sound/rock.wav rms=0.02944392052999 peak=0.14719848334789 frames=45056 gains=[0.20520168542862, 0.00566390762106, 0.0000999999902]
+SCENE [false, false, 890.0, 34000.0, 34000.0, 1.0] res://sound/rock.wav rms=0.03425540638936 peak=0.13376413285732 frames=40960 gains=[0.00121409876738, 0.0000999999902, 0.24752750992775]
+AUDIO OK

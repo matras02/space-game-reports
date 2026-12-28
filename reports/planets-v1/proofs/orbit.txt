@@ -1,0 +1,5 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+LIRA_READY 87231
+ORBIT radians=6.28320233647537 error_m=0.2265625 polar=1.0 back=-1.0
+LOD 0 PATCHES 0

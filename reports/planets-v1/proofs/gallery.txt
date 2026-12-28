@@ -1,0 +1,17 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+Vulkan 1.4.341 - Forward+ - Using Device #0: NVIDIA - NVIDIA GeForce RTX 3070
+
+LIRA_READY 87231
+space (1920, 1080) LOD 3 tiles 192 draw 214.0 FPS 31.0
+orbit (1920, 1080) LOD 6 tiles 576 draw 233.0 FPS 202.0
+descent (1920, 1080) LOD 7 tiles 684 draw 274.0 FPS 202.0
+clouds (1920, 1080) LOD 8 tiles 756 draw 287.0 FPS 182.0
+landed (1920, 1080) LOD 13 tiles 930 draw 645.0 FPS 144.0
+exit (1920, 1080) LOD 15 tiles 1041 draw 578.0 FPS 144.0
+shore (1920, 1080) LOD 15 tiles 1065 draw 555.0 FPS 143.0
+forest (1920, 1080) LOD 15 tiles 1029 draw 828.0 FPS 143.0
+spires (1920, 1080) LOD 15 tiles 1029 draw 604.0 FPS 143.0
+peaks (1920, 1080) LOD 8 tiles 834 draw 206.0 FPS 141.0
+sunset (1920, 1080) LOD 15 tiles 1038 draw 689.0 FPS 158.0
+night (1920, 1080) LOD 15 tiles 1044 draw 544.0 FPS 158.0
+LOD 15 PATCHES 1044

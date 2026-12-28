@@ -1,0 +1,43 @@
+== play ==
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+LIRA_READY 87231
+LOD 3 PATCHES 192
+== edges ==
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+Edges matched 292 changed with new seed 576
+== approach ==
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+LIRA_READY 87231
+View 1 LOD 3 patches 192
+View 2 LOD 6 patches 576
+View 3 LOD 11 patches 894
+LOD 11 PATCHES 894
+== orbit ==
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+LIRA_READY 87231
+ORBIT radians=6.28320233647537 error_m=0.2265625 polar=1.0 back=-1.0
+LOD 0 PATCHES 0
+== flight ==
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+LIRA_READY 87231
+Touchdown 19.6666666666667 s, (0.0, 50012.3, 0.0) pads [-0.03541095554829, 0.00718836858869, -0.00112986878958, 0.03718108311296]
+Takeoff 254.605822088306
+Ocean Вода под опорами clearance 5.50156250000146
+LOD 0 PATCHES 6
+== route ==
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+LIRA_READY 87231
+OK landing
+OK exit
+OK jump
+OK run
+OK return
+OK boarding
+OK orbit
+LOD 0 PATCHES 6
