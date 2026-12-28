@@ -1,0 +1,21 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+Vulkan 1.4.341 - Forward+ - Using Device #0: NVIDIA - NVIDIA GeForce RTX 3070
+
+LIRA_READY 87231
+SITE cedars arc_km=71.668267250061 elevation=134.374563265543
+walk 50 n=(0.801007, 0.136999, -0.582768) slope=7.39 gain3m=0.32 travel=16.335 net=17.665 eye_min=1.721 idle_jitter=0.0000
+MOVE cedars displacement=26.2338676452637
+SITE basin arc_km=127.278828620911 elevation=289.374256697145
+walk 51 n=(0.554654, -0.827579, -0.086443) slope=14.29 gain3m=0.75 travel=16.127 net=17.628 eye_min=1.720 idle_jitter=0.0000
+MOVE basin displacement=26.2667446136475
+SITE grove arc_km=91.8178081512451 elevation=136.702736983807
+walk 52 n=(-0.937572, -0.26245, 0.228208) slope=4.70 gain3m=0.14 travel=16.358 net=17.585 eye_min=1.722 idle_jitter=0.0000
+MOVE grove displacement=26.0029258728027
+SITE prairie arc_km=131.588900089264 elevation=86.7901254377852
+walk 53 n=(0.37909, -0.872835, 0.307327) slope=2.23 gain3m=0.17 travel=16.423 net=17.559 eye_min=1.720 idle_jitter=0.0000
+MOVE prairie displacement=24.0806617736816
+SITE ice arc_km=57.2921276092529 elevation=203.206739247712
+walk 54 n=(-0.18521, 0.412279, -0.892033) slope=8.19 gain3m=0.45 travel=16.358 net=17.570 eye_min=1.722 idle_jitter=0.0000
+MOVE ice displacement=25.9173679351807
+ATLAS_WALK ok=26 failed=0
+LOD 15 PATCHES 1269

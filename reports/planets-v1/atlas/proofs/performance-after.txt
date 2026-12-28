@@ -1,0 +1,15 @@
+descent 2909 19.73 s 147.41 FPS min 1s 118 p99 10.69 long 0 over33 0 worst 12.868 at 104.10 m video max 376.8 heap max 114.8
+slowest frames [{'phase': 'descent', 'ms': '12.868', 'clearance_m': '104.10', 'triangles': '2189814', 'draw_calls': '583', 'tiles': '1083', 'tasks': '3', 'video_mib': '370.9', 'heap_mib': '101.4'}, {'phase': 'descent', 'ms': '12.810', 'clearance_m': '0.44', 'triangles': '3785092', 'draw_calls': '823', 'tiles': '1134', 'tasks': '8', 'video_mib': '376.5', 'heap_mib': '114.8'}, {'phase': 'descent', 'ms': '12.541', 'clearance_m': '728.82', 'triangles': '1012934', 'draw_calls': '434', 'tiles': '1014', 'tasks': '0', 'video_mib': '334.3', 'heap_mib': '98.4'}]
+exit 108 0.81 s 132.89 FPS min 1s 0 p99 9.01 long 0 over33 0 worst 9.088 at 0.00 m video max 376.8 heap max 114.6
+walk 1217 9.86 s 123.4 FPS min 1s 115 p99 12.45 long 0 over33 0 worst 13.357 at 0.00 m video max 380.7 heap max 114.6
+slowest frames [{'phase': 'walk', 'ms': '13.357', 'clearance_m': '0.00', 'triangles': '178', 'draw_calls': '5', 'tiles': '1158', 'tasks': '15', 'video_mib': '376.3', 'heap_mib': '110.1'}, {'phase': 'walk', 'ms': '13.352', 'clearance_m': '0.00', 'triangles': '5821440', 'draw_calls': '891', 'tiles': '1239', 'tasks': '8', 'video_mib': '380.1', 'heap_mib': '112.6'}, {'phase': 'walk', 'ms': '13.094', 'clearance_m': '0.00', 'triangles': '3185506', 'draw_calls': '704', 'tiles': '1182', 'tasks': '21', 'video_mib': '377.4', 'heap_mib': '111.6'}]
+boarding 163 1.17 s 139.18 FPS min 1s 141 p99 9.88 long 0 over33 0 worst 10.154 at 0.00 m video max 380.2 heap max 115.9
+ascent 1966 13.06 s 150.59 FPS min 1s 119 p99 10.67 long 0 over33 0 worst 12.05 at 1558.20 m video max 377.4 heap max 115.9
+space 442 1.7 s 259.98 FPS min 1s 251 p99 5.07 long 0 over33 0 worst 5.36 at 70086.35 m video max 334.3 heap max 91.3
+all 6805 46.34 s 146.86 FPS min 1s 113 p99 10.91 long 0 over33 0 worst 13.357 at 0.00 m video max 380.7 heap max 115.9
+cpu_total_pct mean 31.7 min 20.0 max 67.0
+game_pct mean 5.1 min 2.12 max 12.09
+gpu_total_pct mean 70.5 min 23.0 max 84.0
+gpu_used_mib mean 3096.5 min 3081.0 max 3140.0
+game_rss_mib mean 716.4 min 664.5 max 740.2
+game_peak_mib mean 722.0 min 682.9 max 740.2

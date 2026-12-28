@@ -1,0 +1,5 @@
+cedars 550 6.005 s 91.59 FPS min 1s 81 p99 18.324 worst 18.754 long 17 over33 0
+basin 759 6.004 s 126.42 FPS min 1s 115 p99 14.352 worst 14.801 long 0 over33 0
+grove 542 6.006 s 90.25 FPS min 1s 87 p99 15.981 worst 18.44 long 3 over33 0
+prairie 603 6.004 s 100.43 FPS min 1s 91 p99 16.297 worst 16.938 long 2 over33 0
+ice 843 6.001 s 140.47 FPS min 1s 134 p99 12.574 worst 13.867 long 0 over33 0
