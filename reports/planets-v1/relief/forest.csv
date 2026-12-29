@@ -1,0 +1,7 @@
+run,site,n,fps,min1s,minRolling1s,worstMs,long
+qa1-after,cedars,649,107.96,99,98,14.638,0
+qa1-before,cedars,652,108.66,101,99,18.533,1
+qa2-before,cedars,671,111.76,102,100,15.035,0
+qa2-after,cedars,662,110.14,102,101,14.048,0
+qa3-after,cedars,645,107.36,102,98,15.81,0
+qa3-before,cedars,653,108.73,102,100,15.229,0

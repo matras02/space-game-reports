@@ -1,0 +1,13 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+ROCK basalt vertices=129 min_normal_dot=0.78570199012756
+ROCK sandstone vertices=129 min_normal_dot=0.48375925421715
+ROCK boulder vertices=129 min_normal_dot=0.9027835726738
+ROCK froststone vertices=129 min_normal_dot=0.78591632843018
+ROCK ice_boulder vertices=129 min_normal_dot=0.9027835726738
+FLORA cedars cells=58 { &"basalt": 734, &"fir": 32, &"cedar": 21, &"boulder": 849, &"pine": 15, &"grass": 21110, &"gold": 288, &"pink": 173, &"vane": 49 }
+FLORA basin cells=51 { &"sandstone": 407, &"boulder": 587, &"basalt": 240, &"elder": 1, &"copper": 2, &"oak": 1, &"grass": 14021, &"gold": 193, &"pink": 131, &"helix": 34, &"reed": 320 }
+FLORA grove cells=36 { &"copper": 67, &"basalt": 325, &"boulder": 215, &"oak": 10, &"elder": 10, &"fir": 8, &"cedar": 7, &"pine": 6, &"grass": 23122, &"pink": 186, &"gold": 308, &"chalice": 65, &"vane": 8, &"fan": 1 }
+FLORA prairie cells=43 { &"copper": 38, &"basalt": 273, &"boulder": 125, &"elder": 14, &"cedar": 4, &"oak": 5, &"sandstone": 83, &"pine": 2, &"fir": 3, &"grass": 20766, &"gold": 278, &"vane": 40, &"pink": 199, &"fan": 1, &"reed": 304 }
+FLORA ice cells=42 { &"ice_boulder": 626, &"froststone": 758, &"sedge": 403 }
+FLORA failures=0

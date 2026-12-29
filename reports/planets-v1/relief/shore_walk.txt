@@ -1,0 +1,24 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+LIRA_READY 87231
+reached (29.0, 0.0) path_m=9.29 elevation=0.875
+reached (28.0, -6.0) path_m=16.16 elevation=0.8515625
+reached (26.5, -11.0) path_m=21.32 elevation=0.64453125
+reached (24.5, -16.0) path_m=26.7 elevation=0.8203125
+boulder distance_m=1.70314049720764
+reached (23.8, -22.0) path_m=34.03 elevation=0.4765625
+reached (22.3, -25.0) path_m=37.26 elevation=0.31640625
+reached (20.0, -27.0) path_m=40.33 elevation=0.73828125
+reached (17.0, -32.0) path_m=46.22 elevation=0.97265625
+reached (16.6, -34.0) path_m=48.27 elevation=0.6484375
+reached (17.0, -32.0) path_m=50.25 elevation=0.890625
+reached (20.0, -27.0) path_m=56.06 elevation=0.8359375
+reached (22.3, -25.0) path_m=59.14 elevation=0.375
+reached (23.8, -22.0) path_m=62.47 elevation=0.359375
+reached (24.5, -16.0) path_m=68.51 elevation=0.8359375
+reached (26.5, -11.0) path_m=73.89 elevation=0.625
+reached (28.0, -6.0) path_m=79.11 elevation=0.80078125
+reached (29.0, 0.0) path_m=85.74 elevation=0.76171875
+reached (20.25, 0.0) path_m=95.31 elevation=4.6640625
+BEACH true walked_m=95.3097192786227 min_eye_m=1.71986728504271 max_step_m=0.07416599988937 nearest_sea_level_m=0.30078125 boarded=true
+LOD 0 PATCHES 0

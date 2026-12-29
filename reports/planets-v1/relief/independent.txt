@@ -1,0 +1,64 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+LIRA_READY 87231
+landing #0 n=(0.0, 1.0, 0.0) h=5.19845221921802 frames=1182 landed=true min_alt=0.0
+depart/return 13.3401288986206m / 0.47011440992355m, jump 1.28300113028117m
+takeoff 104104.276547781
+site rejected 1 (0.132227, -0.990195, 0.045049) Мешают деревья или камни
+site rejected 2 (-0.621145, -0.67447, 0.399086) Мешают деревья или камни
+landing #3 n=(-0.401083, -0.623334, 0.671258) h=124.758684277337 frames=371 landed=true min_alt=0.0
+depart/return 13.7888097763062m / 0.49371328949928m, jump 1.37591180478366m
+takeoff 104112.949869787
+site rejected 4 (-0.611327, 0.78315, -0.113822) Мешают деревья или камни
+site rejected 5 (-0.096574, 0.944261, 0.314713) Мешают деревья или камни
+site rejected 6 (0.969341, -0.207608, 0.131444) Мешают деревья или камни
+site rejected 7 (-0.946345, 0.136379, 0.29297) Мешают деревья или камни
+landing #8 n=(-0.336728, -0.439533, 0.832721) h=42.7643169602872 frames=370 landed=true min_alt=0.0
+depart/return 12.9782848358154m / 1.25669920444489m, jump 1.31062361993272m
+takeoff 104120.96213661
+landing #9 n=(-0.118924, -0.979974, -0.159714) h=49.825125955509 frames=369 landed=true min_alt=0.0
+depart/return 14.3978357315063m / 0.48254528641701m, jump 1.28931915285093m
+takeoff 104056.494275848
+site rejected 10 (0.619052, 0.144207, 0.771997) Мешают деревья или камни
+site rejected 11 (0.637253, 0.769596, -0.04037) Мешают деревья или камни
+site rejected 12 (-0.158175, -0.75121, -0.640831) Мешают деревья или камни
+landing #13 n=(0.532739, -0.314101, 0.785831) h=51.5661796588255 frames=370 landed=true min_alt=0.0
+depart/return 11.6958522796631m / 1.36919760704041m, jump 1.37005302647039m
+takeoff 104183.59648599
+water Вода под опорами clearance=5.50156250000146
+walk 01 n=(-0.558263, 0.819143, 0.131708) slope=19.32 gain3m=0.97 travel=15.843 net=17.638 eye_min=1.722 idle_jitter=0.0000
+walk 02 n=(-0.089259, 0.502307, -0.86007) slope=0.84 gain3m=-0.09 travel=16.433 net=17.534 eye_min=1.720 idle_jitter=0.0000
+walk 03 n=(-0.524229, -0.555408, 0.645528) slope=5.92 gain3m=0.34 travel=16.361 net=17.523 eye_min=1.720 idle_jitter=0.0000
+walk 04 n=(-0.27729, -0.723945, -0.631676) slope=47.63 gain3m=2.10 travel=12.985 net=17.935 eye_min=1.715 idle_jitter=0.0000
+walk 05 n=(-0.277881, 0.955149, 0.10233) slope=8.00 gain3m=0.41 travel=16.424 net=17.570 eye_min=1.721 idle_jitter=0.0000
+walk 06 n=(-0.409841, -0.519252, 0.749939) slope=20.97 gain3m=1.16 travel=15.614 net=17.809 eye_min=1.722 idle_jitter=0.0000
+walk 07 n=(0.662247, -0.671771, 0.331892) slope=14.88 gain3m=0.70 travel=15.982 net=17.620 eye_min=1.723 idle_jitter=0.0000
+walk 08 n=(0.043864, 0.523266, -0.851039) slope=3.29 gain3m=0.17 travel=16.406 net=17.567 eye_min=1.723 idle_jitter=0.0000
+walk 09 n=(0.397629, 0.714581, -0.575556) slope=5.02 gain3m=0.39 travel=16.384 net=17.618 eye_min=1.721 idle_jitter=0.0000
+walk 10 n=(0.489855, -0.793655, 0.360769) slope=2.24 gain3m=0.14 travel=16.413 net=17.536 eye_min=1.721 idle_jitter=0.0000
+walk 11 n=(0.445658, -0.863607, -0.235739) slope=4.97 gain3m=0.13 travel=16.431 net=17.558 eye_min=1.722 idle_jitter=0.0000
+walk 12 n=(-0.301213, -0.771949, -0.55979) slope=41.31 gain3m=1.93 travel=13.146 net=17.905 eye_min=1.708 idle_jitter=0.0000
+walk 13 n=(0.407985, -0.900531, -0.150305) slope=58.43 gain3m=2.53 travel=8.820 net=16.288 eye_min=1.719 idle_jitter=0.0000
+walk 14 n=(-0.585335, -0.717425, -0.377736) slope=21.01 gain3m=1.02 travel=16.047 net=17.523 eye_min=1.724 idle_jitter=0.0000
+walk 15 n=(0.852349, -0.385006, 0.353936) slope=37.01 gain3m=1.79 travel=13.543 net=17.949 eye_min=1.712 idle_jitter=0.0000
+walk 16 n=(0.939057, 0.312814, -0.142547) slope=5.22 gain3m=0.30 travel=16.429 net=17.547 eye_min=1.723 idle_jitter=0.0000
+walk 17 n=(0.951676, -0.131907, -0.277331) slope=2.82 gain3m=0.02 travel=16.431 net=17.543 eye_min=1.720 idle_jitter=0.0000
+walk 18 n=(0.572302, -0.173623, 0.801452) slope=1.69 gain3m=-0.03 travel=16.397 net=17.525 eye_min=1.720 idle_jitter=0.0000
+walk 19 n=(0.374311, 0.422139, -0.825645) slope=24.14 gain3m=1.27 travel=14.826 net=17.861 eye_min=1.720 idle_jitter=0.0000
+walk 20 n=(-0.042618, 0.937924, 0.344213) slope=3.94 gain3m=0.06 travel=16.419 net=17.527 eye_min=1.721 idle_jitter=0.0000
+walk 21 n=(0.083855, -0.333414, 0.939044) slope=40.29 gain3m=1.98 travel=12.993 net=18.015 eye_min=1.720 idle_jitter=0.0000
+walk 22 n=(0.29132, -0.231996, 0.928068) slope=30.86 gain3m=1.57 travel=14.656 net=17.864 eye_min=1.722 idle_jitter=0.0000
+walk 23 n=(0.355785, 0.164653, -0.919949) slope=0.79 gain3m=0.06 travel=16.397 net=17.537 eye_min=1.723 idle_jitter=0.0000
+walk 24 n=(-0.532078, 0.115925, 0.838722) slope=2.23 gain3m=0.09 travel=16.403 net=17.521 eye_min=1.725 idle_jitter=0.0000
+walk 25 n=(-0.098481, -0.986229, -0.132865) slope=11.55 gain3m=0.66 travel=16.363 net=17.512 eye_min=1.723 idle_jitter=0.0000
+walk 26 n=(0.326804, -0.908029, 0.262075) slope=19.28 gain3m=0.99 travel=15.221 net=17.737 eye_min=1.719 idle_jitter=0.0000
+walk 27 n=(-0.593655, 0.732517, 0.333155) slope=15.48 gain3m=0.70 travel=16.052 net=17.604 eye_min=1.720 idle_jitter=0.0000
+walk 28 n=(0.002585, -0.635409, -0.772172) slope=3.91 gain3m=0.11 travel=16.430 net=17.542 eye_min=1.721 idle_jitter=0.0000
+walk 29 n=(0.447174, -0.894386, 0.010454) slope=12.10 gain3m=0.58 travel=16.364 net=17.614 eye_min=1.719 idle_jitter=0.0000
+walk 30 n=(-0.444559, -0.496034, -0.745867) slope=3.09 gain3m=0.14 travel=16.431 net=17.532 eye_min=1.720 idle_jitter=0.0000
+walk 31 n=(0.972151, -0.09217, -0.215472) slope=11.38 gain3m=0.51 travel=16.151 net=17.707 eye_min=1.721 idle_jitter=0.0000
+walk 32 n=(-0.585698, 0.491909, 0.644192) slope=4.68 gain3m=0.23 travel=16.427 net=17.543 eye_min=1.720 idle_jitter=0.0000
+walk 40 n=(0.0, 0.0, 1.0) slope=4.92 gain3m=0.35 travel=16.430 net=17.553 eye_min=1.723 idle_jitter=0.0000
+walk 40 n=(0.0, 0.0, -1.0) slope=8.40 gain3m=0.00 travel=7.267 net=7.350 eye_min=1.730 idle_jitter=0.0000
+TOTAL ok=71 failed=0 extra_landings=4
+LOD 0 PATCHES 0
